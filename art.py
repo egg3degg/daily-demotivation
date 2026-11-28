@@ -23,9 +23,9 @@ ACCENT = (221, 228, 78)
 # ---------- theme tagging ----------
 RULES = [
     ("gym",     r"gym|hard work|grind|stronger|hustle|sweat|fit|workout|muscle|determination|effort"),
-    ("money",   r"money|budget|expensive|trust fund|bill|receipt|free sample|salary|rich|broke|price|rupee|\bpay"),
-    ("work",    r"inbox|email|job|office|to-do|productiv|process|group project|plan your work|references|meeting|boss|calendar invite|document|deadline|career"),
-    ("tech",    r"wi-fi|wifi|phone|charger|tabs|battery|scroll|group chat|online|app\b|internet"),
+    ("money",   r"money|rent\b|landlord|inflation|billionaire|yacht|market|instal|emi\b|buy now|budget|expensive|trust fund|bill|receipt|free sample|salary|rich|broke|price|rupee|\bpay"),
+    ("work",    r"corporate|circle back|quick call|networking|side hustle|overtime|paid leave|company|core values|feedback|opportunity|employer|retirement|hiring|rejection|form about|inbox|email|job|office|to-do|productiv|process|group project|plan your work|references|meeting|boss|calendar invite|document|deadline|career"),
+    ("tech",    r"algorithm|influencer|online|chatbot|terms and conditions|link in bio|startup|password|news\b|wi-fi|wifi|phone|charger|tabs|battery|scroll|group chat|online|app\b|internet"),
     ("time",    r"monday|tuesday|friday|clock|late|yesterday|tomorrow|today|days|24 hours|after lunch|moment|9 pm|rehearsal"),
     ("sleep",   r"\bbed\b|nap|sleep|tired|wake|rise|recliner|comfort zone|lazy"),
     ("dreams",  r"dream|moon|sky|space|star|potential|aim high|gravity|limit|impossible|sunshine"),

@@ -8,8 +8,8 @@
   },
   {
    "id": "q002",
-   "text": "Today is the first day of the rest of your life. Sadly, so was yesterday.",
-   "reel_ok": false
+   "text": "Every morning is a fresh start. The bills are from yesterday.",
+   "reel_ok": true
   },
   {
    "id": "q003",
@@ -18,13 +18,13 @@
   },
   {
    "id": "q004",
-   "text": "The early bird gets the worm. The second mouse gets the cheese. Sleep in.",
-   "reel_ok": false
+   "text": "Early to bed, early to rise. Same salary, though.",
+   "reel_ok": true
   },
   {
    "id": "q005",
-   "text": "If at first you don't succeed, congratulations, you've found your baseline.",
-   "reel_ok": false
+   "text": "Failure builds character. Success builds a house. Pick one.",
+   "reel_ok": true
   },
   {
    "id": "q006",
@@ -33,17 +33,17 @@
   },
   {
    "id": "q007",
-   "text": "Hard work pays off eventually. Procrastination pays off immediately.",
-   "reel_ok": false
+   "text": "Work smarter, not harder, they said. Then scheduled a meeting about it.",
+   "reel_ok": true
   },
   {
    "id": "q008",
-   "text": "You miss 100% of the shots you don't take. You also miss most of the ones you do.",
-   "reel_ok": false
+   "text": "Shoot your shot. Then wait 6-8 weeks for the automated rejection.",
+   "reel_ok": true
   },
   {
    "id": "q009",
-   "text": "Be the change you wish to see. Or just stay in bed. Same impact.",
+   "text": "Be the change you wish to see. Change is serving a long notice period.",
    "reel_ok": true
   },
   {
@@ -58,8 +58,8 @@
   },
   {
    "id": "q012",
-   "text": "Success is a journey, not a destination. Please enjoy the traffic.",
-   "reel_ok": false
+   "text": "Enjoy the journey. The destination has a waiting list.",
+   "reel_ok": true
   },
   {
    "id": "q013",
@@ -83,8 +83,8 @@
   },
   {
    "id": "q017",
-   "text": "Wake up with determination. Go to bed with a slightly smaller determination.",
-   "reel_ok": false
+   "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
+   "reel_ok": true
   },
   {
    "id": "q018",
@@ -113,8 +113,8 @@
   },
   {
    "id": "q023",
-   "text": "Never give up. Unless there's a snack involved. Then give up immediately.",
-   "reel_ok": false
+   "text": "Never give up. Except on the free trial. Cancel that today.",
+   "reel_ok": true
   },
   {
    "id": "q024",
@@ -133,7 +133,7 @@
   },
   {
    "id": "q027",
-   "text": "The journey of a thousand miles begins with a single step. Then a nap.",
+   "text": "Take the first step. The rest are behind a paywall.",
    "reel_ok": true
   },
   {
@@ -158,8 +158,8 @@
   },
   {
    "id": "q032",
-   "text": "Winners never quit. Quitters never win. Napping people rarely lose.",
-   "reel_ok": false
+   "text": "Never quit. Your employer is counting on it.",
+   "reel_ok": true
   },
   {
    "id": "q033",
@@ -168,8 +168,8 @@
   },
   {
    "id": "q034",
-   "text": "Shoot for the moon. Even if you miss, you'll be lost in space.",
-   "reel_ok": false
+   "text": "Reach for the stars. Note: the stars are not hiring.",
+   "reel_ok": true
   },
   {
    "id": "q035",
@@ -188,7 +188,7 @@
   },
   {
    "id": "q038",
-   "text": "Just do it. Preferably later. Preferably never.",
+   "text": "Just do it. Then fill in the form about doing it.",
    "reel_ok": true
   },
   {
@@ -228,8 +228,8 @@
   },
   {
    "id": "q046",
-   "text": "What doesn't kill you makes you stronger. It also makes you very tired.",
-   "reel_ok": false
+   "text": "Pressure makes diamonds. Mostly it makes headaches, which are cheaper.",
+   "reel_ok": true
   },
   {
    "id": "q047",
@@ -288,13 +288,13 @@
   },
   {
    "id": "q058",
-   "text": "Money can't buy happiness. But it can buy snacks, which is a decent trial.",
-   "reel_ok": false
+   "text": "Money can't buy happiness, say the people who bought everything else.",
+   "reel_ok": true
   },
   {
    "id": "q059",
-   "text": "Keep calm and carry on. Keep panicking and carry on also works.",
-   "reel_ok": false
+   "text": "Stay calm. Panic is exhausting and nobody pays overtime for it.",
+   "reel_ok": true
   },
   {
    "id": "q060",
@@ -353,7 +353,7 @@
   },
   {
    "id": "q071",
-   "text": "Your comfort zone misses you. Come back, it has a recliner.",
+   "text": "Leave your comfort zone. Rent outside it is twice as much.",
    "reel_ok": true
   },
   {
@@ -369,6 +369,176 @@
   {
    "id": "q074",
    "text": "Life is short. So is your attention span. Thanks for reading this far.",
+   "reel_ok": false
+  },
+  {
+   "id": "q075",
+   "text": "Your salary is calculated so you can afford to come back tomorrow.",
+   "reel_ok": true
+  },
+  {
+   "id": "q076",
+   "text": "Unlimited paid leave. Limited only by how guilty you feel taking it.",
+   "reel_ok": true
+  },
+  {
+   "id": "q077",
+   "text": "'Exciting opportunity' means the last person left. Quickly.",
+   "reel_ok": true
+  },
+  {
+   "id": "q078",
+   "text": "The algorithm doesn't hate you. It hasn't noticed you.",
+   "reel_ok": true
+  },
+  {
+   "id": "q079",
+   "text": "Rent is due monthly. Dreams are due never. Only one charges a late fee.",
+   "reel_ok": true
+  },
+  {
+   "id": "q080",
+   "text": "It's called a 'growth mindset' so you won't ask about salary growth.",
+   "reel_ok": true
+  },
+  {
+   "id": "q081",
+   "text": "Adulthood is mostly resetting passwords for accounts you hate.",
+   "reel_ok": true
+  },
+  {
+   "id": "q082",
+   "text": "The 5 AM club is people who couldn't sleep and turned it into a brand.",
+   "reel_ok": true
+  },
+  {
+   "id": "q083",
+   "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+   "reel_ok": true
+  },
+  {
+   "id": "q084",
+   "text": "Self-made means the help didn't get a mention.",
+   "reel_ok": true
+  },
+  {
+   "id": "q085",
+   "text": "Influencers sell freedom. Link in bio. Use code SAVE10.",
+   "reel_ok": true
+  },
+  {
+   "id": "q086",
+   "text": "Your landlord is also following his passion. It's your money.",
+   "reel_ok": true
+  },
+  {
+   "id": "q087",
+   "text": "'Competitive salary' means they checked. It's lower.",
+   "reel_ok": true
+  },
+  {
+   "id": "q088",
+   "text": "Inflation: your salary stays still and they call it stability.",
+   "reel_ok": true
+  },
+  {
+   "id": "q089",
+   "text": "Work-life balance: you work, and life waits patiently in the car.",
+   "reel_ok": true
+  },
+  {
+   "id": "q090",
+   "text": "Retirement is when you finally have time and your knees file a complaint.",
+   "reel_ok": true
+  },
+  {
+   "id": "q091",
+   "text": "Every 'quick call' is a meeting that lied on its CV.",
+   "reel_ok": true
+  },
+  {
+   "id": "q092",
+   "text": "The news is just anxiety with a logo.",
+   "reel_ok": true
+  },
+  {
+   "id": "q093",
+   "text": "'We value your feedback' is printed on the bin it goes in.",
+   "reel_ok": true
+  },
+  {
+   "id": "q094",
+   "text": "Everyone online is thriving. Offline, they're on hold with the bank.",
+   "reel_ok": true
+  },
+  {
+   "id": "q095",
+   "text": "Buy now, pay later. Regret in easy monthly instalments.",
+   "reel_ok": true
+  },
+  {
+   "id": "q096",
+   "text": "A side hustle is a second job that came with a motivational quote.",
+   "reel_ok": true
+  },
+  {
+   "id": "q097",
+   "text": "Networking is small talk with a business plan.",
+   "reel_ok": true
+  },
+  {
+   "id": "q098",
+   "text": "Markets hit a record high today. Your rent heard and followed.",
+   "reel_ok": true
+  },
+  {
+   "id": "q099",
+   "text": "Customer support is now a chatbot that apologises in four languages.",
+   "reel_ok": true
+  },
+  {
+   "id": "q100",
+   "text": "Overtime is called 'passion' when they don't pay it.",
+   "reel_ok": true
+  },
+  {
+   "id": "q101",
+   "text": "Nobody reads the terms and conditions. The terms were counting on it.",
+   "reel_ok": true
+  },
+  {
+   "id": "q102",
+   "text": "Every startup wants to change the world. Mostly the delivery fee.",
+   "reel_ok": true
+  },
+  {
+   "id": "q103",
+   "text": "Traffic is just everyone agreeing to be late together.",
+   "reel_ok": true
+  },
+  {
+   "id": "q104",
+   "text": "Adults answer 'how are you' with 'busy', as if it's a personality.",
+   "reel_ok": true
+  },
+  {
+   "id": "q105",
+   "text": "Society told you to find yourself. Then it charged admission.",
+   "reel_ok": true
+  },
+  {
+   "id": "q106",
+   "text": "Good news: life isn't a race. Bad news: rent still runs on a schedule, and it's faster than you.",
+   "reel_ok": false
+  },
+  {
+   "id": "q107",
+   "text": "Billionaires say money doesn't buy happiness. They say it from a yacht, just to be sure.",
+   "reel_ok": false
+  },
+  {
+   "id": "q108",
+   "text": "Your company has core values. They're on the wall, where they can't get involved in anything.",
    "reel_ok": false
   }
  ],
@@ -646,6 +816,39 @@
     "Negative thoughts attract realism",
     "Realism is cheaper",
     "Choose your budget."
+   ]
+  },
+  {
+   "id": "c026",
+   "title": "Corporate, translated",
+   "slides": [
+    "Corporate, translated",
+    "'Fast-paced' = understaffed",
+    "'Wear many hats' = three jobs, one salary",
+    "'Like a family' = guilt, with a lanyard",
+    "Your job title is just the top hat."
+   ]
+  },
+  {
+   "id": "c027",
+   "title": "The hustle guru starter pack",
+   "slides": [
+    "The hustle guru starter pack",
+    "A rented sports car",
+    "A course about selling courses",
+    "Up at 4 AM (for the photo)",
+    "Your money: now his passive income."
+   ]
+  },
+  {
+   "id": "c028",
+   "title": "Adulthood, as advertised",
+   "slides": [
+    "Adulthood: the brochure",
+    "Freedom!",
+    "Your own place!",
+    "Nobody tells you what to do!",
+    "Except the bank, the landlord and the group chat."
    ]
   }
  ]
