@@ -17,6 +17,18 @@ on:
         description: "Optional slot to render, e.g. 2026-11-29T19:00 (dry unless live)"
         type: string
         default: ""
+      kind:
+        description: "Optional format override (quote/carousel/reel), needed for a custom slot time"
+        type: string
+        default: ""
+      item:
+        description: "Optional bank id to post, e.g. q019"
+        type: string
+        default: ""
+      audio:
+        description: 'Optional audio plan JSON, e.g. {"mode":"voice_music","voice":"narrator","track":"Sad Trio"}'
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -56,10 +68,14 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           KOKORO_DIR: models
           SLOT: ${{ github.event.inputs.slot }}
+          KIND: ${{ github.event.inputs.kind }}
+          ITEM: ${{ github.event.inputs.item }}
+          AUDIO: ${{ github.event.inputs.audio }}
           LIVE: ${{ github.event_name == 'schedule' && vars.DRY_RUN == 'false' && '1' || (github.event.inputs.live == 'true' && '1' || '') }}
         run: |
-          ARGS=""; [ -n "$SLOT" ] && ARGS="--slot $SLOT"
-          if [ -n "$LIVE" ]; then python autopilot.py --live $ARGS; else python autopilot.py $ARGS; fi
+          ARGS=(); [ -n "$SLOT" ] && ARGS+=(--slot "$SLOT"); [ -n "$KIND" ] && ARGS+=(--kind "$KIND")
+          [ -n "$ITEM" ] && ARGS+=(--item "$ITEM"); [ -n "$AUDIO" ] && ARGS+=(--audio "$AUDIO")
+          if [ -n "$LIVE" ]; then python autopilot.py --live "${ARGS[@]}"; else python autopilot.py "${ARGS[@]}"; fi
       - name: Save receipts
         if: always()
         run: |
