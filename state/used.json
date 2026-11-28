@@ -1,1 +1,23 @@
-{"used": [], "history": []}
+{
+ "used": [
+  "q019"
+ ],
+ "history": [
+  {
+   "id": "q019",
+   "kind": "reel",
+   "slot": "2026-11-28T21:50"
+  }
+ ],
+ "reel_audio": [
+  {
+   "slot": "2026-11-28T21:50",
+   "mode": "voice_music",
+   "file": "music/sad_trio.mp3",
+   "sfx": [
+    "tick",
+    "record_scratch"
+   ]
+  }
+ ]
+}
