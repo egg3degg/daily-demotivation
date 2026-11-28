@@ -1,0 +1,110 @@
+[
+ {
+  "file": "music/gymnopedie_no_1.mp3",
+  "title": "Gymnopedie No 1",
+  "mood": "melancholy",
+  "bpm": 76.0,
+  "first_beat": 0.232,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Gymnopedie%20No%201",
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/gymnopedie_no_3.mp3",
+  "title": "Gymnopedie No 3",
+  "mood": "melancholy",
+  "bpm": 78.3,
+  "first_beat": 0.0,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Gymnopedie%20No%203",
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/sad_trio.mp3",
+  "title": "Sad Trio",
+  "mood": "melancholy",
+  "bpm": 71.8,
+  "first_beat": 0.302,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Sad%20Trio",
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/fluffing_a_duck.mp3",
+  "title": "Fluffing a Duck",
+  "mood": "ironic_cheerful",
+  "bpm": 123.0,
+  "first_beat": 0.186,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Fluffing%20a%20Duck",
+  "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/monkeys_spinning_monkeys.mp3",
+  "title": "Monkeys Spinning Monkeys",
+  "mood": "ironic_cheerful",
+  "bpm": 71.8,
+  "first_beat": 0.0,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Monkeys%20Spinning%20Monkeys",
+  "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/carefree.mp3",
+  "title": "Carefree",
+  "mood": "ironic_cheerful",
+  "bpm": 95.7,
+  "first_beat": 0.279,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Carefree",
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/impact_prelude.mp3",
+  "title": "Impact Prelude",
+  "mood": "dramatic",
+  "bpm": 103.4,
+  "first_beat": 0.046,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Impact%20Prelude",
+  "credit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/epic_unease.mp3",
+  "title": "Epic Unease",
+  "mood": "dramatic",
+  "bpm": 92.3,
+  "first_beat": 0.302,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Epic%20Unease",
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/volatile_reaction.mp3",
+  "title": "Volatile Reaction",
+  "mood": "dramatic",
+  "bpm": 103.4,
+  "first_beat": 0.209,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Volatile%20Reaction",
+  "credit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/local_forecast_elevator.mp3",
+  "title": "Local Forecast - Elevator",
+  "mood": "elevator",
+  "bpm": 107.7,
+  "first_beat": 0.232,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Local%20Forecast%20-%20Elevator",
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/lobby_time.mp3",
+  "title": "Lobby Time",
+  "mood": "elevator",
+  "bpm": 129.2,
+  "first_beat": 0.163,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Lobby%20Time",
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "file": "music/airport_lounge.mp3",
+  "title": "Airport Lounge",
+  "mood": "elevator",
+  "bpm": 129.2,
+  "first_beat": 0.255,
+  "source": "https://incompetech.com/music/royalty-free/index.html?isrc=&Search=Search&keywords=Airport%20Lounge",
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+ }
+]

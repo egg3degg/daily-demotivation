@@ -60,7 +60,7 @@ def post_all(kind, item, files, cap, yt_title, key, rec, live):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--live", action="store_true"); ap.add_argument("--slot"); ap.add_argument("--plan", type=int)
-    ap.add_argument("--out", default=os.path.join(ROOT, "out")); ap.add_argument("--silent", action="store_true")
+    ap.add_argument("--out", default=os.path.join(ROOT, "out")); ap.add_argument("--silent", action="store_true", help="force music-only reels")
     a = ap.parse_args(); bank = g.load_bank(); state = g.load_state()
     if a.plan:
         st = {"used": list(state["used"])}; today = max(EPOCH, dt.datetime.now(IST).date())
@@ -83,14 +83,24 @@ def main():
     if rec.get("done"): print(f"[{key}] already done"); return
     item = pick(kind, key, bank, state) if "item" not in rec else next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == rec["item"])
     outdir = os.path.join(a.out, key.replace(":", ""))
-    files = g.run(kind, item, outdir, track=False, voice=not a.silent)
+    plan = None
+    if kind == "reel":
+        import audio as A
+        rnd = random.Random("audio" + key); hist = state.setdefault("reel_audio", [])
+        mode = "music_only" if a.silent else A.pick_mode(rnd, [h["mode"] for h in hist])
+        plan = {"mode": mode, "voice": A.pick_voice(rnd), "track": A.pick_track(rnd, mode, [h.get("file") for h in hist[-6:]])}
+        print(f"   audio plan: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}")
+    files = g.run(kind, item, outdir, track=False, plan=plan)
     cap_txt = open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt")).read()
     yt_title = cap_txt.split("\n")[0].replace("YOUTUBE_TITLE: ", ""); cap = cap_txt.split("CAPTION:\n", 1)[1].strip()
     errs = post_all(kind, item, files, cap, yt_title, key, rec, a.live)
     if a.live:
         rec["item"] = item["id"]; rec["kind"] = kind; rec["done"] = not errs
         pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True); json.dump(pubs, open(PUB, "w"), indent=1)
-        if item["id"] not in state["used"]: state["used"].append(item["id"]); state["history"].append({"id": item["id"], "kind": kind, "slot": key}); g.save_state(state)
+        if item["id"] not in state["used"]:
+            state["used"].append(item["id"]); state["history"].append({"id": item["id"], "kind": kind, "slot": key})
+            if plan: state.setdefault("reel_audio", []).append({"slot": key, "mode": plan["mode"], "file": plan["track"]["file"] if plan["mode"] != "voice_only" else None})
+            g.save_state(state)
     if errs: sys.exit(1)
 
 if __name__ == "__main__": main()

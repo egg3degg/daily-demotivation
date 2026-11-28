@@ -17,3 +17,9 @@ The scheduled workflow does nothing until the repo variable `DRY_RUN` is set to 
 
 ## Secrets (repo Settings -> Secrets -> Actions; never commit)
 `META_PAGE_TOKEN` (never-expiring Page token), `IG_USER_ID`, `FB_PAGE_ID`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, optional `GEMINI_API_KEY`. See `SETUP.md`.
+
+## Audio
+Reels pick an audio mode per slot: **voice + music 45%**, **music only 45%** (words land on the beat), **voice only 10%**, never the same mode 3 times in a row.
+Voices (Kokoro-82M, Apache-2.0, runs on CPU in Actions; model cached): `narrator` (signature dry British blend, 70%), `receptionist` (calm, unbothered, 20%), `trailer` (movie-trailer deadpan, 10%). Deadpan delivery = slow speed, phrase-by-phrase synthesis, longer pause before the punchline. Edge-TTS is the fallback.
+Music: 12 Kevin MacLeod (incompetech.com) excerpts, CC BY 4.0, in 4 moods (melancholy, ironic_cheerful, dramatic, elevator). The credit line is appended automatically to every caption/description. See `music/CREDITS.md`.
+Mix: sidechain ducking under the voice, fades, loudnorm to -14 LUFS / -1.5 dBTP. Rebuild the library with `tools/build_music.py`; re-render samples with `tools/render_samples.py`.

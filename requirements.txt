@@ -3,3 +3,6 @@ requests>=2.31
 edge-tts>=7
 google-api-python-client>=2.120
 google-auth>=2.30
+kokoro-onnx>=0.4
+soundfile>=0.12
+numpy>=1.26

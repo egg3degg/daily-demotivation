@@ -138,26 +138,29 @@ def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
 
 def reel_ok(item): return len(item["text"]) <= 80
 
-def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True):
-    """9:16 reel. voice=True: free Edge-TTS deadpan voiceover, words appear/highlight at their spoken time (kinetic subtitles),
-    length follows the speech (8-12 s). voice=False (or TTS failure): silent word-by-word reveal, fixed length."""
+def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None):
+    """9:16 reel with an audio plan: {"mode": voice_music|music_only|voice_only|silent, "voice": key, "track": library entry}.
+    Voice modes: words appear and highlight as they are spoken (phrase-timed, deadpan pauses). Music-only: words land on the beat,
+    with an extra beat of silence before the punchline. Mix: ducking + loudnorm -14 LUFS (audio.py)."""
+    import audio as A
     W, H = 1080, 1920
     seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
     theme = THEMES[seed % len(THEMES)]
     top, bot, txt, acc = theme
     m = int(W * .09)
-    timings, audio = None, None
-    if voice:
+    rnd = random.Random(seed)
+    if plan is None:
+        mode = "voice_music" if voice else "music_only"
+        plan = {"mode": mode, "voice": A.pick_voice(rnd), "track": A.pick_track(rnd, mode)}
+    mode = plan["mode"]; track = plan.get("track") if mode in ("voice_music", "music_only") else None
+    timings, vpath, used_voice, lead = None, None, None, 0.55
+    if mode in ("voice_music", "voice_only"):
         try:
-            import voice as V
-            audio = os.path.join(outdir, f"{item['id']}_voice.mp3")
-            wt, speech_end = V.synth(item["text"], audio)
-            timings = wt; seconds = int(min(12, max(8, round(0.55 + speech_end + 2.4 + 0.49))))
+            timings, speech_end, vpath, used_voice = A.synth_any(item["text"], plan.get("voice", "narrator"), os.path.join(outdir, f"{item['id']}_voice"))
+            seconds = int(min(13, max(8, round(lead + speech_end + 2.4 + 0.49))))
         except Exception as e:
-            print("WARN voiceover unavailable, rendering silent:", e, file=sys.stderr); audio = None; timings = None
-    words = item["text"].split()
-    n_frames = seconds * fps
-    bg = base(W, H + 160, theme, seed)
+            print("WARN no voice available, switching to music-only:", e, file=sys.stderr)
+            mode = "music_only"; track = track or A.pick_track(rnd, "music_only")
     tmp = Image.new("RGB", (W, H)); td = ImageDraw.Draw(tmp)
     f, lines, lh = wrap_fit(td, item["text"], F_SERIF, W - 2 * m, int(H * .50), max_size=104, min_size=52)
     total = lh * len(lines); y0 = int(H * .22) + (int(H * .50) - total) // 2
@@ -166,21 +169,33 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True):
         x = m
         for w in line.split():
             pos.append((w, x, y0 + li * lh)); x += td.textlength(w + " ", font=f)
-    # start/end time per displayed word
-    if timings and len(timings) >= len(pos) * 0.7:
-        lead = 0.55
-        starts = [lead + timings[min(i, len(timings) - 1)][1] for i in range(len(pos))]
-        ends = [lead + timings[min(i, len(timings) - 1)][2] for i in range(len(pos))]
+    n = len(pos)
+    if timings and len(timings) >= n * 0.7:
+        starts = [lead + timings[min(i, len(timings) - 1)][1] for i in range(n)]
+        ends = [lead + timings[min(i, len(timings) - 1)][2] for i in range(n)]
+    elif mode == "music_only" and track:
+        period = 60.0 / track["bpm"]; step = period
+        while n * step > 6.5 and step > 0.25: step /= 2
+        while n * step < 3.0: step *= 2
+        punch = len(A.phrases(item["text"])[-1].split()) if len(A.phrases(item["text"])) > 1 else 0
+        grid = A.beat_times({"bpm": 60.0 / step, "first_beat": track["first_beat"]}, 0.45, 60)
+        starts, gi = [], 0
+        for i in range(n):
+            if punch and i == n - punch: gi += max(1, int(round(period / step)))   # deadpan beat before the punchline
+            starts.append(grid[gi]); gi += 1
+        ends = [s_ + step for s_ in starts]
+        seconds = int(min(12, max(8, round(starts[-1] + 2.9))))
     else:
         r0, r1 = 0.6, seconds - 2.4
-        starts = [r0 + (r1 - r0) * i / max(1, len(pos)) for i in range(len(pos))]; ends = [x + .45 for x in starts]
+        starts = [r0 + (r1 - r0) * i / max(1, n) for i in range(n)]; ends = [x + .45 for x in starts]
+    n_frames = seconds * fps
+    bg = base(W, H + 160, theme, seed)
     out = os.path.join(outdir, f"{item['id']}_reel.mp4")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
-    if audio: cmd += ["-i", audio, "-af", f"adelay=550:all=1,apad,loudnorm=I=-16:TP=-1.5", "-map", "0:v", "-map", "1:a"]
-    else: cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
-    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", "-t", str(seconds), out]
+    vin = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+    cmd = A.mix_cmd(vin, seconds, voice_path=vpath, voice_delay=lead, music=track) if mode != "silent" else A.mix_cmd(vin, seconds)
+    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", str(seconds), out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    hi = tuple(int(c) for c in acc)
+    hi = tuple(int(c) for c in acc); spoken = timings is not None
     for fr in range(n_frames):
         t = fr / fps
         img = bg.crop((0, int(160 * fr / n_frames), W, int(160 * fr / n_frames) + H)).copy()
@@ -189,12 +204,11 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True):
         d.rectangle([m, int(H * .10) + 58, m + 100, int(H * .10) + 62], fill=acc)
         d.rectangle([0, H - 10, int(W * fr / n_frames), H], fill=acc)
         for i, (w, x, y) in enumerate(pos):
-            a = ease((t - starts[i]) / 0.3)
+            a = ease((t - starts[i]) / (0.3 if spoken else 0.12))
             if a <= 0: continue
-            speaking = starts[i] <= t < ends[i] and timings is not None
-            target = hi if speaking else txt
+            target = hi if (starts[i] <= t < ends[i]) else txt
             col = tuple(int(bgc + (tc - bgc) * a) for bgc, tc in zip(bot, target))
-            d.text((x, y + int((1 - a) * 24)), w, font=f, fill=col)
+            d.text((x, y + int((1 - a) * (24 if spoken else 14))), w, font=f, fill=col)
         a2 = ease((t - (seconds - 2.0)) / 0.5)
         if a2 > 0:
             col = tuple(int(bgc + (tc - bgc) * a2) for bgc, tc in zip(bot, txt))
@@ -202,8 +216,12 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True):
             d.text(((W - d.textlength(HANDLE, font=ft)) // 2, int(H * .80)), HANDLE, font=ft, fill=col)
         ff.stdin.write(img.tobytes())
     ff.stdin.close(); ff.wait()
-    if audio and os.path.exists(audio): os.remove(audio)
+    if ff.returncode: raise RuntimeError("ffmpeg failed")
+    if vpath and os.path.exists(vpath): os.remove(vpath)
     cap, yt = caption_for("reel", item["text"])
+    if track: cap += "\n\nMusic: " + track["credit"]
+    meta = {"mode": mode, "voice": used_voice, "track": track["title"] if track else None, "seconds": seconds}
+    json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
     return [out], cap, yt
 
 # ---------- bank / state ----------
@@ -226,10 +244,10 @@ def pick_next(kind, bank, state):
         print("WARN: pool exhausted, recycling. Add more quotes to bank.json!", file=sys.stderr)
     return random.Random().choice(free)
 
-def run(kind, item, outdir, track, seconds=9, voice=True):
+def run(kind, item, outdir, track, seconds=9, voice=True, plan=None):
     os.makedirs(outdir, exist_ok=True)
     fn = {"quote": make_quote, "carousel": make_carousel}.get(kind)
-    files, cap, yt = (fn(item, outdir) if fn else make_reel(item, outdir, seconds=seconds, voice=voice))
+    files, cap, yt = (fn(item, outdir) if fn else make_reel(item, outdir, seconds=seconds, voice=voice, plan=plan))
     with open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt"), "w") as f:
         f.write(f"YOUTUBE_TITLE: {yt}\n\nCAPTION:\n{cap}\n")
     if track:

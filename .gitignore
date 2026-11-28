@@ -10,3 +10,9 @@ __pycache__/
 out/
 .venv/
 *.mp3
+models/
+*.wav
+!music/*.mp3
+state/yt_auth_*
+pdf_review/
+product/
