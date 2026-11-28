@@ -13,6 +13,10 @@ on:
         description: "Post for real (also needs vars.DRY_RUN=false for scheduled runs)"
         type: boolean
         default: false
+      slot:
+        description: "Optional slot to render, e.g. 2026-11-29T19:00 (dry unless live)"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -50,9 +54,12 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          KOKORO_DIR: models
+          SLOT: ${{ github.event.inputs.slot }}
           LIVE: ${{ github.event_name == 'schedule' && vars.DRY_RUN == 'false' && '1' || (github.event.inputs.live == 'true' && '1' || '') }}
         run: |
-          if [ -n "$LIVE" ]; then python autopilot.py --live; else python autopilot.py; fi
+          ARGS=""; [ -n "$SLOT" ] && ARGS="--slot $SLOT"
+          if [ -n "$LIVE" ]; then python autopilot.py --live $ARGS; else python autopilot.py $ARGS; fi
       - name: Save receipts
         if: always()
         run: |
