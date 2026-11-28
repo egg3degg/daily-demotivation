@@ -157,7 +157,7 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
     if mode in ("voice_music", "voice_only"):
         try:
             timings, speech_end, vpath, used_voice = A.synth_any(item["text"], plan.get("voice", "narrator"), os.path.join(outdir, f"{item['id']}_voice"))
-            seconds = int(min(13, max(8, round(lead + speech_end + 2.4 + 0.49))))
+            seconds = int(min(plan.get("max_seconds", 13), max(plan.get("min_seconds", 8), round(lead + speech_end + 2.4 + 0.49))))
         except Exception as e:
             print("WARN no voice available, switching to music-only:", e, file=sys.stderr)
             mode = "music_only"; track = track or A.pick_track(rnd, "music_only")
