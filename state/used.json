@@ -1,12 +1,18 @@
 {
  "used": [
-  "q019"
+  "q019",
+  "q002"
  ],
  "history": [
   {
    "id": "q019",
    "kind": "reel",
    "slot": "2026-11-28T21:50"
+  },
+  {
+   "id": "q002",
+   "kind": "quote",
+   "slot": "manual-first-post-ig-fb"
   }
  ],
  "reel_audio": [
