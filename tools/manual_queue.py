@@ -5,19 +5,24 @@ Instagram and Facebook are posted by hand through the box browser while the
 Meta Graph API is blocked. This tool prepares a week of media ahead of time
 so each live post is just an upload + paste, not a render.
 
+The week is a format experiment (voice reel, music-only reel, still reel,
+carousel, quote image, hot take), spread across 09:00 / 14:00 / 20:00 IST
+so time of day does not confound the results.
+
 Usage:
   python3 tools/manual_queue.py fill [--n 9] [--min 6] [--start 2026-11-29]
-      Pre-render the next N posts. No-op if at least --min unposted items
-      already exist. Defaults (--min 6 --n 9) are the mid-week safety net;
-      fill a week with:  python3 tools/manual_queue.py fill --n 21
+      Pre-render the next N posts, following the format rotation. No-op if
+      at least --min unposted items already exist. Fill a week with --n 21.
   python3 tools/manual_queue.py next
-      Print JSON for the oldest unposted item. Exit 3 if the queue is empty.
+      Print JSON for the oldest unposted item (format + file paths in order).
+      Exit 3 if the queue is empty.
   python3 tools/manual_queue.py done <seq> [--ig URL] [--fb URL]
-      Mark a queue item posted, record the public URLs, and sync the quote
-      into state/used.json so it is not used again on IG/FB (and so YouTube
-      will not pick the same line the same day once this post is done).
+      Mark a queue item posted, record the public URLs, keep the format, and
+      sync the id into state/used.json.
   python3 tools/manual_queue.py week
-      Print the planned schedule (date, slot 09/14/20 IST, qid, type, status).
+      Print the planned schedule (date, slot, format, qid, status).
+  python3 tools/manual_queue.py stats
+      List posted items by format with ig/fb URLs, for the weekly review.
 """
 from __future__ import annotations
 
@@ -32,14 +37,26 @@ import audio as A
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]
 START_DEFAULT = dt.date(2026, 11, 29)
-# First posts already live (or reserved): launch reel, planned then swapped
-# first quote, the quote that actually went up, and q011.
 SKIP_IDS = frozenset({"q019", "q002", "q075", "q011"})
 QUEUE_DIR = ROOT / "manual_queue"
 STATE_PATH = QUEUE_DIR / "state.json"
 CTA_FOLLOW = f"Follow {g.HANDLE} for your daily dose of demotivation. 🫠"
 CTA_LINK = "Link in bio."
 IG_CAPTION_LIMIT = 2200
+
+# 7-day experiment cycle, 3 slots/day. Each format lands at different clock
+# times and on different weekdays. fill() keeps cycling this for later weeks.
+FORMAT_WEEK = [
+    "music_reel", "quote", "voice_reel",       # Sun
+    "still_reel", "music_reel", "carousel",    # Mon
+    "quote", "carousel", "voice_reel",         # Tue
+    "music_reel", "hot_take", "still_reel",    # Wed
+    "carousel", "voice_reel", "quote",         # Thu
+    "still_reel", "carousel", "hot_take",      # Fri
+    "voice_reel", "still_reel", "music_reel",  # Sat
+]
+REEL_FORMATS = frozenset({"voice_reel", "music_reel", "still_reel"})
+FORMATS = ("voice_reel", "music_reel", "still_reel", "carousel", "quote", "hot_take")
 
 
 def load_qstate() -> dict:
@@ -72,14 +89,18 @@ def reserved_ids(qst: dict, used: dict) -> set[str]:
     return ids
 
 
-def kind_for(day: dt.date, slot: str, start: dt.date) -> str:
-    """2 reels : 1 quote each day; the quote slot rotates 14:00 → 20:00 → 09:00."""
-    quote_slot = SLOTS[(((day - start).days) + 1) % 3]
-    return "quote" if slot == quote_slot else "reel"
+def format_for(day: dt.date, slot: str, start: dt.date) -> str:
+    return FORMAT_WEEK[(((day - start).days) % 7) * 3 + SLOTS.index(slot)]
+
+
+def kind_of(fmt: str) -> str:
+    if fmt in REEL_FORMATS:
+        return "reel"
+    return fmt  # carousel, quote, hot_take
 
 
 def next_slots(qst: dict, n: int, start: dt.date):
-    """Yield the next n (day, slot, kind) after the last planned item, or from start."""
+    """Yield the next n (day, slot, format) after the last planned item, or from start."""
     if qst["items"]:
         last = dt.datetime.fromisoformat(qst["items"][-1]["planned"])
         day, slot = last.date(), last.strftime("%H:%M")
@@ -91,28 +112,44 @@ def next_slots(qst: dict, n: int, start: dt.date):
         day, si = start, 0
     for _ in range(n):
         slot = SLOTS[si]
-        yield day, slot, kind_for(day, slot, start)
+        yield day, slot, format_for(day, slot, start)
         si += 1
         if si >= len(SLOTS):
             day = day + dt.timedelta(days=1)
             si = 0
 
 
-def pick_item(kind: str, bank: dict, reserved: set[str], key: str) -> dict:
+def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
+    if fmt == "carousel":
+        pool = [c for c in bank["carousels"] if c["id"] not in reserved]
+        if not pool:
+            sys.exit("bank exhausted for carousels; run refill.py or lower --n")
+        return random.Random(key).choice(sorted(pool, key=lambda x: x["id"]))
+    if fmt == "hot_take":
+        takes = bank.get("hot_takes") or []
+        pool = [h for h in takes if h["id"] not in reserved]
+        if not pool:
+            # fall back to unused punchy quotes
+            pool = [q for q in bank["quotes"] if q["id"] not in reserved and g.reel_ok(q)]
+        if not pool:
+            sys.exit("bank exhausted for hot takes")
+        return random.Random(key).choice(sorted(pool, key=lambda x: x["id"]))
     quotes = bank["quotes"]
-    if kind == "reel":
+    if fmt in ("voice_reel", "music_reel"):
         pool = [q for q in quotes if g.reel_ok(q) and q["id"] not in reserved]
-    else:
+    elif fmt == "still_reel":
         free = [q for q in quotes if q["id"] not in reserved]
-        # Prefer longer lines for stills so short, reel-friendly lines stay available.
+        pool = [q for q in free if not g.reel_ok(q)] or free
+    else:  # quote
+        free = [q for q in quotes if q["id"] not in reserved]
         pool = [q for q in free if not g.reel_ok(q)] or free
     if not pool:
-        sys.exit(f"bank exhausted for kind={kind}; run refill.py or lower --n")
+        sys.exit(f"bank exhausted for format={fmt}; run refill.py or lower --n")
     return random.Random(key).choice(sorted(pool, key=lambda x: x["id"]))
 
 
-def build_caption(kind: str, text: str, credit: str | None = None) -> str:
-    tags = g.HASHTAGS + (" #shorts" if kind == "reel" else "")
+def build_caption(fmt: str, text: str, credit: str | None = None) -> str:
+    tags = g.HASHTAGS + (" #shorts" if fmt in REEL_FORMATS else "")
     cap = f"{text.strip()}\n\n{CTA_FOLLOW}\n{CTA_LINK}\n\n{tags}"
     if credit:
         cap += f"\n\nMusic: {credit}"
@@ -121,31 +158,81 @@ def build_caption(kind: str, text: str, credit: str | None = None) -> str:
     return cap
 
 
-def audio_plan(key: str, used: dict, qst: dict) -> dict:
+def audio_plan(fmt: str, key: str, used: dict, qst: dict) -> dict | None:
+    if fmt not in REEL_FORMATS:
+        return None
     rnd = random.Random("audio" + key)
     hist = list(used.get("reel_audio", []))
     for it in qst["items"]:
         if it.get("audio"):
             hist.append(it["audio"])
-    mode = A.pick_mode(rnd, [h.get("mode") for h in hist if h.get("mode")])
+    mode = "voice_music" if fmt == "voice_reel" else "music_only"
     return {
         "mode": mode,
-        "voice": A.pick_voice(rnd),
+        "voice": A.pick_voice(rnd) if fmt == "voice_reel" else None,
         "track": A.pick_track(rnd, mode, [h.get("file") for h in hist[-6:]]),
         "sfx_recent": [x for h in hist[-3:] for x in h.get("sfx", [])],
     }
 
 
-def render_item(kind: str, item: dict, folder: Path, plan: dict | None) -> dict:
+def tidy_media(folder: Path, fmt: str, item: dict, files: list[str]) -> list[str]:
+    """Normalise output names: reel.mp4, quote.jpg, hot_take.jpg, slide1.jpg..."""
+    names = []
+    if fmt == "carousel":
+        for i, src in enumerate(files, 1):
+            dest = folder / f"slide{i}.jpg"
+            sp = Path(src)
+            if sp.resolve() != dest.resolve():
+                if dest.exists():
+                    dest.unlink()
+                sp.rename(dest)
+            names.append(dest.name)
+    elif fmt in REEL_FORMATS:
+        dest = folder / "reel.mp4"
+        sp = Path(files[0])
+        if sp.resolve() != dest.resolve():
+            if dest.exists():
+                dest.unlink()
+            sp.rename(dest)
+        names.append(dest.name)
+    elif fmt == "hot_take":
+        dest = folder / "hot_take.jpg"
+        sp = Path(files[0])
+        if sp.resolve() != dest.resolve():
+            if dest.exists():
+                dest.unlink()
+            sp.rename(dest)
+        names.append(dest.name)
+    else:
+        dest = folder / "quote.jpg"
+        sp = Path(files[0])
+        if sp.resolve() != dest.resolve():
+            if dest.exists():
+                dest.unlink()
+            sp.rename(dest)
+        names.append(dest.name)
+    leftover = folder / f"{item['id']}_reel_audio.json"
+    gen_cap = folder / f"{item['id']}_{fmt}_caption.txt"
+    # generate.py uses render kind in the caption filename
+    for pat in (f"{item['id']}_*_caption.txt", f"{item['id']}_reel_audio.json"):
+        for pth in folder.glob(pat.split("/")[-1] if "/" not in pat else pat):
+            pass
+    for pth in folder.iterdir():
+        if pth.name.endswith("_caption.txt") or pth.name.endswith("_reel_audio.json"):
+            # audio json is handled by caller; leave it to be read then deleted
+            if pth.name.endswith("_caption.txt"):
+                pth.unlink()
+    return names
+
+
+def render_item(fmt: str, item: dict, folder: Path, plan: dict | None) -> dict:
     folder.mkdir(parents=True, exist_ok=True)
-    files = g.run(kind, item, str(folder), track=False, plan=plan)
-    src = Path(files[0])
-    dest_name = "reel.mp4" if kind == "reel" else "quote.jpg"
-    dest = folder / dest_name
-    if src.resolve() != dest.resolve():
-        if dest.exists():
-            dest.unlink()
-        src.rename(dest)
+    render_kind = {"voice_reel": "reel", "music_reel": "reel", "still_reel": "still_reel",
+                   "carousel": "carousel", "quote": "quote", "hot_take": "hot_take"}[fmt]
+    payload = dict(item)
+    if fmt == "carousel":
+        payload["append_cta"] = True
+    files = g.run(render_kind, payload, str(folder), track=False, plan=plan, append_cta=(fmt == "carousel"))
     credit = None
     audio_meta = None
     leftover = folder / f"{item['id']}_reel_audio.json"
@@ -157,13 +244,42 @@ def render_item(kind: str, item: dict, folder: Path, plan: dict | None) -> dict:
             track = lib.get(audio_meta["track"])
             if track:
                 credit = track["credit"]
-                audio_meta["file"] = track["file"]
-    gen_cap = folder / f"{item['id']}_{kind}_caption.txt"
-    if gen_cap.exists():
-        gen_cap.unlink()
-    cap = build_caption(kind, item["text"], credit)
+                audio_meta["file"] = track.get("file") or audio_meta.get("file")
+        if not credit and audio_meta.get("file"):
+            # still_reel stores file on the meta already
+            lib = {t["file"]: t for t in A.library()}
+            track = lib.get(audio_meta["file"])
+            if track:
+                credit = track["credit"]
+    names = tidy_media(folder, fmt, item, files)
+    text = item.get("text") or item.get("title") or (item.get("slides") or [""])[0]
+    if fmt == "carousel":
+        slides = list(item["slides"])
+        if slides[-1].strip().lower().rstrip(".") != "link in bio":
+            slides = slides + ["Link in bio."]
+        text = item["title"] + "\n" + "\n".join(slides)
+    cap = build_caption(fmt, text, credit)
     (folder / "caption.txt").write_text(cap + "\n")
-    return {"media": dest_name, "caption": cap, "audio": audio_meta, "credit": credit}
+    return {"media": names, "caption": cap, "audio": audio_meta, "credit": credit}
+
+
+def media_files(it: dict, folder: Path) -> list[Path]:
+    fmt = it.get("format") or ("music_reel" if (it.get("audio") or {}).get("mode") == "music_only"
+                               else "voice_reel" if it.get("kind") == "reel" else it.get("kind") or "quote")
+    if fmt == "carousel":
+        return sorted(folder.glob("slide*.jpg"), key=lambda p: int("".join(c for c in p.stem if c.isdigit()) or "0"))
+    if fmt in REEL_FORMATS or it.get("kind") == "reel":
+        p = folder / "reel.mp4"
+        return [p] if p.exists() else []
+    if fmt == "hot_take":
+        p = folder / "hot_take.jpg"
+        return [p] if p.exists() else list(folder.glob("*.jpg"))
+    p = folder / "quote.jpg"
+    return [p] if p.exists() else []
+
+
+def item_text(item: dict) -> str:
+    return item.get("text") or item.get("title") or ""
 
 
 def cmd_fill(args) -> int:
@@ -177,53 +293,64 @@ def cmd_fill(args) -> int:
     bank = g.load_bank()
     reserved = reserved_ids(qst, used)
     added = []
-    for day, slot, kind in next_slots(qst, args.n, start):
+    for day, slot, fmt in next_slots(qst, args.n, start):
         key = f"{day.isoformat()}T{slot}"
-        item = pick_item(kind, bank, reserved, key)
+        item = pick_item(fmt, bank, reserved, key)
         reserved.add(item["id"])
         seq = qst["next_seq"]
         folder_name = f"{seq:03d}_{item['id']}"
         folder = QUEUE_DIR / folder_name
         if folder.exists():
             shutil.rmtree(folder)
-        plan = audio_plan(key, used, {**qst, "items": qst["items"] + added}) if kind == "reel" else None
-        print(f"render {seq:03d} {key} {kind:5} {item['id']}  {item['text'][:60]}", flush=True)
-        rendered = render_item(kind, item, folder, plan)
-        rec = {
-            "seq": seq,
-            "qid": item["id"],
-            "kind": kind,
-            "folder": folder_name,
-            "planned": key,
-            "status": "queued",
-            "ig": None,
-            "fb": None,
-            "posted_at": None,
-            "text": item["text"],
-            "caption_chars": len(rendered["caption"]),
-        }
-        if rendered["audio"]:
-            rec["audio"] = {
-                "mode": rendered["audio"].get("mode"),
-                "file": rendered["audio"].get("file"),
-                "track": rendered["audio"].get("track"),
-                "sfx": rendered["audio"].get("sfx") or [],
-                "voice": rendered["audio"].get("voice"),
-                "seconds": rendered["audio"].get("seconds"),
-            }
-        meta = {
-            **rec,
-            "media": rendered["media"],
-            "credit": rendered["credit"],
-            "audio_full": rendered["audio"],
-        }
-        (folder / "meta.json").write_text(json.dumps(meta, indent=2) + "\n")
+        plan = audio_plan(fmt, key, used, {**qst, "items": qst["items"] + added})
+        preview = item_text(item).replace("\n", " ")[:60]
+        print(f"render {seq:03d} {key} {fmt:11} {item['id']}  {preview}", flush=True)
+        rendered = render_item(fmt, item, folder, plan)
+        rec = make_record(seq, item, fmt, folder_name, key, rendered)
+        write_meta(folder, rec, rendered)
         added.append(rec)
         qst["items"].append(rec)
         qst["next_seq"] = seq + 1
-        save_qstate(qst)  # persist after each render so a crash keeps earlier work
+        save_qstate(qst)
     print(f"filled {len(added)} item(s); {sum(1 for it in qst['items'] if it.get('status') != 'posted')} unposted")
     return 0
+
+
+def make_record(seq: int, item: dict, fmt: str, folder_name: str, key: str, rendered: dict) -> dict:
+    rec = {
+        "seq": seq,
+        "qid": item["id"],
+        "format": fmt,
+        "kind": kind_of(fmt),
+        "folder": folder_name,
+        "planned": key,
+        "status": "queued",
+        "ig": None,
+        "fb": None,
+        "posted_at": None,
+        "text": item_text(item),
+        "caption_chars": len(rendered["caption"]),
+        "files": rendered["media"],
+    }
+    if item.get("title"):
+        rec["title"] = item["title"]
+    if item.get("slides"):
+        rec["slides"] = item["slides"]
+    if rendered["audio"]:
+        rec["audio"] = {
+            "mode": rendered["audio"].get("mode"),
+            "file": rendered["audio"].get("file"),
+            "track": rendered["audio"].get("track"),
+            "sfx": rendered["audio"].get("sfx") or [],
+            "voice": rendered["audio"].get("voice"),
+            "seconds": rendered["audio"].get("seconds"),
+        }
+    return rec
+
+
+def write_meta(folder: Path, rec: dict, rendered: dict) -> None:
+    meta = {**rec, "credit": rendered.get("credit"), "audio_full": rendered.get("audio")}
+    (folder / "meta.json").write_text(json.dumps(meta, indent=2) + "\n")
 
 
 def cmd_next(args) -> int:
@@ -234,23 +361,33 @@ def cmd_next(args) -> int:
         return 3
     it = pending[0]
     folder = QUEUE_DIR / it["folder"]
-    media_name = "reel.mp4" if it["kind"] == "reel" else "quote.jpg"
-    media = folder / media_name
+    files = [str(p) for p in media_files(it, folder)]
     cap_path = folder / "caption.txt"
+    fmt = it.get("format") or it.get("kind")
     out = {
         "seq": it["seq"],
         "qid": it["qid"],
-        "type": it["kind"],
+        "format": fmt,
+        "type": it.get("kind") or kind_of(fmt),
         "planned": it["planned"],
         "slot": it["planned"].split("T", 1)[1],
         "folder": str(folder),
-        "media": str(media),
+        "files": files,
+        "media": files[0] if len(files) == 1 else files,
         "caption_path": str(cap_path),
         "caption": cap_path.read_text() if cap_path.exists() else "",
         "caption_chars": it.get("caption_chars") or (len(cap_path.read_text()) if cap_path.exists() else 0),
         "text": it.get("text"),
         "audio": it.get("audio"),
     }
+    if fmt == "carousel":
+        out["upload_hint"] = "Instagram web: Create → Post, then multi-select slide1.jpg… in one file picker (in order). Do not add slides one at a time. Facebook: photo post, attach the slides in the same order."
+    elif fmt in REEL_FORMATS:
+        out["upload_hint"] = "Instagram: create a Reel (not a photo) and upload reel.mp4. Audio is already mixed; do not add in-app music. Facebook: Reel, same file."
+    elif fmt == "hot_take":
+        out["upload_hint"] = "Instagram: single photo post (4:5). Facebook: photo post."
+    else:
+        out["upload_hint"] = "Instagram: single photo post (4:5). Sharing to Stories will crop; reels/still reels are already 9:16."
     json.dump(out, sys.stdout, indent=2)
     sys.stdout.write("\n")
     return 0
@@ -269,13 +406,15 @@ def cmd_done(args) -> int:
     rec["ig"] = args.ig or rec.get("ig")
     rec["fb"] = args.fb or rec.get("fb")
     rec["posted_at"] = dt.datetime.now(IST).isoformat(timespec="seconds")
+    rec["format"] = rec.get("format") or rec.get("kind")
     save_qstate(qst)
     used = g.load_state()
     if rec["qid"] not in used.setdefault("used", []):
         used["used"].append(rec["qid"])
     used.setdefault("history", []).append({
         "id": rec["qid"],
-        "kind": rec["kind"],
+        "kind": rec.get("kind"),
+        "format": rec.get("format"),
         "slot": f"manual-ig-fb:{rec['planned']}",
         "ig": rec.get("ig"),
         "fb": rec.get("fb"),
@@ -286,14 +425,16 @@ def cmd_done(args) -> int:
             "mode": rec["audio"].get("mode"),
             "file": rec["audio"].get("file"),
             "sfx": rec["audio"].get("sfx") or [],
+            "format": rec.get("format"),
         })
     g.save_state(used)
     meta_path = QUEUE_DIR / rec["folder"] / "meta.json"
     if meta_path.exists():
         meta = json.loads(meta_path.read_text())
-        meta.update({k: rec[k] for k in ("status", "ig", "fb", "posted_at")})
+        meta.update({k: rec[k] for k in ("status", "ig", "fb", "posted_at", "format")})
         meta_path.write_text(json.dumps(meta, indent=2) + "\n")
-    print(json.dumps({k: rec[k] for k in ("seq", "qid", "kind", "planned", "status", "ig", "fb", "posted_at")}, indent=2))
+    keys = ("seq", "qid", "format", "kind", "planned", "status", "ig", "fb", "posted_at")
+    print(json.dumps({k: rec.get(k) for k in keys}, indent=2))
     return 0
 
 
@@ -302,17 +443,46 @@ def cmd_week(args) -> int:
     if not qst["items"]:
         print("queue is empty — run:  python3 tools/manual_queue.py fill --n 21")
         return 0
-    print("# Daily Dose of Demotivation — IG/FB manual queue (Asia/Calcutta)")
-    print(f"{'date':<22} {'slot':<6} {'type':<6} {'qid':<6} {'status':<8} text")
+    print("# Daily Dose of Demotivation — IG/FB format experiment (Asia/Calcutta)")
+    print(f"{'date':<22} {'slot':<6} {'format':<12} {'qid':<6} {'status':<8} text")
     for it in qst["items"]:
         day, slot = it["planned"].split("T")
         d = dt.date.fromisoformat(day)
         label = d.strftime("%a %Y-%m-%d")
-        text = (it.get("text") or "")[:48]
-        print(f"{label:<22} {slot:<6} {it['kind']:<6} {it['qid']:<6} {it.get('status','?'):<8} {text}")
+        text = (it.get("text") or it.get("title") or "")[:44]
+        fmt = it.get("format") or it.get("kind") or "?"
+        print(f"{label:<22} {slot:<6} {fmt:<12} {it['qid']:<6} {it.get('status','?'):<8} {text}")
     queued = sum(1 for it in qst["items"] if it.get("status") != "posted")
     posted = sum(1 for it in qst["items"] if it.get("status") == "posted")
-    print(f"# {len(qst['items'])} planned, {queued} unposted, {posted} posted")
+    counts = {}
+    for it in qst["items"]:
+        counts[it.get("format") or it.get("kind") or "?"] = counts.get(it.get("format") or it.get("kind") or "?", 0) + 1
+    print(f"# {len(qst['items'])} planned, {queued} unposted, {posted} posted  |  " +
+          "  ".join(f"{k}={v}" for k, v in counts.items()))
+    return 0
+
+
+def cmd_stats(args) -> int:
+    qst = load_qstate()
+    print("# Format experiment — posted items (fill in reach / watches / saves at weekly review)")
+    print(f"{'format':<12} {'seq':<4} {'qid':<6} {'planned':<16} {'ig':<40} fb")
+    any_posted = False
+    by = {f: [] for f in FORMATS}
+    for it in qst["items"]:
+        fmt = it.get("format") or it.get("kind") or "unknown"
+        by.setdefault(fmt, []).append(it)
+    for fmt in list(FORMATS) + [k for k in by if k not in FORMATS]:
+        items = by.get(fmt) or []
+        posted = [it for it in items if it.get("status") == "posted"]
+        queued = [it for it in items if it.get("status") != "posted"]
+        print(f"\n{fmt}: {len(posted)} posted, {len(queued)} queued")
+        for it in posted:
+            any_posted = True
+            print(f"  {it['seq']:03d}  {it['qid']:<6}  {it['planned']:<16}  ig={it.get('ig') or '—'}  fb={it.get('fb') or '—'}")
+        if not posted and queued:
+            print(f"  (none posted yet; {len(queued)} waiting, first at {queued[0]['planned']})")
+    if not any_posted:
+        print("\n# No posts marked done yet. After each upload:  python3 tools/manual_queue.py done <seq> --ig URL --fb URL")
     return 0
 
 
@@ -320,7 +490,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_fill = sub.add_parser("fill", help="pre-render the next N posts")
+    p_fill = sub.add_parser("fill", help="pre-render the next N posts (keeps the format rotation)")
     p_fill.add_argument("--n", type=int, default=9, help="how many new items to render (default 9)")
     p_fill.add_argument("--min", type=int, default=6, help="no-op if at least this many are already unposted (default 6)")
     p_fill.add_argument("--start", default=START_DEFAULT.isoformat(), help="first planned day (default 2026-11-29)")
@@ -337,6 +507,9 @@ def main() -> int:
 
     p_week = sub.add_parser("week", help="print the planned schedule")
     p_week.set_defaults(func=cmd_week)
+
+    p_stats = sub.add_parser("stats", help="posted items by format, with ig/fb URLs")
+    p_stats.set_defaults(func=cmd_stats)
 
     args = ap.parse_args()
     return args.func(args)

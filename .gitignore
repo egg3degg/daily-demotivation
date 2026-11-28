@@ -24,3 +24,6 @@ out_roasts/
 # Pre-rendered IG/FB queue: keep only the schedule/receipts in git
 manual_queue/*
 !manual_queue/state.json
+
+# Meta / OAuth secrets — never commit
+secrets/

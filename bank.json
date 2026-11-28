@@ -851,5 +851,31 @@
     "Except the bank, the landlord and the group chat."
    ]
   }
+ ],
+ "hot_takes": [
+  {
+   "id": "ht001",
+   "text": "Nobody is behind. The timeline was a sales tactic."
+  },
+  {
+   "id": "ht002",
+   "text": "Inbox zero is not a personality."
+  },
+  {
+   "id": "ht003",
+   "text": "The group chat is not a support group. It's a stall with emojis."
+  },
+  {
+   "id": "ht004",
+   "text": "Your side hustle is a second boss that pays in hope."
+  },
+  {
+   "id": "ht005",
+   "text": "Unread email is not a to-do list. It's a museum."
+  },
+  {
+   "id": "ht006",
+   "text": "A status meeting is a calendar invite that couldn't find a point."
+  }
  ]
 }

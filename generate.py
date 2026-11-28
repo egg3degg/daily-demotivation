@@ -93,9 +93,9 @@ def draw_text_block(img, text, theme, fpath=F_SERIF, region=None, max_size=118, 
 def caption_for(kind, text, title=None):
     short = (title or text)
     yt_title = (short if len(short) <= 80 else short[:77].rstrip() + "...")
-    if kind == "reel": yt_title = (yt_title[:88] + " #Shorts") if len(yt_title) <= 88 else yt_title[:85] + "... #Shorts"
+    if kind in ("reel", "still_reel"): yt_title = (yt_title[:88] + " #Shorts") if len(yt_title) <= 88 else yt_title[:85] + "... #Shorts"
     cap = f"{text}\n\nFollow {HANDLE} for your daily dose of demotivation. 🫠\n\n{HASHTAGS}"
-    if kind == "reel": cap += " #shorts"
+    if kind in ("reel", "still_reel"): cap += " #shorts"
     return cap, yt_title
 
 # ---------- formats ----------
@@ -113,12 +113,15 @@ def make_quote(item, outdir, seed=None):
     cap, yt = caption_for("quote", item["text"])
     return [path], cap, yt
 
-def make_carousel(item, outdir, seed=None):
+def make_carousel(item, outdir, seed=None, append_cta=False):
     W, H = 1080, 1350
     seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
     theme = THEMES[seed % len(THEMES)]
-    n = len(item["slides"]); paths = []
-    for i, s in enumerate(item["slides"], 1):
+    slides = list(item["slides"])
+    if append_cta and (not slides or slides[-1].strip().lower().rstrip(".") != "link in bio"):
+        slides.append("Link in bio.")
+    n = len(slides); paths = []
+    for i, s in enumerate(slides, 1):
         img = base(W, H, theme, seed + i)
         chrome(img, theme, page=(i, n))
         d = ImageDraw.Draw(img)
@@ -130,8 +133,8 @@ def make_carousel(item, outdir, seed=None):
             draw_text_block(img, s, theme, fpath=F_ITALIC if last else F_SERIF,
                             region=(int(W*.09), int(H*.2), int(W*.91), int(H*.8)), max_size=110)
         p = os.path.join(outdir, f"{item['id']}_slide{i}.jpg"); img.convert("RGB").save(p, quality=92, subsampling=0); paths.append(p)
-    text = item["title"] + ": " + " / ".join(item["slides"][1:])
-    cap, yt = caption_for("carousel", item["slides"][0] + " (swipe)\n" + "\n".join(item["slides"][1:]), item["title"])
+    text = item["title"] + ": " + " / ".join(slides[1:])
+    cap, yt = caption_for("carousel", slides[0] + " (swipe)\n" + "\n".join(slides[1:]), item["title"])
     return paths, cap, yt
 
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
@@ -234,6 +237,78 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
     json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
     return [out], cap, yt
 
+
+def compose_quote_card(item, W, H, seed):
+    """Brand quote card at any size (4:5 feed or 9:16 still-reel frame)."""
+    theme = THEMES[seed % len(THEMES)]
+    img = base(W, H, theme, seed)
+    d = ImageDraw.Draw(img)
+    d.text((int(W * .06), int(H * .08)), "\u201c", font=font(F_SERIF, 420 if H <= 1350 else 480), fill=tuple(int(c * .35 + theme[1][i] * .65) for i, c in enumerate(theme[3])))
+    chrome(img, theme)
+    top = int(H * .22) if H <= 1350 else int(H * .20)
+    bot = int(H * .84) if H <= 1350 else int(H * .82)
+    draw_text_block(img, item["text"], theme, region=(int(W * .09), top, int(W * .91), bot), max_size=104 if H <= 1350 else 110)
+    return img, theme
+
+def make_still_reel(item, outdir, seed=None, seconds=7, fps=30, plan=None):
+    """7-second 9:16 still of a quote card, slow Ken Burns, licence-safe music bed. Gives quote posts a soundtrack."""
+    import audio as A
+    W, H = 1080, 1920
+    seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
+    rnd = random.Random(seed)
+    if plan is None:
+        plan = {"mode": "music_only", "track": A.pick_track(rnd, "music_only")}
+    track = plan.get("track")
+    if isinstance(track, str):
+        track = next(t for t in A.library() if t["title"] == track or t["file"] == track)
+    if track is None:
+        track = A.pick_track(rnd, "music_only")
+    img, theme = compose_quote_card(item, W, H, seed)
+    acc = theme[3]
+    n_frames = int(seconds * fps)
+    out = os.path.join(outdir, f"{item['id']}_reel.mp4")
+    vin = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+    cmd = A.mix_cmd(vin, seconds, music=track)
+    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20", "-movflags", "+faststart",
+            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", str(seconds), out]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for fr in range(n_frames):
+        z = 1.0 + 0.045 * (fr / max(1, n_frames - 1))
+        nw, nh = (int(W * z) // 2) * 2, (int(H * z) // 2) * 2
+        zoomed = img.resize((nw, nh), Image.Resampling.LANCZOS)
+        x, y = (nw - W) // 2, (nh - H) // 2
+        frame = zoomed.crop((x, y, x + W, y + H))
+        d = ImageDraw.Draw(frame)
+        d.rectangle([0, H - 10, int(W * (fr + 1) / n_frames), H], fill=acc)
+        ff.stdin.write(frame.tobytes())
+    ff.stdin.close(); ff.wait()
+    if ff.returncode: raise RuntimeError("ffmpeg failed")
+    cap, yt = caption_for("still_reel", item["text"])
+    cap += "\n\nMusic: " + track["credit"]
+    meta = {"mode": "music_only", "voice": None, "track": track["title"], "seconds": seconds, "file": track["file"]}
+    json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
+    return [out], cap, yt
+
+def make_hot_take(item, outdir, seed=None):
+    """4:5 typographic 'hot take' slide — same brand fonts, no giant quotation mark, a HOT TAKE kicker."""
+    W, H = 1080, 1350
+    seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
+    theme = THEMES[seed % len(THEMES)]
+    img = base(W, H, theme, seed)
+    d = ImageDraw.Draw(img)
+    _, _, txt, acc = theme
+    m = int(W * 0.09)
+    kicker = font(F_MONO_B, 34)
+    d.text((m, int(H * 0.10)), "HOT TAKE", font=kicker, fill=acc)
+    d.rectangle([m, int(H * 0.10) + 52, m + 160, int(H * 0.10) + 58], fill=acc)
+    draw_text_block(img, item["text"], theme, region=(m, int(H * 0.22), W - m, int(H * 0.82)), max_size=120)
+    ft = font(F_MONO, 30)
+    d.text((m, H - int(H * 0.075)), HANDLE, font=ft, fill=txt)
+    path = os.path.join(outdir, f"{item['id']}_hot_take.jpg")
+    img.convert("RGB").save(path, quality=92, subsampling=0)
+    cap, yt = caption_for("hot_take", item["text"])
+    return [path], cap, yt
+
 # ---------- bank / state ----------
 def load_bank(): return json.load(open(os.path.join(ROOT, "bank.json")))
 def state_path(): return os.path.join(ROOT, "state", "used.json")
@@ -254,10 +329,18 @@ def pick_next(kind, bank, state):
         print("WARN: pool exhausted, recycling. Add more quotes to bank.json!", file=sys.stderr)
     return random.Random().choice(free)
 
-def run(kind, item, outdir, track, seconds=9, voice=True, plan=None):
+def run(kind, item, outdir, track, seconds=9, voice=True, plan=None, append_cta=False):
     os.makedirs(outdir, exist_ok=True)
-    fn = {"quote": make_quote, "carousel": make_carousel}.get(kind)
-    files, cap, yt = (fn(item, outdir) if fn else make_reel(item, outdir, seconds=seconds, voice=voice, plan=plan))
+    if kind == "quote":
+        files, cap, yt = make_quote(item, outdir)
+    elif kind == "carousel":
+        files, cap, yt = make_carousel(item, outdir, append_cta=append_cta or item.get("append_cta"))
+    elif kind == "still_reel":
+        files, cap, yt = make_still_reel(item, outdir, plan=plan)
+    elif kind == "hot_take":
+        files, cap, yt = make_hot_take(item, outdir)
+    else:
+        files, cap, yt = make_reel(item, outdir, seconds=seconds, voice=voice, plan=plan)
     with open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt"), "w") as f:
         f.write(f"YOUTUBE_TITLE: {yt}\n\nCAPTION:\n{cap}\n")
     if track:

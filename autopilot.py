@@ -21,6 +21,12 @@ def kind_for(day, slot):
     """YouTube slots are always reels (Shorts need video)."""
     return "reel"
 
+# Even mix of voice+music, music-only, and 7s still reels, rotated so each clock time gets all three.
+YT_FORMATS = ("voice_reel", "music_reel", "still_reel")
+
+def yt_format(day, slot):
+    return YT_FORMATS[(((day - EPOCH).days + SLOTS.index(slot)) % len(YT_FORMATS))]
+
 def due_slot(now, window_min=110):
     for s in SLOTS:
         h, m = map(int, s.split(":"))
@@ -79,8 +85,8 @@ def main():
         for d in range(a.plan):
             day = today + dt.timedelta(days=d); row = []
             for s in SLOTS:
-                k = kind_for(day, s); it = pick(k, f"{day}T{s}", bank, st); st["used"].append(it["id"])
-                row.append(f"{s} {k:8} {it['id']} {(it.get('text') or it['title'])[:50]}")
+                k = kind_for(day, s); fmt = yt_format(day, s); it = pick(k, f"{day}T{s}", bank, st); st["used"].append(it["id"])
+                row.append(f"{s} {fmt:11} {it['id']} {(it.get('text') or it['title'])[:50]}")
             print(day.strftime("%a %Y-%m-%d"), " | ".join(row))
         return
     if a.slot:
@@ -101,18 +107,30 @@ def main():
     else: item = next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == rec["item"])
     outdir = os.path.join(a.out, key.replace(":", ""))
     plan = None
+    render_kind = kind
     if kind == "reel":
         import audio as A
         rnd = random.Random("audio" + key); hist = state.setdefault("reel_audio", [])
-        mode = "music_only" if a.silent else A.pick_mode(rnd, [h["mode"] for h in hist])
+        fmt = "music_reel" if a.silent else yt_format(day, slot) if slot in SLOTS else "voice_reel"
+        if a.audio:
+            o = json.loads(a.audio)
+            if o.get("mode") == "music_only": fmt = "music_reel"
+            elif o.get("mode") == "still_reel" or o.get("format") == "still_reel": fmt = "still_reel"
+            elif o.get("mode") in ("voice_music", "voice_only"): fmt = "voice_reel"
+        if fmt == "still_reel":
+            mode = "music_only"; render_kind = "still_reel"
+        elif fmt == "music_reel":
+            mode = "music_only"
+        else:
+            mode = "voice_music"; fmt = "voice_reel"
         plan = {"mode": mode, "voice": A.pick_voice(rnd), "track": A.pick_track(rnd, mode, [h.get("file") for h in hist[-6:]]),
                 "sfx_recent": [x for h in hist[-3:] for x in h.get("sfx", [])]}
         if a.audio:
             o = json.loads(a.audio); L = {t["title"]: t for t in A.library()}
             plan.update({k: v for k, v in o.items() if k in ("mode", "voice", "sfx", "art")}); mode = plan["mode"]
             if o.get("track"): plan["track"] = L[o["track"]]
-        print(f"   audio plan: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}")
-    files = g.run(kind, item, outdir, track=False, plan=plan)
+        print(f"   format: {fmt}; audio: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}")
+    files = g.run(render_kind, item, outdir, track=False, plan=plan)
     if plan:
         meta_p = os.path.join(outdir, f"{item['id']}_reel_audio.json")
         if os.path.exists(meta_p):
