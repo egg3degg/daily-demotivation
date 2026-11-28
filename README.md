@@ -10,7 +10,10 @@ python3 tools/manual_queue.py fill --n 21   # pre-render a week of IG/FB posts (
 python3 tools/manual_queue.py week          # print the planned IG/FB schedule
 python3 tools/manual_queue.py next          # JSON for the oldest unposted item (format + file paths)
 python3 tools/manual_queue.py done 1 --ig URL --fb URL
-python3 tools/manual_queue.py stats         # posted items by format, with URLs, for the weekly review
+python3 tools/manual_queue.py stats         # posted items by format, with URLs and insights, for the weekly review
+python3 tools/meta_post.py 1 --dry-run      # create IG containers only (no publish)
+python3 tools/meta_post.py 1                # publish seq 1 to IG + Facebook, then mark done
+python3 tools/meta_insights.py              # pull reach/plays/likes/saves/shares into stats
 python3 generate.py quote|carousel|reel --id q005 --out samples --no-track
 python3 dedupe.py                    # audit bank.json for near-duplicates
 python3 refill.py                    # weekly bank top-up via Gemini (needs GEMINI_API_KEY; skips without)

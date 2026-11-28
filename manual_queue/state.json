@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 22,
+  "next_seq": 23,
   "items": [
     {
       "seq": 1,
@@ -520,6 +520,69 @@
         ],
         "voice": null,
         "seconds": 9
+      }
+    },
+    {
+      "seq": 22,
+      "qid": "q106",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "022_q106",
+      "planned": "bonus-test",
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgS9TLNOO54/",
+      "fb": "https://www.facebook.com/1499959049865082/videos/29995445703478257",
+      "posted_at": "2026-11-29T00:32:34+05:30",
+      "text": "Good news: life isn't a race. Bad news: rent still runs on a schedule, and it's faster than you.",
+      "caption_chars": 444,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "bonus": true,
+      "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
+      "ig_id": "18116609828622222",
+      "fb_id": "29995445703478257",
+      "insights": {
+        "seq": 22,
+        "qid": "q106",
+        "format": "still_reel",
+        "fetched_at": "2026-11-29T00:33:07+05:30",
+        "ig": {
+          "reach": 0,
+          "plays": 0,
+          "likes": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0,
+          "raw": {
+            "reach": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saved": 0,
+            "total_interactions": 0,
+            "ig_reels_avg_watch_time": 0,
+            "ig_reels_video_view_total_time": 0,
+            "total_views": 0
+          }
+        },
+        "fb": {
+          "reach": null,
+          "plays": null,
+          "likes": null,
+          "saves": null,
+          "shares": null,
+          "raw": {}
+        }
       }
     }
   ]

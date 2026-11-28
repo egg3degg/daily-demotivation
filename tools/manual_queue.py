@@ -16,9 +16,9 @@ Usage:
   python3 tools/manual_queue.py next
       Print JSON for the oldest unposted item (format + file paths in order).
       Exit 3 if the queue is empty.
-  python3 tools/manual_queue.py done <seq> [--ig URL] [--fb URL]
-      Mark a queue item posted, record the public URLs, keep the format, and
-      sync the id into state/used.json.
+  python3 tools/manual_queue.py done <seq> [--ig URL] [--fb URL] [--ig-id ID] [--fb-id ID]
+      Mark a queue item posted, record the public URLs (and Graph media ids),
+      keep the format, and sync the id into state/used.json.
   python3 tools/manual_queue.py week
       Print the planned schedule (date, slot, format, qid, status).
   python3 tools/manual_queue.py stats
@@ -99,10 +99,16 @@ def kind_of(fmt: str) -> str:
     return fmt  # carousel, quote, hot_take
 
 
+def scheduled_items(qst: dict) -> list:
+    """Queue items that belong to the 09/14/20 IST schedule (exclude bonus/test posts)."""
+    return [it for it in qst["items"] if not it.get("bonus")]
+
+
 def next_slots(qst: dict, n: int, start: dt.date):
     """Yield the next n (day, slot, format) after the last planned item, or from start."""
-    if qst["items"]:
-        last = dt.datetime.fromisoformat(qst["items"][-1]["planned"])
+    sched = scheduled_items(qst)
+    if sched:
+        last = dt.datetime.fromisoformat(sched[-1]["planned"])
         day, slot = last.date(), last.strftime("%H:%M")
         si = SLOTS.index(slot) + 1
         if si >= len(SLOTS):
@@ -285,7 +291,7 @@ def item_text(item: dict) -> str:
 def cmd_fill(args) -> int:
     start = dt.date.fromisoformat(args.start) if args.start else START_DEFAULT
     qst = load_qstate()
-    unposted = [it for it in qst["items"] if it.get("status") != "posted"]
+    unposted = [it for it in scheduled_items(qst) if it.get("status") != "posted"]
     if len(unposted) >= args.min:
         print(f"no-op: {len(unposted)} unposted item(s) already queued (>= --min {args.min})")
         return 0
@@ -355,7 +361,7 @@ def write_meta(folder: Path, rec: dict, rendered: dict) -> None:
 
 def cmd_next(args) -> int:
     qst = load_qstate()
-    pending = [it for it in qst["items"] if it.get("status") != "posted"]
+    pending = [it for it in scheduled_items(qst) if it.get("status") != "posted"]
     if not pending:
         print("queue is empty", file=sys.stderr)
         return 3
@@ -405,6 +411,10 @@ def cmd_done(args) -> int:
     rec["status"] = "posted"
     rec["ig"] = args.ig or rec.get("ig")
     rec["fb"] = args.fb or rec.get("fb")
+    if getattr(args, "ig_id", None):
+        rec["ig_id"] = args.ig_id
+    if getattr(args, "fb_id", None):
+        rec["fb_id"] = args.fb_id
     rec["posted_at"] = dt.datetime.now(IST).isoformat(timespec="seconds")
     rec["format"] = rec.get("format") or rec.get("kind")
     save_qstate(qst)
@@ -431,9 +441,9 @@ def cmd_done(args) -> int:
     meta_path = QUEUE_DIR / rec["folder"] / "meta.json"
     if meta_path.exists():
         meta = json.loads(meta_path.read_text())
-        meta.update({k: rec[k] for k in ("status", "ig", "fb", "posted_at", "format")})
+        meta.update({k: rec[k] for k in ("status", "ig", "fb", "ig_id", "fb_id", "posted_at", "format") if k in rec})
         meta_path.write_text(json.dumps(meta, indent=2) + "\n")
-    keys = ("seq", "qid", "format", "kind", "planned", "status", "ig", "fb", "posted_at")
+    keys = ("seq", "qid", "format", "kind", "planned", "status", "ig", "fb", "ig_id", "fb_id", "posted_at")
     print(json.dumps({k: rec.get(k) for k in keys}, indent=2))
     return 0
 
@@ -445,20 +455,27 @@ def cmd_week(args) -> int:
         return 0
     print("# Daily Dose of Demotivation — IG/FB format experiment (Asia/Calcutta)")
     print(f"{'date':<22} {'slot':<6} {'format':<12} {'qid':<6} {'status':<8} text")
-    for it in qst["items"]:
+    for it in scheduled_items(qst):
         day, slot = it["planned"].split("T")
         d = dt.date.fromisoformat(day)
         label = d.strftime("%a %Y-%m-%d")
         text = (it.get("text") or it.get("title") or "")[:44]
         fmt = it.get("format") or it.get("kind") or "?"
         print(f"{label:<22} {slot:<6} {fmt:<12} {it['qid']:<6} {it.get('status','?'):<8} {text}")
-    queued = sum(1 for it in qst["items"] if it.get("status") != "posted")
-    posted = sum(1 for it in qst["items"] if it.get("status") == "posted")
+    sched = scheduled_items(qst)
+    queued = sum(1 for it in sched if it.get("status") != "posted")
+    posted = sum(1 for it in sched if it.get("status") == "posted")
     counts = {}
-    for it in qst["items"]:
+    for it in sched:
         counts[it.get("format") or it.get("kind") or "?"] = counts.get(it.get("format") or it.get("kind") or "?", 0) + 1
-    print(f"# {len(qst['items'])} planned, {queued} unposted, {posted} posted  |  " +
+    print(f"# {len(sched)} planned, {queued} unposted, {posted} posted  |  " +
           "  ".join(f"{k}={v}" for k, v in counts.items()))
+    bonus = [it for it in qst["items"] if it.get("bonus")]
+    if bonus:
+        print("# bonus / test posts (not part of the weekly experiment)")
+        for it in bonus:
+            text = (it.get("text") or "")[:44]
+            print(f"{'bonus':<22} {'test':<6} {(it.get('format') or '?'):<12} {it['qid']:<6} {it.get('status','?'):<8} {text}")
     return 0
 
 
@@ -478,7 +495,24 @@ def cmd_stats(args) -> int:
         print(f"\n{fmt}: {len(posted)} posted, {len(queued)} queued")
         for it in posted:
             any_posted = True
-            print(f"  {it['seq']:03d}  {it['qid']:<6}  {it['planned']:<16}  ig={it.get('ig') or '—'}  fb={it.get('fb') or '—'}")
+            line = f"  {it['seq']:03d}  {it['qid']:<6}  {it['planned']:<16}  ig={it.get('ig') or '—'}  fb={it.get('fb') or '—'}"
+            ins = it.get("insights") or {}
+            bits = []
+            for plat in ("ig", "fb"):
+                d = ins.get(plat) or {}
+                if not isinstance(d, dict) or d.get("error"):
+                    continue
+                parts = []
+                for k in ("reach", "plays", "likes", "saves", "shares"):
+                    if d.get(k) is not None:
+                        parts.append(f"{k}={d[k]}")
+                if parts:
+                    bits.append(plat + " " + " ".join(parts))
+            if bits:
+                line += "  |  " + "  ".join(bits)
+            elif ins.get("fetched_at"):
+                line += "  |  insights fetched, no numbers yet"
+            print(line)
         if not posted and queued:
             print(f"  (none posted yet; {len(queued)} waiting, first at {queued[0]['planned']})")
     if not any_posted:
@@ -503,6 +537,8 @@ def main() -> int:
     p_done.add_argument("seq")
     p_done.add_argument("--ig", default=None, help="Instagram post URL")
     p_done.add_argument("--fb", default=None, help="Facebook post URL")
+    p_done.add_argument("--ig-id", default=None, dest="ig_id", help="Instagram Graph media id (for insights)")
+    p_done.add_argument("--fb-id", default=None, dest="fb_id", help="Facebook Graph post/video id (for insights)")
     p_done.set_defaults(func=cmd_done)
 
     p_week = sub.add_parser("week", help="print the planned schedule")

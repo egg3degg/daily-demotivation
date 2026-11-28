@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Publish one manual_queue item to Instagram and the Facebook Page via Graph API.
+
+  python3 tools/meta_post.py 1            # live: publish then mark the item done
+  python3 tools/meta_post.py 1 --dry-run  # create IG containers, do not media_publish; skip FB posts
+  python3 tools/meta_post.py 1 --ig-only
+  python3 tools/meta_post.py 1 --fb-only
+
+Secrets are read from secrets/ (gitignored, mode 600) and are never printed.
+Instagram images and carousel slides are hosted briefly on litterbox.catbox.moe
+(temporary; IG fetches the URL itself). Reels use resumable binary upload and
+do not need a public URL. Facebook photos/videos are uploaded as binary.
+"""
+from __future__ import annotations
+
+import argparse, json, os, re, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
+import requests
+import meta_pub as M
+from manual_queue import (
+    QUEUE_DIR, load_qstate, media_files, REEL_FORMATS, kind_of,
+)
+
+SECRETS = ROOT / "secrets"
+LITTERBOX = "https://litterbox.catbox.moe/resources/internals/api.php"
+
+
+def _redact(text: str) -> str:
+    text = re.sub(r"access_token=[^&\s\"']+", "access_token=REDACTED", text)
+    text = re.sub(r"OAuth\s+\S+", "OAuth REDACTED", text)
+    return text
+
+
+def _ok(r, what):
+    if r.status_code >= 400:
+        raise RuntimeError(_redact(f"{what} failed ({r.status_code}): {r.text[:400]}"))
+    return r.json()
+
+
+def load_secrets() -> dict:
+    ids = json.loads((SECRETS / "meta_ids.json").read_text())
+    tok = (SECRETS / "meta_page_token.txt").read_text().strip()
+    if not tok or not ids.get("page_id") or not ids.get("ig_user_id"):
+        sys.exit("secrets/ is incomplete (need meta_page_token.txt and meta_ids.json)")
+    return {
+        "token": tok,
+        "page_id": str(ids["page_id"]),
+        "ig_user_id": str(ids["ig_user_id"]),
+        "app_id": str(ids.get("app_id") or ""),
+    }
+
+
+def preflight(sec: dict) -> dict:
+    tok, page, ig = sec["token"], sec["page_id"], sec["ig_user_id"]
+    page_j = _ok(requests.get(f"{M.G}/{page}", params={"fields": "id,name,link", "access_token": tok}, timeout=30), "FB page")
+    ig_j = _ok(requests.get(f"{M.G}/{ig}", params={"fields": "id,username,name", "access_token": tok}, timeout=30), "IG user")
+    lim = _ok(requests.get(f"{M.G}/{ig}/content_publishing_limit", params={"fields": "quota_usage,config", "access_token": tok}, timeout=30), "IG publish limit")
+    # data[0].quota_usage, data[0].config.quota_total / quota_duration
+    data = (lim.get("data") or [{}])[0]
+    usage = data.get("quota_usage")
+    cfg = data.get("config") or {}
+    total = cfg.get("quota_total")
+    info = {
+        "page_name": page_j.get("name"),
+        "page_id": page_j.get("id"),
+        "ig_username": ig_j.get("username"),
+        "ig_id": ig_j.get("id"),
+        "quota_usage": usage,
+        "quota_total": total,
+        "quota_remaining": (None if usage is None or total is None else int(total) - int(usage)),
+    }
+    return info
+
+
+def host_litterbox(path: Path, ttl: str = "24h") -> str:
+    # litterbox returns 412 to some default Python user-agents; a browser UA is enough.
+    headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+    with open(path, "rb") as f:
+        r = requests.post(
+            LITTERBOX,
+            data={"reqtype": "fileupload", "time": ttl},
+            files={"fileToUpload": (path.name, f, "image/jpeg" if path.suffix.lower() in {".jpg", ".jpeg"} else "video/mp4")},
+            headers=headers,
+            timeout=180,
+        )
+    if r.status_code >= 400 or not r.text.strip().startswith("http"):
+        raise RuntimeError(_redact(f"litterbox upload failed ({r.status_code}): {r.text[:200]}"))
+    return r.text.strip()
+
+
+def ig_permalink(media_id: str, tok: str) -> str:
+    j = _ok(requests.get(f"{M.G}/{media_id}", params={"fields": "permalink,shortcode", "access_token": tok}, timeout=30), "IG permalink")
+    return j.get("permalink") or f"https://www.instagram.com/p/{j.get('shortcode', media_id)}/"
+
+
+def fb_permalink(media_id: str, tok: str, page_id: str) -> str:
+    last_err = None
+    for i in range(12):
+        r = requests.get(f"{M.G}/{media_id}", params={"fields": "permalink_url,id,status,published", "access_token": tok}, timeout=30)
+        if r.status_code < 400:
+            j = r.json()
+            url = j.get("permalink_url") or f"https://www.facebook.com/{page_id}/videos/{media_id}"
+            if url.startswith("/"):
+                url = "https://www.facebook.com" + url
+            return url
+        last_err = r
+        # videos are often not GET-able until processing finishes
+        time.sleep(5)
+    if last_err is not None:
+        # Upload already succeeded; fall back to a public watch URL rather than failing the job.
+        print(f"FB: permalink lookup still pending after upload; using fallback URL", flush=True)
+    return f"https://www.facebook.com/{page_id}/videos/{media_id}"
+
+
+def publish_limit_or_exit(pf: dict, need: int = 1) -> None:
+    rem = pf.get("quota_remaining")
+    if rem is not None and rem < need:
+        sys.exit(f"IG content_publishing_limit exhausted or too low (usage={pf.get('quota_usage')}/{pf.get('quota_total')})")
+
+
+def ig_create_reel(path: Path, caption: str, uid: str, tok: str) -> str:
+    j = _ok(requests.post(f"{M.G}/{uid}/media", data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+        "share_to_feed": "true", "access_token": tok,
+    }, timeout=60), "IG reel init")
+    with open(path, "rb") as f:
+        _ok(requests.post(j["uri"], headers={
+            "Authorization": f"OAuth {tok}", "offset": "0",
+            "file_size": str(path.stat().st_size),
+        }, data=f.read(), timeout=300), "IG reel upload")
+    M._wait(j["id"], tok)
+    return j["id"]
+
+
+def ig_create_image(url: str, caption: str, uid: str, tok: str, carousel_item: bool = False) -> str:
+    data = {"image_url": url, "access_token": tok}
+    if carousel_item:
+        data["is_carousel_item"] = "true"
+    else:
+        data["caption"] = caption
+    c = _ok(requests.post(f"{M.G}/{uid}/media", data=data, timeout=60), "IG image container")["id"]
+    M._wait(c, tok)
+    return c
+
+
+def ig_create_carousel(urls: list[str], caption: str, uid: str, tok: str) -> tuple[str, list[str]]:
+    kids = [ig_create_image(u, "", uid, tok, carousel_item=True) for u in urls]
+    c = _ok(requests.post(f"{M.G}/{uid}/media", data={
+        "media_type": "CAROUSEL", "children": ",".join(kids),
+        "caption": caption, "access_token": tok,
+    }, timeout=60), "IG carousel container")["id"]
+    M._wait(c, tok)
+    return c, kids
+
+
+def ig_publish(container_id: str, uid: str, tok: str) -> str:
+    return _ok(requests.post(f"{M.G}/{uid}/media_publish", data={"creation_id": container_id, "access_token": tok}, timeout=60), "IG media_publish")["id"]
+
+
+def fb_video(path: Path, caption: str, pid: str, tok: str) -> str:
+    with open(path, "rb") as f:
+        return _ok(requests.post(f"{M.G}/{pid}/videos", data={"description": caption, "access_token": tok},
+                                 files={"source": f}, timeout=300), "FB video")["id"]
+
+
+def fb_photos(paths: list[Path], caption: str, pid: str, tok: str) -> str:
+    def up(p: Path, published: bool) -> str:
+        with open(p, "rb") as f:
+            return _ok(requests.post(f"{M.G}/{pid}/photos", data={
+                "published": "true" if published else "false",
+                "caption": caption if published else "",
+                "access_token": tok,
+            }, files={"source": f}, timeout=120), "FB photo")["id"]
+    if len(paths) == 1:
+        return up(paths[0], True)
+    ids = [up(p, False) for p in paths]
+    data = {"message": caption, "access_token": tok}
+    data.update({f"attached_media[{i}]": json.dumps({"media_fbid": x}) for i, x in enumerate(ids)})
+    return _ok(requests.post(f"{M.G}/{pid}/feed", data=data, timeout=60), "FB feed post")["id"]
+
+
+def load_item(seq: int) -> dict:
+    qst = load_qstate()
+    rec = next((it for it in qst["items"] if it["seq"] == seq), None)
+    if rec is None:
+        sys.exit(f"no queue item with seq {seq}")
+    if rec.get("status") == "posted" and rec.get("ig") and rec.get("fb"):
+        sys.exit(f"seq {seq} is already marked posted (ig={rec.get('ig')} fb={rec.get('fb')})")
+    folder = QUEUE_DIR / rec["folder"]
+    files = media_files(rec, folder)
+    if not files or not all(p.exists() for p in files):
+        sys.exit(f"missing media in {folder}")
+    cap = (folder / "caption.txt").read_text().strip()
+    rec = dict(rec)
+    rec["_files"] = files
+    rec["_caption"] = cap
+    rec["_folder"] = folder
+    return rec
+
+
+def mark_done(seq: int, ig_url: str | None, fb_url: str | None, ig_id: str | None, fb_id: str | None) -> None:
+    cmd = [sys.executable, str(ROOT / "tools" / "manual_queue.py"), "done", str(seq)]
+    if ig_url:
+        cmd += ["--ig", ig_url]
+    if fb_url:
+        cmd += ["--fb", fb_url]
+    if ig_id:
+        cmd += ["--ig-id", ig_id]
+    if fb_id:
+        cmd += ["--fb-id", fb_id]
+    subprocess.check_call(cmd, cwd=str(ROOT))
+
+
+def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
+    sec = load_secrets()
+    pf = preflight(sec)
+    rec = load_item(seq)
+    fmt = rec.get("format") or rec.get("kind")
+    files: list[Path] = rec["_files"]
+    cap: str = rec["_caption"]
+    result = {
+        "seq": seq, "qid": rec["qid"], "format": fmt, "dry_run": dry,
+        "page": pf["page_name"], "ig_username": pf["ig_username"],
+        "quota_usage": pf["quota_usage"], "quota_total": pf["quota_total"],
+        "quota_remaining": pf["quota_remaining"],
+    }
+    print(f"preflight: Page '{pf['page_name']}' / IG @{pf['ig_username']}  "
+          f"publish quota {pf['quota_usage']}/{pf['quota_total']} (remaining {pf['quota_remaining']})", flush=True)
+    print(f"{'DRY-RUN' if dry else 'LIVE'} seq {seq} {fmt} {rec['qid']}  files={len(files)}", flush=True)
+
+    tok, uid, pid = sec["token"], sec["ig_user_id"], sec["page_id"]
+    if do_ig:
+        if not dry:
+            publish_limit_or_exit(pf, 1)
+        ttl = "1h" if dry else "24h"
+        hosted = []
+        if fmt in REEL_FORMATS:
+            print("IG: resumable reel upload…", flush=True)
+            cid = ig_create_reel(files[0], cap, uid, tok)
+            result["ig_container"] = cid
+            result["ig_status"] = "FINISHED"
+        elif fmt == "carousel":
+            print(f"IG: hosting {len(files)} slides on litterbox ({ttl})…", flush=True)
+            hosted = [host_litterbox(p, ttl=ttl) for p in files]
+            result["hosted"] = hosted
+            cid, kids = ig_create_carousel(hosted, cap, uid, tok)
+            result["ig_container"] = cid
+            result["ig_children"] = kids
+            result["ig_status"] = "FINISHED"
+        else:
+            print(f"IG: hosting image on litterbox ({ttl})…", flush=True)
+            url = host_litterbox(files[0], ttl=ttl)
+            hosted = [url]
+            result["hosted"] = hosted
+            cid = ig_create_image(url, cap, uid, tok)
+            result["ig_container"] = cid
+            result["ig_status"] = "FINISHED"
+        if dry:
+            print(f"IG: container FINISHED ({cid}); skipping media_publish", flush=True)
+        else:
+            mid = ig_publish(cid, uid, tok)
+            url = ig_permalink(mid, tok)
+            result["ig_id"] = mid
+            result["ig_url"] = url
+            print(f"IG: published {url}", flush=True)
+
+    if do_fb:
+        if dry:
+            print("FB: skipped in dry-run (photo/video endpoints publish immediately)", flush=True)
+            result["fb"] = "skipped_dry_run"
+        elif fmt in REEL_FORMATS:
+            print("FB: uploading video…", flush=True)
+            fid = fb_video(files[0], cap, pid, tok)
+            url = fb_permalink(fid, tok, pid)
+            result["fb_id"] = fid
+            result["fb_url"] = url
+            print(f"FB: published {url}", flush=True)
+        else:
+            print(f"FB: uploading {len(files)} photo(s)…", flush=True)
+            fid = fb_photos(files, cap, pid, tok)
+            url = fb_permalink(fid, tok, pid)
+            result["fb_id"] = fid
+            result["fb_url"] = url
+            print(f"FB: published {url}", flush=True)
+
+    if not dry and (result.get("ig_url") or result.get("fb_url")):
+        mark_done(seq, result.get("ig_url"), result.get("fb_url"), result.get("ig_id"), result.get("fb_id"))
+        result["marked_done"] = True
+    return result
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("seq", help="queue sequence number")
+    ap.add_argument("--dry-run", action="store_true", help="create IG containers only; do not publish")
+    ap.add_argument("--ig-only", action="store_true")
+    ap.add_argument("--fb-only", action="store_true")
+    args = ap.parse_args()
+    try:
+        seq = int(str(args.seq).lstrip("0") or "0")
+    except ValueError:
+        sys.exit(f"bad seq: {args.seq}")
+    do_ig = not args.fb_only
+    do_fb = not args.ig_only
+    try:
+        result = run(seq, dry=args.dry_run, do_ig=do_ig, do_fb=do_fb)
+    except Exception as e:
+        print("ERROR", _redact(str(e)), file=sys.stderr)
+        return 1
+    # Never dump secrets; result has no token.
+    print(json.dumps(result, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
