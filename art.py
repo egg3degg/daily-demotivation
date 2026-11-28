@@ -16,9 +16,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageOps
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ART_DIR = os.path.join(ROOT, "art")
 BLACK = np.array([9, 10, 9], np.float32)
-LIME = np.array([198, 255, 61], np.float32)
+LIME = np.array([221, 228, 78], np.float32)   # logo lime
 TEXT = (242, 240, 230)
-ACCENT = (198, 255, 61)
+ACCENT = (221, 228, 78)
 
 # ---------- theme tagging ----------
 RULES = [
