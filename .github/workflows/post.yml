@@ -1,0 +1,50 @@
+# Fully automatic posting, twice a day. GUARDED: does nothing until repo variable DRY_RUN is set to the exact string "false".
+# Cron is UTC. 10:00 IST = 04:30 UTC, 19:00 IST = 13:30 UTC; the +60 min runs are idempotent retries (receipts prevent double-posting).
+name: post
+on:
+  schedule:
+    - cron: "30 4 * * *"
+    - cron: "30 5 * * *"
+    - cron: "30 13 * * *"
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+    inputs:
+      live:
+        description: "Post for real (also needs vars.DRY_RUN=false for scheduled runs)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: post
+  cancel-in-progress: false
+jobs:
+  post:
+    # scheduled runs are skipped silently until DRY_RUN=false; manual runs always work (dry unless 'live' ticked)
+    if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Post due slot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          LIVE: ${{ github.event_name == 'schedule' && vars.DRY_RUN == 'false' && '1' || (github.event.inputs.live == 'true' && '1' || '') }}
+        run: |
+          if [ -n "$LIVE" ]; then python autopilot.py --live; else python autopilot.py; fi
+      - name: Save receipts
+        if: always()
+        run: |
+          git config user.name "demotivation-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state/*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "state: receipts [skip ci]" && git pull --rebase -q && git push -q)

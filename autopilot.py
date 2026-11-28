@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Fully automatic posting, no previews or holds. Run by GitHub Actions at the 10:00 / 19:00 IST slots.
+  python3 autopilot.py                 # DRY-RUN: pick + render today's due slot, print what WOULD post (default, safe)
+  python3 autopilot.py --live          # really post (needs secrets; platforms with missing secrets are skipped)
+  python3 autopilot.py --slot 2026-11-29T10:00 [--live]   # force a slot
+  python3 autopilot.py --plan 14       # print the next N days' format rotation (no rendering)
+Idempotent: per-slot, per-platform receipts in state/published.json, so retries (extra cron runs) never double-post.
+Secrets come ONLY from env: META_PAGE_TOKEN IG_USER_ID FB_PAGE_ID | YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN | GEMINI_API_KEY (refill only)."""
+import argparse, json, os, random, sys, datetime as dt, traceback
+ROOT = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ROOT)
+import generate as g
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+SLOTS = ["10:00", "19:00"]; EPOCH = dt.date(2026, 11, 29)
+CYCLE = ["quote", "reel", "quote", "carousel", "reel", "quote", "carousel"]   # 3 quote : 2 reel : 2 carousel, never the same format twice in a row
+PUB = os.path.join(ROOT, "state", "published.json")
+
+def kind_for(day, slot):
+    return CYCLE[((day - EPOCH).days * 2 + SLOTS.index(slot)) % len(CYCLE)]
+
+def due_slot(now, window_min=110):
+    for s in SLOTS:
+        h, m = map(int, s.split(":"))
+        t = dt.datetime.combine(now.date(), dt.time(h, m), IST)
+        if t <= now < t + dt.timedelta(minutes=window_min): return now.date(), s
+    return None
+
+def pick(kind, key, bank, state):
+    used = set(state["used"])
+    pool = bank["carousels"] if kind == "carousel" else [q for q in bank["quotes"] if kind == "quote" or g.reel_ok(q)]
+    free = [x for x in pool if x["id"] not in used]
+    if not free:
+        print(f"WARN pool '{kind}' exhausted - recycling. Run refill.py / add quotes.", file=sys.stderr)
+        ids = {x["id"] for x in pool}; state["used"] = [u for u in state["used"] if u not in ids]; free = pool
+    return random.Random(key).choice(sorted(free, key=lambda x: x["id"]))
+
+def post_all(kind, item, files, cap, yt_title, key, rec, live):
+    e = os.environ; errs = []
+    def step(name, fn):
+        if name in rec: return
+        try: rec[name] = fn()
+        except Exception as ex: errs.append(f"{name}: {type(ex).__name__}: {str(ex)[:300]}"); print("ERROR", errs[-1], file=sys.stderr)
+    ig_ok = all(e.get(k) for k in ("META_PAGE_TOKEN", "IG_USER_ID")); fb_ok = all(e.get(k) for k in ("META_PAGE_TOKEN", "FB_PAGE_ID"))
+    yt_ok = kind == "reel" and all(e.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    plan = [n for n, ok in (("ig", ig_ok), ("fb", fb_ok), ("yt", yt_ok)) if ok]
+    print(f"[{key}] {kind} {item['id']} -> {plan or 'NO PLATFORMS (secrets missing)'}")
+    if not live: print("   DRY-RUN: files", [os.path.basename(f) for f in files]); return errs
+    import meta_pub as M
+    tok = e.get("META_PAGE_TOKEN")
+    if ig_ok:
+        if kind == "reel": step("ig", lambda: M.ig_reel(files[0], cap, e["IG_USER_ID"], tok))
+        else:
+            import media_branch
+            urls = media_branch.publish(files, key.replace(":", ""), ROOT) if "ig" not in rec else []
+            step("ig", lambda: M.ig_image(urls[0], cap, e["IG_USER_ID"], tok) if kind == "quote" else M.ig_carousel(urls, cap, e["IG_USER_ID"], tok))
+    if fb_ok: step("fb", lambda: M.fb_reel(files[0], cap, e["FB_PAGE_ID"], tok) if kind == "reel" else M.fb_photos(files, cap, e["FB_PAGE_ID"], tok))
+    if yt_ok:
+        import yt_upload
+        step("yt", lambda: yt_upload.upload_short(files[0], yt_title, cap)[0])
+    return errs
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--live", action="store_true"); ap.add_argument("--slot"); ap.add_argument("--plan", type=int)
+    ap.add_argument("--out", default=os.path.join(ROOT, "out")); ap.add_argument("--silent", action="store_true")
+    a = ap.parse_args(); bank = g.load_bank(); state = g.load_state()
+    if a.plan:
+        st = {"used": list(state["used"])}; today = max(EPOCH, dt.datetime.now(IST).date())
+        for d in range(a.plan):
+            day = today + dt.timedelta(days=d); row = []
+            for s in SLOTS:
+                k = kind_for(day, s); it = pick(k, f"{day}T{s}", bank, st); st["used"].append(it["id"])
+                row.append(f"{s} {k:8} {it['id']} {(it.get('text') or it['title'])[:50]}")
+            print(day.strftime("%a %Y-%m-%d"), " | ".join(row))
+        return
+    if a.slot:
+        d, s = a.slot.split("T"); day = dt.date.fromisoformat(d); slot = s
+    else:
+        ds = due_slot(dt.datetime.now(IST))
+        if not ds: print("no slot due now"); return
+        day, slot = ds
+    key = f"{day}T{slot}"; pubs = json.load(open(PUB)) if os.path.exists(PUB) else {}
+    rec = pubs.get(key, {})
+    kind = kind_for(day, slot)
+    if rec.get("done"): print(f"[{key}] already done"); return
+    item = pick(kind, key, bank, state) if "item" not in rec else next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == rec["item"])
+    outdir = os.path.join(a.out, key.replace(":", ""))
+    files = g.run(kind, item, outdir, track=False, voice=not a.silent)
+    cap_txt = open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt")).read()
+    yt_title = cap_txt.split("\n")[0].replace("YOUTUBE_TITLE: ", ""); cap = cap_txt.split("CAPTION:\n", 1)[1].strip()
+    errs = post_all(kind, item, files, cap, yt_title, key, rec, a.live)
+    if a.live:
+        rec["item"] = item["id"]; rec["kind"] = kind; rec["done"] = not errs
+        pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True); json.dump(pubs, open(PUB, "w"), indent=1)
+        if item["id"] not in state["used"]: state["used"].append(item["id"]); state["history"].append({"id": item["id"], "kind": kind, "slot": key}); g.save_state(state)
+    if errs: sys.exit(1)
+
+if __name__ == "__main__": main()

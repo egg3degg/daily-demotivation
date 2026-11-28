@@ -1,0 +1,652 @@
+{
+ "handle": "@the.daily.demotivation",
+ "quotes": [
+  {
+   "id": "q001",
+   "text": "Believe in yourself. Statistically, someone has to be average, and you're doing great.",
+   "reel_ok": false
+  },
+  {
+   "id": "q002",
+   "text": "Today is the first day of the rest of your life. Sadly, so was yesterday.",
+   "reel_ok": false
+  },
+  {
+   "id": "q003",
+   "text": "Follow your dreams. They know a shortcut to nowhere.",
+   "reel_ok": true
+  },
+  {
+   "id": "q004",
+   "text": "The early bird gets the worm. The second mouse gets the cheese. Sleep in.",
+   "reel_ok": false
+  },
+  {
+   "id": "q005",
+   "text": "If at first you don't succeed, congratulations, you've found your baseline.",
+   "reel_ok": false
+  },
+  {
+   "id": "q006",
+   "text": "Dream big. Then wake up and check your inbox.",
+   "reel_ok": true
+  },
+  {
+   "id": "q007",
+   "text": "Hard work pays off eventually. Procrastination pays off immediately.",
+   "reel_ok": false
+  },
+  {
+   "id": "q008",
+   "text": "You miss 100% of the shots you don't take. You also miss most of the ones you do.",
+   "reel_ok": false
+  },
+  {
+   "id": "q009",
+   "text": "Be the change you wish to see. Or just stay in bed. Same impact.",
+   "reel_ok": true
+  },
+  {
+   "id": "q010",
+   "text": "Your potential is limitless. Your motivation has a battery saver on.",
+   "reel_ok": false
+  },
+  {
+   "id": "q011",
+   "text": "Every expert was once a beginner. Most of them quit, though.",
+   "reel_ok": false
+  },
+  {
+   "id": "q012",
+   "text": "Success is a journey, not a destination. Please enjoy the traffic.",
+   "reel_ok": false
+  },
+  {
+   "id": "q013",
+   "text": "Rome wasn't built in a day. You also won't finish your to-do list in one.",
+   "reel_ok": false
+  },
+  {
+   "id": "q014",
+   "text": "Nothing is impossible. Some things are just very improbable and expensive.",
+   "reel_ok": false
+  },
+  {
+   "id": "q015",
+   "text": "Think outside the box. The box has Wi-Fi, though.",
+   "reel_ok": false
+  },
+  {
+   "id": "q016",
+   "text": "Failure is not the opposite of success. It's the free trial.",
+   "reel_ok": true
+  },
+  {
+   "id": "q017",
+   "text": "Wake up with determination. Go to bed with a slightly smaller determination.",
+   "reel_ok": false
+  },
+  {
+   "id": "q018",
+   "text": "You're one decision away from a completely different life. Sadly, it's the decision to get up.",
+   "reel_ok": false
+  },
+  {
+   "id": "q019",
+   "text": "Don't watch the clock. It already knows you're late.",
+   "reel_ok": true
+  },
+  {
+   "id": "q020",
+   "text": "Stay positive. Negative people are at least honest about the weather.",
+   "reel_ok": false
+  },
+  {
+   "id": "q021",
+   "text": "Good things come to those who wait. Great things come to those who were born rich.",
+   "reel_ok": false
+  },
+  {
+   "id": "q022",
+   "text": "Fake it till you make it. Or fake it till they ask for references.",
+   "reel_ok": false
+  },
+  {
+   "id": "q023",
+   "text": "Never give up. Unless there's a snack involved. Then give up immediately.",
+   "reel_ok": false
+  },
+  {
+   "id": "q024",
+   "text": "Hustle in silence. Panic in private. Post about it later.",
+   "reel_ok": true
+  },
+  {
+   "id": "q025",
+   "text": "Your only limit is you. And the budget. And Mondays.",
+   "reel_ok": false
+  },
+  {
+   "id": "q026",
+   "text": "Today's goal: lower expectations and exceed them.",
+   "reel_ok": true
+  },
+  {
+   "id": "q027",
+   "text": "The journey of a thousand miles begins with a single step. Then a nap.",
+   "reel_ok": true
+  },
+  {
+   "id": "q028",
+   "text": "Be yourself. Unless you can be someone with a trust fund.",
+   "reel_ok": true
+  },
+  {
+   "id": "q029",
+   "text": "Make today count. Tomorrow will not be taking calls.",
+   "reel_ok": false
+  },
+  {
+   "id": "q030",
+   "text": "You can't pour from an empty cup. You can, however, stare at it.",
+   "reel_ok": false
+  },
+  {
+   "id": "q031",
+   "text": "Opportunity knocks once. It's probably a delivery guy at the wrong house.",
+   "reel_ok": false
+  },
+  {
+   "id": "q032",
+   "text": "Winners never quit. Quitters never win. Napping people rarely lose.",
+   "reel_ok": false
+  },
+  {
+   "id": "q033",
+   "text": "Life begins at the end of your comfort zone. It also gets cold there.",
+   "reel_ok": false
+  },
+  {
+   "id": "q034",
+   "text": "Shoot for the moon. Even if you miss, you'll be lost in space.",
+   "reel_ok": false
+  },
+  {
+   "id": "q035",
+   "text": "Don't count the days. Make the days count. Or count them. Nobody's checking.",
+   "reel_ok": false
+  },
+  {
+   "id": "q036",
+   "text": "The best time to start was yesterday. The second best time is after lunch.",
+   "reel_ok": false
+  },
+  {
+   "id": "q037",
+   "text": "You are enough. Just not for that job posting.",
+   "reel_ok": true
+  },
+  {
+   "id": "q038",
+   "text": "Just do it. Preferably later. Preferably never.",
+   "reel_ok": true
+  },
+  {
+   "id": "q039",
+   "text": "Smile. It confuses people who were hoping you'd fail.",
+   "reel_ok": true
+  },
+  {
+   "id": "q040",
+   "text": "Be a voice, not an echo. Echoes at least get a reply.",
+   "reel_ok": false
+  },
+  {
+   "id": "q041",
+   "text": "Your future self will thank you. Your future self is also tired.",
+   "reel_ok": true
+  },
+  {
+   "id": "q042",
+   "text": "The grass is greener where you water it. Also, water bills exist.",
+   "reel_ok": false
+  },
+  {
+   "id": "q043",
+   "text": "Happiness is a choice. So is the free sample, but it's not the same.",
+   "reel_ok": false
+  },
+  {
+   "id": "q044",
+   "text": "Take it one day at a time. Today is already going badly, so start with tomorrow.",
+   "reel_ok": false
+  },
+  {
+   "id": "q045",
+   "text": "Trust the process. The process has not replied to your email.",
+   "reel_ok": true
+  },
+  {
+   "id": "q046",
+   "text": "What doesn't kill you makes you stronger. It also makes you very tired.",
+   "reel_ok": false
+  },
+  {
+   "id": "q047",
+   "text": "Chase your passion. Wear comfortable shoes. You won't catch it.",
+   "reel_ok": false
+  },
+  {
+   "id": "q048",
+   "text": "Not all who wander are lost. Some just left their phone charger at home.",
+   "reel_ok": false
+  },
+  {
+   "id": "q049",
+   "text": "Aim high. Gravity will handle the rest.",
+   "reel_ok": true
+  },
+  {
+   "id": "q050",
+   "text": "Don't be afraid of failure. Be afraid of the group chat finding out.",
+   "reel_ok": false
+  },
+  {
+   "id": "q051",
+   "text": "You're one in a million. India has 1,400 of you.",
+   "reel_ok": false
+  },
+  {
+   "id": "q052",
+   "text": "Every day is a gift. Please keep the receipt.",
+   "reel_ok": true
+  },
+  {
+   "id": "q053",
+   "text": "Do something today that your future self will ignore.",
+   "reel_ok": false
+  },
+  {
+   "id": "q054",
+   "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
+   "reel_ok": true
+  },
+  {
+   "id": "q055",
+   "text": "You have the same 24 hours as Beyoncé. And 23 fewer assistants.",
+   "reel_ok": false
+  },
+  {
+   "id": "q056",
+   "text": "Plan your work and work your plan. Then ignore both on Friday.",
+   "reel_ok": false
+  },
+  {
+   "id": "q057",
+   "text": "Teamwork makes the dream work. Mostly you, the dream, and a group project.",
+   "reel_ok": false
+  },
+  {
+   "id": "q058",
+   "text": "Money can't buy happiness. But it can buy snacks, which is a decent trial.",
+   "reel_ok": false
+  },
+  {
+   "id": "q059",
+   "text": "Keep calm and carry on. Keep panicking and carry on also works.",
+   "reel_ok": false
+  },
+  {
+   "id": "q060",
+   "text": "Dress for the job you want. Then explain why you're overdressed for the job you have.",
+   "reel_ok": false
+  },
+  {
+   "id": "q061",
+   "text": "Mistakes are proof you are trying. Repeat mistakes are proof you're committed.",
+   "reel_ok": false
+  },
+  {
+   "id": "q062",
+   "text": "Don't wait for the perfect moment. It was last Tuesday. You were busy.",
+   "reel_ok": false
+  },
+  {
+   "id": "q063",
+   "text": "Productivity tip: close all 47 tabs. Open 48 more. Feel something.",
+   "reel_ok": false
+  },
+  {
+   "id": "q064",
+   "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
+   "reel_ok": false
+  },
+  {
+   "id": "q065",
+   "text": "Tomorrow is another chance. Today is just rehearsal.",
+   "reel_ok": true
+  },
+  {
+   "id": "q066",
+   "text": "A goal without a plan is just a wish. A plan without effort is just a document.",
+   "reel_ok": false
+  },
+  {
+   "id": "q067",
+   "text": "Don't quit your daydream. It's the only thing paying you in good vibes.",
+   "reel_ok": false
+  },
+  {
+   "id": "q068",
+   "text": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
+   "reel_ok": false
+  },
+  {
+   "id": "q069",
+   "text": "Behind every successful person is a lot of caffeine and one very unhelpful alarm.",
+   "reel_ok": false
+  },
+  {
+   "id": "q070",
+   "text": "Be fearless. Or at least make your fear look like a calendar invite.",
+   "reel_ok": false
+  },
+  {
+   "id": "q071",
+   "text": "Your comfort zone misses you. Come back, it has a recliner.",
+   "reel_ok": true
+  },
+  {
+   "id": "q072",
+   "text": "Inhale confidence. Exhale doubt. Cough, because it's dusty in here.",
+   "reel_ok": false
+  },
+  {
+   "id": "q073",
+   "text": "The sky is the limit. Unless there's a layover.",
+   "reel_ok": true
+  },
+  {
+   "id": "q074",
+   "text": "Life is short. So is your attention span. Thanks for reading this far.",
+   "reel_ok": false
+  }
+ ],
+ "carousels": [
+  {
+   "id": "c001",
+   "title": "5 reasons to start Monday",
+   "slides": [
+    "5 reasons to start on Monday",
+    "1. It's a fresh week",
+    "2. Said no one honest",
+    "Better plan: start on the 1st of next year",
+    "Or never. Both are very restful."
+   ]
+  },
+  {
+   "id": "c002",
+   "title": "How to be productive",
+   "slides": [
+    "How to be productive",
+    "Step 1: make a list",
+    "Step 2: admire the list",
+    "Step 3: reward yourself with a break",
+    "Step 4: it's tomorrow now"
+   ]
+  },
+  {
+   "id": "c003",
+   "title": "Morning routine of successful people",
+   "slides": [
+    "The perfect morning routine",
+    "5 AM: wake up",
+    "5:01 AM: reconsider",
+    "5:02 AM: snooze",
+    "Success is a state of mind. Yours is asleep."
+   ]
+  },
+  {
+   "id": "c004",
+   "title": "Signs you're doing fine",
+   "slides": [
+    "Signs you're doing fine",
+    "You're reading this instead of working",
+    "Your plan is 'see how it goes'",
+    "You've said 'I'll do it later' twice today",
+    "Fine is a strong word. But sure."
+   ]
+  },
+  {
+   "id": "c005",
+   "title": "Goals for next year",
+   "slides": [
+    "Goals for next year",
+    "1. Get fit",
+    "2. Save money",
+    "3. Learn a new skill",
+    "Realistic goal: be the same, but with better snacks"
+   ]
+  },
+  {
+   "id": "c006",
+   "title": "How to deal with stress",
+   "slides": [
+    "How to deal with stress",
+    "Breathe in",
+    "Breathe out",
+    "Realise the deadline is still there",
+    "Breathe in again. It's mostly a loop."
+   ]
+  },
+  {
+   "id": "c007",
+   "title": "Things money can buy",
+   "slides": [
+    "Things money can buy",
+    "Food",
+    "A slightly nicer chair",
+    "A subscription you forget about",
+    "Happiness: out of stock"
+   ]
+  },
+  {
+   "id": "c008",
+   "title": "Career advice",
+   "slides": [
+    "Career advice nobody asked for",
+    "Follow your passion",
+    "Network",
+    "Be a team player",
+    "Or get a very understanding landlord"
+   ]
+  },
+  {
+   "id": "c009",
+   "title": "Your five-year plan",
+   "slides": [
+    "Your five-year plan",
+    "Year 1: figure it out",
+    "Year 2: slightly figure it out",
+    "Year 3: forget the plan",
+    "Year 5: still figuring. But with opinions."
+   ]
+  },
+  {
+   "id": "c010",
+   "title": "Reasons to wake up",
+   "slides": [
+    "Reasons to wake up early",
+    "The quiet",
+    "The sunrise",
+    "The discipline",
+    "Sleep is also a hobby. Think about it."
+   ]
+  },
+  {
+   "id": "c011",
+   "title": "Self-improvement checklist",
+   "slides": [
+    "Self-improvement checklist",
+    "Read more books (bought: yes)",
+    "Drink more water (bought: a bottle)",
+    "Wake up earlier (bought: an alarm)",
+    "Actual improvement: pending delivery"
+   ]
+  },
+  {
+   "id": "c012",
+   "title": "How to stay motivated",
+   "slides": [
+    "How to stay motivated",
+    "Watch a motivational video",
+    "Feel great for 4 minutes",
+    "Watch another one instead of starting",
+    "Motivation is just a very nice hobby"
+   ]
+  },
+  {
+   "id": "c013",
+   "title": "Productivity levels",
+   "slides": [
+    "Productivity levels explained",
+    "Level 1: thinking about starting",
+    "Level 2: opening the laptop",
+    "Level 3: opening a different tab",
+    "Level 4: a snack. You earned it."
+   ]
+  },
+  {
+   "id": "c014",
+   "title": "Adulting facts",
+   "slides": [
+    "Adulting facts",
+    "Nobody knows what they're doing",
+    "Everyone is pretending better than you",
+    "Some of them have a spreadsheet",
+    "The spreadsheet is also pretending"
+   ]
+  },
+  {
+   "id": "c015",
+   "title": "Why you shouldn't compare",
+   "slides": [
+    "Don't compare yourself to others",
+    "They have a better lighting setup",
+    "They have a better filter",
+    "They have a better excuse",
+    "You have a better snack. Win."
+   ]
+  },
+  {
+   "id": "c016",
+   "title": "Weekend plans",
+   "slides": [
+    "Weekend plans vs reality",
+    "Plan: learn a skill",
+    "Plan: clean the house",
+    "Plan: meet friends",
+    "Reality: a very strong horizontal position"
+   ]
+  },
+  {
+   "id": "c017",
+   "title": "Failure resume",
+   "slides": [
+    "How to fail gracefully",
+    "Step 1: try",
+    "Step 2: fail",
+    "Step 3: say 'learning experience'",
+    "Step 4: quietly update your LinkedIn"
+   ]
+  },
+  {
+   "id": "c018",
+   "title": "New Year resolution lifecycle",
+   "slides": [
+    "Resolution lifecycle",
+    "Day 1: unstoppable",
+    "Day 3: very motivated",
+    "Day 9: 'rest day'",
+    "Day 10: see you next year"
+   ]
+  },
+  {
+   "id": "c019",
+   "title": "Dream job",
+   "slides": [
+    "Dream job requirements",
+    "Great pay",
+    "Flexible hours",
+    "No meetings",
+    "Reality: a job. With a meeting about meetings."
+   ]
+  },
+  {
+   "id": "c020",
+   "title": "How to be confident",
+   "slides": [
+    "How to be confident",
+    "Stand tall",
+    "Make eye contact",
+    "Speak clearly",
+    "Then walk into the glass door. It humbles you."
+   ]
+  },
+  {
+   "id": "c021",
+   "title": "Overthinking guide",
+   "slides": [
+    "Overthinking: a guide",
+    "Think about the thing",
+    "Think about thinking about the thing",
+    "Think about what they thought",
+    "Congratulations. It's 3 AM."
+   ]
+  },
+  {
+   "id": "c022",
+   "title": "Time management",
+   "slides": [
+    "Time management tips",
+    "Prioritise your tasks",
+    "Break them into steps",
+    "Set a timer",
+    "Ignore the timer. It's a suggestion."
+   ]
+  },
+  {
+   "id": "c023",
+   "title": "Rich vs you",
+   "slides": [
+    "Rich people wake up at 5",
+    "You wake up at 7:45",
+    "They have a morning routine",
+    "You have a morning dash",
+    "Both of you eventually get coffee."
+   ]
+  },
+  {
+   "id": "c024",
+   "title": "Fitness journey",
+   "slides": [
+    "Fitness journey",
+    "Buy gym shoes",
+    "Buy gym membership",
+    "Visit the gym once, to feel included",
+    "Results: great shoes"
+   ]
+  },
+  {
+   "id": "c025",
+   "title": "Positive thinking",
+   "slides": [
+    "Think positive",
+    "Positive thoughts attract success",
+    "Negative thoughts attract realism",
+    "Realism is cheaper",
+    "Choose your budget."
+   ]
+  }
+ ]
+}

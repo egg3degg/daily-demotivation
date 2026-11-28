@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+"""Daily Dose of Demotivation - content generator (Pillow + ffmpeg, all free).
+
+Usage:
+  python3 generate.py quote    [--out DIR] [--id q001] [--no-track]
+  python3 generate.py carousel [--out DIR] [--id c001]
+  python3 generate.py reel     [--out DIR] [--id q003] [--seconds 9]
+  python3 generate.py next --format quote|carousel|reel   # picks unused item, marks used
+Each run writes media + caption.txt (caption, hashtags, YouTube title). 
+Repeat tracking: state/used.json (items are never reused until the bank is exhausted).
+"""
+import argparse, json, os, random, subprocess, sys, textwrap, hashlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from datetime import datetime
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+HANDLE = "@the.daily.demotivation"
+BRAND = "DAILY DOSE OF DEMOTIVATION"
+F_SERIF = os.path.join(ROOT, "fonts/DMSerifDisplay-Regular.ttf")
+F_ITALIC = os.path.join(ROOT, "fonts/DMSerifDisplay-Italic.ttf")
+F_MONO_B = os.path.join(ROOT, "fonts/SpaceMono-Bold.ttf")
+F_MONO = os.path.join(ROOT, "fonts/SpaceMono-Regular.ttf")
+
+# (bg_top, bg_bottom, text, accent)
+THEMES = [
+    ((22, 24, 28), (38, 41, 48), (240, 236, 226), (214, 168, 90)),   # charcoal + gold
+    ((244, 239, 228), (226, 219, 203), (28, 28, 30), (176, 58, 46)), # paper + red
+    ((18, 38, 36), (28, 58, 54), (233, 241, 236), (240, 190, 110)),  # deep teal
+    ((52, 30, 44), (30, 18, 30), (245, 232, 236), (240, 140, 120)),  # plum
+    ((30, 36, 60), (16, 20, 38), (232, 236, 248), (130, 180, 240)),  # midnight
+]
+HASHTAGS = "#demotivation #demotivational #sarcasm #deadpan #relatable #humor #darkhumor #quotes #memes #adulting"
+HASHTAGS = HASHTAGS.replace(" #darkhumor", "")  # keep it light, not dark
+
+def font(path, size): return ImageFont.truetype(path, size)
+
+def gradient(w, h, top, bot):
+    g = Image.new("RGB", (1, h))
+    px = g.load()
+    for y in range(h):
+        t = y / (h - 1)
+        px[0, y] = tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3))
+    return g.resize((w, h))
+
+def grain(img, seed, amount=10):
+    rnd = random.Random(seed)
+    n = Image.effect_noise(img.size, amount).convert("RGB")
+    return Image.blend(img, Image.composite(img, n, Image.new("L", img.size, 235)), 0.5)
+
+def wrap_fit(draw, text, fpath, box_w, box_h, max_size=120, min_size=44, line_gap=1.18):
+    for size in range(max_size, min_size - 1, -2):
+        f = font(fpath, size)
+        words, lines, cur = text.split(), [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if draw.textlength(t, font=f) <= box_w: cur = t
+            else: lines.append(cur); cur = w
+        lines.append(cur)
+        lh = int(size * line_gap)
+        if lh * len(lines) <= box_h and all(draw.textlength(l, font=f) <= box_w for l in lines):
+            return f, lines, lh
+    return f, lines, lh
+
+def base(w, h, theme, seed):
+    top, bot, txt, acc = theme
+    img = gradient(w, h, top, bot)
+    return grain(img, seed)
+
+def chrome(img, theme, label=None, page=None):
+    """Brand header, accent rule, handle footer."""
+    d = ImageDraw.Draw(img); w, h = img.size; _, _, txt, acc = theme
+    m = int(w * 0.09)
+    d.text((m, int(h * 0.055)), label or BRAND, font=font(F_MONO_B, 26), fill=acc)
+    d.rectangle([m, int(h * 0.055) + 52, m + 90, int(h * 0.055) + 56], fill=acc)
+    ft = font(F_MONO, 30)
+    d.text((m, h - int(h * 0.075)), HANDLE, font=ft, fill=txt)
+    if page:
+        s = f"{page[0]}/{page[1]}"
+        d.text((w - m - d.textlength(s, font=ft), h - int(h * 0.075)), s, font=ft, fill=acc)
+
+def draw_text_block(img, text, theme, fpath=F_SERIF, region=None, max_size=118, anchor_center=True, alpha_lines=None):
+    d = ImageDraw.Draw(img); w, h = img.size; _, _, txt, acc = theme
+    m = int(w * 0.09)
+    x0, y0, x1, y1 = region or (m, int(h * 0.15), w - m, int(h * 0.86))
+    f, lines, lh = wrap_fit(d, text, fpath, x1 - x0, y1 - y0, max_size=max_size)
+    total = lh * len(lines)
+    y = y0 + ((y1 - y0 - total) // 2 if anchor_center else 0)
+    for i, l in enumerate(lines):
+        d.text((x0, y + i * lh), l, font=f, fill=txt)
+    return d
+
+def caption_for(kind, text, title=None):
+    short = (title or text)
+    yt_title = (short if len(short) <= 80 else short[:77].rstrip() + "...")
+    if kind == "reel": yt_title = (yt_title[:88] + " #Shorts") if len(yt_title) <= 88 else yt_title[:85] + "... #Shorts"
+    cap = f"{text}\n\nFollow {HANDLE} for your daily dose of demotivation. 🫠\n\n{HASHTAGS}"
+    if kind == "reel": cap += " #shorts"
+    return cap, yt_title
+
+# ---------- formats ----------
+def make_quote(item, outdir, seed=None):
+    W, H = 1080, 1350
+    seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
+    theme = THEMES[seed % len(THEMES)]
+    img = base(W, H, theme, seed)
+    # oversized decorative quote mark
+    d = ImageDraw.Draw(img)
+    d.text((int(W * .06), int(H * .08)), "\u201c", font=font(F_SERIF, 420), fill=tuple(int(c * .35 + theme[1][i] * .65) for i, c in enumerate(theme[3])))
+    chrome(img, theme)
+    draw_text_block(img, item["text"], theme, region=(int(W * .09), int(H * .22), int(W * .91), int(H * .84)), max_size=104)
+    path = os.path.join(outdir, f"{item['id']}_quote.jpg"); img.convert("RGB").save(path, quality=92, subsampling=0)
+    cap, yt = caption_for("quote", item["text"])
+    return [path], cap, yt
+
+def make_carousel(item, outdir, seed=None):
+    W, H = 1080, 1350
+    seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
+    theme = THEMES[seed % len(THEMES)]
+    n = len(item["slides"]); paths = []
+    for i, s in enumerate(item["slides"], 1):
+        img = base(W, H, theme, seed + i)
+        chrome(img, theme, page=(i, n))
+        d = ImageDraw.Draw(img)
+        if i == 1:   # cover: bigger title, 'swipe' hint
+            draw_text_block(img, s, theme, region=(int(W*.09), int(H*.2), int(W*.91), int(H*.78)), max_size=130)
+            d.text((int(W*.09), int(H*.82)), "SWIPE  \u2192", font=font(F_MONO_B, 34), fill=theme[3])
+        else:
+            last = (i == n)
+            draw_text_block(img, s, theme, fpath=F_ITALIC if last else F_SERIF,
+                            region=(int(W*.09), int(H*.2), int(W*.91), int(H*.8)), max_size=110)
+        p = os.path.join(outdir, f"{item['id']}_slide{i}.jpg"); img.convert("RGB").save(p, quality=92, subsampling=0); paths.append(p)
+    text = item["title"] + ": " + " / ".join(item["slides"][1:])
+    cap, yt = caption_for("carousel", item["slides"][0] + " (swipe)\n" + "\n".join(item["slides"][1:]), item["title"])
+    return paths, cap, yt
+
+def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
+
+def reel_ok(item): return len(item["text"]) <= 80
+
+def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True):
+    """9:16 reel. voice=True: free Edge-TTS deadpan voiceover, words appear/highlight at their spoken time (kinetic subtitles),
+    length follows the speech (8-12 s). voice=False (or TTS failure): silent word-by-word reveal, fixed length."""
+    W, H = 1080, 1920
+    seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
+    theme = THEMES[seed % len(THEMES)]
+    top, bot, txt, acc = theme
+    m = int(W * .09)
+    timings, audio = None, None
+    if voice:
+        try:
+            import voice as V
+            audio = os.path.join(outdir, f"{item['id']}_voice.mp3")
+            wt, speech_end = V.synth(item["text"], audio)
+            timings = wt; seconds = int(min(12, max(8, round(0.55 + speech_end + 2.4 + 0.49))))
+        except Exception as e:
+            print("WARN voiceover unavailable, rendering silent:", e, file=sys.stderr); audio = None; timings = None
+    words = item["text"].split()
+    n_frames = seconds * fps
+    bg = base(W, H + 160, theme, seed)
+    tmp = Image.new("RGB", (W, H)); td = ImageDraw.Draw(tmp)
+    f, lines, lh = wrap_fit(td, item["text"], F_SERIF, W - 2 * m, int(H * .50), max_size=104, min_size=52)
+    total = lh * len(lines); y0 = int(H * .22) + (int(H * .50) - total) // 2
+    pos = []
+    for li, line in enumerate(lines):
+        x = m
+        for w in line.split():
+            pos.append((w, x, y0 + li * lh)); x += td.textlength(w + " ", font=f)
+    # start/end time per displayed word
+    if timings and len(timings) >= len(pos) * 0.7:
+        lead = 0.55
+        starts = [lead + timings[min(i, len(timings) - 1)][1] for i in range(len(pos))]
+        ends = [lead + timings[min(i, len(timings) - 1)][2] for i in range(len(pos))]
+    else:
+        r0, r1 = 0.6, seconds - 2.4
+        starts = [r0 + (r1 - r0) * i / max(1, len(pos)) for i in range(len(pos))]; ends = [x + .45 for x in starts]
+    out = os.path.join(outdir, f"{item['id']}_reel.mp4")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+    if audio: cmd += ["-i", audio, "-af", f"adelay=550:all=1,apad,loudnorm=I=-16:TP=-1.5", "-map", "0:v", "-map", "1:a"]
+    else: cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
+    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", "-t", str(seconds), out]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    hi = tuple(int(c) for c in acc)
+    for fr in range(n_frames):
+        t = fr / fps
+        img = bg.crop((0, int(160 * fr / n_frames), W, int(160 * fr / n_frames) + H)).copy()
+        d = ImageDraw.Draw(img)
+        d.text((m, int(H * .10)), BRAND, font=font(F_MONO_B, 30), fill=acc)
+        d.rectangle([m, int(H * .10) + 58, m + 100, int(H * .10) + 62], fill=acc)
+        d.rectangle([0, H - 10, int(W * fr / n_frames), H], fill=acc)
+        for i, (w, x, y) in enumerate(pos):
+            a = ease((t - starts[i]) / 0.3)
+            if a <= 0: continue
+            speaking = starts[i] <= t < ends[i] and timings is not None
+            target = hi if speaking else txt
+            col = tuple(int(bgc + (tc - bgc) * a) for bgc, tc in zip(bot, target))
+            d.text((x, y + int((1 - a) * 24)), w, font=f, fill=col)
+        a2 = ease((t - (seconds - 2.0)) / 0.5)
+        if a2 > 0:
+            col = tuple(int(bgc + (tc - bgc) * a2) for bgc, tc in zip(bot, txt))
+            ft = font(F_MONO_B, 40)
+            d.text(((W - d.textlength(HANDLE, font=ft)) // 2, int(H * .80)), HANDLE, font=ft, fill=col)
+        ff.stdin.write(img.tobytes())
+    ff.stdin.close(); ff.wait()
+    if audio and os.path.exists(audio): os.remove(audio)
+    cap, yt = caption_for("reel", item["text"])
+    return [out], cap, yt
+
+# ---------- bank / state ----------
+def load_bank(): return json.load(open(os.path.join(ROOT, "bank.json")))
+def state_path(): return os.path.join(ROOT, "state", "used.json")
+def load_state():
+    p = state_path()
+    return json.load(open(p)) if os.path.exists(p) else {"used": [], "history": []}
+def save_state(s): json.dump(s, open(state_path(), "w"), indent=1)
+
+def pick_next(kind, bank, state):
+    pool = bank["carousels"] if kind == "carousel" else (
+        [q for q in bank["quotes"] if reel_ok(q)] if kind == "reel" else bank["quotes"])
+    used = set(state["used"])
+    # a quote used in any format counts as used (no repeats across formats)
+    free = [x for x in pool if x["id"] not in used]
+    if not free:   # bank exhausted for this pool: reset only this pool
+        state["used"] = [u for u in state["used"] if u not in {x["id"] for x in pool}]
+        free = pool
+        print("WARN: pool exhausted, recycling. Add more quotes to bank.json!", file=sys.stderr)
+    return random.Random().choice(free)
+
+def run(kind, item, outdir, track, seconds=9, voice=True):
+    os.makedirs(outdir, exist_ok=True)
+    fn = {"quote": make_quote, "carousel": make_carousel}.get(kind)
+    files, cap, yt = (fn(item, outdir) if fn else make_reel(item, outdir, seconds=seconds, voice=voice))
+    with open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt"), "w") as f:
+        f.write(f"YOUTUBE_TITLE: {yt}\n\nCAPTION:\n{cap}\n")
+    if track:
+        s = load_state(); s["used"].append(item["id"])
+        s["history"].append({"id": item["id"], "kind": kind, "at": datetime.now().isoformat(timespec="seconds"), "files": [os.path.basename(x) for x in files]})
+        save_state(s)
+    print("\n".join(files))
+    return files
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["quote", "carousel", "reel", "next"])
+    ap.add_argument("--format", choices=["quote", "carousel", "reel"])
+    ap.add_argument("--id"); ap.add_argument("--out", default=os.path.join(ROOT, "out"))
+    ap.add_argument("--seconds", type=int, default=9)
+    ap.add_argument("--no-track", action="store_true"); ap.add_argument("--silent", action="store_true", help="reel without voiceover")
+    a = ap.parse_args()
+    bank = load_bank(); state = load_state()
+    kind = a.format if a.cmd == "next" else a.cmd
+    if kind is None: ap.error("--format required for 'next'")
+    if a.id:
+        pool = bank["carousels"] if kind == "carousel" else bank["quotes"]
+        item = next(x for x in pool if x["id"] == a.id)
+    else:
+        item = pick_next(kind, bank, state)
+    run(kind, item, a.out, track=not a.no_track and a.cmd == "next" or (not a.no_track and not a.id), seconds=a.seconds, voice=not a.silent)
+
+if __name__ == "__main__":
+    main()

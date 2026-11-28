@@ -1,0 +1,12 @@
+.env*
+*.key
+*.pem
+client_secret*.json
+obsidian/
+hermes_inbox/
+HERMES_ASK.md
+demotivation-ref/
+__pycache__/
+out/
+.venv/
+*.mp3

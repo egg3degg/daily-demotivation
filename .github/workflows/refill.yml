@@ -1,0 +1,23 @@
+# Weekly: asks Gemini (free AI Studio key) for fresh lines, dedupes them against the bank, commits. Skips quietly without GEMINI_API_KEY.
+name: refill
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  refill:
+    if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python refill.py
+      - run: |
+          git config user.name "demotivation-bot"; git config user.email "bot@users.noreply.github.com"
+          git add bank.json; git diff --cached --quiet || (git commit -m "bank: weekly refill [skip ci]" && git pull --rebase -q && git push -q)
