@@ -145,8 +145,8 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
     import audio as A
     W, H = 1080, 1920
     seed = seed if seed is not None else int(hashlib.md5(item["id"].encode()).hexdigest(), 16)
-    theme = THEMES[seed % len(THEMES)]
-    top, bot, txt, acc = theme
+    import art as ART
+    txt, acc, bot = ART.TEXT, ART.ACCENT, (12, 12, 12)   # reels use the brand look: near-black + lime
     m = int(W * .09)
     rnd = random.Random(seed)
     if plan is None:
@@ -189,16 +189,24 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
         r0, r1 = 0.6, seconds - 2.4
         starts = [r0 + (r1 - r0) * i / max(1, n) for i in range(n)]; ends = [x + .45 for x in starts]
     n_frames = seconds * fps
-    bg = base(W, H + 160, theme, seed)
+    ph = A.phrases(item["text"]); punch = len(ph[-1].split()) if len(ph) > 1 else 0
+    punch_t = starts[n - punch] if punch and n - punch > 0 else starts[-1]
+    scene = ART.Scene(item, seed, W, H, seconds, punch=punch_t, text_band=(y0 / H - .035, (y0 + total) / H + .035), source=plan.get("art", "auto"))
+    sfx_mode = plan.get("sfx", "auto"); cues, cut = [], None
+    if sfx_mode != "none" and os.path.isdir(A.SFX_DIR):
+        cues, cut = A.plan_sfx(random.Random(seed ^ 0x5F), scene.theme, mode, starts[0], punch_t, ends[-1], seconds,
+                               plan.get("sfx_recent", ()), force=sfx_mode if isinstance(sfx_mode, list) else None)
+    if cut: cut = (cut, ends[-1] + 0.6)
+    spath = A.render_sfx(cues, seconds, os.path.join(outdir, f"{item['id']}_sfx.wav")) if cues else None
     out = os.path.join(outdir, f"{item['id']}_reel.mp4")
     vin = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
-    cmd = A.mix_cmd(vin, seconds, voice_path=vpath, voice_delay=lead, music=track) if mode != "silent" else A.mix_cmd(vin, seconds)
+    cmd = A.mix_cmd(vin, seconds, voice_path=vpath, voice_delay=lead, music=track, sfx_path=spath, music_cut_at=cut) if mode != "silent" else A.mix_cmd(vin, seconds)
     cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", str(seconds), out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     hi = tuple(int(c) for c in acc); spoken = timings is not None
     for fr in range(n_frames):
         t = fr / fps
-        img = bg.crop((0, int(160 * fr / n_frames), W, int(160 * fr / n_frames) + H)).copy()
+        img = Image.fromarray(scene.frame(t))
         d = ImageDraw.Draw(img)
         d.text((m, int(H * .10)), BRAND, font=font(F_MONO_B, 30), fill=acc)
         d.rectangle([m, int(H * .10) + 58, m + 100, int(H * .10) + 62], fill=acc)
@@ -217,10 +225,12 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
         ff.stdin.write(img.tobytes())
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise RuntimeError("ffmpeg failed")
-    if vpath and os.path.exists(vpath): os.remove(vpath)
+    for pth in (vpath, spath):
+        if pth and os.path.exists(pth): os.remove(pth)
     cap, yt = caption_for("reel", item["text"])
     if track: cap += "\n\nMusic: " + track["credit"]
-    meta = {"mode": mode, "voice": used_voice, "track": track["title"] if track else None, "seconds": seconds}
+    meta = {"mode": mode, "voice": used_voice, "track": track["title"] if track else None, "seconds": seconds,
+            "art": {"theme": scene.theme, "source": scene.source}, "sfx": [c[0] for c in cues]}
     json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
     return [out], cap, yt
 

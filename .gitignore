@@ -16,3 +16,5 @@ models/
 state/yt_auth_*
 pdf_review/
 product/
+!sfx/*.wav
+store-site/

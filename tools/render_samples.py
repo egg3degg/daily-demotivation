@@ -6,6 +6,12 @@ jobs = [("q005", {"mode": "voice_music", "voice": "narrator", "track": L["Gymnop
         ("q049", {"mode": "music_only", "track": L["Fluffing a Duck"]}, "reel_music_only"),
         ("q045", {"mode": "voice_music", "voice": "receptionist", "track": L["Local Forecast - Elevator"]}, "reel_alt_voice_receptionist"),
         ("q006", {"mode": "voice_music", "voice": "trailer", "track": L["Epic Unease"]}, "reel_alt_voice_trailer")]
+# art + SFX samples (python tools/render_samples.py art)
+ART_JOBS = [("q056", {"mode": "voice_music", "voice": "narrator", "track": L["Lobby Time"], "sfx": ["typing", "ding"]}, "reel_art_work_voice_typing_ding"),
+            ("q034", {"mode": "music_only", "track": L["Impact Prelude"], "sfx": ["whoosh", "subdrop"]}, "reel_art_dreams_music_only_subdrop"),
+            ("q058", {"mode": "voice_only", "voice": "trailer", "sfx": ["whoosh", "sad_trombone"]}, "reel_art_money_trailer_trombone"),
+            ("q019", {"mode": "voice_music", "voice": "narrator", "track": L["Sad Trio"], "sfx": ["tick", "record_scratch"]}, "reel_art_time_record_scratch")]
+if "art" in sys.argv[1:]: jobs = ART_JOBS
 out = os.path.join(g.ROOT, "samples")
 for qid, plan, name in jobs:
     tmp = f"/tmp/smp_{name}"; os.makedirs(tmp, exist_ok=True)

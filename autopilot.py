@@ -88,9 +88,15 @@ def main():
         import audio as A
         rnd = random.Random("audio" + key); hist = state.setdefault("reel_audio", [])
         mode = "music_only" if a.silent else A.pick_mode(rnd, [h["mode"] for h in hist])
-        plan = {"mode": mode, "voice": A.pick_voice(rnd), "track": A.pick_track(rnd, mode, [h.get("file") for h in hist[-6:]])}
+        plan = {"mode": mode, "voice": A.pick_voice(rnd), "track": A.pick_track(rnd, mode, [h.get("file") for h in hist[-6:]]),
+                "sfx_recent": [x for h in hist[-3:] for x in h.get("sfx", [])]}
         print(f"   audio plan: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}")
     files = g.run(kind, item, outdir, track=False, plan=plan)
+    if plan:
+        meta_p = os.path.join(outdir, f"{item['id']}_reel_audio.json")
+        if os.path.exists(meta_p):
+            meta = json.load(open(meta_p)); plan["sfx_used"] = meta.get("sfx", [])
+            print(f"   art: {meta['art']['theme']} ({meta['art']['source']}), sfx: {meta.get('sfx') or 'none'}")
     cap_txt = open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt")).read()
     yt_title = cap_txt.split("\n")[0].replace("YOUTUBE_TITLE: ", ""); cap = cap_txt.split("CAPTION:\n", 1)[1].strip()
     errs = post_all(kind, item, files, cap, yt_title, key, rec, a.live)
@@ -99,7 +105,7 @@ def main():
         pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True); json.dump(pubs, open(PUB, "w"), indent=1)
         if item["id"] not in state["used"]:
             state["used"].append(item["id"]); state["history"].append({"id": item["id"], "kind": kind, "slot": key})
-            if plan: state.setdefault("reel_audio", []).append({"slot": key, "mode": plan["mode"], "file": plan["track"]["file"] if plan["mode"] != "voice_only" else None})
+            if plan: state.setdefault("reel_audio", []).append({"slot": key, "mode": plan["mode"], "file": plan["track"]["file"] if plan["mode"] != "voice_only" else None, "sfx": plan.get("sfx_used", [])})
             g.save_state(state)
     if errs: sys.exit(1)
 
