@@ -1,11 +1,15 @@
 # Daily Dose of Demotivation: autopilot
-Fully automatic, free pipeline for Instagram `@the.daily.demotivation`, its Facebook Page and YouTube Shorts `@thedailydemotivation`. Twice a day (10:00 and 19:00 IST), rotating quote images, carousels and voiced reels. No previews, no holds.
+Free pipeline for Instagram `@the.daily.demotivation`, its Facebook Page and YouTube Shorts `@thedailydemotivation`. Three times a day (09:00, 14:00 and 20:00 IST). YouTube Shorts post automatically (always a reel). Instagram and Facebook are posted by hand from a pre-rendered queue while the Meta API is blocked. No previews, no holds.
 
 ```
-python3 autopilot.py                 # dry-run the due slot (renders to out/, posts nothing)
-python3 autopilot.py --slot 2026-11-29T19:00   # dry-run a specific slot
+python3 autopilot.py                 # dry-run the due YouTube slot (renders to out/, posts nothing)
+python3 autopilot.py --slot 2026-11-29T09:00   # dry-run a specific slot
 python3 autopilot.py --live          # post for real (secrets via env only)
-python3 autopilot.py --plan 14       # show the next 14 days of formats/picks
+python3 autopilot.py --plan 14       # show the next 14 days of YouTube reel picks
+python3 tools/manual_queue.py fill --n 21   # pre-render a week of IG/FB posts (2 reels : 1 quote)
+python3 tools/manual_queue.py week          # print the planned IG/FB schedule
+python3 tools/manual_queue.py next          # JSON for the oldest unposted item
+python3 tools/manual_queue.py done 1 --ig URL --fb URL
 python3 generate.py quote|carousel|reel --id q005 --out samples --no-track
 python3 dedupe.py                    # audit bank.json for near-duplicates
 python3 refill.py                    # weekly bank top-up via Gemini (needs GEMINI_API_KEY; skips without)

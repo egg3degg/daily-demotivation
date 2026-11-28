@@ -20,3 +20,7 @@ product/
 store-site/
 first_posts/
 out_roasts/
+
+# Pre-rendered IG/FB queue: keep only the schedule/receipts in git
+manual_queue/*
+!manual_queue/state.json

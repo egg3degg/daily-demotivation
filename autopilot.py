@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Fully automatic posting, no previews or holds. Run by GitHub Actions at the 10:00 / 19:00 IST slots.
+"""Fully automatic YouTube Shorts posting, no previews or holds. Run by GitHub Actions at 09:00 / 14:00 / 20:00 IST.
+Each slot is a reel (Shorts need video). Instagram and Facebook are posted from tools/manual_queue.py while Meta is blocked.
   python3 autopilot.py                 # DRY-RUN: pick + render today's due slot, print what WOULD post (default, safe)
   python3 autopilot.py --live          # really post (needs secrets; platforms with missing secrets are skipped)
-  python3 autopilot.py --slot 2026-11-29T10:00 [--live]   # force a slot
+  python3 autopilot.py --slot 2026-11-29T09:00 [--live]   # force a slot
   python3 autopilot.py --plan 14       # print the next N days' format rotation (no rendering)
   python3 autopilot.py --slot 2026-11-28T21:50 --kind reel --item q019 --audio '{"mode":"voice_music","voice":"narrator","track":"Sad Trio","sfx":["tick","record_scratch"]}' --live
                                        # one-off launch post with a fixed item and audio plan
@@ -13,12 +14,12 @@ import argparse, json, os, random, sys, datetime as dt, traceback
 ROOT = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ROOT)
 import generate as g
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-SLOTS = ["10:00", "19:00"]; EPOCH = dt.date(2026, 11, 29)
-CYCLE = ["quote", "reel", "quote", "carousel", "reel", "quote", "carousel"]   # 3 quote : 2 reel : 2 carousel, never the same format twice in a row
+SLOTS = ["09:00", "14:00", "20:00"]; EPOCH = dt.date(2026, 11, 29)
 PUB = os.path.join(ROOT, "state", "published.json")
 
 def kind_for(day, slot):
-    return CYCLE[((day - EPOCH).days * 2 + SLOTS.index(slot)) % len(CYCLE)]
+    """YouTube slots are always reels (Shorts need video)."""
+    return "reel"
 
 def due_slot(now, window_min=110):
     for s in SLOTS:

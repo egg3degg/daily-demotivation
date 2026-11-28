@@ -1,12 +1,16 @@
-# Fully automatic posting, twice a day. GUARDED: does nothing until repo variable DRY_RUN is set to the exact string "false".
-# Cron is UTC. 10:00 IST = 04:30 UTC, 19:00 IST = 13:30 UTC; the +60 min runs are idempotent retries (receipts prevent double-posting).
+# Fully automatic YouTube Shorts, three times a day. GUARDED: does nothing until repo variable DRY_RUN is set to the exact string "false".
+# Cron is UTC. 09:00 IST = 03:30 UTC, 14:00 IST = 08:30 UTC, 20:00 IST = 14:30 UTC.
+# The +60 min runs are idempotent retries (receipts prevent double-posting).
+# Each slot is a reel (Shorts need video). 3 uploads × ~1600 units = ~4800 of the 10,000 daily YouTube quota.
 name: post
 on:
   schedule:
+    - cron: "30 3 * * *"
     - cron: "30 4 * * *"
-    - cron: "30 5 * * *"
-    - cron: "30 13 * * *"
+    - cron: "30 8 * * *"
+    - cron: "30 9 * * *"
     - cron: "30 14 * * *"
+    - cron: "30 15 * * *"
   workflow_dispatch:
     inputs:
       live:
@@ -14,7 +18,7 @@ on:
         type: boolean
         default: false
       slot:
-        description: "Optional slot to render, e.g. 2026-11-29T19:00 (dry unless live)"
+        description: "Optional slot to render, e.g. 2026-11-29T09:00 (dry unless live)"
         type: string
         default: ""
       kind:
