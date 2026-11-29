@@ -2,7 +2,9 @@
  "used": [
   "q019",
   "q075",
-  "q106"
+  "q106",
+  "q006",
+  "q018"
  ],
  "history": [
   {
@@ -22,6 +24,22 @@
    "slot": "manual-ig-fb:bonus-test",
    "ig": "https://www.instagram.com/reel/DgS9TLNOO54/",
    "fb": "https://www.facebook.com/1499959049865082/videos/29995445703478257"
+  },
+  {
+   "id": "q006",
+   "kind": "reel",
+   "format": "music_reel",
+   "slot": "manual-ig-fb:2026-11-29T09:00",
+   "ig": "https://www.instagram.com/reel/DgT25ldgwDb/",
+   "fb": "https://www.facebook.com/reel/971487585784313/"
+  },
+  {
+   "id": "q018",
+   "kind": "quote",
+   "format": "quote",
+   "slot": "manual-ig-fb:2026-11-29T14:00",
+   "ig": "https://www.instagram.com/p/DgUZNQUEnRt/",
+   "fb": "https://www.facebook.com/1499959049865082/videos/122093673807575224"
   }
  ],
  "reel_audio": [
@@ -40,6 +58,13 @@
    "file": "music/monkeys_spinning_monkeys.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-11-29T09:00",
+   "mode": "music_only",
+   "file": "music/airport_lounge.mp3",
+   "sfx": [],
+   "format": "music_reel"
   }
  ]
 }

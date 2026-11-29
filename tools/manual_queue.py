@@ -155,7 +155,7 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
 
 
 def build_caption(fmt: str, text: str, credit: str | None = None) -> str:
-    tags = g.HASHTAGS + (" #shorts" if fmt in REEL_FORMATS else "")
+    tags = g.HASHTAGS + (" #reels" if fmt in REEL_FORMATS else "")  # #shorts is YouTube-only; IG/FB use #reels
     cap = f"{text.strip()}\n\n{CTA_FOLLOW}\n{CTA_LINK}\n\n{tags}"
     if credit:
         cap += f"\n\nMusic: {credit}"

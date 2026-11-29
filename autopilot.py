@@ -27,12 +27,18 @@ YT_FORMATS = ("voice_reel", "music_reel", "still_reel")
 def yt_format(day, slot):
     return YT_FORMATS[(((day - EPOCH).days + SLOTS.index(slot)) % len(YT_FORMATS))]
 
-def due_slot(now, window_min=110):
+def due_slot(now, window_min=None):
+    """Latest slot that has started today. GitHub's scheduler drops and delays
+    cron runs by hours (29 Nov: 09:00 and 14:00 runs never fired, the 14:00
+    retry arrived at 17:46), so a slot stays due until the next slot starts
+    (20:00 until midnight). Receipts in state/published.json stop doubles; a
+    slot that is overtaken by the next one is skipped, never posted twice."""
+    due = None
     for s in SLOTS:
         h, m = map(int, s.split(":"))
         t = dt.datetime.combine(now.date(), dt.time(h, m), IST)
-        if t <= now < t + dt.timedelta(minutes=window_min): return now.date(), s
-    return None
+        if t <= now and (window_min is None or now < t + dt.timedelta(minutes=window_min)): due = (now.date(), s)
+    return due
 
 def pick(kind, key, bank, state):
     used = set(state["used"])

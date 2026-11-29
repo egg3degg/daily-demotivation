@@ -29,11 +29,14 @@ IG_METRICS = [
     "total_interactions", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time",
     "follows", "profile_visits", "total_views",
 ]
+# Graph v25 dropped post_impressions*/post_engaged_users (they 400 or return
+# nothing). Page-post metrics live on the "<page>_<post>" id; reel plays live
+# on the video's /video_insights edge.
 FB_METRICS = [
-    "post_impressions", "post_impressions_unique", "post_video_views",
-    "post_video_views_unique", "post_engaged_users", "post_clicks",
-    "post_reactions_by_type_total",
+    "post_media_view", "post_total_media_view_unique", "post_video_views",
+    "post_clicks", "post_reactions_by_type_total",
 ]
+FB_VIDEO_METRICS = ["fb_reels_total_plays", "blue_reels_play_count", "post_video_avg_time_watched"]
 
 
 def _redact(text: str) -> str:
@@ -106,11 +109,47 @@ def summarise_ig(raw: dict) -> dict:
     }
 
 
+def fb_post_id(fb_id: str, page_id: str, tok: str) -> tuple[str, bool]:
+    """Return (page-post id, is_video) for a stored fb_id (video id or post id)."""
+    if "_" in fb_id:
+        return fb_id, False
+    try:
+        j = _get(f"{M.G}/{fb_id}", {"fields": "post_id", "access_token": tok}, f"FB video {fb_id}")
+        if j.get("post_id"):
+            return f"{page_id}_{j['post_id']}", True
+    except RuntimeError:
+        pass
+    return f"{page_id}_{fb_id}", False
+
+
+def fetch_fb(fb_id: str, page_id: str, tok: str) -> dict:
+    pid, is_video = fb_post_id(fb_id, page_id, tok)
+    raw = fetch_insights(pid, FB_METRICS, tok, f"FB insights {pid}")
+    if is_video:
+        for m in FB_VIDEO_METRICS:
+            try:
+                j = _get(f"{M.G}/{fb_id}/video_insights", {"metric": m, "access_token": tok}, f"FB video insights {fb_id}")
+                for row in j.get("data") or []:
+                    vals = row.get("values") or []
+                    raw[row.get("name")] = vals[-1]["value"] if vals else None
+            except RuntimeError:
+                pass
+    return raw
+
+
+def _first(*vals):
+    for v in vals:
+        if v is not None:
+            return v
+    return None
+
+
 def summarise_fb(raw: dict) -> dict:
+    rx = raw.get("post_reactions_by_type_total")
     return {
-        "reach": raw.get("post_impressions_unique") or raw.get("post_impressions"),
-        "plays": raw.get("post_video_views") or raw.get("post_video_views_unique"),
-        "likes": None,
+        "reach": raw.get("post_total_media_view_unique"),
+        "plays": _first(raw.get("fb_reels_total_plays"), raw.get("post_media_view"), raw.get("post_video_views")),
+        "likes": sum(rx.values()) if isinstance(rx, dict) else None,
         "saves": None,
         "shares": None,
         "raw": raw,
@@ -136,7 +175,7 @@ def run(only_seq: int | None) -> dict:
         elif it.get("ig"):
             bundle["ig"] = {"error": "no ig_id stored; republish with meta_post.py or add --ig-id"}
         if fb_id:
-            raw = fetch_insights(fb_id, FB_METRICS, tok, f"FB insights {fb_id}")
+            raw = fetch_fb(str(fb_id), sec["page_id"], tok)
             bundle["fb"] = summarise_fb(raw)
         elif it.get("fb"):
             bundle["fb"] = {"error": "no fb_id stored; republish with meta_post.py or add --fb-id"}
