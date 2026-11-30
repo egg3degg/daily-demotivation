@@ -201,10 +201,10 @@
       "kind": "reel",
       "folder": "005_q091",
       "planned": "2026-11-30T14:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgW-8Ivo93I/",
+      "fb": "https://www.facebook.com/reel/1840479136999855/",
+      "posted_at": "2026-11-30T14:03:12+05:30",
       "text": "Every 'quick call' is a meeting that lied on its CV.",
       "caption_chars": 390,
       "files": [
@@ -217,7 +217,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 9
-      }
+      },
+      "ig_id": "18133844140895304",
+      "fb_id": "1840479136999855"
     },
     {
       "seq": 6,
