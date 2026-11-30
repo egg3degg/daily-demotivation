@@ -27,3 +27,9 @@ manual_queue/*
 
 # Meta / OAuth secrets — never commit
 secrets/
+
+# Wrangler / Cloudflare Worker local files
+.wrangler/
+.dev.vars*
+cf-dispatcher/.wrangler/
+cf-dispatcher/.dev.vars*

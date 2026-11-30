@@ -120,15 +120,17 @@ def find_existing_posts(rec: dict, sec: dict) -> dict:
             found["ig_id"] = str(m.get("id") or "")
             found["ig_url"] = m.get("permalink") or ""
             break
-    try:
-        fb = _ok(requests.get(
-            f"{M.G}/{pid}/feed",
-            params={"fields": "id,message,permalink_url,created_time", "limit": 12, "access_token": tok},
-            timeout=30,
-        ), "FB recent feed")
-    except Exception as e:
-        print(f"idempotency: FB feed lookup failed ({_redact(str(e))})", flush=True)
-        fb = {}
+    fb = {}
+    for label, path in (("FB published_posts", f"{M.G}/{pid}/published_posts"), ("FB feed", f"{M.G}/{pid}/feed")):
+        try:
+            fb = _ok(requests.get(
+                path,
+                params={"fields": "id,message,permalink_url,created_time", "limit": 12, "access_token": tok},
+                timeout=30,
+            ), label)
+            break
+        except Exception as e:
+            print(f"idempotency: {label} lookup failed ({_redact(str(e))})", flush=True)
     for m in fb.get("data") or []:
         if _caption_match(m.get("message") or "", text):
             found["fb_id"] = str(m.get("id") or "")

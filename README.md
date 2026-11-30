@@ -26,7 +26,7 @@ Modules: `generate.py` (Pillow+ffmpeg images/video), `voice.py` (Edge-TTS voiceo
 ## Safety guard
 The scheduled YouTube workflow (`post.yml`) does nothing until the repo variable `DRY_RUN` is set to `false`. Manual YouTube runs (Actions → post → Run workflow) are dry unless "live" is ticked.
 
-The Instagram + Facebook workflow (`meta-post.yml`) is independent. Scheduled runs post for real, but only for slots at or after `META_CUTOVER` (default `2026-11-30T20:00` IST). Manual runs default to dry-run (authenticate, resolve the next item, create IG containers, do not publish). Receipts in `manual_queue/state.json` and a Graph lookup prevent double-posting. Pre-rendered media lives on the orphan `queue-media` branch, not on `main`.
+The Instagram + Facebook workflow (`meta-post.yml`) is independent. Scheduled runs post for real, but only for slots at or after `META_CUTOVER` (default `2026-11-30T20:00` IST). Manual runs default to dry-run (authenticate, resolve the next item, create IG containers, do not publish). A Cloudflare Worker (`cf-dispatcher/`) also workflow_dispatch-es both IG/FB (`dry_run=false`) and YouTube (`live=true`) at 09:05/09:35, 14:05/14:35 and 20:05/20:35 IST, because GitHub's schedule trigger has dropped runs on this repo. GitHub cron is kept as a backup; receipts and a Graph lookup make duplicate triggers safe. The Worker needs a fine-grained `GH_DISPATCH_TOKEN` (see `cf-dispatcher/README.md`). Pre-rendered media lives on the orphan `queue-media` branch, not on `main`.
 
 ## Secrets (repo Settings -> Secrets -> Actions; never commit)
 `META_PAGE_TOKEN` (never-expiring Page token), `IG_USER_ID`, `FB_PAGE_ID`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, optional `GEMINI_API_KEY`. See `SETUP.md`.
