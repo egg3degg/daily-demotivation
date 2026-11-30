@@ -142,6 +142,7 @@ def find_existing_posts(rec: dict, sec: dict) -> dict:
 
 def host_litterbox(path: Path, ttl: str = "24h") -> str:
     # litterbox returns 412 to some default Python user-agents; a browser UA is enough.
+    # GitHub Actions IPs are often rejected with "Invalid uploader" even with a UA.
     headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
     with open(path, "rb") as f:
         r = requests.post(
@@ -154,6 +155,20 @@ def host_litterbox(path: Path, ttl: str = "24h") -> str:
     if r.status_code >= 400 or not r.text.strip().startswith("http"):
         raise RuntimeError(_redact(f"litterbox upload failed ({r.status_code}): {r.text[:200]}"))
     return r.text.strip()
+
+
+def host_public_files(paths: list[Path], ttl: str = "24h", tag: str | None = None) -> list[str]:
+    """Public URLs Instagram can fetch. Try litterbox, then the orphan media branch (CI)."""
+    try:
+        return [host_litterbox(p, ttl=ttl) for p in paths]
+    except Exception as e:
+        can_branch = bool(os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY"))
+        if not can_branch:
+            raise
+        print(f"litterbox unavailable ({_redact(str(e))}); falling back to media branch", flush=True)
+        import media_branch
+        slug = tag or f"ig-{int(time.time())}"
+        return media_branch.publish([str(p) for p in paths], slug, str(ROOT))
 
 
 def ig_permalink(media_id: str, tok: str) -> str:
@@ -364,7 +379,7 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
                 result["ig_status"] = "FINISHED"
             elif fmt == "carousel":
                 print(f"IG: hosting {len(files)} slides on litterbox ({ttl})…", flush=True)
-                hosted = [host_litterbox(p, ttl=ttl) for p in files]
+                hosted = host_public_files(files, ttl=ttl, tag=f"{rec['folder']}-{int(time.time())}")
                 result["hosted"] = hosted
                 cid, kids = ig_create_carousel(hosted, cap, uid, tok)
                 result["ig_container"] = cid
@@ -372,8 +387,8 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
                 result["ig_status"] = "FINISHED"
             else:
                 print(f"IG: hosting image on litterbox ({ttl})…", flush=True)
-                url = host_litterbox(files[0], ttl=ttl)
-                hosted = [url]
+                hosted = host_public_files(files[:1], ttl=ttl, tag=f"{rec['folder']}-{int(time.time())}")
+                url = hosted[0]
                 result["hosted"] = hosted
                 cid = ig_create_image(url, cap, uid, tok)
                 result["ig_container"] = cid
