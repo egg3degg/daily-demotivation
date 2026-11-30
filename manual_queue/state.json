@@ -228,10 +228,10 @@
       "kind": "carousel",
       "folder": "006_c001",
       "planned": "2026-11-30T20:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/DgYcX_NEm81/",
+      "fb": "https://www.facebook.com/122094409035575224/posts/122094408225575224",
+      "posted_at": "2026-12-01T03:40:30+05:30",
       "text": "5 reasons to start Monday",
       "caption_chars": 428,
       "files": [
@@ -251,7 +251,10 @@
         "Or never. Both are very restful."
       ],
       "comment_prompt": true,
-      "comment_prompt_text": "What are you quietly postponing until a more convenient Monday?"
+      "comment_prompt_text": "What are you quietly postponing until a more convenient Monday?",
+      "reschedule_note": "GitHub cron dropped Mon 30 Nov 20:00 IST; posted late on Tue 1 Dec 03:40 IST rather than shifting the rest of the week.",
+      "ig_id": "18074564807786519",
+      "fb_id": "1499959049865082_122094408225575224"
     },
     {
       "seq": 7,
