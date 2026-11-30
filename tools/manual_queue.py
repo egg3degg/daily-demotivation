@@ -31,8 +31,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-import generate as g
-import audio as A
+# generate/audio pull in Pillow, numpy, Kokoro, etc. Import them lazily so the
+# CI poster (and `done`) only need the stdlib + requests.
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]
@@ -40,7 +40,9 @@ START_DEFAULT = dt.date(2026, 11, 29)
 SKIP_IDS = frozenset({"q019", "q002", "q075", "q011"})
 QUEUE_DIR = ROOT / "manual_queue"
 STATE_PATH = QUEUE_DIR / "state.json"
-CTA_FOLLOW = f"Follow {g.HANDLE} for your daily dose of demotivation. 🫠"
+USED_PATH = ROOT / "state" / "used.json"
+HANDLE = "@the.daily.demotivation"
+CTA_FOLLOW = f"Follow {HANDLE} for your daily dose of demotivation. 🫠"
 CTA_LINK = "Link in bio."
 IG_CAPTION_LIMIT = 2200
 
@@ -70,6 +72,30 @@ def save_qstate(st: dict) -> None:
     tmp = STATE_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(st, indent=2) + "\n")
     tmp.replace(STATE_PATH)
+
+
+
+def _generate():
+    import generate as g
+    return g
+
+
+def _audio():
+    import audio as A
+    return A
+
+
+def load_used() -> dict:
+    if USED_PATH.exists():
+        return json.loads(USED_PATH.read_text())
+    return {"used": [], "history": []}
+
+
+def save_used(used: dict) -> None:
+    USED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = USED_PATH.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(used, indent=1) + "\n")
+    tmp.replace(USED_PATH)
 
 
 def published_ids() -> set[str]:
@@ -126,6 +152,7 @@ def next_slots(qst: dict, n: int, start: dt.date):
 
 
 def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
+    g = _generate()
     if fmt == "carousel":
         pool = [c for c in bank["carousels"] if c["id"] not in reserved]
         if not pool:
@@ -155,6 +182,7 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
 
 
 def build_caption(fmt: str, text: str, credit: str | None = None) -> str:
+    g = _generate()
     tags = g.HASHTAGS + (" #reels" if fmt in REEL_FORMATS else "")  # #shorts is YouTube-only; IG/FB use #reels
     cap = f"{text.strip()}\n\n{CTA_FOLLOW}\n{CTA_LINK}\n\n{tags}"
     if credit:
@@ -165,6 +193,7 @@ def build_caption(fmt: str, text: str, credit: str | None = None) -> str:
 
 
 def audio_plan(fmt: str, key: str, used: dict, qst: dict) -> dict | None:
+    A = _audio()
     if fmt not in REEL_FORMATS:
         return None
     rnd = random.Random("audio" + key)
@@ -232,6 +261,8 @@ def tidy_media(folder: Path, fmt: str, item: dict, files: list[str]) -> list[str
 
 
 def render_item(fmt: str, item: dict, folder: Path, plan: dict | None) -> dict:
+    g = _generate()
+    A = _audio()
     folder.mkdir(parents=True, exist_ok=True)
     render_kind = {"voice_reel": "reel", "music_reel": "reel", "still_reel": "still_reel",
                    "carousel": "carousel", "quote": "quote", "hot_take": "hot_take"}[fmt]
@@ -289,6 +320,7 @@ def item_text(item: dict) -> str:
 
 
 def cmd_fill(args) -> int:
+    g = _generate()
     start = dt.date.fromisoformat(args.start) if args.start else START_DEFAULT
     qst = load_qstate()
     unposted = [it for it in scheduled_items(qst) if it.get("status") != "posted"]
@@ -418,7 +450,7 @@ def cmd_done(args) -> int:
     rec["posted_at"] = dt.datetime.now(IST).isoformat(timespec="seconds")
     rec["format"] = rec.get("format") or rec.get("kind")
     save_qstate(qst)
-    used = g.load_state()
+    used = load_used()
     if rec["qid"] not in used.setdefault("used", []):
         used["used"].append(rec["qid"])
     used.setdefault("history", []).append({
@@ -437,7 +469,7 @@ def cmd_done(args) -> int:
             "sfx": rec["audio"].get("sfx") or [],
             "format": rec.get("format"),
         })
-    g.save_state(used)
+    save_used(used)
     meta_path = QUEUE_DIR / rec["folder"] / "meta.json"
     if meta_path.exists():
         meta = json.loads(meta_path.read_text())
