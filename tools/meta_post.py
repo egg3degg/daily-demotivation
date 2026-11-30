@@ -42,15 +42,29 @@ def _ok(r, what):
 
 
 def load_secrets() -> dict:
-    ids = json.loads((SECRETS / "meta_ids.json").read_text())
-    tok = (SECRETS / "meta_page_token.txt").read_text().strip()
-    if not tok or not ids.get("page_id") or not ids.get("ig_user_id"):
-        sys.exit("secrets/ is incomplete (need meta_page_token.txt and meta_ids.json)")
+    """Page token is enough for IG content publish + FB Page posts.
+
+    Values come from env (GitHub Actions: META_PAGE_TOKEN, IG_USER_ID, FB_PAGE_ID)
+    or from secrets/ on the box. Never printed.
+    """
+    ids = {}
+    ids_path = SECRETS / "meta_ids.json"
+    if ids_path.is_file():
+        ids = json.loads(ids_path.read_text())
+    tok_path = SECRETS / "meta_page_token.txt"
+    tok = (os.environ.get("META_PAGE_TOKEN") or "").strip()
+    if not tok and tok_path.is_file():
+        tok = tok_path.read_text().strip()
+    page_id = (os.environ.get("FB_PAGE_ID") or os.environ.get("META_FB_PAGE_ID") or str(ids.get("page_id") or "")).strip()
+    ig_user_id = (os.environ.get("IG_USER_ID") or os.environ.get("META_IG_USER_ID") or str(ids.get("ig_user_id") or "")).strip()
+    app_id = (os.environ.get("META_APP_ID") or str(ids.get("app_id") or "")).strip()
+    if not tok or not page_id or not ig_user_id:
+        sys.exit("Meta credentials missing: need META_PAGE_TOKEN, FB_PAGE_ID and IG_USER_ID (env or secrets/)")
     return {
         "token": tok,
-        "page_id": str(ids["page_id"]),
-        "ig_user_id": str(ids["ig_user_id"]),
-        "app_id": str(ids.get("app_id") or ""),
+        "page_id": str(page_id),
+        "ig_user_id": str(ig_user_id),
+        "app_id": str(app_id),
     }
 
 
@@ -74,6 +88,56 @@ def preflight(sec: dict) -> dict:
         "quota_remaining": (None if usage is None or total is None else int(total) - int(usage)),
     }
     return info
+
+
+
+def _caption_match(caption: str, text: str) -> bool:
+    if not text:
+        return False
+    hook = text.strip().splitlines()[0].strip()
+    if len(hook) < 12:
+        return False
+    cap = (caption or "").strip()
+    return cap.startswith(hook) or hook in cap[: max(200, len(hook) + 40)]
+
+
+def find_existing_posts(rec: dict, sec: dict) -> dict:
+    """Return ig/fb ids and urls if a recent Graph post already matches this item."""
+    tok, uid, pid = sec["token"], sec["ig_user_id"], sec["page_id"]
+    text = rec.get("text") or rec.get("title") or ""
+    found: dict = {}
+    try:
+        ig = _ok(requests.get(
+            f"{M.G}/{uid}/media",
+            params={"fields": "id,caption,permalink,timestamp", "limit": 12, "access_token": tok},
+            timeout=30,
+        ), "IG recent media")
+    except Exception as e:
+        print(f"idempotency: IG recent media lookup failed ({_redact(str(e))})", flush=True)
+        ig = {}
+    for m in ig.get("data") or []:
+        if _caption_match(m.get("caption") or "", text):
+            found["ig_id"] = str(m.get("id") or "")
+            found["ig_url"] = m.get("permalink") or ""
+            break
+    try:
+        fb = _ok(requests.get(
+            f"{M.G}/{pid}/feed",
+            params={"fields": "id,message,permalink_url,created_time", "limit": 12, "access_token": tok},
+            timeout=30,
+        ), "FB recent feed")
+    except Exception as e:
+        print(f"idempotency: FB feed lookup failed ({_redact(str(e))})", flush=True)
+        fb = {}
+    for m in fb.get("data") or []:
+        if _caption_match(m.get("message") or "", text):
+            found["fb_id"] = str(m.get("id") or "")
+            url = m.get("permalink_url") or ""
+            if url.startswith("/"):
+                url = "https://www.facebook.com" + url
+            found["fb_url"] = url
+            break
+    return found
 
 
 def host_litterbox(path: Path, ttl: str = "24h") -> str:
@@ -188,8 +252,14 @@ def load_item(seq: int) -> dict:
     rec = next((it for it in qst["items"] if it["seq"] == seq), None)
     if rec is None:
         sys.exit(f"no queue item with seq {seq}")
+    # Fully posted items are a no-op for live runs; the CI wrapper skips them first.
     if rec.get("status") == "posted" and rec.get("ig") and rec.get("fb"):
-        sys.exit(f"seq {seq} is already marked posted (ig={rec.get('ig')} fb={rec.get('fb')})")
+        rec = dict(rec)
+        rec["_already_posted"] = True
+        rec["_files"] = []
+        rec["_caption"] = ""
+        rec["_folder"] = QUEUE_DIR / rec["folder"]
+        return rec
     folder = QUEUE_DIR / rec["folder"]
     files = media_files(rec, folder)
     if not files or not all(p.exists() for p in files):
@@ -220,8 +290,6 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
     pf = preflight(sec)
     rec = load_item(seq)
     fmt = rec.get("format") or rec.get("kind")
-    files: list[Path] = rec["_files"]
-    cap: str = rec["_caption"]
     result = {
         "seq": seq, "qid": rec["qid"], "format": fmt, "dry_run": dry,
         "page": pf["page_name"], "ig_username": pf["ig_username"],
@@ -230,66 +298,122 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
     }
     print(f"preflight: Page '{pf['page_name']}' / IG @{pf['ig_username']}  "
           f"publish quota {pf['quota_usage']}/{pf['quota_total']} (remaining {pf['quota_remaining']})", flush=True)
+    if rec.get("_already_posted"):
+        print(f"seq {seq} {rec['qid']} already marked posted; nothing to do", flush=True)
+        result["skipped"] = "already_posted"
+        result["ig_url"] = rec.get("ig")
+        result["fb_url"] = rec.get("fb")
+        result["ig_id"] = rec.get("ig_id")
+        result["fb_id"] = rec.get("fb_id")
+        return result
+
+    files: list[Path] = rec["_files"]
+    cap: str = rec["_caption"]
     print(f"{'DRY-RUN' if dry else 'LIVE'} seq {seq} {fmt} {rec['qid']}  files={len(files)}", flush=True)
 
     tok, uid, pid = sec["token"], sec["ig_user_id"], sec["page_id"]
-    if do_ig:
-        if not dry:
-            publish_limit_or_exit(pf, 1)
-        ttl = "1h" if dry else "24h"
-        hosted = []
-        if fmt in REEL_FORMATS:
-            print("IG: resumable reel upload…", flush=True)
-            cid = ig_create_reel(files[0], cap, uid, tok)
-            result["ig_container"] = cid
-            result["ig_status"] = "FINISHED"
-        elif fmt == "carousel":
-            print(f"IG: hosting {len(files)} slides on litterbox ({ttl})…", flush=True)
-            hosted = [host_litterbox(p, ttl=ttl) for p in files]
-            result["hosted"] = hosted
-            cid, kids = ig_create_carousel(hosted, cap, uid, tok)
-            result["ig_container"] = cid
-            result["ig_children"] = kids
-            result["ig_status"] = "FINISHED"
-        else:
-            print(f"IG: hosting image on litterbox ({ttl})…", flush=True)
-            url = host_litterbox(files[0], ttl=ttl)
-            hosted = [url]
-            result["hosted"] = hosted
-            cid = ig_create_image(url, cap, uid, tok)
-            result["ig_container"] = cid
-            result["ig_status"] = "FINISHED"
-        if dry:
-            print(f"IG: container FINISHED ({cid}); skipping media_publish", flush=True)
-        else:
-            mid = ig_publish(cid, uid, tok)
-            url = ig_permalink(mid, tok)
-            result["ig_id"] = mid
-            result["ig_url"] = url
-            print(f"IG: published {url}", flush=True)
+    if not dry:
+        existing = find_existing_posts(rec, sec)
+        if existing.get("ig_url") and not rec.get("ig"):
+            rec["ig"] = existing["ig_url"]
+            rec["ig_id"] = existing.get("ig_id")
+            result["ig_url"] = existing["ig_url"]
+            result["ig_id"] = existing.get("ig_id")
+            print(f"IG: already on Graph ({existing['ig_url']}); will not post again", flush=True)
+        if existing.get("fb_url") and not rec.get("fb"):
+            rec["fb"] = existing["fb_url"]
+            rec["fb_id"] = existing.get("fb_id")
+            result["fb_url"] = existing["fb_url"]
+            result["fb_id"] = existing.get("fb_id")
+            print(f"FB: already on Graph ({existing['fb_url']}); will not post again", flush=True)
+        if rec.get("ig") and rec.get("fb"):
+            mark_done(seq, rec.get("ig"), rec.get("fb"), rec.get("ig_id"), rec.get("fb_id"))
+            result["marked_done"] = True
+            result["skipped"] = "already_on_graph"
+            return result
 
-    if do_fb:
-        if dry:
-            print("FB: skipped in dry-run (photo/video endpoints publish immediately)", flush=True)
-            result["fb"] = "skipped_dry_run"
-        elif fmt in REEL_FORMATS:
-            print("FB: uploading video…", flush=True)
-            fid = fb_video(files[0], cap, pid, tok)
-            url = fb_permalink(fid, tok, pid)
-            result["fb_id"] = fid
-            result["fb_url"] = url
-            print(f"FB: published {url}", flush=True)
-        else:
-            print(f"FB: uploading {len(files)} photo(s)…", flush=True)
-            fid = fb_photos(files, cap, pid, tok)
-            url = fb_permalink(fid, tok, pid)
-            result["fb_id"] = fid
-            result["fb_url"] = url
-            print(f"FB: published {url}", flush=True)
+    # Resume a partial publish: skip the side that already has a receipt.
+    if rec.get("ig") or rec.get("ig_id"):
+        do_ig = False
+        result["ig_url"] = rec.get("ig")
+        result["ig_id"] = rec.get("ig_id")
+        print("IG: receipt already present; skipping Instagram publish", flush=True)
+    if rec.get("fb") or rec.get("fb_id"):
+        do_fb = False
+        result["fb_url"] = rec.get("fb")
+        result["fb_id"] = rec.get("fb_id")
+        print("FB: receipt already present; skipping Facebook publish", flush=True)
 
-    if not dry and (result.get("ig_url") or result.get("fb_url")):
-        mark_done(seq, result.get("ig_url"), result.get("fb_url"), result.get("ig_id"), result.get("fb_id"))
-        result["marked_done"] = True
+    def _commit_receipts() -> None:
+        if dry:
+            return
+        if result.get("ig_url") or result.get("fb_url") or result.get("ig_id") or result.get("fb_id"):
+            mark_done(seq, result.get("ig_url"), result.get("fb_url"), result.get("ig_id"), result.get("fb_id"))
+            result["marked_done"] = True
+
+    try:
+        if do_ig:
+            if not dry:
+                publish_limit_or_exit(pf, 1)
+            ttl = "1h" if dry else "24h"
+            hosted = []
+            if fmt in REEL_FORMATS:
+                print("IG: resumable reel upload…", flush=True)
+                cid = ig_create_reel(files[0], cap, uid, tok)
+                result["ig_container"] = cid
+                result["ig_status"] = "FINISHED"
+            elif fmt == "carousel":
+                print(f"IG: hosting {len(files)} slides on litterbox ({ttl})…", flush=True)
+                hosted = [host_litterbox(p, ttl=ttl) for p in files]
+                result["hosted"] = hosted
+                cid, kids = ig_create_carousel(hosted, cap, uid, tok)
+                result["ig_container"] = cid
+                result["ig_children"] = kids
+                result["ig_status"] = "FINISHED"
+            else:
+                print(f"IG: hosting image on litterbox ({ttl})…", flush=True)
+                url = host_litterbox(files[0], ttl=ttl)
+                hosted = [url]
+                result["hosted"] = hosted
+                cid = ig_create_image(url, cap, uid, tok)
+                result["ig_container"] = cid
+                result["ig_status"] = "FINISHED"
+            if dry:
+                print(f"IG: container FINISHED ({cid}); skipping media_publish", flush=True)
+            else:
+                mid = ig_publish(cid, uid, tok)
+                url = ig_permalink(mid, tok)
+                result["ig_id"] = mid
+                result["ig_url"] = url
+                print(f"IG: published {url}", flush=True)
+
+        if do_fb:
+            if dry:
+                print("FB: skipped in dry-run (photo/video endpoints publish immediately)", flush=True)
+                result["fb"] = "skipped_dry_run"
+            elif fmt in REEL_FORMATS:
+                print("FB: uploading video…", flush=True)
+                fid = fb_video(files[0], cap, pid, tok)
+                url = fb_permalink(fid, tok, pid)
+                result["fb_id"] = fid
+                result["fb_url"] = url
+                print(f"FB: published {url}", flush=True)
+            else:
+                print(f"FB: uploading {len(files)} photo(s)…", flush=True)
+                fid = fb_photos(files, cap, pid, tok)
+                url = fb_permalink(fid, tok, pid)
+                result["fb_id"] = fid
+                result["fb_url"] = url
+                print(f"FB: published {url}", flush=True)
+    except Exception:
+        # Persist a one-sided success so a retry does not double-post that side.
+        try:
+            _commit_receipts()
+        except Exception as e:
+            print(f"warning: could not persist partial receipt: {_redact(str(e))}", flush=True)
+        raise
+
+    _commit_receipts()
     return result
 
 

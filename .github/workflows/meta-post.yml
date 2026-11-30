@@ -1,0 +1,86 @@
+# Automatic Instagram + Facebook posts from the pre-rendered manual_queue.
+# Cron is UTC, same cadence as the YouTube workflow. Slots are 09:00, 14:00 and
+# 20:00 IST (03:30, 08:30, 14:30 UTC). A missed slot is caught up later the same
+# IST day only; receipts in manual_queue/state.json prevent double-posting.
+#
+# Cutover: META_CUTOVER (default 2026-11-30T20:00 IST, the first carousel).
+# Earlier slots are left to the Grok Bot routine.
+#
+# Media lives on the orphan branch queue-media (not on main). After filling a
+# new week, run: bash tools/publish_queue_media.sh
+#
+# Manual runs default to dry-run (auth + resolve + IG containers, no publish).
+# Scheduled runs post for real.
+name: meta-post
+on:
+  schedule:
+    # Every 30 min 08:47-00:17 IST (odd minutes: GitHub drops more :00/:30 runs).
+    - cron: "17,47 3-18 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: authenticate and resolve the next item, do not publish"
+        type: boolean
+        default: true
+      seq:
+        description: "Optional queue sequence number (still respects META_CUTOVER)"
+        type: string
+        default: ""
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: meta-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull latest receipts from main
+        run: git pull --ff-only origin main
+      - name: Fetch pre-rendered queue media
+        run: |
+          set -euo pipefail
+          git fetch origin queue-media --depth=1
+          # Copy media only; never let the orphan branch overwrite receipts.
+          git checkout origin/queue-media -- manual_queue
+          git checkout HEAD -- manual_queue/state.json
+          git reset -q HEAD -- manual_queue
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Post due IG/FB slot
+        id: post
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          META_CUTOVER: "2026-11-30T20:00"
+          DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false' && '1' || '' }}
+          SEQ: ${{ github.event.inputs.seq }}
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ -n "${DRY}" ]; then ARGS+=(--dry-run); fi
+          if [ -n "${SEQ:-}" ]; then ARGS+=(--seq "$SEQ"); fi
+          python3 tools/meta_ci.py "${ARGS[@]}"
+      - name: Save receipts
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name "demotivation-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add manual_queue/state.json state/used.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no receipt changes"
+          else
+            git commit -m "state: IG/FB receipts [skip ci]"
+            git pull --rebase -q origin main
+            git push -q origin HEAD:main
+          fi

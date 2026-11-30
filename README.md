@@ -1,5 +1,5 @@
 # Daily Dose of Demotivation: autopilot
-Free pipeline for Instagram `@the.daily.demotivation`, its Facebook Page and YouTube Shorts `@thedailydemotivation`. Three times a day (09:00, 14:00 and 20:00 IST). YouTube Shorts post automatically (always a reel). Instagram and Facebook are posted by hand from a pre-rendered queue while the Meta API is blocked. The queue rotates six formats (voice reel, music-only reel, 7s still reel, carousel, quote image, hot take) so we can see what performs. No previews, no holds.
+Free pipeline for Instagram `@the.daily.demotivation`, its Facebook Page and YouTube Shorts `@thedailydemotivation`. Three times a day (09:00, 14:00 and 20:00 IST). YouTube Shorts, Instagram and the Facebook Page all post automatically from GitHub Actions. The IG/FB queue rotates six formats (voice reel, music-only reel, 7s still reel, carousel, quote image, hot take) so we can see what performs. No previews, no holds.
 
 ```
 python3 autopilot.py                 # dry-run the due YouTube slot (renders to out/, posts nothing)
@@ -14,6 +14,9 @@ python3 tools/manual_queue.py stats         # posted items by format, with URLs 
 python3 tools/meta_post.py 1 --dry-run      # create IG containers only (no publish)
 python3 tools/meta_post.py 1                # publish seq 1 to IG + Facebook, then mark done
 python3 tools/meta_insights.py              # pull reach/plays/likes/saves/shares into stats
+python3 tools/meta_ci.py --dry-run         # auth + resolve the next IG/FB item; do not publish
+python3 tools/meta_ci.py                  # post the due IG/FB slot if any (same-day catch-up)
+bash tools/publish_queue_media.sh         # force-push pre-rendered queue media to the queue-media branch
 python3 generate.py quote|carousel|reel --id q005 --out samples --no-track
 python3 dedupe.py                    # audit bank.json for near-duplicates
 python3 refill.py                    # weekly bank top-up via Gemini (needs GEMINI_API_KEY; skips without)
@@ -21,7 +24,9 @@ python3 refill.py                    # weekly bank top-up via Gemini (needs GEMI
 Modules: `generate.py` (Pillow+ffmpeg images/video), `voice.py` (Edge-TTS voiceover + word timings), `dedupe.py` (similarity gate), `meta_pub.py` (IG + FB, permanent Page token, resumable Reels upload), `yt_upload.py` (YouTube with channel guard + refresh handling), `media_branch.py` (throw-away public URLs for IG images), `autopilot.py` (scheduler, idempotent receipts in `state/`).
 
 ## Safety guard
-The scheduled workflow does nothing until the repo variable `DRY_RUN` is set to `false`. Manual runs (Actions -> post -> Run workflow) are dry unless "live" is ticked. Platforms whose secrets are missing are skipped, so YouTube can go live before Meta (or vice versa).
+The scheduled YouTube workflow (`post.yml`) does nothing until the repo variable `DRY_RUN` is set to `false`. Manual YouTube runs (Actions → post → Run workflow) are dry unless "live" is ticked.
+
+The Instagram + Facebook workflow (`meta-post.yml`) is independent. Scheduled runs post for real, but only for slots at or after `META_CUTOVER` (default `2026-11-30T20:00` IST). Manual runs default to dry-run (authenticate, resolve the next item, create IG containers, do not publish). Receipts in `manual_queue/state.json` and a Graph lookup prevent double-posting. Pre-rendered media lives on the orphan `queue-media` branch, not on `main`.
 
 ## Secrets (repo Settings -> Secrets -> Actions; never commit)
 `META_PAGE_TOKEN` (never-expiring Page token), `IG_USER_ID`, `FB_PAGE_ID`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, optional `GEMINI_API_KEY`. See `SETUP.md`.

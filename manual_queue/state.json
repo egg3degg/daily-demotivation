@@ -144,10 +144,10 @@
       "kind": "reel",
       "folder": "003_q023",
       "planned": "2026-11-29T20:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgVDFToMF7i/",
+      "fb": "https://www.facebook.com/reel/2962956250898814/",
+      "posted_at": "2026-11-29T20:00:54+05:30",
       "text": "Never give up. Except on the free trial. Cancel that today.",
       "caption_chars": 394,
       "files": [
@@ -163,7 +163,9 @@
         ],
         "voice": "narrator",
         "seconds": 11
-      }
+      },
+      "ig_id": "18091685282298282",
+      "fb_id": "2962956250898814"
     },
     {
       "seq": 4,
@@ -172,10 +174,10 @@
       "kind": "reel",
       "folder": "004_q069",
       "planned": "2026-11-30T09:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgWbzqFAFyw/",
+      "fb": "https://www.facebook.com/reel/2097928224248227/",
+      "posted_at": "2026-11-30T08:56:11+05:30",
       "text": "Behind every successful person is a lot of caffeine and one very unhelpful alarm.",
       "caption_chars": 420,
       "files": [
@@ -188,7 +190,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
-      }
+      },
+      "ig_id": "18489654688118303",
+      "fb_id": "2097928224248227"
     },
     {
       "seq": 5,
@@ -227,7 +231,7 @@
       "fb": null,
       "posted_at": null,
       "text": "5 reasons to start Monday",
-      "caption_chars": 362,
+      "caption_chars": 428,
       "files": [
         "slide1.jpg",
         "slide2.jpg",
@@ -243,7 +247,9 @@
         "2. Said no one honest",
         "Better plan: start on the 1st of next year",
         "Or never. Both are very restful."
-      ]
+      ],
+      "comment_prompt": true,
+      "comment_prompt_text": "What are you quietly postponing until a more convenient Monday?"
     },
     {
       "seq": 7,
@@ -274,7 +280,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Corporate, translated",
-      "caption_chars": 378,
+      "caption_chars": 443,
       "files": [
         "slide1.jpg",
         "slide2.jpg",
@@ -290,7 +296,9 @@
         "'Wear many hats' = three jobs, one salary",
         "'Like a family' = guilt, with a lanyard",
         "Your job title is just the top hat."
-      ]
+      ],
+      "comment_prompt": true,
+      "comment_prompt_text": "Which workplace phrase have you had to translate for yourself?"
     },
     {
       "seq": 9,
@@ -332,7 +340,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'We value your feedback' is printed on the bin it goes in.",
-      "caption_chars": 399,
+      "caption_chars": 452,
       "files": [
         "reel.mp4"
       ],
@@ -343,7 +351,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 8
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "Where does feedback actually go, in your workplace?"
     },
     {
       "seq": 11,
@@ -374,7 +384,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Dress for the job you want. Then explain why you're overdressed for the job you have.",
-      "caption_chars": 417,
+      "caption_chars": 476,
       "files": [
         "reel.mp4"
       ],
@@ -385,7 +395,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "Have you ever shown up dressed for a job you didn't have?"
     },
     {
       "seq": 13,
@@ -429,7 +441,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
-      "caption_chars": 410,
+      "caption_chars": 477,
       "files": [
         "reel.mp4"
       ],
@@ -440,7 +452,9 @@
         "sfx": [],
         "voice": "narrator",
         "seconds": 8
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "What was the last thing you agreed to circle back on, and didn't?"
     },
     {
       "seq": 15,
@@ -471,7 +485,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Billionaires say money doesn't buy happiness. They say it from a yacht, just to be sure.",
-      "caption_chars": 422,
+      "caption_chars": 478,
       "files": [
         "reel.mp4"
       ],
@@ -482,7 +496,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "Has money ever actually made a Monday quieter for you?"
     },
     {
       "seq": 17,
@@ -526,10 +542,12 @@
       "fb": null,
       "posted_at": null,
       "text": "The group chat is not a support group. It's a stall with emojis.",
-      "caption_chars": 240,
+      "caption_chars": 301,
       "files": [
         "hot_take.jpg"
-      ]
+      ],
+      "comment_prompt": true,
+      "comment_prompt_text": "Is your group chat support, or a stall with better emojis?"
     },
     {
       "seq": 19,
@@ -568,7 +586,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Believe in yourself. Statistically, someone has to be average, and you're doing great.",
-      "caption_chars": 425,
+      "caption_chars": 486,
       "files": [
         "reel.mp4"
       ],
@@ -579,7 +597,9 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "Which perfectly average thing are you quietly excellent at?"
     },
     {
       "seq": 21,
@@ -693,7 +713,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Inflation: your salary stays still and they call it stability.",
-      "caption_chars": 410,
+      "caption_chars": 482,
       "files": [
         "reel.mp4"
       ],
@@ -707,7 +727,9 @@
         ],
         "voice": null,
         "seconds": 9
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "What in your life still costs last year's price, besides your salary?"
     },
     {
       "seq": 24,
@@ -738,7 +760,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Tomorrow is another chance. Today is just rehearsal.",
-      "caption_chars": 390,
+      "caption_chars": 443,
       "files": [
         "reel.mp4"
       ],
@@ -751,7 +773,9 @@
         ],
         "voice": "narrator",
         "seconds": 9
-      }
+      },
+      "comment_prompt": true,
+      "comment_prompt_text": "What are you rehearsing today instead of starting?"
     }
   ]
 }
