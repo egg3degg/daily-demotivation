@@ -3,7 +3,7 @@ Needed only because Instagram fetches image/carousel URLs itself. Reels do not n
 
 The GitHub Actions runner is often blocked by temporary hosts such as litterbox
 ("Invalid uploader"), so this is the reliable public-URL path from CI.
-The access token is passed via git config env, never on the command line.
+The access token is used only in a git remote URL and is redacted from errors.
 """
 import os, subprocess, shutil, tempfile, time, requests
 
@@ -18,7 +18,7 @@ def _git(cwd, *a, env=None):
             ["git", *a], cwd=cwd, check=True, capture_output=True, text=True, env=env
         ).stdout
     except subprocess.CalledProcessError as e:
-        # Do not include argv or stderr — they may mention remotes or headers.
+        # Do not include argv or stderr: they may mention remotes or headers.
         raise MediaPushError(f"git {' '.join(a[:2])} failed (exit {e.returncode})") from None
 
 
@@ -28,13 +28,13 @@ def publish(files, tag, root):
     if not repo or not token:
         raise MediaPushError("GITHUB_REPOSITORY and GITHUB_TOKEN are required to publish the media branch")
     tmp = tempfile.mkdtemp()
+    urls = []
     try:
-_git(tmp, "init", "-q")
+        _git(tmp, "init", "-q")
         _git(tmp, "checkout", "-q", "--orphan", "media")
         _git(tmp, "config", "user.name", "demotivation-bot")
         _git(tmp, "config", "user.email", "bot@users.noreply.github.com")
         os.makedirs(os.path.join(tmp, tag))
-        urls = []
         for f in files:
             shutil.copy(f, os.path.join(tmp, tag, os.path.basename(f)))
             urls.append(f"https://raw.githubusercontent.com/{repo}/media/{tag}/{os.path.basename(f)}")
@@ -60,7 +60,6 @@ _git(tmp, "init", "-q")
             try:
                 if requests.head(u, timeout=20, allow_redirects=True).status_code == 200:
                     break
-                # some CDNs reject HEAD; try a tiny GET
                 if requests.get(u, timeout=20, stream=True).status_code == 200:
                     break
             except requests.RequestException:
