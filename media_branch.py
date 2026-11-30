@@ -29,11 +29,7 @@ def publish(files, tag, root):
         raise MediaPushError("GITHUB_REPOSITORY and GITHUB_TOKEN are required to publish the media branch")
     tmp = tempfile.mkdtemp()
     try:
-        env = os.environ.copy()
-        env["GIT_CONFIG_COUNT"] = "1"
-        env["GIT_CONFIG_KEY_0"] = "http.extraHeader"
-        env["GIT_CONFIG_VALUE_0"] = f"AUTHORIZATION: bearer {token}"
-        _git(tmp, "init", "-q")
+_git(tmp, "init", "-q")
         _git(tmp, "checkout", "-q", "--orphan", "media")
         _git(tmp, "config", "user.name", "demotivation-bot")
         _git(tmp, "config", "user.email", "bot@users.noreply.github.com")
@@ -44,8 +40,19 @@ def publish(files, tag, root):
             urls.append(f"https://raw.githubusercontent.com/{repo}/media/{tag}/{os.path.basename(f)}")
         _git(tmp, "add", "-A")
         _git(tmp, "commit", "-q", "-m", f"media {tag}")
-        _git(tmp, "remote", "add", "origin", f"https://github.com/{repo}.git")
-        _git(tmp, "push", "-q", "--force", "origin", "media", env=env)
+        # Token goes in the remote URL (Actions' documented pattern) and is
+        # stripped from any failure text. Do not print this URL.
+        remote = f"https://x-access-token:{token}@github.com/{repo}.git"
+        try:
+            subprocess.run(
+                ["git", "push", "-q", "--force", remote, "media"],
+                cwd=tmp, check=True, capture_output=True, text=True,
+            )
+        except subprocess.CalledProcessError as e:
+            err = (e.stderr or e.stdout or "")
+            err = err.replace(token, "REDACTED")
+            err = err.replace(remote, "https://github.com/" + repo + ".git")
+            raise MediaPushError(f"git push failed (exit {e.returncode}): {err[:300]}") from None
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     for u in urls:
