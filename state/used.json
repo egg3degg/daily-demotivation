@@ -12,7 +12,8 @@
   "q108",
   "q038",
   "c026",
-  "q045"
+  "q045",
+  "q043"
  ],
  "history": [
   {
@@ -109,6 +110,11 @@
    "slot": "manual-ig-fb:2026-12-01T20:00",
    "ig": "https://www.instagram.com/reel/DgaNRnBqAMh/",
    "fb": "https://www.facebook.com/reel/1121928710455273/"
+  },
+  {
+   "id": "q043",
+   "kind": "reel",
+   "slot": "2026-12-01T20:00"
   }
  ],
  "reel_audio": [
@@ -174,6 +180,15 @@
     "subdrop"
    ],
    "format": "voice_reel"
+  },
+  {
+   "slot": "2026-12-01T20:00",
+   "mode": "music_only",
+   "file": "music/lobby_time.mp3",
+   "sfx": [
+    "whoosh",
+    "subdrop"
+   ]
   }
  ]
 }
