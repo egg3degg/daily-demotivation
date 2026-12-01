@@ -282,10 +282,10 @@
       "kind": "carousel",
       "folder": "008_c026",
       "planned": "2026-12-01T14:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/DgZkIoRly4q/",
+      "fb": "https://www.facebook.com/122094409035575224/posts/122094600597575224",
+      "posted_at": "2026-12-01T14:36:10+05:30",
       "text": "Corporate, translated",
       "caption_chars": 443,
       "files": [
@@ -305,7 +305,9 @@
         "Your job title is just the top hat."
       ],
       "comment_prompt": true,
-      "comment_prompt_text": "Which workplace phrase have you had to translate for yourself?"
+      "comment_prompt_text": "Which workplace phrase have you had to translate for yourself?",
+      "ig_id": "18126059833938081",
+      "fb_id": "1499959049865082_122094600597575224"
     },
     {
       "seq": 9,

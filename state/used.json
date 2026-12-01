@@ -10,7 +10,8 @@
   "q091",
   "c001",
   "q108",
-  "q038"
+  "q038",
+  "c026"
  ],
  "history": [
   {
@@ -91,6 +92,14 @@
    "id": "q038",
    "kind": "reel",
    "slot": "2026-12-01T14:00"
+  },
+  {
+   "id": "c026",
+   "kind": "carousel",
+   "format": "carousel",
+   "slot": "manual-ig-fb:2026-12-01T14:00",
+   "ig": "https://www.instagram.com/p/DgZkIoRly4q/",
+   "fb": "https://www.facebook.com/122094409035575224/posts/122094600597575224"
   }
  ],
  "reel_audio": [
