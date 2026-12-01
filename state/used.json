@@ -11,7 +11,8 @@
   "c001",
   "q108",
   "q038",
-  "c026"
+  "c026",
+  "q045"
  ],
  "history": [
   {
@@ -100,6 +101,14 @@
    "slot": "manual-ig-fb:2026-12-01T14:00",
    "ig": "https://www.instagram.com/p/DgZkIoRly4q/",
    "fb": "https://www.facebook.com/122094409035575224/posts/122094600597575224"
+  },
+  {
+   "id": "q045",
+   "kind": "reel",
+   "format": "voice_reel",
+   "slot": "manual-ig-fb:2026-12-01T20:00",
+   "ig": "https://www.instagram.com/reel/DgaNRnBqAMh/",
+   "fb": "https://www.facebook.com/reel/1121928710455273/"
   }
  ],
  "reel_audio": [
@@ -155,6 +164,16 @@
    "mode": "voice_music",
    "file": "music/local_forecast_elevator.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-01T20:00",
+   "mode": "voice_music",
+   "file": "music/monkeys_spinning_monkeys.mp3",
+   "sfx": [
+    "typing",
+    "subdrop"
+   ],
+   "format": "voice_reel"
   }
  ]
 }

@@ -316,10 +316,10 @@
       "kind": "reel",
       "folder": "009_q045",
       "planned": "2026-12-01T20:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgaNRnBqAMh/",
+      "fb": "https://www.facebook.com/reel/1121928710455273/",
+      "posted_at": "2026-12-01T20:06:10+05:30",
       "text": "Trust the process. The process has not replied to your email.",
       "caption_chars": 409,
       "files": [
@@ -335,7 +335,9 @@
         ],
         "voice": "narrator",
         "seconds": 10
-      }
+      },
+      "ig_id": "17879812791582125",
+      "fb_id": "1121928710455273"
     },
     {
       "seq": 10,
