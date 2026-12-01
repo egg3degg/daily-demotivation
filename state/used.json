@@ -8,7 +8,8 @@
   "q023",
   "q069",
   "q091",
-  "c001"
+  "c001",
+  "q108"
  ],
  "history": [
   {
@@ -76,6 +77,14 @@
    "slot": "manual-ig-fb:2026-12-01T09:00",
    "ig": "https://www.instagram.com/p/DgYcX_NEm81/",
    "fb": "https://www.facebook.com/122094409035575224/posts/122094408225575224"
+  },
+  {
+   "id": "q108",
+   "kind": "quote",
+   "format": "quote",
+   "slot": "manual-ig-fb:2026-12-01T09:00",
+   "ig": "https://www.instagram.com/p/DgZBwInjnDN/",
+   "fb": "https://www.facebook.com/1499959049865082/videos/122094507117575224"
   }
  ],
  "reel_audio": [
