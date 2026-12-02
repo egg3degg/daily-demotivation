@@ -346,10 +346,10 @@
       "kind": "reel",
       "folder": "010_q093",
       "planned": "2026-12-02T09:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgbmjOgJT4l/",
+      "fb": "https://www.facebook.com/reel/1623205085669310/",
+      "posted_at": "2026-12-02T09:06:11+05:30",
       "text": "'We value your feedback' is printed on the bin it goes in.",
       "caption_chars": 452,
       "files": [
@@ -364,7 +364,9 @@
         "seconds": 8
       },
       "comment_prompt": true,
-      "comment_prompt_text": "Where does feedback actually go, in your workplace?"
+      "comment_prompt_text": "Where does feedback actually go, in your workplace?",
+      "ig_id": "18485052817116033",
+      "fb_id": "1623205085669310"
     },
     {
       "seq": 11,
