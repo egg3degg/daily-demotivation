@@ -16,7 +16,8 @@
   "q043",
   "q093",
   "q090",
-  "ht001"
+  "ht001",
+  "q047"
  ],
  "history": [
   {
@@ -139,6 +140,11 @@
    "slot": "manual-ig-fb:2026-12-02T14:00",
    "ig": "https://www.instagram.com/p/DgcI350mqu0/",
    "fb": "https://www.facebook.com/1499959049865082/videos/122095186839575224"
+  },
+  {
+   "id": "q047",
+   "kind": "reel",
+   "slot": "2026-12-02T14:00"
   }
  ],
  "reel_audio": [
@@ -228,6 +234,14 @@
    "sfx": [
     "office_ambience",
     "ding"
+   ]
+  },
+  {
+   "slot": "2026-12-02T14:00",
+   "mode": "music_only",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [
+    "subdrop"
    ]
   }
  ]
