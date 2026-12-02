@@ -14,7 +14,8 @@
   "c026",
   "q045",
   "q043",
-  "q093"
+  "q093",
+  "q090"
  ],
  "history": [
   {
@@ -124,6 +125,11 @@
    "slot": "manual-ig-fb:2026-12-02T09:00",
    "ig": "https://www.instagram.com/reel/DgbmjOgJT4l/",
    "fb": "https://www.facebook.com/reel/1623205085669310/"
+  },
+  {
+   "id": "q090",
+   "kind": "reel",
+   "slot": "2026-12-02T09:00"
   }
  ],
  "reel_audio": [
@@ -205,6 +211,15 @@
    "file": "music/volatile_reaction.mp3",
    "sfx": [],
    "format": "music_reel"
+  },
+  {
+   "slot": "2026-12-02T09:00",
+   "mode": "voice_music",
+   "file": "music/airport_lounge.mp3",
+   "sfx": [
+    "office_ambience",
+    "ding"
+   ]
   }
  ]
 }
