@@ -15,7 +15,8 @@
   "q045",
   "q043",
   "q093",
-  "q090"
+  "q090",
+  "ht001"
  ],
  "history": [
   {
@@ -130,6 +131,14 @@
    "id": "q090",
    "kind": "reel",
    "slot": "2026-12-02T09:00"
+  },
+  {
+   "id": "ht001",
+   "kind": "hot_take",
+   "format": "hot_take",
+   "slot": "manual-ig-fb:2026-12-02T14:00",
+   "ig": "https://www.instagram.com/p/DgcI350mqu0/",
+   "fb": "https://www.facebook.com/1499959049865082/videos/122095186839575224"
   }
  ],
  "reel_audio": [

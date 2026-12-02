@@ -375,15 +375,17 @@
       "kind": "hot_take",
       "folder": "011_ht001",
       "planned": "2026-12-02T14:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/DgcI350mqu0/",
+      "fb": "https://www.facebook.com/1499959049865082/videos/122095186839575224",
+      "posted_at": "2026-12-02T14:06:57+05:30",
       "text": "Nobody is behind. The timeline was a sales tactic.",
       "caption_chars": 226,
       "files": [
         "hot_take.jpg"
-      ]
+      ],
+      "ig_id": "18002520086826873",
+      "fb_id": "122095186839575224"
     },
     {
       "seq": 12,
