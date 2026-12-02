@@ -17,7 +17,8 @@
   "q093",
   "q090",
   "ht001",
-  "q047"
+  "q047",
+  "q060"
  ],
  "history": [
   {
@@ -145,6 +146,14 @@
    "id": "q047",
    "kind": "reel",
    "slot": "2026-12-02T14:00"
+  },
+  {
+   "id": "q060",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-02T20:00",
+   "ig": "https://www.instagram.com/reel/DgcyFIbOvuL/",
+   "fb": "https://www.facebook.com/reel/2280777296122572/"
   }
  ],
  "reel_audio": [
@@ -243,6 +252,13 @@
    "sfx": [
     "subdrop"
    ]
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-02T20:00",
+   "mode": "music_only",
+   "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

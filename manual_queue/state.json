@@ -394,10 +394,10 @@
       "kind": "reel",
       "folder": "012_q060",
       "planned": "2026-12-02T20:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgcyFIbOvuL/",
+      "fb": "https://www.facebook.com/reel/2280777296122572/",
+      "posted_at": "2026-12-02T20:06:14+05:30",
       "text": "Dress for the job you want. Then explain why you're overdressed for the job you have.",
       "caption_chars": 476,
       "files": [
@@ -412,7 +412,9 @@
         "seconds": 7
       },
       "comment_prompt": true,
-      "comment_prompt_text": "Have you ever shown up dressed for a job you didn't have?"
+      "comment_prompt_text": "Have you ever shown up dressed for a job you didn't have?",
+      "ig_id": "18172252867469182",
+      "fb_id": "2280777296122572"
     },
     {
       "seq": 13,
