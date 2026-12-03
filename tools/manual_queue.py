@@ -31,6 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+import captions as capmod
 # generate/audio pull in Pillow, numpy, Kokoro, etc. Import them lazily so the
 # CI poster (and `done`) only need the stdlib + requests.
 
@@ -42,9 +43,8 @@ QUEUE_DIR = ROOT / "manual_queue"
 STATE_PATH = QUEUE_DIR / "state.json"
 USED_PATH = ROOT / "state" / "used.json"
 HANDLE = "@the.daily.demotivation"
-CTA_FOLLOW = f"Follow {HANDLE} for your daily dose of demotivation. 🫠"
-CTA_LINK = "Link in bio."
-IG_CAPTION_LIMIT = 2200
+CTA_LINK = capmod.CTA_LINK
+IG_CAPTION_LIMIT = capmod.IG_CAPTION_LIMIT
 
 # 7-day experiment cycle, 3 slots/day. Each format lands at different clock
 # times and on different weekdays. fill() keeps cycling this for later weeks.
@@ -181,15 +181,12 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
     return random.Random(key).choice(sorted(pool, key=lambda x: x["id"]))
 
 
-def build_caption(fmt: str, text: str, credit: str | None = None) -> str:
-    g = _generate()
-    tags = g.HASHTAGS + (" #reels" if fmt in REEL_FORMATS else "")  # #shorts is YouTube-only; IG/FB use #reels
-    cap = f"{text.strip()}\n\n{CTA_FOLLOW}\n{CTA_LINK}\n\n{tags}"
-    if credit:
-        cap += f"\n\nMusic: {credit}"
-    if len(cap) > IG_CAPTION_LIMIT:
-        sys.exit(f"caption is {len(cap)} chars, over Instagram's {IG_CAPTION_LIMIT} limit")
-    return cap
+def build_caption(fmt: str, text: str, credit: str | None = None, qid: str | None = None) -> str:
+    """IG caption: line, short second punchline, link, at most 5 hashtags. No follow-beg, no #shorts, no questions."""
+    try:
+        return capmod.ig_caption(text, qid=qid, credit=credit, is_reel=(fmt in REEL_FORMATS))
+    except ValueError as e:
+        sys.exit(str(e))
 
 
 def audio_plan(fmt: str, key: str, used: dict, qst: dict) -> dict | None:
@@ -295,7 +292,7 @@ def render_item(fmt: str, item: dict, folder: Path, plan: dict | None) -> dict:
         if slides[-1].strip().lower().rstrip(".") != "link in bio":
             slides = slides + ["Link in bio."]
         text = item["title"] + "\n" + "\n".join(slides)
-    cap = build_caption(fmt, text, credit)
+    cap = build_caption(fmt, text, credit, qid=item.get("id"))
     (folder / "caption.txt").write_text(cap + "\n")
     return {"media": names, "caption": cap, "audio": audio_meta, "credit": credit}
 
@@ -343,6 +340,9 @@ def cmd_fill(args) -> int:
         if folder.exists():
             shutil.rmtree(folder)
         plan = audio_plan(fmt, key, used, {**qst, "items": qst["items"] + added})
+        if fmt == "still_reel":
+            plan = dict(plan or {})
+            plan["seconds"] = capmod.still_seconds_for_slot(slot)
         preview = item_text(item).replace("\n", " ")[:60]
         print(f"render {seq:03d} {key} {fmt:11} {item['id']}  {preview}", flush=True)
         rendered = render_item(fmt, item, folder, plan)
@@ -387,6 +387,77 @@ def cmd_restill(args) -> int:
     return 0
 
 
+def cmd_rerender(args) -> int:
+    """Re-render queued still reels in place (same line, same track, new duration / typography / caption).
+
+    Voice holdouts get a caption-only rewrite. Listed --skip seqs are left
+    completely untouched (used to protect a live slot).
+    """
+    g = _generate()
+    qst = load_qstate()
+    bank = g.load_bank()
+    quotes = {q["id"]: q for q in bank["quotes"]}
+    skip = {int(s) for s in (args.skip or [])}
+    n_video = n_caption = n_skip = 0
+    for rec in qst["items"]:
+        if rec.get("status") == "posted" or rec.get("bonus"):
+            continue
+        seq = int(rec["seq"])
+        if seq in skip:
+            print(f"skip {seq:03d} {rec.get('planned')} {rec.get('qid')} (protected)", flush=True)
+            n_skip += 1
+            continue
+        fmt = rec.get("format") or rec.get("kind")
+        folder = QUEUE_DIR / rec["folder"]
+        item = quotes.get(rec["qid"])
+        if item is None:
+            item = {"id": rec["qid"], "text": rec.get("text") or ""}
+        if fmt == "voice_reel":
+            credit = None
+            if rec.get("audio") and rec["audio"].get("file"):
+                A = _audio()
+                lib = {t["file"]: t for t in A.library()}
+                tr = lib.get(rec["audio"]["file"])
+                if tr:
+                    credit = tr["credit"]
+            cap = build_caption(fmt, item_text(item), credit, qid=item["id"])
+            (folder / "caption.txt").write_text(cap + "\n")
+            rec["caption_chars"] = len(cap)
+            rec["experiment"] = capmod.experiment_record(
+                rec["planned"], fmt, rec["qid"], rec.get("text") or "",
+                seconds=(rec.get("audio") or {}).get("seconds"),
+            )
+            write_meta(folder, rec, {"credit": credit, "audio": rec.get("audio"), "caption": cap})
+            print(f"caption {seq:03d} {rec['planned']} {rec['qid']} voice holdout", flush=True)
+            n_caption += 1
+            save_qstate(qst)
+            continue
+        if fmt != "still_reel":
+            print(f"skip {seq:03d} {rec.get('qid')} format={fmt} (not a still reel)", flush=True)
+            n_skip += 1
+            continue
+        slot = capmod.slot_of(rec["planned"])
+        seconds = capmod.still_seconds_for_slot(slot)
+        plan = None
+        if rec.get("audio"):
+            plan = {
+                "mode": "music_only",
+                "track": rec["audio"].get("track") or rec["audio"].get("file"),
+                "seconds": seconds,
+            }
+        else:
+            plan = {"mode": "music_only", "seconds": seconds}
+        print(f"rerender {seq:03d} {rec['planned']} {rec['qid']} {seconds}s {capmod.still_variant_for_slot(slot)}", flush=True)
+        rendered = render_item(fmt, item, folder, plan)
+        new = make_record(seq, item, fmt, rec["folder"], rec["planned"], rendered)
+        write_meta(folder, new, rendered)
+        qst["items"][qst["items"].index(rec)] = new
+        n_video += 1
+        save_qstate(qst)
+    print(f"rerendered {n_video} still reel(s); captions-only {n_caption}; skipped {n_skip}")
+    return 0
+
+
 def make_record(seq: int, item: dict, fmt: str, folder_name: str, key: str, rendered: dict) -> dict:
     rec = {
         "seq": seq,
@@ -416,6 +487,10 @@ def make_record(seq: int, item: dict, fmt: str, folder_name: str, key: str, rend
             "voice": rendered["audio"].get("voice"),
             "seconds": rendered["audio"].get("seconds"),
         }
+    rec["experiment"] = capmod.experiment_record(
+        key, fmt, item["id"], rec["text"],
+        seconds=(rec.get("audio") or {}).get("seconds"),
+    )
     return rec
 
 
@@ -599,6 +674,10 @@ def main() -> int:
     p_restill = sub.add_parser("restill", help="re-render queued items (by seq) in place as still reels")
     p_restill.add_argument("seqs", nargs="+")
     p_restill.set_defaults(func=cmd_restill)
+
+    p_rerender = sub.add_parser("rerender", help="re-render queued still reels in place (same line; new duration/caption)")
+    p_rerender.add_argument("--skip", nargs="*", default=[], help="seq numbers to leave untouched")
+    p_rerender.set_defaults(func=cmd_rerender)
 
     p_next = sub.add_parser("next", help="print JSON for the oldest unposted item")
     p_next.set_defaults(func=cmd_next)

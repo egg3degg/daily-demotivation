@@ -12,6 +12,7 @@ Repeat tracking: state/used.json (items are never reused until the bank is exhau
 import argparse, json, os, random, subprocess, sys, textwrap, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from datetime import datetime
+import captions as capmod
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -30,8 +31,8 @@ THEMES = [
     ((52, 30, 44), (30, 18, 30), (245, 232, 236), (240, 140, 120)),  # plum
     ((30, 36, 60), (16, 20, 38), (232, 236, 248), (130, 180, 240)),  # midnight
 ]
-HASHTAGS = "#demotivation #demotivational #sarcasm #deadpan #relatable #humor #darkhumor #quotes #memes #adulting"
-HASHTAGS = HASHTAGS.replace(" #darkhumor", "")  # keep it light, not dark
+# Hashtags and YouTube titles live in captions.py (5-tag IG cap; #Shorts only in the YT description).
+HASHTAGS = "#demotivation #deadpan #relatable #adulting #reels"
 
 def font(path, size): return ImageFont.truetype(path, size)
 
@@ -90,13 +91,9 @@ def draw_text_block(img, text, theme, fpath=F_SERIF, region=None, max_size=118, 
         d.text((x0, y + i * lh), l, font=f, fill=txt)
     return d
 
-def caption_for(kind, text, title=None):
-    short = (title or text)
-    yt_title = (short if len(short) <= 80 else short[:77].rstrip() + "...")
-    if kind in ("reel", "still_reel"): yt_title = (yt_title[:88] + " #Shorts") if len(yt_title) <= 88 else yt_title[:85] + "... #Shorts"
-    cap = f"{text}\n\nFollow {HANDLE} for your daily dose of demotivation. 🫠\n\n{HASHTAGS}"
-    if kind in ("reel", "still_reel"): cap += " #shorts"
-    return cap, yt_title
+def caption_for(kind, text, title=None, qid=None, credit=None):
+    """YouTube title is the raw line; #Shorts belongs in the description only."""
+    return capmod.caption_for(kind, text, title=title, qid=qid, credit=credit)
 
 # ---------- formats ----------
 def make_quote(item, outdir, seed=None):
@@ -110,7 +107,7 @@ def make_quote(item, outdir, seed=None):
     chrome(img, theme)
     draw_text_block(img, item["text"], theme, region=(int(W * .09), int(H * .22), int(W * .91), int(H * .84)), max_size=104)
     path = os.path.join(outdir, f"{item['id']}_quote.jpg"); img.convert("RGB").save(path, quality=92, subsampling=0)
-    cap, yt = caption_for("quote", item["text"])
+    cap, yt = caption_for("quote", item["text"], qid=item.get("id"))
     return [path], cap, yt
 
 def make_carousel(item, outdir, seed=None, append_cta=False):
@@ -230,16 +227,43 @@ def make_reel(item, outdir, seed=None, seconds=9, fps=30, voice=True, plan=None)
     if ff.returncode: raise RuntimeError("ffmpeg failed")
     for pth in (vpath, spath):
         if pth and os.path.exists(pth): os.remove(pth)
-    cap, yt = caption_for("reel", item["text"])
-    if track: cap += "\n\nMusic: " + track["credit"]
+    cap, yt = caption_for("reel", item["text"], qid=item.get("id"), credit=(track["credit"] if track else None))
     meta = {"mode": mode, "voice": used_voice, "track": track["title"] if track else None, "seconds": seconds,
             "art": {"theme": scene.theme, "source": scene.source}, "sfx": [c[0] for c in cues]}
     json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
     return [out], cap, yt
 
 
+def draw_setup_punch(img, setup, punch, theme, region, max_setup=96, max_punch=110):
+    """Draw setup and punch as two blocks, both fully visible (no delayed reveal)."""
+    d = ImageDraw.Draw(img)
+    _, _, txt, acc = theme
+    x0, y0, x1, y1 = region
+    gap = 28
+    box_w, box_h = x1 - x0, y1 - y0
+    # Leave room for both blocks and the gap; punch gets a little more height.
+    setup_h = int(box_h * 0.40)
+    punch_h = box_h - setup_h - gap
+    fs, setup_lines, lhs = wrap_fit(d, setup, F_SERIF, box_w, setup_h, max_size=max_setup, min_size=40)
+    fp, punch_lines, lhp = wrap_fit(d, punch, F_ITALIC, box_w, punch_h, max_size=max_punch, min_size=44)
+    total = lhs * len(setup_lines) + gap + lhp * len(punch_lines)
+    y = y0 + max(0, (box_h - total) // 2)
+    for i, l in enumerate(setup_lines):
+        d.text((x0, y + i * lhs), l, font=fs, fill=txt)
+    y_rule = y + lhs * len(setup_lines) + gap // 2
+    d.rectangle([x0, y_rule, x0 + 80, y_rule + 3], fill=acc)
+    yp = y + lhs * len(setup_lines) + gap
+    for i, l in enumerate(punch_lines):
+        d.text((x0, yp + i * lhp), l, font=fp, fill=txt)
+
+
 def compose_quote_card(item, W, H, seed):
-    """Brand quote card at any size (4:5 feed or 9:16 still-reel frame)."""
+    """Brand quote card at any size (4:5 feed or 9:16 still-reel frame).
+
+    The full joke, including the punchline, is on screen from frame 1 so muted
+    autoplay can read it in the first 1-2 seconds. When the line has a clear
+    setup/twist, the punch sits on its own italic line; nothing is delayed.
+    """
     theme = THEMES[seed % len(THEMES)]
     img = base(W, H, theme, seed)
     d = ImageDraw.Draw(img)
@@ -247,7 +271,14 @@ def compose_quote_card(item, W, H, seed):
     chrome(img, theme)
     top = int(H * .22) if H <= 1350 else int(H * .20)
     bot = int(H * .84) if H <= 1350 else int(H * .82)
-    draw_text_block(img, item["text"], theme, region=(int(W * .09), top, int(W * .91), bot), max_size=104 if H <= 1350 else 110)
+    region = (int(W * .09), top, int(W * .91), bot)
+    setup, punch = capmod.split_setup_punch(item["text"])
+    if setup:
+        draw_setup_punch(img, setup, punch, theme, region,
+                         max_setup=92 if H <= 1350 else 100,
+                         max_punch=104 if H <= 1350 else 114)
+    else:
+        draw_text_block(img, item["text"], theme, region=region, max_size=104 if H <= 1350 else 110)
     return img, theme
 
 def make_still_reel(item, outdir, seed=None, seconds=7, fps=30, plan=None):
@@ -283,8 +314,7 @@ def make_still_reel(item, outdir, seed=None, seconds=7, fps=30, plan=None):
         ff.stdin.write(frame.tobytes())
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise RuntimeError("ffmpeg failed")
-    cap, yt = caption_for("still_reel", item["text"])
-    cap += "\n\nMusic: " + track["credit"]
+    cap, yt = caption_for("still_reel", item["text"], qid=item.get("id"), credit=track["credit"])
     meta = {"mode": "music_only", "voice": None, "track": track["title"], "seconds": seconds, "file": track["file"]}
     json.dump(meta, open(os.path.join(outdir, f"{item['id']}_reel_audio.json"), "w"))
     return [out], cap, yt
@@ -306,7 +336,7 @@ def make_hot_take(item, outdir, seed=None):
     d.text((m, H - int(H * 0.075)), HANDLE, font=ft, fill=txt)
     path = os.path.join(outdir, f"{item['id']}_hot_take.jpg")
     img.convert("RGB").save(path, quality=92, subsampling=0)
-    cap, yt = caption_for("hot_take", item["text"])
+    cap, yt = caption_for("hot_take", item["text"], qid=item.get("id"))
     return [path], cap, yt
 
 # ---------- bank / state ----------
@@ -336,7 +366,8 @@ def run(kind, item, outdir, track, seconds=9, voice=True, plan=None, append_cta=
     elif kind == "carousel":
         files, cap, yt = make_carousel(item, outdir, append_cta=append_cta or item.get("append_cta"))
     elif kind == "still_reel":
-        files, cap, yt = make_still_reel(item, outdir, plan=plan)
+        still_secs = (plan or {}).get("seconds", 7)
+        files, cap, yt = make_still_reel(item, outdir, plan=plan, seconds=int(still_secs))
     elif kind == "hot_take":
         files, cap, yt = make_hot_take(item, outdir)
     else:

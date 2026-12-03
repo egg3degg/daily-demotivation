@@ -514,7 +514,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Billionaires say money doesn't buy happiness. They say it from a yacht, just to be sure.",
-      "caption_chars": 478,
+      "caption_chars": 334,
       "files": [
         "reel.mp4"
       ],
@@ -524,10 +524,17 @@
         "track": "Lobby Time",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
       },
-      "comment_prompt": true,
-      "comment_prompt_text": "Has money ever actually made a Monday quieter for you?"
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
+      }
     },
     {
       "seq": 17,
@@ -541,7 +548,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Teamwork makes the dream work. One person does the work. Everyone shares the dream.",
-      "caption_chars": 414,
+      "caption_chars": 339,
       "files": [
         "reel.mp4"
       ],
@@ -551,7 +558,16 @@
         "track": "Carefree",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -566,7 +582,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Mute the family group chat. Then panic that you missed something.",
-      "caption_chars": 398,
+      "caption_chars": 324,
       "files": [
         "reel.mp4"
       ],
@@ -577,6 +593,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -591,7 +616,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The algorithm doesn't hate you. It hasn't noticed you.",
-      "caption_chars": 386,
+      "caption_chars": 301,
       "files": [
         "reel.mp4"
       ],
@@ -602,6 +627,15 @@
         "sfx": [],
         "voice": "receptionist",
         "seconds": 8
+      },
+      "experiment": {
+        "variant": "holdout-voice",
+        "seconds": 8,
+        "slot": "09:00",
+        "format": "voice_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "tech"
       }
     },
     {
@@ -616,7 +650,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Believe in yourself. Statistically, someone has to be average, and you're doing great.",
-      "caption_chars": 486,
+      "caption_chars": 338,
       "files": [
         "reel.mp4"
       ],
@@ -626,10 +660,17 @@
         "track": "Fluffing a Duck",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
       },
-      "comment_prompt": true,
-      "comment_prompt_text": "Which perfectly average thing are you quietly excellent at?"
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
     },
     {
       "seq": 21,
@@ -643,7 +684,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The diet starts Monday. It's been Monday for three years.",
-      "caption_chars": 395,
+      "caption_chars": 322,
       "files": [
         "reel.mp4"
       ],
@@ -654,6 +695,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -740,7 +790,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Cosy apartment', said the ad. It was a cupboard.",
-      "caption_chars": 397,
+      "caption_chars": 325,
       "files": [
         "reel.mp4"
       ],
@@ -750,7 +800,16 @@
         "track": "Local Forecast - Elevator",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -765,7 +824,7 @@
       "fb": null,
       "posted_at": null,
       "text": "A goal without a plan is just a wish. A plan without effort is just a document.",
-      "caption_chars": 417,
+      "caption_chars": 341,
       "files": [
         "reel.mp4"
       ],
@@ -775,7 +834,16 @@
         "track": "Gymnopedie No 1",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -790,7 +858,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Tomorrow is another chance. Today is just rehearsal.",
-      "caption_chars": 443,
+      "caption_chars": 307,
       "files": [
         "reel.mp4"
       ],
@@ -805,7 +873,16 @@
         "seconds": 9
       },
       "comment_prompt": true,
-      "comment_prompt_text": "What are you rehearsing today instead of starting?"
+      "comment_prompt_text": "What are you rehearsing today instead of starting?",
+      "experiment": {
+        "variant": "holdout-voice",
+        "seconds": 9,
+        "slot": "20:00",
+        "format": "voice_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
     },
     {
       "seq": 26,
@@ -819,7 +896,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
-      "caption_chars": 411,
+      "caption_chars": 335,
       "files": [
         "reel.mp4"
       ],
@@ -829,7 +906,16 @@
         "track": "Carefree",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -844,7 +930,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Failure is not the opposite of success. It's the free trial.",
-      "caption_chars": 397,
+      "caption_chars": 316,
       "files": [
         "reel.mp4"
       ],
@@ -854,7 +940,16 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -869,7 +964,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Your phone knows everything about you. Still shows ads for what you just bought.",
-      "caption_chars": 411,
+      "caption_chars": 331,
       "files": [
         "reel.mp4"
       ],
@@ -880,6 +975,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "tech"
       }
     },
     {
@@ -894,7 +998,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Every day is a gift. Please keep the receipt.",
-      "caption_chars": 393,
+      "caption_chars": 308,
       "files": [
         "reel.mp4"
       ],
@@ -904,7 +1008,16 @@
         "track": "Local Forecast - Elevator",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -919,7 +1032,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The meeting went well. Nobody can say what it was about.",
-      "caption_chars": 389,
+      "caption_chars": 317,
       "files": [
         "reel.mp4"
       ],
@@ -929,7 +1042,16 @@
         "track": "Lobby Time",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -944,7 +1066,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The sky is the limit. Unless there's a layover.",
-      "caption_chars": 381,
+      "caption_chars": 305,
       "files": [
         "reel.mp4"
       ],
@@ -955,6 +1077,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -969,7 +1100,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Buy now, pay later. Regret in easy monthly instalments.",
-      "caption_chars": 393,
+      "caption_chars": 322,
       "files": [
         "reel.mp4"
       ],
@@ -979,7 +1110,16 @@
         "track": "Gymnopedie No 3",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -994,7 +1134,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Take the first step. The rest are behind a paywall.",
-      "caption_chars": 388,
+      "caption_chars": 303,
       "files": [
         "reel.mp4"
       ],
@@ -1004,7 +1144,16 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1019,7 +1168,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Breathe in confidence. Breathe out doubt. Check phone. Repeat.",
-      "caption_chars": 400,
+      "caption_chars": 318,
       "files": [
         "reel.mp4"
       ],
@@ -1030,6 +1179,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "tech"
       }
     },
     {
@@ -1044,7 +1202,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Patience is a virtue. Airports are the exam.",
-      "caption_chars": 384,
+      "caption_chars": 305,
       "files": [
         "reel.mp4"
       ],
@@ -1054,7 +1212,16 @@
         "track": "Volatile Reaction",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1069,7 +1236,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Stay calm. Panic is exhausting and nobody pays overtime for it.",
-      "caption_chars": 400,
+      "caption_chars": 313,
       "files": [
         "reel.mp4"
       ],
@@ -1079,7 +1246,16 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1094,7 +1270,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Competitive salary' means they checked. It's lower.",
-      "caption_chars": 383,
+      "caption_chars": 308,
       "files": [
         "reel.mp4"
       ],
@@ -1105,6 +1281,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1119,7 +1304,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Interest rates went up. Not the one on your savings.",
-      "caption_chars": 383,
+      "caption_chars": 306,
       "files": [
         "reel.mp4"
       ],
@@ -1129,7 +1314,16 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1144,7 +1338,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Take it one day at a time. Today was a bad one to pick.",
-      "caption_chars": 403,
+      "caption_chars": 324,
       "files": [
         "reel.mp4"
       ],
@@ -1154,7 +1348,16 @@
         "track": "Local Forecast - Elevator",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1169,7 +1372,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
-      "caption_chars": 406,
+      "caption_chars": 319,
       "files": [
         "reel.mp4"
       ],
@@ -1180,6 +1383,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1194,7 +1406,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Enjoy the journey. The destination has a waiting list.",
-      "caption_chars": 391,
+      "caption_chars": 309,
       "files": [
         "reel.mp4"
       ],
@@ -1204,7 +1416,16 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1219,7 +1440,7 @@
       "fb": null,
       "posted_at": null,
       "text": "A free pizza is how a company says thank you without saying 'raise'.",
-      "caption_chars": 401,
+      "caption_chars": 329,
       "files": [
         "reel.mp4"
       ],
@@ -1229,7 +1450,16 @@
         "track": "Lobby Time",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1244,7 +1474,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Rent went up again. Your salary didn't hear about it.",
-      "caption_chars": 400,
+      "caption_chars": 321,
       "files": [
         "reel.mp4"
       ],
@@ -1255,6 +1485,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1269,7 +1508,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Leave your comfort zone. Rent outside it is twice as much.",
-      "caption_chars": 395,
+      "caption_chars": 314,
       "files": [
         "reel.mp4"
       ],
@@ -1279,7 +1518,16 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1294,7 +1542,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Exciting opportunity' means the last person left. Quickly.",
-      "caption_chars": 390,
+      "caption_chars": 315,
       "files": [
         "reel.mp4"
       ],
@@ -1304,7 +1552,16 @@
         "track": "Carefree",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1319,7 +1576,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Nobody reads the terms and conditions. The terms were counting on it.",
-      "caption_chars": 407,
+      "caption_chars": 324,
       "files": [
         "reel.mp4"
       ],
@@ -1330,6 +1587,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1344,7 +1610,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Not all who wander are lost. Some just left their phone charger at home.",
-      "caption_chars": 420,
+      "caption_chars": 347,
       "files": [
         "reel.mp4"
       ],
@@ -1354,7 +1620,16 @@
         "track": "Local Forecast - Elevator",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1369,7 +1644,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Alarm set for 6 AM by a much more optimistic person.",
-      "caption_chars": 389,
+      "caption_chars": 320,
       "files": [
         "reel.mp4"
       ],
@@ -1379,7 +1654,16 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1394,7 +1678,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Smile. It costs nothing, unlike everything else.",
-      "caption_chars": 381,
+      "caption_chars": 312,
       "files": [
         "reel.mp4"
       ],
@@ -1405,6 +1689,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1419,7 +1712,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Quick update' is how every long meeting starts.",
-      "caption_chars": 388,
+      "caption_chars": 309,
       "files": [
         "reel.mp4"
       ],
@@ -1429,7 +1722,16 @@
         "track": "Volatile Reaction",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1444,7 +1746,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Your only limit is you. And the budget. And Mondays.",
-      "caption_chars": 399,
+      "caption_chars": 321,
       "files": [
         "reel.mp4"
       ],
@@ -1454,7 +1756,16 @@
         "track": "Monkeys Spinning Monkeys",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     },
     {
@@ -1469,7 +1780,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Life begins at the end of your comfort zone. It also gets cold there.",
-      "caption_chars": 400,
+      "caption_chars": 318,
       "files": [
         "reel.mp4"
       ],
@@ -1480,6 +1791,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1494,7 +1814,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Limited time offer,' said the sign, for the fifth year.",
-      "caption_chars": 390,
+      "caption_chars": 312,
       "files": [
         "reel.mp4"
       ],
@@ -1504,7 +1824,16 @@
         "track": "Epic Unease",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1519,7 +1848,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Be yourself. Unless you can be someone with a trust fund.",
-      "caption_chars": 395,
+      "caption_chars": 311,
       "files": [
         "reel.mp4"
       ],
@@ -1529,7 +1858,16 @@
         "track": "Fluffing a Duck",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "money"
       }
     },
     {
@@ -1544,7 +1882,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Customer support is now a chatbot that apologises in four languages.",
-      "caption_chars": 406,
+      "caption_chars": 332,
       "files": [
         "reel.mp4"
       ],
@@ -1555,6 +1893,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "tech"
       }
     },
     {
@@ -1569,7 +1916,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Pressure makes diamonds. Mostly it makes headaches.",
-      "caption_chars": 388,
+      "caption_chars": 312,
       "files": [
         "reel.mp4"
       ],
@@ -1579,7 +1926,16 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1594,7 +1950,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Forty shows to choose from. You'll watch the same one again.",
-      "caption_chars": 397,
+      "caption_chars": 315,
       "files": [
         "reel.mp4"
       ],
@@ -1604,7 +1960,16 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1619,7 +1984,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Traffic is just everyone agreeing to be late together.",
-      "caption_chars": 385,
+      "caption_chars": 303,
       "files": [
         "reel.mp4"
       ],
@@ -1630,6 +1995,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1644,7 +2018,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Self-made means the help didn't get a mention.",
-      "caption_chars": 386,
+      "caption_chars": 310,
       "files": [
         "reel.mp4"
       ],
@@ -1654,7 +2028,16 @@
         "track": "Volatile Reaction",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 5
+      },
+      "experiment": {
+        "variant": "A1-5s",
+        "seconds": 5,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1669,7 +2052,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The recording says my call is important. The hold music disagrees.",
-      "caption_chars": 400,
+      "caption_chars": 323,
       "files": [
         "reel.mp4"
       ],
@@ -1679,7 +2062,16 @@
         "track": "Epic Unease",
         "sfx": [],
         "voice": null,
-        "seconds": 7
+        "seconds": 9
+      },
+      "experiment": {
+        "variant": "A2-9s",
+        "seconds": 9,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     },
     {
@@ -1694,7 +2086,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
-      "caption_chars": 418,
+      "caption_chars": 336,
       "files": [
         "reel.mp4"
       ],
@@ -1705,6 +2097,15 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
       }
     }
   ]

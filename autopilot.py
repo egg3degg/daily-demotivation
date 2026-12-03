@@ -15,6 +15,7 @@ Secrets come ONLY from env: YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN | GEM
 import argparse, json, os, random, sys, datetime as dt, traceback
 ROOT = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ROOT)
 import generate as g
+import captions as capmod
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]; EPOCH = dt.date(2026, 11, 29)
 PUB = os.path.join(ROOT, "state", "published.json")
@@ -139,7 +140,10 @@ def main():
             o = json.loads(a.audio); L = {t["title"]: t for t in A.library()}
             plan.update({k: v for k, v in o.items() if k in ("mode", "voice", "sfx", "art")}); mode = plan["mode"]
             if o.get("track"): plan["track"] = L[o["track"]]
-        print(f"   format: {fmt}; audio: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}")
+        if fmt == "still_reel" and slot in SLOTS:
+            plan["seconds"] = capmod.still_seconds_for_slot(slot)
+        extra = f", {plan['seconds']}s {capmod.still_variant_for_slot(slot)}" if fmt == "still_reel" and plan.get("seconds") else ""
+        print(f"   format: {fmt}; audio: {mode}, voice={plan['voice'] if 'voice' in mode else '-'}, music={plan['track']['title'] if mode != 'voice_only' else '-'}{extra}")
     files = g.run(render_kind, item, outdir, track=False, plan=plan)
     if plan:
         meta_p = os.path.join(outdir, f"{item['id']}_reel_audio.json")
