@@ -455,10 +455,10 @@
       "kind": "reel",
       "folder": "014_q083",
       "planned": "2026-12-03T14:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgeO7WGCbXZ/",
+      "fb": "https://www.facebook.com/reel/2255753535362981/",
+      "posted_at": "2026-12-03T14:05:31+05:30",
       "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
       "caption_chars": 477,
       "files": [
@@ -473,7 +473,9 @@
         "seconds": 8
       },
       "comment_prompt": true,
-      "comment_prompt_text": "What was the last thing you agreed to circle back on, and didn't?"
+      "comment_prompt_text": "What was the last thing you agreed to circle back on, and didn't?",
+      "ig_id": "18120263237020741",
+      "fb_id": "1499959049865082_122095787403575224"
     },
     {
       "seq": 15,
