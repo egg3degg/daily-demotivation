@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-03",
+ "why": "Rebalance work/office share from 33% toward the 25% brand-voice target. Rework unposted, unqueued work lines in place (ids kept). Posted/queued lines untouched.",
+ "reworked": [
+  {
+   "id": "q004",
+   "before": "Early to bed, early to rise. Same salary, though.",
+   "after": "Early to bed, early to rise. Wealthy and wise sent their apologies.",
+   "theme": "money",
+   "technique": "epigram inversion",
+   "chars": 67
+  },
+  {
+   "id": "q009",
+   "before": "Be the change you wish to see. Change is serving a long notice period.",
+   "after": "Be the change you wish to see. It's currently buffering.",
+   "theme": "daily life",
+   "technique": "bathos",
+   "chars": 56
+  },
+  {
+   "id": "q017",
+   "before": "Start each day with gratitude. Your inbox has started without you.",
+   "after": "Start each day with gratitude. Yesterday already spent it.",
+   "theme": "self/dreams",
+   "technique": "sting in the last word",
+   "chars": 58
+  },
+  {
+   "id": "q022",
+   "before": "Fake it till you make it. Or fake it till they ask for references.",
+   "after": "Fake it till you make it. The credit score has not been fooled.",
+   "theme": "money",
+   "technique": "sting in the last word",
+   "chars": 63
+  },
+  {
+   "id": "q037",
+   "before": "You are enough. Just not for that job posting.",
+   "after": "You are enough. The guest list has not been told.",
+   "theme": "love/social",
+   "technique": "understatement",
+   "chars": 49
+  },
+  {
+   "id": "q038",
+   "before": "Just do it. Then fill in the form about doing it.",
+   "after": "Just do it. The waiver is on the next screen.",
+   "theme": "gym/health",
+   "technique": "precise mundane detail",
+   "chars": 45
+  },
+  {
+   "id": "q051",
+   "before": "You're one in a million. Unfortunately, so is your CV.",
+   "after": "You're one in a million. So was the previous tenant.",
+   "theme": "money",
+   "technique": "reversal",
+   "chars": 52
+  },
+  {
+   "id": "q067",
+   "before": "Don't quit your daydream. It's the only job with no meetings.",
+   "after": "Don't quit your daydream. Nobody has monetised it. Yet.",
+   "theme": "self/dreams",
+   "technique": "the tag",
+   "chars": 55
+  },
+  {
+   "id": "q068",
+   "before": "Set boundaries. Then watch them get scheduled over.",
+   "after": "Set boundaries. Then watch the group chat hop the fence.",
+   "theme": "love/social",
+   "technique": "precise mundane detail",
+   "chars": 56
+  },
+  {
+   "id": "q070",
+   "before": "Be fearless. Except, perhaps, of 'got a minute?'",
+   "after": "Be fearless. Except, perhaps, of the typing dots.",
+   "theme": "love/social",
+   "technique": "suppressed dread, last-word sting",
+   "chars": 49
+  },
+  {
+   "id": "q097",
+   "before": "Networking is small talk with a business plan.",
+   "after": "Brunch is lunch that hired a publicist.",
+   "theme": "love/social",
+   "technique": "epigram inversion",
+   "chars": 39
+  },
+  {
+   "id": "q118",
+   "before": "Every 'quick sync' is a long ask wearing a small hat.",
+   "after": "Every 'smart home' is a subscription wearing a lightbulb.",
+   "theme": "daily life",
+   "technique": "Wodehouse personification",
+   "chars": 57
+  },
+  {
+   "id": "q120",
+   "before": "The office plant got promoted. It now has a bigger pot.",
+   "after": "Your houseplant is fine. It doesn't know about the news.",
+   "theme": "existential",
+   "technique": "understatement",
+   "chars": 56
+  }
+ ],
+ "famous_added": [
+  "Interest never sleeps nor sickens nor dies.",
+  "Interest never sleeps.",
+  "Money never sleeps."
+ ],
+ "work_count_before": 53,
+ "work_count_after": 40,
+ "bank_size": 160,
+ "work_pct_after": 25.0,
+ "work_ids_all": [
+  "q007",
+  "q008",
+  "q014",
+  "q015",
+  "q025",
+  "q030",
+  "q032",
+  "q034",
+  "q039",
+  "q048",
+  "q056",
+  "q057",
+  "q060",
+  "q064",
+  "q066",
+  "q075",
+  "q076",
+  "q077",
+  "q080",
+  "q083",
+  "q087",
+  "q088",
+  "q089",
+  "q091",
+  "q093",
+  "q096",
+  "q100",
+  "q108",
+  "q109",
+  "q110",
+  "q111",
+  "q112",
+  "q113",
+  "q114",
+  "q115",
+  "q116",
+  "q117",
+  "q119",
+  "q121",
+  "q122"
+ ]
+}
