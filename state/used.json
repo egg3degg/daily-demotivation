@@ -18,7 +18,8 @@
   "q090",
   "ht001",
   "q047",
-  "q060"
+  "q060",
+  "c021"
  ],
  "history": [
   {
@@ -154,6 +155,14 @@
    "slot": "manual-ig-fb:2026-12-02T20:00",
    "ig": "https://www.instagram.com/reel/DgcyFIbOvuL/",
    "fb": "https://www.facebook.com/reel/2280777296122572/"
+  },
+  {
+   "id": "c021",
+   "kind": "carousel",
+   "format": "carousel",
+   "slot": "manual-ig-fb:2026-12-03T09:00",
+   "ig": "https://www.instagram.com/p/DgeLdX9mnWk/",
+   "fb": "https://www.facebook.com/1499959049865082/videos/1499959049865082_122095777581575224"
   }
  ],
  "reel_audio": [

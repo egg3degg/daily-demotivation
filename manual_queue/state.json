@@ -423,10 +423,10 @@
       "kind": "carousel",
       "folder": "013_c021",
       "planned": "2026-12-03T09:00",
-      "status": "queued",
-      "ig": null,
-      "fb": null,
-      "posted_at": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/DgeLdX9mnWk/",
+      "fb": "https://www.facebook.com/1499959049865082/videos/1499959049865082_122095777581575224",
+      "posted_at": "2026-12-03T09:08:08+05:30",
       "text": "Overthinking guide",
       "caption_chars": 346,
       "files": [
@@ -444,7 +444,9 @@
         "Think about thinking about the thing",
         "Think about what they thought",
         "Congratulations. It's 3 AM."
-      ]
+      ],
+      "ig_id": "18094258001697196",
+      "fb_id": "1499959049865082_122095777581575224"
     },
     {
       "seq": 14,
