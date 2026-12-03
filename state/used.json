@@ -21,7 +21,8 @@
   "q060",
   "c021",
   "q083",
-  "q035"
+  "q035",
+  "q032"
  ],
  "history": [
   {
@@ -186,6 +187,11 @@
    "slot": "manual-ig-fb:2026-12-03T20:00",
    "ig": "https://www.instagram.com/reel/DgfW30oug2y/",
    "fb": null
+  },
+  {
+   "id": "q032",
+   "kind": "reel",
+   "slot": "2026-12-03T20:00"
   }
  ],
  "reel_audio": [
@@ -311,6 +317,15 @@
    "file": "music/epic_unease.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-03T20:00",
+   "mode": "voice_music",
+   "file": "music/lobby_time.mp3",
+   "sfx": [
+    "typing",
+    "ding"
+   ]
   }
  ]
 }
