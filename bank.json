@@ -13,7 +13,7 @@
   },
   {
    "id": "q003",
-   "text": "Follow your dreams. They know a shortcut to nowhere.",
+   "text": "Follow your dreams. They moved out and left no forwarding address.",
    "reel_ok": true
   },
   {
@@ -48,13 +48,13 @@
   },
   {
    "id": "q010",
-   "text": "Your potential is limitless. Your motivation has a battery saver on.",
-   "reel_ok": false
+   "text": "Your potential is limitless. Your stamina has a fair-use policy.",
+   "reel_ok": true
   },
   {
    "id": "q011",
-   "text": "Every expert was once a beginner. Most of them quit, though.",
-   "reel_ok": false
+   "text": "Every expert was once a beginner. Now they sell the beginner's course.",
+   "reel_ok": true
   },
   {
    "id": "q012",
@@ -63,18 +63,18 @@
   },
   {
    "id": "q013",
-   "text": "Rome wasn't built in a day. You also won't finish your to-do list in one.",
-   "reel_ok": false
+   "text": "Rome wasn't built in a day. The invoice took centuries.",
+   "reel_ok": true
   },
   {
    "id": "q014",
-   "text": "Nothing is impossible. Some things are just very improbable and expensive.",
-   "reel_ok": false
+   "text": "Nothing is impossible. It just needs a form, in triplicate, by Friday.",
+   "reel_ok": true
   },
   {
    "id": "q015",
-   "text": "Think outside the box. The box has Wi-Fi, though.",
-   "reel_ok": false
+   "text": "Think outside the box. Then tick the box marked 'Other'.",
+   "reel_ok": true
   },
   {
    "id": "q016",
@@ -83,7 +83,7 @@
   },
   {
    "id": "q017",
-   "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
+   "text": "Start each day with gratitude. Your inbox has started without you.",
    "reel_ok": true
   },
   {
@@ -98,8 +98,8 @@
   },
   {
    "id": "q020",
-   "text": "Stay positive. Negative people are at least honest about the weather.",
-   "reel_ok": false
+   "text": "Stay positive. Someone has to, and your bank balance won't.",
+   "reel_ok": true
   },
   {
    "id": "q021",
@@ -123,12 +123,12 @@
   },
   {
    "id": "q025",
-   "text": "Your only limit is you. And the budget. And Mondays.",
-   "reel_ok": false
+   "text": "Your only limit is you. And Legal. And the budget. Mostly the budget.",
+   "reel_ok": true
   },
   {
    "id": "q026",
-   "text": "Today's goal: lower expectations and exceed them.",
+   "text": "Today's goal: one thing. The to-do list has submitted forty.",
    "reel_ok": true
   },
   {
@@ -143,18 +143,18 @@
   },
   {
    "id": "q029",
-   "text": "Make today count. Tomorrow will not be taking calls.",
-   "reel_ok": false
+   "text": "Make today count. Your step counter will, and it's judgemental.",
+   "reel_ok": true
   },
   {
    "id": "q030",
-   "text": "You can't pour from an empty cup. You can, however, stare at it.",
-   "reel_ok": false
+   "text": "You can't pour from an empty cup. Your manager would like you to try.",
+   "reel_ok": true
   },
   {
    "id": "q031",
-   "text": "Opportunity knocks once. It's probably a delivery guy at the wrong house.",
-   "reel_ok": false
+   "text": "Opportunity knocks once. Then sends a reminder, a survey and an upsell.",
+   "reel_ok": true
   },
   {
    "id": "q032",
@@ -173,8 +173,8 @@
   },
   {
    "id": "q035",
-   "text": "Don't count the days. Make the days count. Or count them. Nobody's checking.",
-   "reel_ok": false
+   "text": "Don't count the days. Your subscription already does, to the second.",
+   "reel_ok": true
   },
   {
    "id": "q036",
@@ -193,7 +193,7 @@
   },
   {
    "id": "q039",
-   "text": "Smile. It confuses people who were hoping you'd fail.",
+   "text": "Smile. It's in the job description, just under 'other duties'.",
    "reel_ok": true
   },
   {
@@ -208,18 +208,18 @@
   },
   {
    "id": "q042",
-   "text": "The grass is greener where you water it. Also, water bills exist.",
-   "reel_ok": false
+   "text": "The grass is always greener. The lawn-care company saw to that.",
+   "reel_ok": true
   },
   {
    "id": "q043",
-   "text": "Happiness is a choice. So is the free sample, but it's not the same.",
-   "reel_ok": false
+   "text": "Happiness is a choice. Like most choices now, it's behind a login.",
+   "reel_ok": true
   },
   {
    "id": "q044",
-   "text": "Take it one day at a time. Today is already going badly, so start with tomorrow.",
-   "reel_ok": false
+   "text": "Take it one day at a time. The bills have opted for all at once.",
+   "reel_ok": true
   },
   {
    "id": "q045",
@@ -228,18 +228,18 @@
   },
   {
    "id": "q046",
-   "text": "Pressure makes diamonds. Mostly it makes headaches, which are cheaper.",
+   "text": "Pressure makes diamonds. Mostly for the people applying it.",
    "reel_ok": true
   },
   {
    "id": "q047",
-   "text": "Chase your passion. Wear comfortable shoes. You won't catch it.",
-   "reel_ok": false
+   "text": "Chase your passion. It was last seen leaving with someone richer.",
+   "reel_ok": true
   },
   {
    "id": "q048",
-   "text": "Not all who wander are lost. Some just left their phone charger at home.",
-   "reel_ok": false
+   "text": "Not all who wander are lost. Some are looking for meeting room 4B.",
+   "reel_ok": true
   },
   {
    "id": "q049",
@@ -253,8 +253,8 @@
   },
   {
    "id": "q051",
-   "text": "You're one in a million. India has 1,400 of you.",
-   "reel_ok": false
+   "text": "You're one in a million. Unfortunately, so is your CV.",
+   "reel_ok": true
   },
   {
    "id": "q052",
@@ -263,28 +263,28 @@
   },
   {
    "id": "q053",
-   "text": "Do something today that your future self will ignore.",
-   "reel_ok": false
+   "text": "Make your future self proud. They're currently on hold.",
+   "reel_ok": true
   },
   {
    "id": "q054",
-   "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
+   "text": "Rise and grind. Coffee beans hear that too, and look at them.",
    "reel_ok": true
   },
   {
    "id": "q055",
-   "text": "You have the same 24 hours as Beyoncé. And 23 fewer assistants.",
-   "reel_ok": false
+   "text": "Everyone gets 24 hours. Some get theirs delivered, with staff.",
+   "reel_ok": true
   },
   {
    "id": "q056",
-   "text": "Plan your work and work your plan. Then ignore both on Friday.",
-   "reel_ok": false
+   "text": "Plan your work, then work your plan. The plan has been restructured.",
+   "reel_ok": true
   },
   {
    "id": "q057",
-   "text": "Teamwork makes the dream work. Mostly you, the dream, and a group project.",
-   "reel_ok": false
+   "text": "Teamwork makes the dream work. The credit goes on one name.",
+   "reel_ok": true
   },
   {
    "id": "q058",
@@ -313,13 +313,13 @@
   },
   {
    "id": "q063",
-   "text": "Productivity tip: close all 47 tabs. Open 48 more. Feel something.",
-   "reel_ok": false
+   "text": "Productivity apps: twelve ways to organise the work you aren't doing.",
+   "reel_ok": true
   },
   {
    "id": "q064",
-   "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
-   "reel_ok": false
+   "text": "Be so good they can't ignore you. They'll manage. They're professionals.",
+   "reel_ok": true
   },
   {
    "id": "q065",
@@ -328,18 +328,18 @@
   },
   {
    "id": "q066",
-   "text": "A goal without a plan is just a wish. A plan without effort is just a document.",
-   "reel_ok": false
+   "text": "A goal without a plan is a wish. A plan without a budget is a slide.",
+   "reel_ok": true
   },
   {
    "id": "q067",
-   "text": "Don't quit your daydream. It's the only thing paying you in good vibes.",
-   "reel_ok": false
+   "text": "Don't quit your daydream. It's the only job with no meetings.",
+   "reel_ok": true
   },
   {
    "id": "q068",
-   "text": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
-   "reel_ok": false
+   "text": "Set boundaries. Then watch them get scheduled over.",
+   "reel_ok": true
   },
   {
    "id": "q069",
@@ -348,8 +348,8 @@
   },
   {
    "id": "q070",
-   "text": "Be fearless. Or at least make your fear look like a calendar invite.",
-   "reel_ok": false
+   "text": "Be fearless. Except, perhaps, of 'got a minute?'",
+   "reel_ok": true
   },
   {
    "id": "q071",
@@ -358,8 +358,8 @@
   },
   {
    "id": "q072",
-   "text": "Inhale confidence. Exhale doubt. Cough, because it's dusty in here.",
-   "reel_ok": false
+   "text": "Breathe in confidence. Breathe out doubt. Hold for the next available agent.",
+   "reel_ok": true
   },
   {
    "id": "q073",
@@ -368,8 +368,8 @@
   },
   {
    "id": "q074",
-   "text": "Life is short. So is your attention span. Thanks for reading this far.",
-   "reel_ok": false
+   "text": "Life is short. The cookie banner, somehow, is longer.",
+   "reel_ok": true
   },
   {
    "id": "q075",
@@ -540,6 +540,266 @@
    "id": "q108",
    "text": "Your company has core values. They're on the wall, where they can't get involved in anything.",
    "reel_ok": false
+  },
+  {
+   "id": "q109",
+   "text": "Your out-of-office reply has a better work-life balance than you do.",
+   "reel_ok": true
+  },
+  {
+   "id": "q110",
+   "text": "The meeting ran long, like a guest who had brought his own slippers.",
+   "reel_ok": true
+  },
+  {
+   "id": "q111",
+   "text": "The new manager has a vision. It looks a lot like your weekend.",
+   "reel_ok": true
+  },
+  {
+   "id": "q112",
+   "text": "Mandatory fun starts at 4 PM. Attendance will be measured, as will joy.",
+   "reel_ok": true
+  },
+  {
+   "id": "q113",
+   "text": "'Per my last email' is corporate for 'I have kept the receipts'.",
+   "reel_ok": true
+  },
+  {
+   "id": "q114",
+   "text": "Team-building worked. Everyone now agrees about the team-building.",
+   "reel_ok": true
+  },
+  {
+   "id": "q115",
+   "text": "Your manager has an open-door policy and a closed-mind procedure.",
+   "reel_ok": true
+  },
+  {
+   "id": "q116",
+   "text": "A pizza party is how a company says 'thank you' without saying 'raise'.",
+   "reel_ok": true
+  },
+  {
+   "id": "q117",
+   "text": "The strategy deck had forty slides and one idea, which was the logo.",
+   "reel_ok": true
+  },
+  {
+   "id": "q118",
+   "text": "Every 'quick sync' is a long ask wearing a small hat.",
+   "reel_ok": true
+  },
+  {
+   "id": "q119",
+   "text": "'We're all in this together', wrote the CEO, from somewhere warmer.",
+   "reel_ok": true
+  },
+  {
+   "id": "q120",
+   "text": "The office plant got promoted. It now has a bigger pot.",
+   "reel_ok": true
+  },
+  {
+   "id": "q121",
+   "text": "The all-hands meeting was a success. Several hands were present.",
+   "reel_ok": true
+  },
+  {
+   "id": "q122",
+   "text": "The reorg plan was as clear as a group chat about splitting the bill.",
+   "reel_ok": true
+  },
+  {
+   "id": "q123",
+   "text": "'No problem at all,' you say, the way a kettle says it's fine.",
+   "reel_ok": true
+  },
+  {
+   "id": "q124",
+   "text": "Life is a journey. Mostly the part where you wait for the replacement bus.",
+   "reel_ok": true
+  },
+  {
+   "id": "q125",
+   "text": "Adulthood: realising the grown-ups were also guessing, just with a mortgage.",
+   "reel_ok": true
+  },
+  {
+   "id": "q126",
+   "text": "Your phone knows you better than anyone, and it's selling the notes.",
+   "reel_ok": true
+  },
+  {
+   "id": "q127",
+   "text": "Every app wants to be your friend. Friends rarely bill monthly.",
+   "reel_ok": true
+  },
+  {
+   "id": "q128",
+   "text": "The universe is vast, ancient and indifferent. Rather like the help desk.",
+   "reel_ok": true
+  },
+  {
+   "id": "q129",
+   "text": "Starlight takes millennia to reach you. Your refund, slightly longer.",
+   "reel_ok": true
+  },
+  {
+   "id": "q130",
+   "text": "The brain is the most complex thing in the universe. Mine stores jingles.",
+   "reel_ok": true
+  },
+  {
+   "id": "q131",
+   "text": "Your password must contain a capital, a symbol and the soul of a poet.",
+   "reel_ok": true
+  },
+  {
+   "id": "q132",
+   "text": "'We value your privacy,' said the cookie banner, like a pickpocket.",
+   "reel_ok": true
+  },
+  {
+   "id": "q133",
+   "text": "The gym membership is going well. It hasn't seen me, and it's thriving.",
+   "reel_ok": true
+  },
+  {
+   "id": "q134",
+   "text": "Self-improvement is a booming industry. The self remains roughly the same.",
+   "reel_ok": true
+  },
+  {
+   "id": "q135",
+   "text": "Your rent went up. The ceiling, regrettably, did not.",
+   "reel_ok": true
+  },
+  {
+   "id": "q136",
+   "text": "'Cosy', said the listing. 'Cupboard', said the tape measure.",
+   "reel_ok": true
+  },
+  {
+   "id": "q137",
+   "text": "Your bank cares about you. It says so in the fee notification.",
+   "reel_ok": true
+  },
+  {
+   "id": "q138",
+   "text": "Interest rates went up. Interest in your savings did not.",
+   "reel_ok": true
+  },
+  {
+   "id": "q139",
+   "text": "Influencers wake at 5 AM, journal, meditate, then film it. Twice.",
+   "reel_ok": true
+  },
+  {
+   "id": "q140",
+   "text": "Hustle culture: working weekends for a man who owns a weekend home.",
+   "reel_ok": true
+  },
+  {
+   "id": "q141",
+   "text": "The economy is resilient. You, it has been decided, will be the resilience.",
+   "reel_ok": true
+  },
+  {
+   "id": "q142",
+   "text": "Your subscription renews automatically. Your enthusiasm does not.",
+   "reel_ok": true
+  },
+  {
+   "id": "q143",
+   "text": "Dinner parties are job interviews with dessert.",
+   "reel_ok": true
+  },
+  {
+   "id": "q144",
+   "text": "Hope is the thing with feathers. Insurance is the thing with exclusions.",
+   "reel_ok": true
+  },
+  {
+   "id": "q145",
+   "text": "Nostalgia is the past with the prices taken out.",
+   "reel_ok": true
+  },
+  {
+   "id": "q146",
+   "text": "The weekend was lovely. It lasted roughly as long as a sneeze.",
+   "reel_ok": true
+  },
+  {
+   "id": "q147",
+   "text": "Sunday evening is just Monday doing a soundcheck.",
+   "reel_ok": true
+  },
+  {
+   "id": "q148",
+   "text": "Happiness can't be bought. It can be leased, subject to conditions.",
+   "reel_ok": true
+  },
+  {
+   "id": "q149",
+   "text": "Fortune favours the bold. Fortune's lawyers favour the small print.",
+   "reel_ok": true
+  },
+  {
+   "id": "q150",
+   "text": "Patience is a virtue. It's also your airline's entire business model.",
+   "reel_ok": true
+  },
+  {
+   "id": "q151",
+   "text": "Your data has travelled more than you have this year.",
+   "reel_ok": true
+  },
+  {
+   "id": "q152",
+   "text": "Seize the day. The day has a strict returns policy.",
+   "reel_ok": true
+  },
+  {
+   "id": "q153",
+   "text": "'Thank you for holding,' said the recording, with the warmth of a parking meter.",
+   "reel_ok": true
+  },
+  {
+   "id": "q154",
+   "text": "Every 'limited time offer' has been limited since about 2009.",
+   "reel_ok": true
+  },
+  {
+   "id": "q155",
+   "text": "Same price, fewer crisps. The bag has never looked happier.",
+   "reel_ok": true
+  },
+  {
+   "id": "q156",
+   "text": "Early adopters pay double to find the bugs for everyone else.",
+   "reel_ok": true
+  },
+  {
+   "id": "q157",
+   "text": "New Year's resolutions are January's opening offer.",
+   "reel_ok": true
+  },
+  {
+   "id": "q158",
+   "text": "The house is a forever home. The mortgage agrees: forever.",
+   "reel_ok": true
+  },
+  {
+   "id": "q159",
+   "text": "Experts say rest is vital. The experts are not hiring.",
+   "reel_ok": true
+  },
+  {
+   "id": "q160",
+   "text": "Online reviews: four stars from people who were paid in a fifth.",
+   "reel_ok": true
   }
  ],
  "carousels": [

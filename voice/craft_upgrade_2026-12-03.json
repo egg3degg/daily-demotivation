@@ -1,0 +1,619 @@
+{
+ "date": "2026-12-03",
+ "reworked": [
+  {
+   "id": "q003",
+   "before": "Follow your dreams. They know a shortcut to nowhere.",
+   "after": "Follow your dreams. They moved out and left no forwarding address.",
+   "technique": "precise mundane detail",
+   "work": false
+  },
+  {
+   "id": "q010",
+   "before": "Your potential is limitless. Your motivation has a battery saver on.",
+   "after": "Your potential is limitless. Your stamina has a fair-use policy.",
+   "technique": "jargon transplant",
+   "work": false
+  },
+  {
+   "id": "q011",
+   "before": "Every expert was once a beginner. Most of them quit, though.",
+   "after": "Every expert was once a beginner. Now they sell the beginner's course.",
+   "technique": "reversal, punch up at gurus",
+   "work": false
+  },
+  {
+   "id": "q013",
+   "before": "Rome wasn't built in a day. You also won't finish your to-do list in one.",
+   "after": "Rome wasn't built in a day. The invoice took centuries.",
+   "technique": "proverb setup, bathos",
+   "work": false
+  },
+  {
+   "id": "q014",
+   "before": "Nothing is impossible. Some things are just very improbable and expensive.",
+   "after": "Nothing is impossible. It just needs a form, in triplicate, by Friday.",
+   "technique": "bureaucratic logic",
+   "work": true
+  },
+  {
+   "id": "q015",
+   "before": "Think outside the box. The box has Wi-Fi, though.",
+   "after": "Think outside the box. Then tick the box marked 'Other'.",
+   "technique": "literalism, bureaucratic logic",
+   "work": true
+  },
+  {
+   "id": "q017",
+   "before": "Start each day with gratitude. Mainly that the alarm can't fire you.",
+   "after": "Start each day with gratitude. Your inbox has started without you.",
+   "technique": "misdirection",
+   "work": true
+  },
+  {
+   "id": "q020",
+   "before": "Stay positive. Negative people are at least honest about the weather.",
+   "after": "Stay positive. Someone has to, and your bank balance won't.",
+   "technique": "personified system",
+   "work": false
+  },
+  {
+   "id": "q025",
+   "before": "Your only limit is you. And the budget. And Mondays.",
+   "after": "Your only limit is you. And Legal. And the budget. Mostly the budget.",
+   "technique": "rule of three plus tag",
+   "work": true
+  },
+  {
+   "id": "q026",
+   "before": "Today's goal: lower expectations and exceed them.",
+   "after": "Today's goal: one thing. The to-do list has submitted forty.",
+   "technique": "bureaucratic personification",
+   "work": false
+  },
+  {
+   "id": "q029",
+   "before": "Make today count. Tomorrow will not be taking calls.",
+   "after": "Make today count. Your step counter will, and it's judgemental.",
+   "technique": "personified gadget, last-word sting",
+   "work": false
+  },
+  {
+   "id": "q030",
+   "before": "You can't pour from an empty cup. You can, however, stare at it.",
+   "after": "You can't pour from an empty cup. Your manager would like you to try.",
+   "technique": "proverb setup, punch up",
+   "work": true
+  },
+  {
+   "id": "q031",
+   "before": "Opportunity knocks once. It's probably a delivery guy at the wrong house.",
+   "after": "Opportunity knocks once. Then sends a reminder, a survey and an upsell.",
+   "technique": "escalation, rule of three",
+   "work": false
+  },
+  {
+   "id": "q035",
+   "before": "Don't count the days. Make the days count. Or count them. Nobody's checking.",
+   "after": "Don't count the days. Your subscription already does, to the second.",
+   "technique": "precise detail",
+   "work": false
+  },
+  {
+   "id": "q039",
+   "before": "Smile. It confuses people who were hoping you'd fail.",
+   "after": "Smile. It's in the job description, just under 'other duties'.",
+   "technique": "corporate literalism",
+   "work": true
+  },
+  {
+   "id": "q042",
+   "before": "The grass is greener where you water it. Also, water bills exist.",
+   "after": "The grass is always greener. The lawn-care company saw to that.",
+   "technique": "follow the money, last-word reveal",
+   "work": false
+  },
+  {
+   "id": "q043",
+   "before": "Happiness is a choice. So is the free sample, but it's not the same.",
+   "after": "Happiness is a choice. Like most choices now, it's behind a login.",
+   "technique": "bathos",
+   "work": false
+  },
+  {
+   "id": "q044",
+   "before": "Take it one day at a time. Today is already going badly, so start with tomorrow.",
+   "after": "Take it one day at a time. The bills have opted for all at once.",
+   "technique": "antithesis",
+   "work": false
+  },
+  {
+   "id": "q046",
+   "before": "Pressure makes diamonds. Mostly it makes headaches, which are cheaper.",
+   "after": "Pressure makes diamonds. Mostly for the people applying it.",
+   "technique": "reversal, punch up",
+   "work": false
+  },
+  {
+   "id": "q047",
+   "before": "Chase your passion. Wear comfortable shoes. You won't catch it.",
+   "after": "Chase your passion. It was last seen leaving with someone richer.",
+   "technique": "personification, understatement",
+   "work": false
+  },
+  {
+   "id": "q048",
+   "before": "Not all who wander are lost. Some just left their phone charger at home.",
+   "after": "Not all who wander are lost. Some are looking for meeting room 4B.",
+   "technique": "quote setup, precise mundane detail",
+   "work": true
+  },
+  {
+   "id": "q051",
+   "before": "You're one in a million. India has 1,400 of you.",
+   "after": "You're one in a million. Unfortunately, so is your CV.",
+   "technique": "reversal",
+   "work": true
+  },
+  {
+   "id": "q053",
+   "before": "Do something today that your future self will ignore.",
+   "after": "Make your future self proud. They're currently on hold.",
+   "technique": "bathos",
+   "work": false
+  },
+  {
+   "id": "q054",
+   "before": "Rise and grind. Or rise and scroll. The outcome is similar.",
+   "after": "Rise and grind. Coffee beans hear that too, and look at them.",
+   "technique": "literalism, absurd turn",
+   "work": false
+  },
+  {
+   "id": "q055",
+   "before": "You have the same 24 hours as Beyoncé. And 23 fewer assistants.",
+   "after": "Everyone gets 24 hours. Some get theirs delivered, with staff.",
+   "technique": "reveal in last words, punch up",
+   "work": false
+  },
+  {
+   "id": "q056",
+   "before": "Plan your work and work your plan. Then ignore both on Friday.",
+   "after": "Plan your work, then work your plan. The plan has been restructured.",
+   "technique": "corporate deflation",
+   "work": true
+  },
+  {
+   "id": "q057",
+   "before": "Teamwork makes the dream work. Mostly you, the dream, and a group project.",
+   "after": "Teamwork makes the dream work. The credit goes on one name.",
+   "technique": "antithesis, punch up",
+   "work": true
+  },
+  {
+   "id": "q063",
+   "before": "Productivity tip: close all 47 tabs. Open 48 more. Feel something.",
+   "after": "Productivity apps: twelve ways to organise the work you aren't doing.",
+   "technique": "precise number, reversal",
+   "work": false
+  },
+  {
+   "id": "q064",
+   "before": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
+   "after": "Be so good they can't ignore you. They'll manage. They're professionals.",
+   "technique": "understatement",
+   "work": true
+  },
+  {
+   "id": "q066",
+   "before": "A goal without a plan is just a wish. A plan without effort is just a document.",
+   "after": "A goal without a plan is a wish. A plan without a budget is a slide.",
+   "technique": "Wildean antithesis",
+   "work": true
+  },
+  {
+   "id": "q067",
+   "before": "Don't quit your daydream. It's the only thing paying you in good vibes.",
+   "after": "Don't quit your daydream. It's the only job with no meetings.",
+   "technique": "reframe",
+   "work": true
+  },
+  {
+   "id": "q068",
+   "before": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
+   "after": "Set boundaries. Then watch them get scheduled over.",
+   "technique": "literalism",
+   "work": true
+  },
+  {
+   "id": "q070",
+   "before": "Be fearless. Or at least make your fear look like a calendar invite.",
+   "after": "Be fearless. Except, perhaps, of 'got a minute?'",
+   "technique": "suppressed dread, last-word sting",
+   "work": true
+  },
+  {
+   "id": "q072",
+   "before": "Inhale confidence. Exhale doubt. Cough, because it's dusty in here.",
+   "after": "Breathe in confidence. Breathe out doubt. Hold for the next available agent.",
+   "technique": "bathos, register clash",
+   "work": false
+  },
+  {
+   "id": "q074",
+   "before": "Life is short. So is your attention span. Thanks for reading this far.",
+   "after": "Life is short. The cookie banner, somehow, is longer.",
+   "technique": "precise mundane detail",
+   "work": false
+  }
+ ],
+ "added": [
+  {
+   "id": "q109",
+   "text": "Your out-of-office reply has a better work-life balance than you do.",
+   "technique": "personification",
+   "work": true
+  },
+  {
+   "id": "q110",
+   "text": "The meeting ran long, like a guest who had brought his own slippers.",
+   "technique": "Wodehouse simile",
+   "work": true
+  },
+  {
+   "id": "q111",
+   "text": "The new manager has a vision. It looks a lot like your weekend.",
+   "technique": "reveal",
+   "work": true
+  },
+  {
+   "id": "q112",
+   "text": "Mandatory fun starts at 4 PM. Attendance will be measured, as will joy.",
+   "technique": "bureaucratic logic",
+   "work": true
+  },
+  {
+   "id": "q113",
+   "text": "'Per my last email' is corporate for 'I have kept the receipts'.",
+   "technique": "euphemism-bust",
+   "work": true
+  },
+  {
+   "id": "q114",
+   "text": "Team-building worked. Everyone now agrees about the team-building.",
+   "technique": "reversal",
+   "work": true
+  },
+  {
+   "id": "q115",
+   "text": "Your manager has an open-door policy and a closed-mind procedure.",
+   "technique": "Wildean antithesis",
+   "work": true
+  },
+  {
+   "id": "q116",
+   "text": "A pizza party is how a company says 'thank you' without saying 'raise'.",
+   "technique": "euphemism-bust",
+   "work": true
+  },
+  {
+   "id": "q117",
+   "text": "The strategy deck had forty slides and one idea, which was the logo.",
+   "technique": "precise detail, bathos",
+   "work": true
+  },
+  {
+   "id": "q118",
+   "text": "Every 'quick sync' is a long ask wearing a small hat.",
+   "technique": "Wodehouse personification",
+   "work": true
+  },
+  {
+   "id": "q119",
+   "text": "'We're all in this together', wrote the CEO, from somewhere warmer.",
+   "technique": "understatement, punch up",
+   "work": true
+  },
+  {
+   "id": "q120",
+   "text": "The office plant got promoted. It now has a bigger pot.",
+   "technique": "bathos",
+   "work": true
+  },
+  {
+   "id": "q121",
+   "text": "The all-hands meeting was a success. Several hands were present.",
+   "technique": "British understatement",
+   "work": true
+  },
+  {
+   "id": "q122",
+   "text": "The reorg plan was as clear as a group chat about splitting the bill.",
+   "technique": "elaborate polite simile",
+   "work": true
+  },
+  {
+   "id": "q123",
+   "text": "'No problem at all,' you say, the way a kettle says it's fine.",
+   "technique": "suppressed rage simile",
+   "work": false
+  },
+  {
+   "id": "q124",
+   "text": "Life is a journey. Mostly the part where you wait for the replacement bus.",
+   "technique": "bathos",
+   "work": false
+  },
+  {
+   "id": "q125",
+   "text": "Adulthood: realising the grown-ups were also guessing, just with a mortgage.",
+   "technique": "reveal",
+   "work": false
+  },
+  {
+   "id": "q126",
+   "text": "Your phone knows you better than anyone, and it's selling the notes.",
+   "technique": "punch up at tech",
+   "work": false
+  },
+  {
+   "id": "q127",
+   "text": "Every app wants to be your friend. Friends rarely bill monthly.",
+   "technique": "antithesis",
+   "work": false
+  },
+  {
+   "id": "q128",
+   "text": "The universe is vast, ancient and indifferent. Rather like the help desk.",
+   "technique": "cosmic deflation",
+   "work": false
+  },
+  {
+   "id": "q129",
+   "text": "Starlight takes millennia to reach you. Your refund, slightly longer.",
+   "technique": "cosmic deflation",
+   "work": false
+  },
+  {
+   "id": "q130",
+   "text": "The brain is the most complex thing in the universe. Mine stores jingles.",
+   "technique": "cosmic deflation, self-deprecation",
+   "work": false
+  },
+  {
+   "id": "q131",
+   "text": "Your password must contain a capital, a symbol and the soul of a poet.",
+   "technique": "escalation, rule of three",
+   "work": false
+  },
+  {
+   "id": "q132",
+   "text": "'We value your privacy,' said the cookie banner, like a pickpocket.",
+   "technique": "Wodehouse simile",
+   "work": false
+  },
+  {
+   "id": "q133",
+   "text": "The gym membership is going well. It hasn't seen me, and it's thriving.",
+   "technique": "reversal",
+   "work": false
+  },
+  {
+   "id": "q134",
+   "text": "Self-improvement is a booming industry. The self remains roughly the same.",
+   "technique": "Wildean inversion",
+   "work": false
+  },
+  {
+   "id": "q135",
+   "text": "Your rent went up. The ceiling, regrettably, did not.",
+   "technique": "British understatement",
+   "work": false
+  },
+  {
+   "id": "q136",
+   "text": "'Cosy', said the listing. 'Cupboard', said the tape measure.",
+   "technique": "dialogue antithesis",
+   "work": false
+  },
+  {
+   "id": "q137",
+   "text": "Your bank cares about you. It says so in the fee notification.",
+   "technique": "last-word sting",
+   "work": false
+  },
+  {
+   "id": "q138",
+   "text": "Interest rates went up. Interest in your savings did not.",
+   "technique": "pun, antithesis",
+   "work": false
+  },
+  {
+   "id": "q139",
+   "text": "Influencers wake at 5 AM, journal, meditate, then film it. Twice.",
+   "technique": "tag",
+   "work": false
+  },
+  {
+   "id": "q140",
+   "text": "Hustle culture: working weekends for a man who owns a weekend home.",
+   "technique": "punch up, reveal",
+   "work": false
+  },
+  {
+   "id": "q141",
+   "text": "The economy is resilient. You, it has been decided, will be the resilience.",
+   "technique": "bureaucratic passive voice",
+   "work": false
+  },
+  {
+   "id": "q142",
+   "text": "Your subscription renews automatically. Your enthusiasm does not.",
+   "technique": "Wildean antithesis",
+   "work": false
+  },
+  {
+   "id": "q143",
+   "text": "Dinner parties are job interviews with dessert.",
+   "technique": "reframe",
+   "work": false
+  },
+  {
+   "id": "q144",
+   "text": "Hope is the thing with feathers. Insurance is the thing with exclusions.",
+   "technique": "borrowed setup, antithesis",
+   "work": false
+  },
+  {
+   "id": "q145",
+   "text": "Nostalgia is the past with the prices taken out.",
+   "technique": "epigram",
+   "work": false
+  },
+  {
+   "id": "q146",
+   "text": "The weekend was lovely. It lasted roughly as long as a sneeze.",
+   "technique": "simile, understatement",
+   "work": false
+  },
+  {
+   "id": "q147",
+   "text": "Sunday evening is just Monday doing a soundcheck.",
+   "technique": "personification",
+   "work": false
+  },
+  {
+   "id": "q148",
+   "text": "Happiness can't be bought. It can be leased, subject to conditions.",
+   "technique": "legalese",
+   "work": false
+  },
+  {
+   "id": "q149",
+   "text": "Fortune favours the bold. Fortune's lawyers favour the small print.",
+   "technique": "proverb setup, escalation",
+   "work": false
+  },
+  {
+   "id": "q150",
+   "text": "Patience is a virtue. It's also your airline's entire business model.",
+   "technique": "reframe, punch up",
+   "work": false
+  },
+  {
+   "id": "q151",
+   "text": "Your data has travelled more than you have this year.",
+   "technique": "precise mundane",
+   "work": false
+  },
+  {
+   "id": "q152",
+   "text": "Seize the day. The day has a strict returns policy.",
+   "technique": "jargon transplant",
+   "work": false
+  },
+  {
+   "id": "q153",
+   "text": "'Thank you for holding,' said the recording, with the warmth of a parking meter.",
+   "technique": "Wodehouse simile",
+   "work": false
+  },
+  {
+   "id": "q154",
+   "text": "Every 'limited time offer' has been limited since about 2009.",
+   "technique": "precise detail",
+   "work": false
+  },
+  {
+   "id": "q155",
+   "text": "Same price, fewer crisps. The bag has never looked happier.",
+   "technique": "personification",
+   "work": false
+  },
+  {
+   "id": "q156",
+   "text": "Early adopters pay double to find the bugs for everyone else.",
+   "technique": "reveal",
+   "work": false
+  },
+  {
+   "id": "q157",
+   "text": "New Year's resolutions are January's opening offer.",
+   "technique": "jargon transplant",
+   "work": false
+  },
+  {
+   "id": "q158",
+   "text": "The house is a forever home. The mortgage agrees: forever.",
+   "technique": "repetition, last-word sting",
+   "work": false
+  },
+  {
+   "id": "q159",
+   "text": "Experts say rest is vital. The experts are not hiring.",
+   "technique": "misdirection",
+   "work": false
+  },
+  {
+   "id": "q160",
+   "text": "Online reviews: four stars from people who were paid in a fifth.",
+   "technique": "reveal",
+   "work": false
+  }
+ ],
+ "work_ids_all": [
+  "q004",
+  "q007",
+  "q008",
+  "q009",
+  "q014",
+  "q015",
+  "q017",
+  "q022",
+  "q025",
+  "q030",
+  "q032",
+  "q034",
+  "q037",
+  "q038",
+  "q039",
+  "q048",
+  "q051",
+  "q056",
+  "q057",
+  "q060",
+  "q064",
+  "q066",
+  "q067",
+  "q068",
+  "q070",
+  "q075",
+  "q076",
+  "q077",
+  "q080",
+  "q083",
+  "q087",
+  "q088",
+  "q089",
+  "q091",
+  "q093",
+  "q096",
+  "q097",
+  "q100",
+  "q108",
+  "q109",
+  "q110",
+  "q111",
+  "q112",
+  "q113",
+  "q114",
+  "q115",
+  "q116",
+  "q117",
+  "q118",
+  "q119",
+  "q120",
+  "q121",
+  "q122"
+ ]
+}

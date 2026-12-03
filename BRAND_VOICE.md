@@ -18,12 +18,18 @@ pretty lies; we sell the receipt.
 
 ## Voice rules
 1. **Deadpan.** State it flatly, like a weather report. No exclamation marks, no "lol", no emoji in the line itself.
-2. **Short.** One or two sentences. Reels: at most 80 characters. Posters: at most 110.
+2. **Short, and turn early.** One or two sentences. Reels: at most 80 characters (aim for 45-65). Posters: at most 110.
+   On a reel the turn must land inside the first 2 seconds of reading: setup of 2-6 words, full stop, then the twist.
 3. **Plain words.** Say "your salary", not "compensation". We bust euphemisms; we don't make new ones.
 4. **Specific beats general.** "6-8 weeks for the automated rejection" beats "rejection is hard".
 5. **Punch word last.** The word that makes it funny goes at the very end. Nothing after it.
 6. **Truth first, joke second.** If the line isn't true, it isn't ours. Exaggerate the size, never the fact.
-7. **Indian and global.** Rupees, EMIs, rent, group chats, traffic, chai: local detail, universal truth. No in-jokes that need explaining.
+7. **Universal.** Global English for 18-35s anywhere: rent, inboxes, subscriptions, group chats, meetings, banks. No country-specific
+   money, slang, places or institutions (no rupees, EMIs, chai or local in-jokes). If it needs a passport, cut it.
+8. **Work is a quarter of the diet.** About 25% of the bank (and of the posting mix) is work/office humour; the rest is money,
+   tech, adulthood, wellness culture and the universe at large.
+9. **Classy, not cheap.** Wit over volume. No toilet humour, no swearing in the line, no punching at looks, bodies or groups.
+   If a line would embarrass you read aloud at a nice dinner, it's cheap; if it would get a slow smile, it's ours.
 
 ## Craft we study (techniques, not material)
 | Technique | What it is | Studied in |
@@ -57,6 +63,38 @@ Sources:
 Also studied for stance only: Doug Stanhope (unflinching honesty), Bill Hicks (comic as social critic). Their darker
 subject matter (suicide, addiction) is exactly what we do NOT use.
 
+## Craft toolkit: classic British humour (techniques, not material; added 2026-12-03)
+Studied for *how* the jokes work, never for lines. Every example below is our own and is in (or was written for) our bank.
+Never copy or closely paraphrase a line from these writers; `voice_check.py` and the no-copying rule still apply.
+
+| Technique | How it works | Studied in | Our example |
+|---|---|---|---|
+| **The over-built simile** | Compare something ordinary to something absurdly specific; the precise detail ("his own slippers") makes the image land | P.G. Wodehouse | "The meeting ran long, like a guest who had brought his own slippers." |
+| **Understatement (litotes)** | Describe a disaster in a calm, tiny phrase. The gap between event and phrasing is the joke | British understatement; Wodehouse's Jeeves | "The all-hands meeting was a success. Several hands were present." |
+| **Bureaucratic logic** | Treat a silly premise with full official seriousness: forms, triplicate, policies, measured attendance | Monty Python | "Mandatory fun starts at 4 PM. Attendance will be measured, as will joy." |
+| **Escalation** | Each item is a bit more ridiculous than the last; stop at the peak | Monty Python | "Opportunity knocks once. Then sends a reminder, a survey and an upsell." |
+| **Cosmic deflation (bathos)** | Start vast (the universe, starlight, evolution), land on something petty and mundane | Douglas Adams | "The universe is vast, ancient and indifferent. Rather like the help desk." |
+| **Precise mundane detail** | The exact, boring specific (a room number, a year, "to the second") is funnier than a general word | Douglas Adams | "Not all who wander are lost. Some are looking for meeting room 4B." |
+| **The elaborate polite insult** | A courteous, inventive comparison aimed at a *system or plan*, never at a person | Blackadder | "The reorg plan was as clear as a group chat about splitting the bill." |
+| **Politeness under strain** | Calm words with rage audible underneath; the viewer hears what isn't said | Fawlty Towers | "'No problem at all,' you say, the way a kettle says it's fine." |
+| **Corporate self-delusion** | Report what the institution believes about itself, flatly, and let the gap show | The Office (UK) | "Team-building worked. Everyone now agrees about the team-building." |
+| **Epigram inversion** | Take a familiar saying or pairing, keep its shape, swap one half to reveal the truth | Oscar Wilde | "Your manager has an open-door policy and a closed-mind procedure." |
+| **Antithesis** | Two balanced halves; the second undercuts the first | Wilde | "Your subscription renews automatically. Your enthusiasm does not." |
+| **Sting in the last word** | Build a neat, harmless sentence, then let the final word or two do all the damage | Dorothy Parker | "Your bank cares about you. It says so in the fee notification." |
+| **Rule of three, broken** | Two items set the pattern, the third (or a tag after it) breaks it | Python, Parker's catalogues | "Your password must contain a capital, a symbol and the soul of a poet." |
+
+### Timing rules for reels (the 2-second rule)
+- **Setup in 2-6 words**, then a full stop. The viewer reads it in under a second. ("Seize the day." "Rise and grind.")
+- **The turn starts in the next 2-4 words.** The reveal must be visible within ~2 seconds; the remainder only sharpens it.
+- **Punch word last.** Nothing after the laugh: no "though", no "lol", no explanation. Cut trailing clauses.
+- **One turn per line.** A tag (one extra short beat) is allowed only if it is funnier than the line without it.
+- **Long line? Split or cut.** If the line is over ~65 characters, it is a poster, not a reel.
+
+### What makes a line weak (rework triggers)
+Flat (no turn), cliché twist the internet already did, cheap (bodily, mean, shouty), country-specific, too long,
+the turn arrives in the second half, or the joke is on the viewer instead of the system.
+Before/after record of the 2026-12-03 rework: `voice/craft_upgrade_2026-12-03.json`.
+
 ## Technique checklist (every line must pass)
 - [ ] Is it **true**? Would a tired adult nod before they laugh?
 - [ ] Does it **punch up** (a system, a profiteer, a jargon) or at most at our shared selves?
@@ -65,7 +103,8 @@ subject matter (suicide, addiction) is exactly what we do NOT use.
 - [ ] Can a word go? (Compress.)
 - [ ] Is it **ours**? Passes `python3 voice_check.py "line"` and doesn't echo a joke you've heard before.
 - [ ] Zero self-harm, suicide, illness, identity, partisan politics or religion.
-- [ ] Reel line under 80 characters; reads aloud in under 6 seconds.
+- [ ] Reel line under 80 characters; reads aloud in under 6 seconds; the turn is visible within 2 seconds.
+- [ ] Universal (no country-specific detail) and classy (no cheap shots).
 
 ## Do / Don't
 | Do | Don't |
