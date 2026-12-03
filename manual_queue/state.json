@@ -484,10 +484,10 @@
       "kind": "reel",
       "folder": "015_q035",
       "planned": "2026-12-03T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgfW30oug2y/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-03T20:06:07+05:30",
       "text": "Don't count the days. Just the ones until payday.",
       "caption_chars": 383,
       "files": [
@@ -500,7 +500,8 @@
         "sfx": [],
         "voice": null,
         "seconds": 7
-      }
+      },
+      "ig_id": "18136125703752922"
     },
     {
       "seq": 16,

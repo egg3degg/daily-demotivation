@@ -20,7 +20,8 @@
   "q047",
   "q060",
   "c021",
-  "q083"
+  "q083",
+  "q035"
  ],
  "history": [
   {
@@ -177,6 +178,14 @@
    "slot": "manual-ig-fb:2026-12-03T14:00",
    "ig": "https://www.instagram.com/reel/DgeO7WGCbXZ/",
    "fb": "https://www.facebook.com/reel/2255753535362981/"
+  },
+  {
+   "id": "q035",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-03T20:00",
+   "ig": "https://www.instagram.com/reel/DgfW30oug2y/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -295,6 +304,13 @@
    "file": "music/gymnopedie_no_1.mp3",
    "sfx": [],
    "format": "voice_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-03T20:00",
+   "mode": "music_only",
+   "file": "music/epic_unease.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
