@@ -7,9 +7,11 @@ Each slot is a reel (Shorts need video). Instagram and Facebook are posted from 
   python3 autopilot.py --plan 14       # print the next N days' format rotation (no rendering)
   python3 autopilot.py --slot 2026-11-28T21:50 --kind reel --item q019 --audio '{"mode":"voice_music","voice":"narrator","track":"Sad Trio","sfx":["tick","record_scratch"]}' --live
                                        # one-off launch post with a fixed item and audio plan
-While Meta secrets are missing, only YouTube posts (reel slots); quote/carousel slots are skipped without using up the quote.
-Idempotent: per-slot, per-platform receipts in state/published.json, so retries (extra cron runs) never double-post.
-Secrets come ONLY from env: META_PAGE_TOKEN IG_USER_ID FB_PAGE_ID | YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN | GEMINI_API_KEY (refill only)."""
+YOUTUBE ONLY: Instagram and Facebook are owned by tools/meta_ci.py (meta-post.yml). This script never posts to Meta.
+Idempotent: per-slot receipts in state/published.json are written to disk BEFORE the upload (item) and IMMEDIATELY after it
+(video id), and tools/save_state.py commits them with retries, so a retry never uploads the same slot or quote twice. As a last
+guard, the channel's recent uploads are checked for the same title before any upload.
+Secrets come ONLY from env: YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN | GEMINI_API_KEY (refill only)."""
 import argparse, json, os, random, sys, datetime as dt, traceback
 ROOT = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ROOT)
 import generate as g
@@ -40,8 +42,14 @@ def due_slot(now, window_min=None):
         if t <= now and (window_min is None or now < t + dt.timedelta(minutes=window_min)): due = (now.date(), s)
     return due
 
+def reserved_ids():
+    """Quote ids already planned in the IG/FB queue: never pick them for YouTube (that made the same line post twice)."""
+    p = os.path.join(ROOT, "manual_queue", "state.json")
+    try: return {it["qid"] for it in json.load(open(p)).get("items", []) if it.get("qid")}
+    except Exception: return set()
+
 def pick(kind, key, bank, state):
-    used = set(state["used"])
+    used = set(state["used"]) | reserved_ids()
     pool = bank["carousels"] if kind == "carousel" else [q for q in bank["quotes"] if kind == "quote" or g.reel_ok(q)]
     free = [x for x in pool if x["id"] not in used]
     if not free:
@@ -50,32 +58,28 @@ def pick(kind, key, bank, state):
     return random.Random(key).choice(sorted(free, key=lambda x: x["id"]))
 
 def platforms(kind):
+    """YouTube only. Instagram/Facebook are posted by tools/meta_ci.py, never from here."""
     e = os.environ
-    ig = all(e.get(k) for k in ("META_PAGE_TOKEN", "IG_USER_ID")); fb = all(e.get(k) for k in ("META_PAGE_TOKEN", "FB_PAGE_ID"))
     yt = kind == "reel" and all(e.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
-    return [n for n, ok in (("ig", ig), ("fb", fb), ("yt", yt)) if ok]
+    return ["yt"] if yt else []
 
-def post_all(kind, item, files, cap, yt_title, key, rec, live):
-    e = os.environ; errs = []
+def post_all(kind, item, files, cap, yt_title, key, rec, live, persist=lambda: None):
+    errs = []
     def step(name, fn):
         if name in rec: return
-        try: rec[name] = fn()
+        try:
+            rec[name] = fn()
+            persist()   # video id hits disk before anything else can fail
         except Exception as ex: errs.append(f"{name}: {type(ex).__name__}: {str(ex)[:300]}"); print("ERROR", errs[-1], file=sys.stderr)
-    plan = platforms(kind); ig_ok, fb_ok, yt_ok = "ig" in plan, "fb" in plan, "yt" in plan
-    print(f"[{key}] {kind} {item['id']} -> {plan or 'NO PLATFORMS (secrets missing)'}")
+    plan = platforms(kind)
+    print(f"[{key}] {kind} {item['id']} -> {plan or 'NO PLATFORMS (YouTube secrets missing or not a reel)'}")
     if not live: print("   DRY-RUN: files", [os.path.basename(f) for f in files]); return errs
-    import meta_pub as M
-    tok = e.get("META_PAGE_TOKEN")
-    if ig_ok:
-        if kind == "reel": step("ig", lambda: M.ig_reel(files[0], cap, e["IG_USER_ID"], tok))
-        else:
-            import media_branch
-            urls = media_branch.publish(files, key.replace(":", ""), ROOT) if "ig" not in rec else []
-            step("ig", lambda: M.ig_image(urls[0], cap, e["IG_USER_ID"], tok) if kind == "quote" else M.ig_carousel(urls, cap, e["IG_USER_ID"], tok))
-    if fb_ok: step("fb", lambda: M.fb_reel(files[0], cap, e["FB_PAGE_ID"], tok) if kind == "reel" else M.fb_photos(files, cap, e["FB_PAGE_ID"], tok))
-    if yt_ok:
+    if "yt" in plan:
         import yt_upload
         def yt():
+            dup = yt_upload.find_recent_upload(yt_title)
+            if dup:
+                print(f"   YOUTUBE: already uploaded as https://youtube.com/shorts/{dup} (same title in recent uploads); not uploading again"); return dup
             vid, privacy = yt_upload.upload_short(files[0], yt_title, cap)
             print(f"   YOUTUBE: https://youtube.com/shorts/{vid} privacy={privacy}"); return vid
         step("yt", yt)
@@ -107,7 +111,7 @@ def main():
     kind = a.kind or kind_for(day, slot)
     if rec.get("done"): print(f"[{key}] already done"); return
     if a.live and not platforms(kind):
-        print(f"[{key}] {kind}: no platform configured for this format yet (Meta secrets missing) - skipped, quote not used up"); return
+        print(f"[{key}] {kind}: no YouTube platform configured (secrets missing or not a reel) - skipped, quote not used up"); return
     if a.item: item = next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == a.item)
     elif "item" not in rec: item = pick(kind, key, bank, state)
     else: item = next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == rec["item"])
@@ -141,10 +145,17 @@ def main():
         meta_p = os.path.join(outdir, f"{item['id']}_reel_audio.json")
         if os.path.exists(meta_p):
             meta = json.load(open(meta_p)); plan["sfx_used"] = meta.get("sfx", [])
-            print(f"   art: {meta['art']['theme']} ({meta['art']['source']}), sfx: {meta.get('sfx') or 'none'}")
-    cap_txt = open(os.path.join(outdir, f"{item['id']}_{kind}_caption.txt")).read()
+            art = meta.get("art") or {}   # still reels (music_only) write no 'art' block
+            print(f"   art: {art.get('theme', 'n/a')} ({art.get('source', 'n/a')}), sfx: {meta.get('sfx') or 'none'}")
+    cap_txt = open(os.path.join(outdir, f"{item['id']}_{render_kind}_caption.txt")).read()
     yt_title = cap_txt.split("\n")[0].replace("YOUTUBE_TITLE: ", ""); cap = cap_txt.split("CAPTION:\n", 1)[1].strip()
-    errs = post_all(kind, item, files, cap, yt_title, key, rec, a.live)
+    def persist():
+        if not a.live: return
+        rec["item"] = item["id"]; rec["kind"] = kind
+        pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True)
+        tmp = PUB + ".tmp"; json.dump(pubs, open(tmp, "w"), indent=1); os.replace(tmp, PUB)
+    persist()   # pin the item to this slot before uploading, so a retry reuses it
+    errs = post_all(kind, item, files, cap, yt_title, key, rec, a.live, persist)
     if a.live:
         rec["item"] = item["id"]; rec["kind"] = kind; rec["done"] = not errs
         pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True); json.dump(pubs, open(PUB, "w"), indent=1)

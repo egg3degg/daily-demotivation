@@ -46,3 +46,26 @@ def upload_short(path, title, description, tags=None):
     if st.get("privacyStatus") != "public":
         print(f"WARNING: YouTube set privacyStatus={st.get('privacyStatus')} for {vid}; check Studio (copyright/audit/channel settings).")
     return vid, st.get("privacyStatus")
+
+
+def find_recent_upload(title, hours=48):
+    """Return the id of a video on OUR channel uploaded in the last `hours` with the same title, else None.
+    Last-line idempotency guard: catches an upload whose receipt was lost. Costs ~3 quota units (channel + playlist reads).
+    If the lookup itself fails we warn and return None (receipts are the primary guard; blocking would risk a missed post)."""
+    import datetime as dt
+    try:
+        yt = _service(); verify_channel(yt)
+        uploads = "UU" + EXPECTED[2:]            # a channel's uploads playlist is its id with UC -> UU
+        items = yt.playlistItems().list(part="snippet,contentDetails", playlistId=uploads, maxResults=30).execute().get("items", [])
+    except Exception as e:
+        print(f"WARNING: recent-uploads lookup failed ({type(e).__name__}: {str(e)[:160]}); relying on receipts only")
+        return None
+    want = " ".join(title[:100].split()).lower()
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    for it in items:
+        sn = it.get("snippet", {})
+        try: when = dt.datetime.fromisoformat((it.get("contentDetails", {}).get("videoPublishedAt") or sn.get("publishedAt")).replace("Z", "+00:00"))
+        except Exception: continue
+        if when >= cutoff and " ".join((sn.get("title") or "").split()).lower() == want:
+            return it.get("contentDetails", {}).get("videoId") or sn.get("resourceId", {}).get("videoId")
+    return None
