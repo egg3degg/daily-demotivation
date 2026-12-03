@@ -22,7 +22,8 @@
   "c021",
   "q083",
   "q035",
-  "q032"
+  "q032",
+  "q008"
  ],
  "history": [
   {
@@ -192,6 +193,11 @@
    "id": "q032",
    "kind": "reel",
    "slot": "2026-12-03T20:00"
+  },
+  {
+   "id": "q008",
+   "kind": "reel",
+   "slot": "2026-12-03T14:00"
   }
  ],
  "reel_audio": [
@@ -326,6 +332,12 @@
     "typing",
     "ding"
    ]
+  },
+  {
+   "slot": "2026-12-03T14:00",
+   "mode": "music_only",
+   "file": "music/volatile_reaction.mp3",
+   "sfx": []
   }
  ]
 }
