@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 26,
+  "next_seq": 62,
   "items": [
     {
       "seq": 1,
@@ -479,20 +479,28 @@
     },
     {
       "seq": 15,
-      "qid": "q021",
-      "format": "quote",
-      "kind": "quote",
-      "folder": "015_q021",
+      "qid": "q035",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "015_q035",
       "planned": "2026-12-03T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Good things come to those who wait. Great things come to those who were born rich.",
-      "caption_chars": 258,
+      "text": "Don't count the days. Just the ones until payday.",
+      "caption_chars": 383,
       "files": [
-        "quote.jpg"
-      ]
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/epic_unease.mp3",
+        "track": "Epic Unease",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
     },
     {
       "seq": 16,
@@ -523,52 +531,53 @@
     },
     {
       "seq": 17,
-      "qid": "c016",
-      "format": "carousel",
-      "kind": "carousel",
-      "folder": "017_c016",
+      "qid": "q057",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "017_q057",
       "planned": "2026-12-04T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Weekend plans",
-      "caption_chars": 331,
+      "text": "Teamwork makes the dream work. One person does the work. Everyone shares the dream.",
+      "caption_chars": 414,
       "files": [
-        "slide1.jpg",
-        "slide2.jpg",
-        "slide3.jpg",
-        "slide4.jpg",
-        "slide5.jpg",
-        "slide6.jpg"
+        "reel.mp4"
       ],
-      "title": "Weekend plans",
-      "slides": [
-        "Weekend plans vs reality",
-        "Plan: learn a skill",
-        "Plan: clean the house",
-        "Plan: meet friends",
-        "Reality: a very strong horizontal position"
-      ]
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
     },
     {
       "seq": 18,
-      "qid": "ht003",
-      "format": "hot_take",
-      "kind": "hot_take",
-      "folder": "018_ht003",
+      "qid": "q122",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "018_q122",
       "planned": "2026-12-04T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "The group chat is not a support group. It's a stall with emojis.",
-      "caption_chars": 301,
+      "text": "Mute the family group chat. Then panic that you missed something.",
+      "caption_chars": 398,
       "files": [
-        "hot_take.jpg"
+        "reel.mp4"
       ],
-      "comment_prompt": true,
-      "comment_prompt_text": "Is your group chat support, or a stall with better emojis?"
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
     },
     {
       "seq": 19,
@@ -624,17 +633,17 @@
     },
     {
       "seq": 21,
-      "qid": "q040",
-      "format": "music_reel",
+      "qid": "q120",
+      "format": "still_reel",
       "kind": "reel",
-      "folder": "021_q040",
+      "folder": "021_q120",
       "planned": "2026-12-05T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Be a voice, not an echo. Echoes at least get a reply.",
-      "caption_chars": 392,
+      "text": "The diet starts Monday. It's been Monday for three years.",
+      "caption_chars": 395,
       "files": [
         "reel.mp4"
       ],
@@ -642,12 +651,9 @@
         "mode": "music_only",
         "file": "music/fluffing_a_duck.mp3",
         "track": "Fluffing a Duck",
-        "sfx": [
-          "whoosh",
-          "ding"
-        ],
+        "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       }
     },
     {
@@ -724,17 +730,17 @@
     },
     {
       "seq": 23,
-      "qid": "q088",
-      "format": "music_reel",
+      "qid": "q136",
+      "format": "still_reel",
       "kind": "reel",
-      "folder": "023_q088",
+      "folder": "023_q136",
       "planned": "2026-12-06T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Inflation: your salary stays still and they call it stability.",
-      "caption_chars": 482,
+      "text": "'Cosy apartment', said the ad. It was a cupboard.",
+      "caption_chars": 397,
       "files": [
         "reel.mp4"
       ],
@@ -742,32 +748,35 @@
         "mode": "music_only",
         "file": "music/local_forecast_elevator.mp3",
         "track": "Local Forecast - Elevator",
-        "sfx": [
-          "whoosh",
-          "subdrop"
-        ],
+        "sfx": [],
         "voice": null,
-        "seconds": 9
-      },
-      "comment_prompt": true,
-      "comment_prompt_text": "What in your life still costs last year's price, besides your salary?"
+        "seconds": 7
+      }
     },
     {
       "seq": 24,
-      "qid": "q033",
-      "format": "quote",
-      "kind": "quote",
-      "folder": "024_q033",
+      "qid": "q066",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "024_q066",
       "planned": "2026-12-06T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Life begins at the end of your comfort zone. It also gets cold there.",
-      "caption_chars": 245,
+      "text": "A goal without a plan is just a wish. A plan without effort is just a document.",
+      "caption_chars": 417,
       "files": [
-        "quote.jpg"
-      ]
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
     },
     {
       "seq": 25,
@@ -797,6 +806,906 @@
       },
       "comment_prompt": true,
       "comment_prompt_text": "What are you rehearsing today instead of starting?"
+    },
+    {
+      "seq": 26,
+      "qid": "q064",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "026_q064",
+      "planned": "2026-12-07T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
+      "caption_chars": 411,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 27,
+      "qid": "q016",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "027_q016",
+      "planned": "2026-12-07T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Failure is not the opposite of success. It's the free trial.",
+      "caption_chars": 397,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 28,
+      "qid": "q126",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "028_q126",
+      "planned": "2026-12-07T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Your phone knows everything about you. Still shows ads for what you just bought.",
+      "caption_chars": 411,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 29,
+      "qid": "q052",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "029_q052",
+      "planned": "2026-12-08T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Every day is a gift. Please keep the receipt.",
+      "caption_chars": 393,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 30,
+      "qid": "q121",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "030_q121",
+      "planned": "2026-12-08T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "The meeting went well. Nobody can say what it was about.",
+      "caption_chars": 389,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 31,
+      "qid": "q073",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "031_q073",
+      "planned": "2026-12-08T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "The sky is the limit. Unless there's a layover.",
+      "caption_chars": 381,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/epic_unease.mp3",
+        "track": "Epic Unease",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 32,
+      "qid": "q095",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "032_q095",
+      "planned": "2026-12-09T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Buy now, pay later. Regret in easy monthly instalments.",
+      "caption_chars": 393,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 33,
+      "qid": "q027",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "033_q027",
+      "planned": "2026-12-09T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Take the first step. The rest are behind a paywall.",
+      "caption_chars": 388,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 34,
+      "qid": "q072",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "034_q072",
+      "planned": "2026-12-09T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Breathe in confidence. Breathe out doubt. Check phone. Repeat.",
+      "caption_chars": 400,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 35,
+      "qid": "q150",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "035_q150",
+      "planned": "2026-12-10T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Patience is a virtue. Airports are the exam.",
+      "caption_chars": 384,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/volatile_reaction.mp3",
+        "track": "Volatile Reaction",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 36,
+      "qid": "q059",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "036_q059",
+      "planned": "2026-12-10T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Stay calm. Panic is exhausting and nobody pays overtime for it.",
+      "caption_chars": 400,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 37,
+      "qid": "q087",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "037_q087",
+      "planned": "2026-12-10T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "'Competitive salary' means they checked. It's lower.",
+      "caption_chars": 383,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 38,
+      "qid": "q138",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "038_q138",
+      "planned": "2026-12-11T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Interest rates went up. Not the one on your savings.",
+      "caption_chars": 383,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 39,
+      "qid": "q044",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "039_q044",
+      "planned": "2026-12-11T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Take it one day at a time. Today was a bad one to pick.",
+      "caption_chars": 403,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 40,
+      "qid": "q017",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "040_q017",
+      "planned": "2026-12-11T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
+      "caption_chars": 406,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 41,
+      "qid": "q012",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "041_q012",
+      "planned": "2026-12-12T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Enjoy the journey. The destination has a waiting list.",
+      "caption_chars": 391,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 42,
+      "qid": "q116",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "042_q116",
+      "planned": "2026-12-12T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "A free pizza is how a company says thank you without saying 'raise'.",
+      "caption_chars": 401,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 43,
+      "qid": "q135",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "043_q135",
+      "planned": "2026-12-12T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Rent went up again. Your salary didn't hear about it.",
+      "caption_chars": 400,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 44,
+      "qid": "q071",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "044_q071",
+      "planned": "2026-12-13T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Leave your comfort zone. Rent outside it is twice as much.",
+      "caption_chars": 395,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 45,
+      "qid": "q077",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "045_q077",
+      "planned": "2026-12-13T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "'Exciting opportunity' means the last person left. Quickly.",
+      "caption_chars": 390,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 46,
+      "qid": "q101",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "046_q101",
+      "planned": "2026-12-13T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Nobody reads the terms and conditions. The terms were counting on it.",
+      "caption_chars": 407,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 47,
+      "qid": "q048",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "047_q048",
+      "planned": "2026-12-14T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Not all who wander are lost. Some just left their phone charger at home.",
+      "caption_chars": 420,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 48,
+      "qid": "q114",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "048_q114",
+      "planned": "2026-12-14T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Alarm set for 6 AM by a much more optimistic person.",
+      "caption_chars": 389,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 49,
+      "qid": "q039",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "049_q039",
+      "planned": "2026-12-14T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Smile. It costs nothing, unlike everything else.",
+      "caption_chars": 381,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 50,
+      "qid": "q117",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "050_q117",
+      "planned": "2026-12-15T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "'Quick update' is how every long meeting starts.",
+      "caption_chars": 388,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/volatile_reaction.mp3",
+        "track": "Volatile Reaction",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 51,
+      "qid": "q025",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "051_q025",
+      "planned": "2026-12-15T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Your only limit is you. And the budget. And Mondays.",
+      "caption_chars": 399,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 52,
+      "qid": "q033",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "052_q033",
+      "planned": "2026-12-15T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Life begins at the end of your comfort zone. It also gets cold there.",
+      "caption_chars": 400,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 53,
+      "qid": "q154",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "053_q154",
+      "planned": "2026-12-16T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "'Limited time offer,' said the sign, for the fifth year.",
+      "caption_chars": 390,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/epic_unease.mp3",
+        "track": "Epic Unease",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 54,
+      "qid": "q028",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "054_q028",
+      "planned": "2026-12-16T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Be yourself. Unless you can be someone with a trust fund.",
+      "caption_chars": 395,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 55,
+      "qid": "q099",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "055_q099",
+      "planned": "2026-12-16T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Customer support is now a chatbot that apologises in four languages.",
+      "caption_chars": 406,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 56,
+      "qid": "q046",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "056_q046",
+      "planned": "2026-12-17T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Pressure makes diamonds. Mostly it makes headaches.",
+      "caption_chars": 388,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 57,
+      "qid": "q118",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "057_q118",
+      "planned": "2026-12-17T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Forty shows to choose from. You'll watch the same one again.",
+      "caption_chars": 397,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 58,
+      "qid": "q103",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "058_q103",
+      "planned": "2026-12-17T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Traffic is just everyone agreeing to be late together.",
+      "caption_chars": 385,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 59,
+      "qid": "q084",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "059_q084",
+      "planned": "2026-12-18T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Self-made means the help didn't get a mention.",
+      "caption_chars": 386,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/volatile_reaction.mp3",
+        "track": "Volatile Reaction",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 60,
+      "qid": "q153",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "060_q153",
+      "planned": "2026-12-18T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "The recording says my call is important. The hold music disagrees.",
+      "caption_chars": 400,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/epic_unease.mp3",
+        "track": "Epic Unease",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
+    },
+    {
+      "seq": 61,
+      "qid": "q068",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "061_q068",
+      "planned": "2026-12-18T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
+      "caption_chars": 418,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      }
     }
   ]
 }

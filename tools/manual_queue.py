@@ -332,6 +332,8 @@ def cmd_fill(args) -> int:
     reserved = reserved_ids(qst, used)
     added = []
     for day, slot, fmt in next_slots(qst, args.n, start):
+        if getattr(args, "only", None):
+            fmt = args.only   # e.g. still_reel: the format that performs best on IG
         key = f"{day.isoformat()}T{slot}"
         item = pick_item(fmt, bank, reserved, key)
         reserved.add(item["id"])
@@ -351,6 +353,37 @@ def cmd_fill(args) -> int:
         qst["next_seq"] = seq + 1
         save_qstate(qst)
     print(f"filled {len(added)} item(s); {sum(1 for it in qst['items'] if it.get('status') != 'posted')} unposted")
+    return 0
+
+
+def cmd_restill(args) -> int:
+    """Re-render queued (unposted) non-still items in place as still reels with fresh bank lines."""
+    g = _generate()
+    qst = load_qstate()
+    used = g.load_state()
+    bank = g.load_bank()
+    reserved = reserved_ids(qst, used)
+    for raw in args.seqs:
+        seq = int(raw)
+        rec = next((it for it in qst["items"] if it["seq"] == seq), None)
+        if rec is None or rec.get("status") == "posted":
+            sys.exit(f"seq {seq}: missing or already posted")
+        fmt = "still_reel"
+        key = rec["planned"]
+        item = pick_item(fmt, bank, reserved, key)
+        reserved.add(item["id"])
+        folder_name = f"{seq:03d}_{item['id']}"
+        folder = QUEUE_DIR / folder_name
+        old = QUEUE_DIR / rec["folder"]
+        plan = audio_plan(fmt, key, used, qst)
+        print(f"restill {seq:03d} {key} {rec['qid']} ({rec.get('format')}) -> {item['id']} {item_text(item)[:60]}", flush=True)
+        rendered = render_item(fmt, item, folder, plan)
+        new = make_record(seq, item, fmt, folder_name, key, rendered)
+        write_meta(folder, new, rendered)
+        if old.exists() and old != folder:
+            shutil.rmtree(old)
+        qst["items"][qst["items"].index(rec)] = new
+        save_qstate(qst)
     return 0
 
 
@@ -560,7 +593,12 @@ def main() -> int:
     p_fill.add_argument("--n", type=int, default=9, help="how many new items to render (default 9)")
     p_fill.add_argument("--min", type=int, default=6, help="no-op if at least this many are already unposted (default 6)")
     p_fill.add_argument("--start", default=START_DEFAULT.isoformat(), help="first planned day (default 2026-11-29)")
+    p_fill.add_argument("--only", choices=list(FORMATS), default=None, help="use this format for every new item (overrides the weekly rotation)")
     p_fill.set_defaults(func=cmd_fill)
+
+    p_restill = sub.add_parser("restill", help="re-render queued items (by seq) in place as still reels")
+    p_restill.add_argument("seqs", nargs="+")
+    p_restill.set_defaults(func=cmd_restill)
 
     p_next = sub.add_parser("next", help="print JSON for the oldest unposted item")
     p_next.set_defaults(func=cmd_next)

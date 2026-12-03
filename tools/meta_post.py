@@ -29,6 +29,10 @@ SECRETS = ROOT / "secrets"
 LITTERBOX = "https://litterbox.catbox.moe/resources/internals/api.php"
 
 
+# Facebook posting is OFF by default (about zero views). Set META_FB=1 to turn it back on.
+FB_ENABLED = os.environ.get("META_FB", "0").strip().lower() in ("1", "true", "yes", "on")
+
+
 def _redact(text: str) -> str:
     text = re.sub(r"access_token=[^&\s\"']+", "access_token=REDACTED", text)
     text = re.sub(r"OAuth\s+\S+", "OAuth REDACTED", text)
@@ -121,7 +125,8 @@ def find_existing_posts(rec: dict, sec: dict) -> dict:
             found["ig_url"] = m.get("permalink") or ""
             break
     fb = {}
-    for label, path in (("FB published_posts", f"{M.G}/{pid}/published_posts"), ("FB feed", f"{M.G}/{pid}/feed")):
+    fb_paths = (("FB published_posts", f"{M.G}/{pid}/published_posts"), ("FB feed", f"{M.G}/{pid}/feed")) if FB_ENABLED else ()
+    for label, path in fb_paths:
         try:
             fb = _ok(requests.get(
                 path,
@@ -270,7 +275,7 @@ def load_item(seq: int) -> dict:
     if rec is None:
         sys.exit(f"no queue item with seq {seq}")
     # Fully posted items are a no-op for live runs; the CI wrapper skips them first.
-    if rec.get("status") == "posted" and rec.get("ig") and rec.get("fb"):
+    if rec.get("status") == "posted" and rec.get("ig") and (rec.get("fb") or not FB_ENABLED):
         rec = dict(rec)
         rec["_already_posted"] = True
         rec["_files"] = []
@@ -303,6 +308,7 @@ def mark_done(seq: int, ig_url: str | None, fb_url: str | None, ig_id: str | Non
 
 
 def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
+    do_fb = bool(do_fb and FB_ENABLED)
     sec = load_secrets()
     pf = preflight(sec)
     rec = load_item(seq)
@@ -343,7 +349,7 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
             result["fb_url"] = existing["fb_url"]
             result["fb_id"] = existing.get("fb_id")
             print(f"FB: already on Graph ({existing['fb_url']}); will not post again", flush=True)
-        if rec.get("ig") and rec.get("fb"):
+        if rec.get("ig") and (rec.get("fb") or not do_fb):
             mark_done(seq, rec.get("ig"), rec.get("fb"), rec.get("ig_id"), rec.get("fb_id"))
             result["marked_done"] = True
             result["skipped"] = "already_on_graph"
@@ -446,7 +452,7 @@ def main() -> int:
     except ValueError:
         sys.exit(f"bad seq: {args.seq}")
     do_ig = not args.fb_only
-    do_fb = not args.ig_only
+    do_fb = not args.ig_only and FB_ENABLED
     try:
         result = run(seq, dry=args.dry_run, do_ig=do_ig, do_fb=do_fb)
     except Exception as e:

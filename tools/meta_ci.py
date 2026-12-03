@@ -54,7 +54,7 @@ def cutover_at() -> dt.datetime:
 def is_posted(it: dict) -> bool:
     if it.get("status") == "posted":
         return True
-    if it.get("ig") and it.get("fb"):
+    if it.get("ig") and (it.get("fb") or not P.FB_ENABLED):
         return True
     return False
 
@@ -172,7 +172,7 @@ def post_with_retry(seq: int, dry: bool) -> dict:
     for attempt in (1, 2):
         try:
             print(f"attempt {attempt}/2 for seq {seq} ({'dry-run' if dry else 'live'})", flush=True)
-            return P.run(seq, dry=dry, do_ig=True, do_fb=True)
+            return P.run(seq, dry=dry, do_ig=True, do_fb=P.FB_ENABLED)
         except Exception as e:
             last_err = e
             print(f"attempt {attempt}/2 failed: {P._redact(str(e))}", flush=True)
