@@ -28,7 +28,8 @@
   "q125",
   "q057",
   "q128",
-  "q122"
+  "q122",
+  "q130"
  ],
  "history": [
   {
@@ -237,6 +238,11 @@
    "slot": "manual-ig-fb:2026-12-04T20:00",
    "ig": "https://www.instagram.com/reel/Dgh7qN8pfKn/",
    "fb": null
+  },
+  {
+   "id": "q130",
+   "kind": "reel",
+   "slot": "2026-12-04T20:00"
   }
  ],
  "reel_audio": [
@@ -410,6 +416,14 @@
    "file": "music/lobby_time.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-04T20:00",
+   "mode": "music_only",
+   "file": "music/impact_prelude.mp3",
+   "sfx": [
+    "subdrop"
+   ]
   }
  ]
 }
