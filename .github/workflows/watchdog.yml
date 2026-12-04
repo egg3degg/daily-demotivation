@@ -2,13 +2,13 @@
 # re-dispatches a missed slot LIVE once (marker in state/watchdog.json), reports duplicates
 # (never deletes), and keeps ONE GitHub issue labeled 'autopilot-alert' up to date.
 # Cron is UTC: 04:20/09:20/15:20 UTC = 09:50/14:50/20:50 IST; 18:00 UTC = 23:30 IST.
-# Backup runs 30 min later because GitHub drops some scheduled runs; repeats are idempotent.
+# 23:50 IST and backup runs 30 min later because GitHub drops some scheduled runs; repeats are idempotent.
 # Manual runs are dry (read-only) unless dry_run is unticked. See plans/AUTOPILOT.md.
 name: watchdog
 on:
   schedule:
     - cron: "20 4,9,15 * * *"
-    - cron: "0 18 * * *"
+    - cron: "0,20 18 * * *"   # 23:30 + 23:50 IST
     - cron: "50 4,9,15 * * *"
   workflow_dispatch:
     inputs:
