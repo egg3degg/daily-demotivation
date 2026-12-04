@@ -545,10 +545,10 @@
       "kind": "reel",
       "folder": "017_q057",
       "planned": "2026-12-04T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DghSdVhhcR9/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-04T14:06:02+05:30",
       "text": "Teamwork makes the dream work. One person does the work. Everyone shares the dream.",
       "caption_chars": 339,
       "files": [
@@ -570,7 +570,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18079587977481423"
     },
     {
       "seq": 18,

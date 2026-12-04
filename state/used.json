@@ -25,7 +25,8 @@
   "q032",
   "q008",
   "q107",
-  "q125"
+  "q125",
+  "q057"
  ],
  "history": [
   {
@@ -213,6 +214,14 @@
    "id": "q125",
    "kind": "reel",
    "slot": "2026-12-04T09:00"
+  },
+  {
+   "id": "q057",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-04T14:00",
+   "ig": "https://www.instagram.com/reel/DghSdVhhcR9/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -366,6 +375,13 @@
    "mode": "music_only",
    "file": "music/local_forecast_elevator.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-04T14:00",
+   "mode": "music_only",
+   "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
