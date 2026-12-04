@@ -1,23 +1,70 @@
 {
   "_doc": "Autopilot tunables. Edit, commit, push: every workflow reads this on its next run. See plans/AUTOPILOT.md. Missing keys fall back to the defaults in autopilot_config.py.",
-  "still_seconds_by_slot": {"09:00": 5, "14:00": 9, "20:00": 7},
-  "still_variant_names": {"5": "A1-5s", "7": "A0-7s", "9": "A2-9s"},
+  "still_seconds_by_slot": {
+    "09:00": 5,
+    "14:00": 9,
+    "20:00": 7
+  },
+  "still_variant_names": {
+    "5": "A1-5s",
+    "7": "A0-7s",
+    "9": "A2-9s"
+  },
   "control_seconds": 7,
-  "yt_format_rotation": ["voice_reel", "music_reel", "still_reel"],
+  "yt_format_rotation": [
+    "voice_reel",
+    "music_reel",
+    "still_reel"
+  ],
   "captions": {
     "ig_max_hashtags": 5,
-    "ig_tag_core": ["demotivation", "deadpan", "relatable", "adulting"],
-    "yt_tag_core": ["Shorts", "demotivation"],
+    "ig_tag_core": [
+      "demotivation",
+      "deadpan",
+      "relatable",
+      "adulting"
+    ],
+    "yt_tag_core": [
+      "Shorts",
+      "demotivation"
+    ],
     "cta": "Link in bio.",
     "default_footnote": "Filed under ordinary life.",
-    "ig_template": ["{line}", "", "{footnote}", "", "{cta}", "", "{tags}"]
+    "ig_template": [
+      "{line}",
+      "",
+      "{footnote}",
+      "",
+      "{cta}",
+      "",
+      "{tags}"
+    ]
   },
   "watchdog": {
     "enabled": true,
     "auto_retry": true,
     "grace_minutes": 40,
     "check_duplicates": true,
-    "acknowledged_duplicates": ["DgeNG_wsmJV", "DgeNV0SAJLw", "DgeO7WGCbXZ", "DgcJdTQMlBT", "DgcMtXzK2dm", "DgbmoSQMc6s", "DgbqJHqgNkE"],
+    "acknowledged_duplicates": [
+      "DgeO7WGCbXZ",
+      "DgeNG_wsmJV",
+      "DgeNV0SAJLw",
+      "DgcJdTQMlBT",
+      "DgcMtXzK2dm",
+      "DgbmoSQMc6s",
+      "DgbqJHqgNkE",
+      "DgaRJdUIQI9",
+      "DgaNdBQSRGT",
+      "7w4KXgq7mZ0",
+      "cb3Tm3GAGF8",
+      "sKf-HttFe3c",
+      "OsMe6H0QTDg",
+      "tIQGfKmfg6A",
+      "HojACt1Zz_4",
+      "U3CIL5mloC4",
+      "PLO1zrJR3zI",
+      "alS-Y1jI5l8"
+    ],
     "close_after_healthy_hours": 24,
     "stats_stale_hours": 36
   },
