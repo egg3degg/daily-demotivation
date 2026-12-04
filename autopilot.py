@@ -25,7 +25,8 @@ def kind_for(day, slot):
     return "reel"
 
 # Even mix of voice+music, music-only, and 7s still reels, rotated so each clock time gets all three.
-YT_FORMATS = ("voice_reel", "music_reel", "still_reel")
+import autopilot_config as apc
+YT_FORMATS = tuple(apc.get("yt_format_rotation"))   # tunable in config/autopilot.json
 
 def yt_format(day, slot):
     return YT_FORMATS[(((day - EPOCH).days + SLOTS.index(slot)) % len(YT_FORMATS))]

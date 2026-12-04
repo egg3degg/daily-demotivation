@@ -1,0 +1,59 @@
+# Autopilot watchdog (free). Checks today's due slots for YouTube + Instagram receipts,
+# re-dispatches a missed slot LIVE once (marker in state/watchdog.json), reports duplicates
+# (never deletes), and keeps ONE GitHub issue labeled 'autopilot-alert' up to date.
+# Cron is UTC: 04:20/09:20/15:20 UTC = 09:50/14:50/20:50 IST; 18:00 UTC = 23:30 IST.
+# Backup runs 30 min later because GitHub drops some scheduled runs; repeats are idempotent.
+# Manual runs are dry (read-only) unless dry_run is unticked. See plans/AUTOPILOT.md.
+name: watchdog
+on:
+  schedule:
+    - cron: "20 4,9,15 * * *"
+    - cron: "0 18 * * *"
+    - cron: "50 4,9,15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: read everything, dispatch nothing, no issue, no state write"
+        type: boolean
+        default: true
+      now:
+        description: "Optional IST time to pretend it is (testing), e.g. 2026-12-04T23:30"
+        type: string
+        default: ""
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+jobs:
+  watchdog:
+    if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Pull latest receipts
+        run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Check slots
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false' && '1' || '' }}
+          NOW: ${{ github.event.inputs.now }}
+        run: |
+          ARGS=(); [ -n "$DRY" ] && ARGS+=(--dry-run); [ -n "$NOW" ] && ARGS+=(--now "$NOW")
+          python3 tools/watchdog.py "${ARGS[@]}"
+      - name: Save watchdog state
+        if: always() && !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false')
+        run: |
+          [ -f state/watchdog.json ] && python3 tools/save_state.py -m "state: watchdog [skip ci]" state/watchdog.json || true

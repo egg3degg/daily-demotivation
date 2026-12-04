@@ -1,0 +1,77 @@
+# Instagram queue refill (free). Sunday 04:30 UTC = 10:00 IST, plus on demand from
+# the watchdog (queue < min_days_left) and from stats.yml (after the kill rule changes
+# a slot length). Renders still reels from UNUSED bank lines only, re-renders queued
+# items whose length no longer matches config, publishes media to the queue-media
+# branch, then union-merges manual_queue/state.json. Raises an alert when the bank is low.
+# (refill.yml is a different job: weekly Gemini line ideas for bank.json.)
+# Manual runs are dry by default: plan + one test render, nothing pushed.
+name: queue-refill
+on:
+  schedule:
+    - cron: "30 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: print the plan and test-render one item; push nothing"
+        type: boolean
+        default: true
+      force:
+        description: "Fill to target_days even if the queue is not short"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: queue-refill
+  cancel-in-progress: false
+jobs:
+  refill:
+    if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false' && '1' || '' }}
+      FORCE: ${{ github.event.inputs.force == 'true' && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Pull latest receipts
+        run: git pull --ff-only origin main
+      - name: Fetch queue media
+        run: |
+          set -euo pipefail
+          git fetch origin queue-media --depth=1
+          git checkout origin/queue-media -- manual_queue
+          git checkout HEAD -- manual_queue/state.json
+          git reset -q HEAD -- manual_queue
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - name: Refill / re-render
+        id: refill
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -n "$DRY" ]; then
+            ARGS=(--plan); [ -n "$FORCE" ] && ARGS+=(--force)
+            python3 tools/queue_refill.py "${ARGS[@]}"
+            python3 tools/queue_refill.py --test-render 1
+          else
+            ARGS=(); [ -n "$FORCE" ] && ARGS+=(--force)
+            python3 tools/queue_refill.py "${ARGS[@]}"
+          fi
+      - name: Publish media, then save queue state
+        if: env.DRY == '' && steps.refill.outputs.changed == '1'
+        run: |
+          set -euo pipefail
+          bash tools/publish_queue_media.sh
+          python3 tools/save_state.py -m "state: queue refill [skip ci]" manual_queue/state.json
+      - name: Alert on failure
+        if: failure() && env.DRY == ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c "import sys; sys.path.insert(0,'tools'); import gh_api as G; print(G.raise_alert('Queue refill failed', ['The queue refill run failed; the Instagram queue was not topped up. See the run log.'], G.run_url()))"

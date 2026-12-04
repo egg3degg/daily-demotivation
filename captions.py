@@ -4,6 +4,8 @@
 Instagram: at most 5 hashtags, no #shorts, no follow-beg, no caption questions.
 YouTube: raw-line title (no #Shorts in the title); #Shorts lives in the description.
 Still-reel length experiment (Asia/Calcutta slots): 09:00=5s, 14:00=9s, 20:00=7s.
+Tunables (durations per slot, tag lists, CTA, caption template) come from
+config/autopilot.json via autopilot_config.py; defaults reproduce the values below.
 """
 from __future__ import annotations
 
@@ -11,22 +13,27 @@ import json
 import re
 from pathlib import Path
 
+import autopilot_config as apc
+
 ROOT = Path(__file__).resolve().parent
 FOOTNOTES_PATH = ROOT / "voice" / "caption_footnotes.json"
 WORK_IDS_PATH = ROOT / "voice" / "work_rebalance_2026-12-03.json"
 
-CTA_LINK = "Link in bio."
+_CAP = apc.get("captions")
+CTA_LINK = _CAP["cta"]
 IG_CAPTION_LIMIT = 2200
 YT_TITLE_LIMIT = 100
 
 # Experiment A: one variable (duration) assigned by clock slot.
-STILL_SECONDS_BY_SLOT = {"09:00": 5, "14:00": 9, "20:00": 7}
-STILL_VARIANT = {5: "A1-5s", 7: "A0-7s", 9: "A2-9s"}
+STILL_SECONDS_BY_SLOT = {k: int(v) for k, v in apc.get("still_seconds_by_slot").items()}
+STILL_VARIANT = {int(k): v for k, v in apc.get("still_variant_names").items()}
+CONTROL_SECONDS = int(apc.get("control_seconds"))
 
 # Instagram allows 5 hashtags per post (since 18 Dec 2025). Fifth tag rotates.
-IG_TAG_CORE = ("demotivation", "deadpan", "relatable", "adulting")
+IG_TAG_CORE = tuple(_CAP["ig_tag_core"])
+IG_MAX_HASHTAGS = min(5, int(_CAP["ig_max_hashtags"]))   # Instagram's hard cap is 5
 # YouTube: 1-3 tags in the description only. #Shorts is not required in the title.
-YT_TAG_CORE = ("Shorts", "demotivation")
+YT_TAG_CORE = tuple(_CAP["yt_tag_core"])
 
 MONEY_WORDS = (
     "money", "rent", "salary", "pay", "payday", "bank", "yacht", "trust fund",
@@ -44,11 +51,12 @@ _WORK_IDS = None
 
 
 def still_seconds_for_slot(slot: str) -> int:
-    return STILL_SECONDS_BY_SLOT.get(slot, 7)
+    return STILL_SECONDS_BY_SLOT.get(slot, CONTROL_SECONDS)
 
 
 def still_variant_for_slot(slot: str) -> str:
-    return STILL_VARIANT[still_seconds_for_slot(slot)]
+    secs = still_seconds_for_slot(slot)
+    return STILL_VARIANT.get(secs, f"A-{secs}s")
 
 
 def slot_of(planned: str) -> str:
@@ -71,7 +79,7 @@ def footnote_for(qid: str | None, text: str = "") -> str:
     notes = load_footnotes()
     if qid and qid in notes:
         return notes[qid].strip()
-    return "Filed under ordinary life."
+    return _CAP["default_footnote"]
 
 
 def work_ids() -> set[str]:
@@ -103,7 +111,7 @@ def ig_hashtags(qid: str | None, text: str, is_reel: bool) -> str:
         fifth = "reels" if is_reel else "quotes"
     tags = list(IG_TAG_CORE) + [fifth]
     # Keep exactly 5, never include shorts.
-    tags = [t for t in tags if t.lower() != "shorts"][:5]
+    tags = [t for t in tags if t.lower() != "shorts"][:IG_MAX_HASHTAGS]
     return " ".join(f"#{t}" for t in tags)
 
 
@@ -128,7 +136,8 @@ def _hashtag_count(s: str) -> int:
 def ig_caption(text: str, qid: str | None = None, credit: str | None = None, is_reel: bool = True) -> str:
     footnote = footnote_for(qid, text)
     tags = ig_hashtags(qid, text, is_reel=is_reel)
-    parts = [text.strip(), "", footnote, "", CTA_LINK, "", tags]
+    fields = {"line": text.strip(), "footnote": footnote, "cta": CTA_LINK, "tags": tags}
+    parts = [str(t).format(**fields) for t in _CAP["ig_template"]]
     if credit:
         parts.extend(["", f"Music: {credit}"])
     cap = "\n".join(parts)

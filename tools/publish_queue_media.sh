@@ -46,5 +46,9 @@ EOF
 git add README.md manual_queue
 git commit -qm "queue media $(date -u +%Y-%m-%dT%H:%MZ)"
 git remote add origin "$REMOTE"
+# In GitHub Actions, actions/checkout keeps the push credential as an extraheader in the
+# main checkout's local config; copy it so this temp repo can push too. No-op locally.
+HDR="$(git -C "$ROOT" config --get http.https://github.com/.extraheader || true)"
+if [[ -n "$HDR" ]]; then git config http.https://github.com/.extraheader "$HDR"; fi
 git push -f origin queue-media
 echo "published queue-media to $REMOTE"

@@ -108,6 +108,11 @@ def render_md(log: dict) -> str:
             f"{p.get('seconds') if p.get('seconds') is not None else '—'} | {p.get('theme')} | "
             f"{cell(p.get('h24'))} | {cell(p.get('h72'))} |"
         )
+    decisions = log.get("decisions") or []
+    if decisions:
+        lines += ["", "## Decisions (automatic kill rule, tools/stats.py)", ""]
+        for d in decisions:
+            lines.append(f"- {d.get('at')}: {d.get('text')}")
     lines += [
         "",
         "Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.",

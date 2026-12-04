@@ -1,0 +1,72 @@
+# Daily stats + review (free). 17:30 UTC = 23:00 IST.
+# Pulls IG Graph insights + YouTube stats, writes plans/metrics/<date>.json and
+# plans/review_latest.md, refreshes the experiment log, and applies the kill rule
+# from config/autopilot.json (switches a losing still-reel length to the control
+# and re-renders the queue via queue-refill.yml). Manual runs are dry: nothing is
+# committed and the config is never changed. See plans/AUTOPILOT.md.
+name: stats
+on:
+  schedule:
+    - cron: "30 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: pull + print the review, commit nothing, never change config"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: stats
+  cancel-in-progress: false
+jobs:
+  stats:
+    if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false' && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Pull latest receipts
+        run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Pull stats, write review, apply kill rule
+        id: stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -n "$DRY" ]; then python3 tools/stats.py --no-apply; else python3 tools/stats.py; fi
+      - name: Commit metrics + review
+        if: env.DRY == ''
+        run: |
+          git config user.name "demotivation-bot"; git config user.email "bot@users.noreply.github.com"
+          git add plans/metrics plans/review_latest.md plans/experiment_log_2026-12.json plans/experiment_log_2026-12.md config/autopilot.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "stats: metrics + review $(TZ=Asia/Kolkata date +%F) [skip ci]"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && echo "pushed" && exit 0
+            sleep $((i * 7))
+          done
+          echo "push failed after retries" >&2; exit 1
+      - name: Re-render queue for new slot lengths
+        if: env.DRY == '' && steps.stats.outputs.config_changed == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run queue-refill.yml -R "$GITHUB_REPOSITORY" -f dry_run=false
+      - name: Alert on failure
+        if: failure() && env.DRY == ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c "import sys; sys.path.insert(0,'tools'); import gh_api as G; print(G.raise_alert('Stats job failed', ['The daily stats/review run failed; see the run log.'], G.run_url()))"

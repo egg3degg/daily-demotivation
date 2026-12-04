@@ -72,6 +72,15 @@ def merge_queue(theirs, ours):
     return out
 
 
+def merge_watchdog(theirs, ours):
+    """state/watchdog.json: retry markers and dispatch markers are a union (a marker never disappears,
+    so a slot is retried at most once); the alert block is taken from our newer write."""
+    out = {**theirs, **ours}
+    for key in ("retries", "dispatched"):
+        out[key] = {**(theirs.get(key) or {}), **(ours.get(key) or {})}
+    return out
+
+
 def _indent(text):
     for ln in text.splitlines():
         if ln.startswith(" "): return len(ln) - len(ln.lstrip(" "))
@@ -83,6 +92,7 @@ def merger_for(path):
     if base.endswith("state/published.json"): return merge_published
     if base.endswith("state/used.json"): return merge_used
     if base.endswith("manual_queue/state.json"): return merge_queue
+    if base.endswith("state/watchdog.json"): return merge_watchdog
     raise SystemExit(f"save_state: no merge rule for {path}; refusing to guess")
 
 

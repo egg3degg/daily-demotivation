@@ -1,0 +1,46 @@
+{
+  "_doc": "Autopilot tunables. Edit, commit, push: every workflow reads this on its next run. See plans/AUTOPILOT.md. Missing keys fall back to the defaults in autopilot_config.py.",
+  "still_seconds_by_slot": {"09:00": 5, "14:00": 9, "20:00": 7},
+  "still_variant_names": {"5": "A1-5s", "7": "A0-7s", "9": "A2-9s"},
+  "control_seconds": 7,
+  "yt_format_rotation": ["voice_reel", "music_reel", "still_reel"],
+  "captions": {
+    "ig_max_hashtags": 5,
+    "ig_tag_core": ["demotivation", "deadpan", "relatable", "adulting"],
+    "yt_tag_core": ["Shorts", "demotivation"],
+    "cta": "Link in bio.",
+    "default_footnote": "Filed under ordinary life.",
+    "ig_template": ["{line}", "", "{footnote}", "", "{cta}", "", "{tags}"]
+  },
+  "watchdog": {
+    "enabled": true,
+    "auto_retry": true,
+    "grace_minutes": 40,
+    "check_duplicates": true,
+    "acknowledged_duplicates": ["DgeNG_wsmJV", "DgeNV0SAJLw", "DgeO7WGCbXZ", "DgcJdTQMlBT", "DgcMtXzK2dm", "DgbmoSQMc6s", "DgbqJHqgNkE"],
+    "close_after_healthy_hours": 24,
+    "stats_stale_hours": 36
+  },
+  "stats": {
+    "enabled": true,
+    "top_n": 5
+  },
+  "kill_rule": {
+    "enabled": true,
+    "auto_apply": true,
+    "window": "h24",
+    "min_n": 6,
+    "plays_ratio": 0.5,
+    "min_avg_watch_s": 3.0,
+    "killed": []
+  },
+  "refill": {
+    "enabled": true,
+    "format": "still_reel",
+    "min_days_left": 7,
+    "target_days": 14,
+    "bank_low_threshold": 20,
+    "protect_hours": 3,
+    "apply_duration_changes": true
+  }
+}
