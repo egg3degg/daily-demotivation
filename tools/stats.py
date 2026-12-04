@@ -136,7 +136,7 @@ def pull_yt(gaps: list[str], today: dt.date) -> dict:
     an, err = yt_rest.analytics_avg_view((today - dt.timedelta(days=60)).isoformat(), today.isoformat())
     if err:
         gaps.append("YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the "
-                    f"Analytics API is off): {err[:120]}")
+                    f"Analytics API is off): {' '.join(err.split())[:160]}")
     vids = []
     for vid, s in stats.items():
         slot, item = slot_by_vid.get(vid, (None, None))
@@ -247,7 +247,8 @@ def render_review(now, data, prev, variant_rows, decisions, gaps) -> str:
     shorts = sorted(yt.get("shorts") or [], key=lambda v: v.get("views") or 0, reverse=True)
     if shorts:
         L += [f"## YouTube top / bottom {top_n}", "", "| Short | views | likes | avg view s |", "|---|---|---|---|"]
-        for v in shorts[:top_n] + ([{"title": "…", "url": "", "views": None, "likes": None}] if len(shorts) > 2 * top_n else []) + shorts[-top_n:]:
+        pick = shorts if len(shorts) <= 2 * top_n else shorts[:top_n] + shorts[-top_n:]
+        for v in pick:
             L.append(f"| [{(v.get('title') or '')[:60]}]({v.get('url')}) | {fmt_n(v.get('views'))} | {fmt_n(v.get('likes'))} | {fmt_n(v.get('avg_view_s'))} |")
         L.append("")
     L += ["## Still-reel length test (24h snapshots)", "",
