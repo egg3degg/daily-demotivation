@@ -510,10 +510,10 @@
       "kind": "reel",
       "folder": "016_q107",
       "planned": "2026-12-04T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DggwItNBvvx/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-04T09:06:05+05:30",
       "text": "Billionaires say money doesn't buy happiness. They say it from a yacht, just to be sure.",
       "caption_chars": 334,
       "files": [
@@ -535,7 +535,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "money"
-      }
+      },
+      "ig_id": "18124660271471674"
     },
     {
       "seq": 17,
