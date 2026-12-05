@@ -37,7 +37,8 @@ the behaviour before the config existed).
 | `watchdog.*` | `enabled`, `auto_retry`, `grace_minutes`, `check_duplicates`, `acknowledged_duplicates` (IG shortcodes / YT ids already handled, so they stop alerting), `close_after_healthy_hours`, `stats_stale_hours` |
 | `stats.*` | `enabled`, `top_n` |
 | `kill_rule.*` | `enabled`, `auto_apply`, `window` (`h24`), `min_n` (6), `plays_ratio` (0.5), `min_avg_watch_s` (3.0), `killed` (decisions so far, written by the job) |
-| `refill.*` | `enabled`, `format` (`still_reel`), `min_days_left` (7), `target_days` (14), `bank_low_threshold` (20), `protect_hours` (3; queued items due sooner are never re-rendered), `apply_duration_changes` |
+| `theme_mix` | Target share of the future Instagram queue, and of YouTube picks, by theme. Default: philosophy 0.20, work 0.25. Other themes (life, money, tech) fill the rest. New queue fills follow this automatically. |
+| `refill.*` | `enabled`, `format` (`still_reel`), `min_days_left` (7), `target_days` (14), `bank_low_threshold` (20), `protect_hours` (3; queued items due sooner are never re-rendered), `apply_duration_changes`, `apply_theme_mix` (default true), `swap_protect_hours` (24; `--rebalance-themes` will not touch items due sooner than this) |
 
 ## Kill rule (automatic)
 
@@ -63,6 +64,8 @@ those slots. The control is never dropped.
    `gh workflow run queue-refill.yml` (plan + one test render).
 6. New lines: add to `bank.json` (run `python3 voice_check.py` and `dedupe.py` gates),
    then `gh workflow run queue-refill.yml -f dry_run=false -f force=true` if the queue needs them.
+   To swap already-queued items (due after 24h) toward theme_mix, run locally:
+   `python3 tools/queue_refill.py --rebalance-themes --plan` then without `--plan`.
 
 ## Known gaps
 

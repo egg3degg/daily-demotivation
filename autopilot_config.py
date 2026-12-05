@@ -30,8 +30,10 @@ DEFAULTS: dict = {
     "stats": {"enabled": True, "top_n": 5},
     "kill_rule": {"enabled": True, "auto_apply": True, "window": "h24", "min_n": 6, "plays_ratio": 0.5,
                   "min_avg_watch_s": 3.0, "killed": []},
+    "theme_mix": {"philosophy": 0.20, "work": 0.25},
     "refill": {"enabled": True, "format": "still_reel", "min_days_left": 7, "target_days": 14,
-               "bank_low_threshold": 20, "protect_hours": 3, "apply_duration_changes": True},
+               "bank_low_threshold": 20, "protect_hours": 3, "apply_duration_changes": True,
+               "apply_theme_mix": True, "swap_protect_hours": 24},
 }
 
 _CACHE: dict | None = None

@@ -88,6 +88,13 @@
     "target_days": 14,
     "bank_low_threshold": 20,
     "protect_hours": 3,
-    "apply_duration_changes": true
+    "apply_duration_changes": true,
+    "apply_theme_mix": true,
+    "swap_protect_hours": 24
+  },
+  "theme_mix": {
+    "_doc": "Target share of future queue (and of YouTube picks) by theme. Other themes fill the remainder. Work stays ~25%; philosophy ~20%.",
+    "philosophy": 0.2,
+    "work": 0.25
   }
 }

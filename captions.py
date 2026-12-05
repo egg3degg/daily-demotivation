@@ -48,6 +48,7 @@ TECH_WORDS = (
 
 _FOOTNOTES = None
 _WORK_IDS = None
+_BANK_THEMES = None
 
 
 def still_seconds_for_slot(slot: str) -> int:
@@ -93,8 +94,26 @@ def work_ids() -> set[str]:
     return _WORK_IDS
 
 
-def theme_tag(qid: str | None, text: str = "") -> str:
-    """Coarse theme for the fifth IG tag and the experiment log."""
+def bank_themes() -> dict[str, str]:
+    """Explicit theme tags from bank.json (e.g. philosophy). Cached."""
+    global _BANK_THEMES
+    if _BANK_THEMES is None:
+        path = ROOT / "bank.json"
+        _BANK_THEMES = {}
+        if path.exists():
+            data = json.loads(path.read_text())
+            for q in data.get("quotes") or []:
+                if q.get("id") and q.get("theme"):
+                    _BANK_THEMES[q["id"]] = q["theme"]
+    return _BANK_THEMES
+
+
+def theme_tag(qid: str | None, text: str = "", quote: dict | None = None) -> str:
+    """Coarse theme for the fifth IG tag, the experiment log, and theme_mix."""
+    if quote and quote.get("theme"):
+        return quote["theme"]
+    if qid and qid in bank_themes():
+        return bank_themes()[qid]
     blob = (text or "").lower()
     if qid and qid in work_ids():
         return "work"

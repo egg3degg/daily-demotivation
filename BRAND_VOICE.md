@@ -26,8 +26,10 @@ pretty lies; we sell the receipt.
 6. **Truth first, joke second.** If the line isn't true, it isn't ours. Exaggerate the size, never the fact.
 7. **Universal.** Global English for 18-35s anywhere: rent, inboxes, subscriptions, group chats, meetings, banks. No country-specific
    money, slang, places or institutions (no rupees, EMIs, chai or local in-jokes). If it needs a passport, cut it.
-8. **Work is a quarter of the diet.** About 25% of the bank (and of the posting mix) is work/office humour; the rest is money,
-   tech, adulthood, wellness culture and the universe at large.
+8. **Work is a quarter of the diet.** About 25% of the bank (and of the posting mix) is work/office humour; about 20% is
+   philosophical satire (meaning, purpose, time, free will, finding yourself, the universe not caring, self-help clichés),
+   written in the same plain voice, with no philosopher names or knowledge required; the rest is money, tech, adulthood
+   and ordinary life.
 9. **Classy, not cheap.** Wit over volume. No toilet humour, no swearing in the line, no punching at looks, bodies or groups.
    If a line would embarrass you read aloud at a nice dinner, it's cheap; if it would get a slow smile, it's ours.
 

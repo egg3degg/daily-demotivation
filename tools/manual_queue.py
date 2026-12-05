@@ -151,7 +151,9 @@ def next_slots(qst: dict, n: int, start: dt.date):
             si = 0
 
 
-def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
+def pick_item(fmt: str, bank: dict, reserved: set[str], key: str, scheduled: list | None = None) -> dict:
+    """Pick an unused bank item for fmt. Quote/reel formats follow config theme_mix."""
+    import theme_mix as tm
     g = _generate()
     if fmt == "carousel":
         pool = [c for c in bank["carousels"] if c["id"] not in reserved]
@@ -170,15 +172,13 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str) -> dict:
     quotes = bank["quotes"]
     if fmt in ("voice_reel", "music_reel"):
         pool = [q for q in quotes if g.reel_ok(q) and q["id"] not in reserved]
-    elif fmt == "still_reel":
-        free = [q for q in quotes if q["id"] not in reserved]
-        pool = [q for q in free if not g.reel_ok(q)] or free
-    else:  # quote
-        free = [q for q in quotes if q["id"] not in reserved]
-        pool = [q for q in free if not g.reel_ok(q)] or free
+        prefer_long = False
+    else:  # still_reel or quote: all unused quotes; theme mix may pick philosophy (reel_ok true)
+        pool = [q for q in quotes if q["id"] not in reserved]
+        prefer_long = True
     if not pool:
         sys.exit(f"bank exhausted for format={fmt}; run refill.py or lower --n")
-    return random.Random(key).choice(sorted(pool, key=lambda x: x["id"]))
+    return tm.pick(pool, key, scheduled or [], prefer_not_reel_ok=prefer_long)
 
 
 def build_caption(fmt: str, text: str, credit: str | None = None, qid: str | None = None) -> str:
@@ -332,7 +332,7 @@ def cmd_fill(args) -> int:
         if getattr(args, "only", None):
             fmt = args.only   # e.g. still_reel: the format that performs best on IG
         key = f"{day.isoformat()}T{slot}"
-        item = pick_item(fmt, bank, reserved, key)
+        item = pick_item(fmt, bank, reserved, key, scheduled=qst["items"] + added)
         reserved.add(item["id"])
         seq = qst["next_seq"]
         folder_name = f"{seq:03d}_{item['id']}"
@@ -370,7 +370,7 @@ def cmd_restill(args) -> int:
             sys.exit(f"seq {seq}: missing or already posted")
         fmt = "still_reel"
         key = rec["planned"]
-        item = pick_item(fmt, bank, reserved, key)
+        item = pick_item(fmt, bank, reserved, key, scheduled=qst["items"])
         reserved.add(item["id"])
         folder_name = f"{seq:03d}_{item['id']}"
         folder = QUEUE_DIR / folder_name

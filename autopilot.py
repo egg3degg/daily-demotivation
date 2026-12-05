@@ -51,13 +51,20 @@ def reserved_ids():
     except Exception: return set()
 
 def pick(kind, key, bank, state):
+    """Pick a YouTube line. IG queue ids stay reserved so the same line is never on both.
+    Theme mix is applied against already-used YouTube quotes (IG has its own mix)."""
+    import theme_mix as tm
     used = set(state["used"]) | reserved_ids()
     pool = bank["carousels"] if kind == "carousel" else [q for q in bank["quotes"] if kind == "quote" or g.reel_ok(q)]
     free = [x for x in pool if x["id"] not in used]
     if not free:
         print(f"WARN pool '{kind}' exhausted - recycling. Run refill.py / add quotes.", file=sys.stderr)
         ids = {x["id"] for x in pool}; state["used"] = [u for u in state["used"] if u not in ids]; free = pool
-    return random.Random(key).choice(sorted(free, key=lambda x: x["id"]))
+    if kind == "carousel":
+        return random.Random(key).choice(sorted(free, key=lambda x: x["id"]))
+    by_id = {q["id"]: q for q in bank["quotes"]}
+    scheduled = [by_id[u] for u in state["used"] if u in by_id]
+    return tm.pick(free, key, scheduled)
 
 def platforms(kind):
     """YouTube only. Instagram/Facebook are posted by tools/meta_ci.py, never from here."""

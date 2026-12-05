@@ -800,6 +800,168 @@
    "id": "q160",
    "text": "One-star review: 'My cat didn't like the box.'",
    "reel_ok": true
+  },
+  {
+   "id": "q161",
+   "text": "You were born for a reason. The reason has not been in touch.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q162",
+   "text": "You have free will. The calendar has other plans.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q163",
+   "text": "Be present. Your mind is already in Thursday.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q164",
+   "text": "The universe is listening. It just never calls back.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q165",
+   "text": "Follow your inner voice. It also has no idea.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q166",
+   "text": "You get one life. The schedule is packed.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q167",
+   "text": "Control what you can. That's mostly the volume.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q168",
+   "text": "We're here for a blink. The blink includes admin.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q169",
+   "text": "Accept what you can't change. Starting with the weather.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q170",
+   "text": "Protect your peace. It has no calendar access.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q171",
+   "text": "The universe has a plan. You are not on the copy.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q172",
+   "text": "Sit with your thoughts. They will not sit still.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q173",
+   "text": "Nothing lasts forever. Your search history might.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q174",
+   "text": "There is no finish line. There is a very long queue.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q175",
+   "text": "Make peace with uncertainty. Uncertainty already has.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q176",
+   "text": "Be still. The notifications will continue.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q177",
+   "text": "Time flies. Mostly when you had plans for it.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q178",
+   "text": "Go find yourself. Leave a note if you do.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q179",
+   "text": "You chose this. You have no memory of choosing this.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q180",
+   "text": "Fate knocked. You thought it was the neighbours.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q181",
+   "text": "Today is all you have. Today would like a word.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q182",
+   "text": "Speak it into existence. Existence has a backlog.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q183",
+   "text": "We're temporary. The unread emails are not.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q184",
+   "text": "All things pass. Your to-do list is the exception.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q185",
+   "text": "Peace comes from within. Within is quite noisy.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q186",
+   "text": "Your fate is in your hands. Your hands are full.",
+   "reel_ok": true,
+   "theme": "philosophy"
+  },
+  {
+   "id": "q187",
+   "text": "Begin again. You already have, several times.",
+   "reel_ok": true,
+   "theme": "philosophy"
   }
  ],
  "carousels": [
