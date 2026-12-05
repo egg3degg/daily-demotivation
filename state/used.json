@@ -29,7 +29,8 @@
   "q057",
   "q128",
   "q122",
-  "q130"
+  "q130",
+  "q129"
  ],
  "history": [
   {
@@ -243,6 +244,11 @@
    "id": "q130",
    "kind": "reel",
    "slot": "2026-12-04T20:00"
+  },
+  {
+   "id": "q129",
+   "kind": "reel",
+   "slot": "2026-12-05T09:00"
   }
  ],
  "reel_audio": [
@@ -421,6 +427,14 @@
    "slot": "2026-12-04T20:00",
    "mode": "music_only",
    "file": "music/impact_prelude.mp3",
+   "sfx": [
+    "subdrop"
+   ]
+  },
+  {
+   "slot": "2026-12-05T09:00",
+   "mode": "voice_music",
+   "file": "music/gymnopedie_no_1.mp3",
    "sfx": [
     "subdrop"
    ]
