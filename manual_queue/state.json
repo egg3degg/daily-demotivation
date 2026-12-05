@@ -650,10 +650,10 @@
       "kind": "reel",
       "folder": "020_q001",
       "planned": "2026-12-05T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgj6woThbal/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-05T14:36:38+05:30",
       "text": "Believe in yourself. Statistically, someone has to be average, and you're doing great.",
       "caption_chars": 338,
       "files": [
@@ -675,7 +675,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18578288989073385"
     },
     {
       "seq": 21,

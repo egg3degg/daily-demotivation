@@ -32,7 +32,8 @@
   "q130",
   "q129",
   "q078",
-  "q185"
+  "q185",
+  "q001"
  ],
  "history": [
   {
@@ -264,6 +265,14 @@
    "id": "q185",
    "kind": "reel",
    "slot": "2026-12-05T14:00"
+  },
+  {
+   "id": "q001",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-05T14:00",
+   "ig": "https://www.instagram.com/reel/Dgj6woThbal/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -468,6 +477,13 @@
    "sfx": [
     "ding"
    ]
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-05T14:00",
+   "mode": "music_only",
+   "file": "music/fluffing_a_duck.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
