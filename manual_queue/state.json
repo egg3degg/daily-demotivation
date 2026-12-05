@@ -852,40 +852,38 @@
     },
     {
       "seq": 25,
-      "qid": "q065",
-      "format": "voice_reel",
+      "qid": "q161",
+      "format": "still_reel",
       "kind": "reel",
-      "folder": "025_q065",
+      "folder": "025_q161",
       "planned": "2026-12-06T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Tomorrow is another chance. Today is just rehearsal.",
-      "caption_chars": 307,
+      "text": "You were born for a reason. The reason has not been in touch.",
+      "caption_chars": 316,
       "files": [
         "reel.mp4"
       ],
       "audio": {
-        "mode": "voice_music",
+        "mode": "music_only",
         "file": "music/gymnopedie_no_3.mp3",
         "track": "Gymnopedie No 3",
-        "sfx": [
-          "ding"
-        ],
-        "voice": "narrator",
-        "seconds": 9
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
       },
       "comment_prompt": true,
       "comment_prompt_text": "What are you rehearsing today instead of starting?",
       "experiment": {
-        "variant": "holdout-voice",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "20:00",
-        "format": "voice_reel",
+        "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "philosophy"
       }
     },
     {
@@ -1060,17 +1058,17 @@
     },
     {
       "seq": 31,
-      "qid": "q073",
+      "qid": "q162",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "031_q073",
+      "folder": "031_q162",
       "planned": "2026-12-08T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "The sky is the limit. Unless there's a layover.",
-      "caption_chars": 305,
+      "text": "You have free will. The calendar has other plans.",
+      "caption_chars": 294,
       "files": [
         "reel.mp4"
       ],
@@ -1089,7 +1087,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "philosophy"
       }
     },
     {
@@ -1162,17 +1160,17 @@
     },
     {
       "seq": 34,
-      "qid": "q072",
+      "qid": "q163",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "034_q072",
+      "folder": "034_q163",
       "planned": "2026-12-09T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Breathe in confidence. Breathe out doubt. Check phone. Repeat.",
-      "caption_chars": 318,
+      "text": "Be present. Your mind is already in Thursday.",
+      "caption_chars": 297,
       "files": [
         "reel.mp4"
       ],
@@ -1191,7 +1189,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "tech"
+        "theme": "philosophy"
       }
     },
     {
@@ -1332,17 +1330,17 @@
     },
     {
       "seq": 39,
-      "qid": "q044",
+      "qid": "q164",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "039_q044",
+      "folder": "039_q164",
       "planned": "2026-12-11T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Take it one day at a time. Today was a bad one to pick.",
-      "caption_chars": 324,
+      "text": "The universe is listening. It just never calls back.",
+      "caption_chars": 314,
       "files": [
         "reel.mp4"
       ],
@@ -1361,7 +1359,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "philosophy"
       }
     },
     {
@@ -1502,17 +1500,17 @@
     },
     {
       "seq": 44,
-      "qid": "q071",
+      "qid": "q165",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "044_q071",
+      "folder": "044_q165",
       "planned": "2026-12-13T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Leave your comfort zone. Rent outside it is twice as much.",
-      "caption_chars": 314,
+      "text": "Follow your inner voice. It also has no idea.",
+      "caption_chars": 298,
       "files": [
         "reel.mp4"
       ],
@@ -1531,7 +1529,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "philosophy"
       }
     },
     {
@@ -1842,17 +1840,17 @@
     },
     {
       "seq": 54,
-      "qid": "q028",
+      "qid": "q166",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "054_q028",
+      "folder": "054_q166",
       "planned": "2026-12-16T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Be yourself. Unless you can be someone with a trust fund.",
-      "caption_chars": 311,
+      "text": "You get one life. The schedule is packed.",
+      "caption_chars": 302,
       "files": [
         "reel.mp4"
       ],
@@ -1871,7 +1869,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "philosophy"
       }
     },
     {
@@ -1944,17 +1942,17 @@
     },
     {
       "seq": 57,
-      "qid": "q118",
+      "qid": "q167",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "057_q118",
+      "folder": "057_q167",
       "planned": "2026-12-17T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Forty shows to choose from. You'll watch the same one again.",
-      "caption_chars": 315,
+      "text": "Control what you can. That's mostly the volume.",
+      "caption_chars": 295,
       "files": [
         "reel.mp4"
       ],
@@ -1973,7 +1971,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "philosophy"
       }
     },
     {
@@ -2080,17 +2078,17 @@
     },
     {
       "seq": 61,
-      "qid": "q068",
+      "qid": "q168",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "061_q068",
+      "folder": "061_q168",
       "planned": "2026-12-18T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Self-care means saying no. Then saying yes. Then regretting it at 9 PM.",
-      "caption_chars": 336,
+      "text": "We're here for a blink. The blink includes admin.",
+      "caption_chars": 310,
       "files": [
         "reel.mp4"
       ],
@@ -2109,7 +2107,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "philosophy"
       }
     }
   ]
