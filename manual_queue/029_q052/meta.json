@@ -1,0 +1,42 @@
+{
+  "seq": 29,
+  "qid": "q052",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "029_q052",
+  "planned": "2026-12-08T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Every day is a gift. Please keep the receipt.",
+  "caption_chars": 308,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": null,
+    "seconds": 5
+  },
+  "experiment": {
+    "variant": "A1-5s",
+    "seconds": 5,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Local Forecast - Elevator",
+    "seconds": 5,
+    "file": "music/local_forecast_elevator.mp3"
+  }
+}

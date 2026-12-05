@@ -1,0 +1,41 @@
+{
+  "seq": 5,
+  "qid": "q091",
+  "kind": "reel",
+  "folder": "005_q091",
+  "planned": "2026-11-30T14:00",
+  "status": "posted",
+  "ig": "https://www.instagram.com/reel/DgW-8Ivo93I/",
+  "fb": "https://www.facebook.com/reel/1840479136999855/",
+  "posted_at": "2026-11-30T14:03:12+05:30",
+  "text": "Every 'quick call' is a meeting that lied on its CV.",
+  "caption_chars": 390,
+  "audio": {
+    "mode": "music_only",
+    "file": "music/impact_prelude.mp3",
+    "track": "Impact Prelude",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9
+  },
+  "media": "reel.mp4",
+  "credit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Impact Prelude",
+    "seconds": 9,
+    "art": {
+      "theme": "work",
+      "source": "procedural"
+    },
+    "sfx": [],
+    "file": "music/impact_prelude.mp3"
+  },
+  "format": "music_reel",
+  "files": [
+    "reel.mp4"
+  ],
+  "ig_id": "18133844140895304",
+  "fb_id": "1840479136999855"
+}
