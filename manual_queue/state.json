@@ -685,10 +685,10 @@
       "kind": "reel",
       "folder": "021_q120",
       "planned": "2026-12-05T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgkgc1TNS48/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-05T20:06:01+05:30",
       "text": "The diet starts Monday. It's been Monday for three years.",
       "caption_chars": 322,
       "files": [
@@ -710,7 +710,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18035898263884760"
     },
     {
       "seq": 22,
