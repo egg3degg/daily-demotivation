@@ -31,7 +31,8 @@
   "q122",
   "q130",
   "q129",
-  "q078"
+  "q078",
+  "q185"
  ],
  "history": [
   {
@@ -258,6 +259,11 @@
    "slot": "manual-ig-fb:2026-12-05T09:00",
    "ig": "https://www.instagram.com/reel/Dgj3P9JPlRb/",
    "fb": null
+  },
+  {
+   "id": "q185",
+   "kind": "reel",
+   "slot": "2026-12-05T14:00"
   }
  ],
  "reel_audio": [
@@ -454,6 +460,14 @@
    "file": "music/sad_trio.mp3",
    "sfx": [],
    "format": "voice_reel"
+  },
+  {
+   "slot": "2026-12-05T14:00",
+   "mode": "music_only",
+   "file": "music/volatile_reaction.mp3",
+   "sfx": [
+    "ding"
+   ]
   }
  ]
 }
