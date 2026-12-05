@@ -150,10 +150,12 @@ def rebalance_plan(qst: dict, bank: dict, reserved: set[str], blocked: dict[str,
 
 
 def render_swap(qst: dict, it: dict, item: dict) -> dict:
-    """Re-render a queued item in place with a new line; keep slot length and track if possible."""
+    """Re-render a queued item in place with a new line; keep the slot's still-reel length test."""
     slot = capmod.slot_of(it["planned"])
-    fmt = it.get("format") or "still_reel"
-    want = capmod.still_seconds_for_slot(slot) if fmt == "still_reel" else (it.get("audio") or {}).get("seconds")
+    # Theme swaps join the still-reel length test (09:00=5s, 14:00=9s, 20:00=7s),
+    # even if the slot was previously a leftover voice/music reel.
+    fmt = "still_reel"
+    want = capmod.still_seconds_for_slot(slot)
     folder_name = f"{it['seq']:03d}_{item['id']}"
     folder = MQ.QUEUE_DIR / folder_name
     old = MQ.QUEUE_DIR / it["folder"]
