@@ -7,9 +7,11 @@ Seq 15 (3 Dec 20:00 IST) was left untouched so it would not race the live post.
 Measure at 24h and 72h: plays, average watch, shares, profile visits, follows, reach, likes.
 Kill rule: after ≥6 posts, a variant's median plays are below half the still-reel median, or median average watch is under 3.0s.
 
+**Token note:** Token available via env META_PAGE_TOKEN. Values are never logged.
+
 | seq | planned (IST) | id | variant | sec | theme | 24h plays / watch / shares / visits | 72h plays / watch / shares / visits |
 |---|---|---|---|---|---|---|---|
-| 15 | 2026-12-03T20:00 | q035 | untouched-live-slot | 7 | money | — | — |
+| 15 | 2026-12-03T20:00 | q035 | untouched-live-slot | 7 | money | 11 / 2.4s / 0 / — | — |
 | 16 | 2026-12-04T09:00 | q107 | A1-5s | 5 | money | — | — |
 | 17 | 2026-12-04T14:00 | q057 | A2-9s | 9 | work | — | — |
 | 18 | 2026-12-04T20:00 | q122 | A0-7s | 7 | work | — | — |
