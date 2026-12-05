@@ -615,10 +615,10 @@
       "kind": "reel",
       "folder": "019_q078",
       "planned": "2026-12-05T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgj3P9JPlRb/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-05T14:06:02+05:30",
       "text": "The algorithm doesn't hate you. It hasn't noticed you.",
       "caption_chars": 301,
       "files": [
@@ -640,7 +640,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "tech"
-      }
+      },
+      "ig_id": "18116157299623430"
     },
     {
       "seq": 20,
