@@ -34,7 +34,8 @@
   "q078",
   "q185",
   "q001",
-  "q120"
+  "q120",
+  "q184"
  ],
  "history": [
   {
@@ -282,6 +283,11 @@
    "slot": "manual-ig-fb:2026-12-05T20:00",
    "ig": "https://www.instagram.com/reel/Dgkgc1TNS48/",
    "fb": null
+  },
+  {
+   "id": "q184",
+   "kind": "reel",
+   "slot": "2026-12-05T20:00"
   }
  ],
  "reel_audio": [
@@ -500,6 +506,12 @@
    "file": "music/fluffing_a_duck.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-05T20:00",
+   "mode": "music_only",
+   "file": "music/epic_unease.mp3",
+   "sfx": []
   }
  ]
 }
