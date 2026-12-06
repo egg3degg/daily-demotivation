@@ -40,7 +40,8 @@
   "q170",
   "q066",
   "q176",
-  "q161"
+  "q161",
+  "q177"
  ],
  "history": [
   {
@@ -327,6 +328,11 @@
    "slot": "manual-ig-fb:2026-12-06T20:00",
    "ig": "https://www.instagram.com/reel/DgnFQHVOBTP/",
    "fb": null
+  },
+  {
+   "id": "q177",
+   "kind": "reel",
+   "slot": "2026-12-06T20:00"
   }
  ],
  "reel_audio": [
@@ -586,6 +592,12 @@
    "file": "music/gymnopedie_no_3.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-06T20:00",
+   "mode": "voice_music",
+   "file": "music/sad_trio.mp3",
+   "sfx": []
   }
  ]
 }
