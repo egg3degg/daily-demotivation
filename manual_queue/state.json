@@ -862,10 +862,10 @@
       "kind": "reel",
       "folder": "025_q161",
       "planned": "2026-12-06T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgnFQHVOBTP/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-06T20:06:03+05:30",
       "text": "You were born for a reason. The reason has not been in touch.",
       "caption_chars": 316,
       "files": [
@@ -889,7 +889,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18651776422059040"
     },
     {
       "seq": 26,
