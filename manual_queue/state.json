@@ -792,10 +792,10 @@
       "kind": "reel",
       "folder": "023_q136",
       "planned": "2026-12-06T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgl5uP8BIH0/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-06T09:06:06+05:30",
       "text": "'Cosy apartment', said the ad. It was a cupboard.",
       "caption_chars": 325,
       "files": [
@@ -817,7 +817,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "17878257885639224"
     },
     {
       "seq": 24,
