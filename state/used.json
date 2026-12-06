@@ -38,7 +38,8 @@
   "q184",
   "q136",
   "q170",
-  "q066"
+  "q066",
+  "q176"
  ],
  "history": [
   {
@@ -312,6 +313,11 @@
    "slot": "manual-ig-fb:2026-12-06T14:00",
    "ig": "https://www.instagram.com/reel/DgmcDEwiGvs/",
    "fb": null
+  },
+  {
+   "id": "q176",
+   "kind": "reel",
+   "slot": "2026-12-06T14:00"
   }
  ],
  "reel_audio": [
@@ -558,6 +564,12 @@
    "file": "music/gymnopedie_no_1.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-06T14:00",
+   "mode": "music_only",
+   "file": "music/carefree.mp3",
+   "sfx": []
   }
  ]
 }
