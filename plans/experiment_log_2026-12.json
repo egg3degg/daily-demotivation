@@ -36,7 +36,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-05T05:34:21+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 11,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.411,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T05:04:02+05:30"
+      }
     },
     {
       "seq": 16,
@@ -125,7 +135,17 @@
       "seconds": 8,
       "theme": "tech",
       "text": "The algorithm doesn't hate you. It hasn't noticed you.",
-      "h24": null,
+      "h24": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.177,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T05:04:03+05:30"
+      },
       "h72": null
     },
     {
@@ -140,7 +160,17 @@
       "seconds": 9,
       "theme": "life",
       "text": "Believe in yourself. Statistically, someone has to be average, and you're doing great.",
-      "h24": null,
+      "h24": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T05:04:04+05:30"
+      },
       "h72": null
     },
     {
@@ -155,7 +185,17 @@
       "seconds": 7,
       "theme": "life",
       "text": "The diet starts Monday. It's been Monday for three years.",
-      "h24": null,
+      "h24": {
+        "plays": 27,
+        "reach": 23,
+        "likes": 0,
+        "shares": 1,
+        "saves": 0,
+        "avg_watch_s": 3.096,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T05:04:05+05:30"
+      },
       "h72": null
     },
     {
@@ -163,9 +203,9 @@
       "qid": "q136",
       "planned": "2026-12-06T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-06T09:06:06+05:30",
+      "ig_id": "17878257885639224",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "life",
@@ -178,9 +218,9 @@
       "qid": "q066",
       "planned": "2026-12-06T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-06T14:06:09+05:30",
+      "ig_id": "18074922839507256",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "work",
@@ -193,9 +233,9 @@
       "qid": "q161",
       "planned": "2026-12-06T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-06T20:06:03+05:30",
+      "ig_id": "18651776422059040",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "philosophy",

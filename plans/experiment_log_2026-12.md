@@ -11,13 +11,13 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 
 | seq | planned (IST) | id | variant | sec | theme | 24h plays / watch / shares / visits | 72h plays / watch / shares / visits |
 |---|---|---|---|---|---|---|---|
-| 15 | 2026-12-03T20:00 | q035 | untouched-live-slot | 7 | money | 11 / 2.4s / 0 / — | — |
+| 15 | 2026-12-03T20:00 | q035 | untouched-live-slot | 7 | money | 11 / 2.4s / 0 / — | 11 / 2.4s / 0 / — |
 | 16 | 2026-12-04T09:00 | q107 | A1-5s | 5 | money | 3 / 0.7s / 0 / — | — |
 | 17 | 2026-12-04T14:00 | q057 | A2-9s | 9 | work | 22 / 2.8s / 0 / — | — |
 | 18 | 2026-12-04T20:00 | q122 | A0-7s | 7 | work | 9 / 1.7s / 0 / — | — |
-| 19 | 2026-12-05T09:00 | q078 | holdout-voice | 8 | tech | — | — |
-| 20 | 2026-12-05T14:00 | q001 | A2-9s | 9 | life | — | — |
-| 21 | 2026-12-05T20:00 | q120 | A0-7s | 7 | life | — | — |
+| 19 | 2026-12-05T09:00 | q078 | holdout-voice | 8 | tech | 2 / 2.2s / 0 / — | — |
+| 20 | 2026-12-05T14:00 | q001 | A2-9s | 9 | life | 0 / 0.0s / 0 / — | — |
+| 21 | 2026-12-05T20:00 | q120 | A0-7s | 7 | life | 27 / 3.1s / 1 / — | — |
 | 23 | 2026-12-06T09:00 | q136 | A1-5s | 5 | life | — | — |
 | 24 | 2026-12-06T14:00 | q066 | A2-9s | 9 | work | — | — |
 | 25 | 2026-12-06T20:00 | q161 | A0-7s | 7 | philosophy | — | — |
