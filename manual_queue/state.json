@@ -1041,7 +1041,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The meeting went well. Nobody can say what it was about.",
-      "caption_chars": 317,
+      "caption_chars": 302,
       "files": [
         "reel.mp4"
       ],
@@ -1075,7 +1075,7 @@
       "fb": null,
       "posted_at": null,
       "text": "You have free will. The calendar has other plans.",
-      "caption_chars": 294,
+      "caption_chars": 284,
       "files": [
         "reel.mp4"
       ],
@@ -1099,17 +1099,17 @@
     },
     {
       "seq": 32,
-      "qid": "q095",
+      "qid": "q177",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "032_q095",
+      "folder": "032_q177",
       "planned": "2026-12-09T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Buy now, pay later. Regret in easy monthly instalments.",
-      "caption_chars": 322,
+      "text": "Time flies. Mostly when you had plans for it.",
+      "caption_chars": 289,
       "files": [
         "reel.mp4"
       ],
@@ -1128,22 +1128,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "philosophy"
       }
     },
     {
       "seq": 33,
-      "qid": "q027",
+      "qid": "q130",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "033_q027",
+      "folder": "033_q130",
       "planned": "2026-12-09T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Take the first step. The rest are behind a paywall.",
-      "caption_chars": 303,
+      "text": "The brain can store anything. Mine chose song lyrics from 2009.",
+      "caption_chars": 305,
       "files": [
         "reel.mp4"
       ],
@@ -1162,7 +1162,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "life"
       }
     },
     {
@@ -1177,7 +1177,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Be present. Your mind is already in Thursday.",
-      "caption_chars": 297,
+      "caption_chars": 287,
       "files": [
         "reel.mp4"
       ],
@@ -1211,7 +1211,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Patience is a virtue. Airports are the exam.",
-      "caption_chars": 305,
+      "caption_chars": 292,
       "files": [
         "reel.mp4"
       ],
@@ -1235,17 +1235,17 @@
     },
     {
       "seq": 36,
-      "qid": "q059",
+      "qid": "q125",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "036_q059",
+      "folder": "036_q125",
       "planned": "2026-12-10T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Stay calm. Panic is exhausting and nobody pays overtime for it.",
-      "caption_chars": 313,
+      "text": "Adulthood is realising the grown-ups were guessing too.",
+      "caption_chars": 301,
       "files": [
         "reel.mp4"
       ],
@@ -1264,7 +1264,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "life"
       }
     },
     {
@@ -1279,7 +1279,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Competitive salary' means they checked. It's lower.",
-      "caption_chars": 308,
+      "caption_chars": 293,
       "files": [
         "reel.mp4"
       ],
@@ -1303,17 +1303,17 @@
     },
     {
       "seq": 38,
-      "qid": "q138",
+      "qid": "q170",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "038_q138",
+      "folder": "038_q170",
       "planned": "2026-12-11T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Interest rates went up. Not the one on your savings.",
-      "caption_chars": 306,
+      "text": "Protect your peace. It has no calendar access.",
+      "caption_chars": 279,
       "files": [
         "reel.mp4"
       ],
@@ -1332,7 +1332,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "philosophy"
       }
     },
     {
@@ -1347,7 +1347,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The universe is listening. It just never calls back.",
-      "caption_chars": 314,
+      "caption_chars": 304,
       "files": [
         "reel.mp4"
       ],
@@ -1381,7 +1381,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
-      "caption_chars": 319,
+      "caption_chars": 306,
       "files": [
         "reel.mp4"
       ],
@@ -1415,7 +1415,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Enjoy the journey. The destination has a waiting list.",
-      "caption_chars": 309,
+      "caption_chars": 296,
       "files": [
         "reel.mp4"
       ],
@@ -1449,7 +1449,7 @@
       "fb": null,
       "posted_at": null,
       "text": "A free pizza is how a company says thank you without saying 'raise'.",
-      "caption_chars": 329,
+      "caption_chars": 314,
       "files": [
         "reel.mp4"
       ],
@@ -1473,17 +1473,17 @@
     },
     {
       "seq": 43,
-      "qid": "q135",
+      "qid": "q169",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "043_q135",
+      "folder": "043_q169",
       "planned": "2026-12-12T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Rent went up again. Your salary didn't hear about it.",
-      "caption_chars": 321,
+      "text": "Accept what you can't change. Starting with the weather.",
+      "caption_chars": 308,
       "files": [
         "reel.mp4"
       ],
@@ -1502,7 +1502,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "money"
+        "theme": "philosophy"
       }
     },
     {
@@ -1517,7 +1517,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Follow your inner voice. It also has no idea.",
-      "caption_chars": 298,
+      "caption_chars": 288,
       "files": [
         "reel.mp4"
       ],
@@ -1551,7 +1551,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Exciting opportunity' means the last person left. Quickly.",
-      "caption_chars": 315,
+      "caption_chars": 300,
       "files": [
         "reel.mp4"
       ],
@@ -1585,7 +1585,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Nobody reads the terms and conditions. The terms were counting on it.",
-      "caption_chars": 324,
+      "caption_chars": 311,
       "files": [
         "reel.mp4"
       ],
@@ -1619,7 +1619,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Not all who wander are lost. Some just left their phone charger at home.",
-      "caption_chars": 347,
+      "caption_chars": 332,
       "files": [
         "reel.mp4"
       ],
@@ -1653,7 +1653,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Alarm set for 6 AM by a much more optimistic person.",
-      "caption_chars": 320,
+      "caption_chars": 305,
       "files": [
         "reel.mp4"
       ],
@@ -1687,7 +1687,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Smile. It costs nothing, unlike everything else.",
-      "caption_chars": 312,
+      "caption_chars": 297,
       "files": [
         "reel.mp4"
       ],
@@ -1721,7 +1721,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Quick update' is how every long meeting starts.",
-      "caption_chars": 309,
+      "caption_chars": 294,
       "files": [
         "reel.mp4"
       ],
@@ -1755,7 +1755,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Your only limit is you. And the budget. And Mondays.",
-      "caption_chars": 321,
+      "caption_chars": 306,
       "files": [
         "reel.mp4"
       ],
@@ -1789,7 +1789,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Life begins at the end of your comfort zone. It also gets cold there.",
-      "caption_chars": 318,
+      "caption_chars": 305,
       "files": [
         "reel.mp4"
       ],
@@ -1823,7 +1823,7 @@
       "fb": null,
       "posted_at": null,
       "text": "'Limited time offer,' said the sign, for the fifth year.",
-      "caption_chars": 312,
+      "caption_chars": 299,
       "files": [
         "reel.mp4"
       ],
@@ -1857,7 +1857,7 @@
       "fb": null,
       "posted_at": null,
       "text": "You get one life. The schedule is packed.",
-      "caption_chars": 302,
+      "caption_chars": 292,
       "files": [
         "reel.mp4"
       ],
@@ -1891,7 +1891,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Customer support is now a chatbot that apologises in four languages.",
-      "caption_chars": 332,
+      "caption_chars": 319,
       "files": [
         "reel.mp4"
       ],
@@ -1925,7 +1925,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Pressure makes diamonds. Mostly it makes headaches.",
-      "caption_chars": 312,
+      "caption_chars": 299,
       "files": [
         "reel.mp4"
       ],
@@ -1959,7 +1959,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Control what you can. That's mostly the volume.",
-      "caption_chars": 295,
+      "caption_chars": 285,
       "files": [
         "reel.mp4"
       ],
@@ -1993,7 +1993,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Traffic is just everyone agreeing to be late together.",
-      "caption_chars": 303,
+      "caption_chars": 290,
       "files": [
         "reel.mp4"
       ],
@@ -2027,7 +2027,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Self-made means the help didn't get a mention.",
-      "caption_chars": 310,
+      "caption_chars": 297,
       "files": [
         "reel.mp4"
       ],
@@ -2061,7 +2061,7 @@
       "fb": null,
       "posted_at": null,
       "text": "The recording says my call is important. The hold music disagrees.",
-      "caption_chars": 323,
+      "caption_chars": 310,
       "files": [
         "reel.mp4"
       ],
@@ -2095,7 +2095,7 @@
       "fb": null,
       "posted_at": null,
       "text": "We're here for a blink. The blink includes admin.",
-      "caption_chars": 310,
+      "caption_chars": 300,
       "files": [
         "reel.mp4"
       ],
