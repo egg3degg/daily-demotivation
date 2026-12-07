@@ -1,12 +1,18 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T11:31+05:30",
+ "generated_at": "2026-12-07T11:34+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
   "media_count": 38,
   "posts_fetched": 32,
-  "account_insights": {},
+  "account_insights": {
+   "profile_views": 0,
+   "website_clicks": 0,
+   "accounts_engaged": 1,
+   "reach": 49,
+   "total_interactions": 2
+  },
   "posts": [
    {
     "ig_id": "18128392351914109",
@@ -912,7 +918,7 @@
     "url": "https://youtube.com/shorts/FOS5MZGvrUA",
     "title": "Begin again. You already have, several times.",
     "published": "2026-12-07T03:36:13Z",
-    "views": 61,
+    "views": 63,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -1127,7 +1133,7 @@
  },
  "gaps": [
   "Instagram /media returned 32 items; account media_count is 38 (0 open stories not included in /media)",
-  "Instagram account-level insights not available (token or metric denied): {\"error\":{\"message\":\"(#100) metric[0] must be one of the following values: reach, follower_count, website_clicks, profile_views, online_followers, accounts_engaged, total_interactions, likes, comments, shares, saves, replies, engaged_audien",
+  "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays",
   "YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the Analytics API is off): YouTube reports failed (403): { \"error\": { \"code\": 403, \"message\": \"YouTube Analytics API has not been used in project 513127741436 before or it is disabled. En"
  ],
