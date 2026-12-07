@@ -899,10 +899,10 @@
       "kind": "reel",
       "folder": "026_q064",
       "planned": "2026-12-07T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgoegvqvZPu/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-07T09:06:03+05:30",
       "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
       "caption_chars": 335,
       "files": [
@@ -924,7 +924,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18128392351914109"
     },
     {
       "seq": 27,

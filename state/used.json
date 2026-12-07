@@ -42,7 +42,8 @@
   "q176",
   "q161",
   "q177",
-  "q187"
+  "q187",
+  "q064"
  ],
  "history": [
   {
@@ -339,6 +340,14 @@
    "id": "q187",
    "kind": "reel",
    "slot": "2026-12-07T09:00"
+  },
+  {
+   "id": "q064",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-07T09:00",
+   "ig": "https://www.instagram.com/reel/DgoegvqvZPu/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -610,6 +619,13 @@
    "mode": "music_only",
    "file": "music/epic_unease.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-07T09:00",
+   "mode": "music_only",
+   "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
