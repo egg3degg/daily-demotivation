@@ -71,7 +71,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-06T04:55:16+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.672,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T11:32:17+05:30"
+      }
     },
     {
       "seq": 17,
@@ -210,7 +220,17 @@
       "seconds": 5,
       "theme": "life",
       "text": "'Cosy apartment', said the ad. It was a cupboard.",
-      "h24": null,
+      "h24": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.259,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-07T11:32:18+05:30"
+      },
       "h72": null
     },
     {
@@ -248,9 +268,9 @@
       "qid": "q064",
       "planned": "2026-12-07T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-07T09:06:03+05:30",
+      "ig_id": "18128392351914109",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "work",
@@ -335,7 +355,7 @@
     },
     {
       "seq": 32,
-      "qid": "q095",
+      "qid": "q177",
       "planned": "2026-12-09T09:00",
       "format": "still_reel",
       "status": "queued",
@@ -343,14 +363,14 @@
       "ig_id": null,
       "variant": "A1-5s",
       "seconds": 5,
-      "theme": "money",
-      "text": "Buy now, pay later. Regret in easy monthly instalments.",
+      "theme": "philosophy",
+      "text": "Time flies. Mostly when you had plans for it.",
       "h24": null,
       "h72": null
     },
     {
       "seq": 33,
-      "qid": "q027",
+      "qid": "q130",
       "planned": "2026-12-09T14:00",
       "format": "still_reel",
       "status": "queued",
@@ -358,8 +378,8 @@
       "ig_id": null,
       "variant": "A2-9s",
       "seconds": 9,
-      "theme": "money",
-      "text": "Take the first step. The rest are behind a paywall.",
+      "theme": "life",
+      "text": "The brain can store anything. Mine chose song lyrics from 2009.",
       "h24": null,
       "h72": null
     },
@@ -395,7 +415,7 @@
     },
     {
       "seq": 36,
-      "qid": "q059",
+      "qid": "q125",
       "planned": "2026-12-10T14:00",
       "format": "still_reel",
       "status": "queued",
@@ -403,8 +423,8 @@
       "ig_id": null,
       "variant": "A2-9s",
       "seconds": 9,
-      "theme": "money",
-      "text": "Stay calm. Panic is exhausting and nobody pays overtime for it.",
+      "theme": "life",
+      "text": "Adulthood is realising the grown-ups were guessing too.",
       "h24": null,
       "h72": null
     },
@@ -425,7 +445,7 @@
     },
     {
       "seq": 38,
-      "qid": "q138",
+      "qid": "q170",
       "planned": "2026-12-11T09:00",
       "format": "still_reel",
       "status": "queued",
@@ -433,8 +453,8 @@
       "ig_id": null,
       "variant": "A1-5s",
       "seconds": 5,
-      "theme": "money",
-      "text": "Interest rates went up. Not the one on your savings.",
+      "theme": "philosophy",
+      "text": "Protect your peace. It has no calendar access.",
       "h24": null,
       "h72": null
     },
@@ -500,7 +520,7 @@
     },
     {
       "seq": 43,
-      "qid": "q135",
+      "qid": "q169",
       "planned": "2026-12-12T20:00",
       "format": "still_reel",
       "status": "queued",
@@ -508,8 +528,8 @@
       "ig_id": null,
       "variant": "A0-7s",
       "seconds": 7,
-      "theme": "money",
-      "text": "Rent went up again. Your salary didn't hear about it.",
+      "theme": "philosophy",
+      "text": "Accept what you can't change. Starting with the weather.",
       "h24": null,
       "h72": null
     },

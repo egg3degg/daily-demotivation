@@ -1,11 +1,39 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T05:03+05:30",
+ "generated_at": "2026-12-07T11:31+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 37,
+  "media_count": 38,
+  "posts_fetched": 32,
+  "account_insights": {},
   "posts": [
+   {
+    "ig_id": "18128392351914109",
+    "permalink": "https://www.instagram.com/reel/DgoegvqvZPu/",
+    "timestamp": "2026-12-07T03:35:57+0000",
+    "type": "REELS",
+    "line": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
+    "seq": 26,
+    "qid": "q064",
+    "format": "still_reel",
+    "planned": "2026-12-07T09:00",
+    "variant": "A1-5s",
+    "seconds": 5,
+    "theme": "work",
+    "plays": 8,
+    "reach": 8,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 2.49,
+    "error": null,
+    "plays_raw": 8,
+    "plays_max": 8
+   },
    {
     "ig_id": "18651776422059040",
     "permalink": "https://www.instagram.com/reel/DgnFQHVOBTP/",
@@ -28,7 +56,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 1.79,
-    "error": null
+    "error": null,
+    "plays_raw": 9,
+    "plays_max": 9
    },
    {
     "ig_id": "18074922839507256",
@@ -52,7 +82,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.83,
-    "error": null
+    "error": null,
+    "plays_raw": 4,
+    "plays_max": 4
    },
    {
     "ig_id": "17878257885639224",
@@ -76,7 +108,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.26,
-    "error": null
+    "error": null,
+    "plays_raw": 3,
+    "plays_max": 3
    },
    {
     "ig_id": "18035898263884760",
@@ -100,7 +134,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.1,
-    "error": null
+    "error": null,
+    "plays_raw": 27,
+    "plays_max": 27
    },
    {
     "ig_id": "18578288989073385",
@@ -124,7 +160,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 0.0,
-    "error": null
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
    },
    {
     "ig_id": "18116157299623430",
@@ -148,7 +186,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.18,
-    "error": null
+    "error": null,
+    "plays_raw": 2,
+    "plays_max": 2
    },
    {
     "ig_id": "18094298873686350",
@@ -172,7 +212,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 1.72,
-    "error": null
+    "error": null,
+    "plays_raw": 9,
+    "plays_max": 9
    },
    {
     "ig_id": "18079587977481423",
@@ -196,7 +238,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.84,
-    "error": null
+    "error": null,
+    "plays_raw": 22,
+    "plays_max": 22
    },
    {
     "ig_id": "18124660271471674",
@@ -220,7 +264,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 0.67,
-    "error": null
+    "error": null,
+    "plays_raw": 3,
+    "plays_max": 3
    },
    {
     "ig_id": "18136125703752922",
@@ -244,7 +290,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.41,
-    "error": null
+    "error": null,
+    "plays_raw": 11,
+    "plays_max": 11
    },
    {
     "ig_id": "18120263237020741",
@@ -268,7 +316,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.45,
-    "error": null
+    "error": null,
+    "plays_raw": 4,
+    "plays_max": 4
    },
    {
     "ig_id": "18094258001697196",
@@ -292,7 +342,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
    },
    {
     "ig_id": "18172252867469182",
@@ -316,7 +368,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 4.25,
-    "error": null
+    "error": null,
+    "plays_raw": 150,
+    "plays_max": 150
    },
    {
     "ig_id": "18205893967382642",
@@ -340,7 +394,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.02,
-    "error": null
+    "error": null,
+    "plays_raw": 25,
+    "plays_max": 25
    },
    {
     "ig_id": "18002520086826873",
@@ -364,7 +420,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
    },
    {
     "ig_id": "17914728054564525",
@@ -388,7 +446,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 7.0,
-    "error": null
+    "error": null,
+    "plays_raw": 24,
+    "plays_max": 24
    },
    {
     "ig_id": "18485052817116033",
@@ -412,7 +472,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.28,
-    "error": null
+    "error": null,
+    "plays_raw": 3,
+    "plays_max": 3
    },
    {
     "ig_id": "18158268406526550",
@@ -436,7 +498,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.35,
-    "error": null
+    "error": null,
+    "plays_raw": 118,
+    "plays_max": 118
    },
    {
     "ig_id": "17879812791582125",
@@ -460,7 +524,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.44,
-    "error": null
+    "error": null,
+    "plays_raw": 127,
+    "plays_max": 127
    },
    {
     "ig_id": "18128109115769525",
@@ -484,7 +550,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 2.64,
-    "error": null
+    "error": null,
+    "plays_raw": 94,
+    "plays_max": 94
    },
    {
     "ig_id": "18126059833938081",
@@ -508,7 +576,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
    },
    {
     "ig_id": "18148072990717858",
@@ -532,7 +602,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
    },
    {
     "ig_id": "18074564807786519",
@@ -556,7 +628,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 1,
+    "plays_max": 1
    },
    {
     "ig_id": "18133844140895304",
@@ -580,7 +654,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 5.51,
-    "error": null
+    "error": null,
+    "plays_raw": 21,
+    "plays_max": 21
    },
    {
     "ig_id": "18489654688118303",
@@ -604,7 +680,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 4.46,
-    "error": null
+    "error": null,
+    "plays_raw": 129,
+    "plays_max": 129
    },
    {
     "ig_id": "18091685282298282",
@@ -628,7 +706,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 6.32,
-    "error": null
+    "error": null,
+    "plays_raw": 27,
+    "plays_max": 27
    },
    {
     "ig_id": "18110277773205202",
@@ -652,7 +732,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 4,
+    "plays_max": 4
    },
    {
     "ig_id": "18064162466549169",
@@ -676,7 +758,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.29,
-    "error": null
+    "error": null,
+    "plays_raw": 20,
+    "plays_max": 20
    },
    {
     "ig_id": "18116609828622222",
@@ -700,7 +784,9 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.44,
-    "error": null
+    "error": null,
+    "plays_raw": 65,
+    "plays_max": 65
    },
    {
     "ig_id": "18092444078302665",
@@ -724,7 +810,9 @@
     "follows": 0,
     "profile_visits": 0,
     "avg_watch_s": null,
-    "error": null
+    "error": null,
+    "plays_raw": 4,
+    "plays_max": 4
    },
    {
     "ig_id": "18092848280263406",
@@ -748,21 +836,95 @@
     "follows": null,
     "profile_visits": null,
     "avg_watch_s": 3.86,
-    "error": null
+    "error": null,
+    "plays_raw": 51,
+    "plays_max": 51
+   },
+   {
+    "ig_id": "18064122062583731",
+    "permalink": "https://www.instagram.com/reel/DgeNV0SAJLw/",
+    "timestamp": "2026-12-03T03:53:30+0000",
+    "type": "carried",
+    "line": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+    "qid": null,
+    "plays": 4,
+    "plays_raw": 4,
+    "plays_max": 4,
+    "carried": true
+   },
+   {
+    "ig_id": "18118051649037540",
+    "permalink": "https://www.instagram.com/reel/DgeNG_wsmJV/",
+    "timestamp": "2026-12-03T03:51:27+0000",
+    "type": "carried",
+    "line": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+    "qid": null,
+    "plays": 4,
+    "plays_raw": 4,
+    "plays_max": 4,
+    "carried": true
+   },
+   {
+    "ig_id": "18121532159589364",
+    "permalink": "https://www.instagram.com/reel/DgcJdTQMlBT/",
+    "timestamp": "2026-12-02T08:40:55+0000",
+    "type": "carried",
+    "line": "Chase your passion. Wear comfortable shoes. You won't catch it.",
+    "qid": null,
+    "plays": 18,
+    "plays_raw": 18,
+    "plays_max": 18,
+    "carried": true
+   },
+   {
+    "ig_id": "18040524761664240",
+    "permalink": "https://www.instagram.com/reel/DgbmoSQMc6s/",
+    "timestamp": "2026-12-02T03:36:46+0000",
+    "type": "carried",
+    "line": "Retirement is when you finally have time and your knees file a complaint.",
+    "qid": null,
+    "plays": 3,
+    "plays_raw": 3,
+    "plays_max": 3,
+    "carried": true
+   },
+   {
+    "ig_id": "18659200591020050",
+    "permalink": "https://www.instagram.com/reel/DgaNdBQSRGT/",
+    "timestamp": "2026-12-01T14:37:36+0000",
+    "type": "carried",
+    "line": "Happiness is a choice. So is the free sample, but it's not the same.",
+    "qid": null,
+    "plays": 39,
+    "plays_raw": 39,
+    "plays_max": 39,
+    "carried": true
    }
   ]
  },
  "youtube": {
   "subscribers": 2,
   "channel_views": 2130,
-  "videos": 17,
+  "videos": 18,
   "shorts": [
+   {
+    "id": "FOS5MZGvrUA",
+    "url": "https://youtube.com/shorts/FOS5MZGvrUA",
+    "title": "Begin again. You already have, several times.",
+    "published": "2026-12-07T03:36:13Z",
+    "views": 61,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-07T09:00",
+    "qid": "q187"
+   },
    {
     "id": "jFsoz6h4hQQ",
     "url": "https://youtube.com/shorts/jFsoz6h4hQQ",
     "title": "Time flies. Mostly when you had plans for it.",
     "published": "2026-12-06T14:36:50Z",
-    "views": 515,
+    "views": 516,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -786,7 +948,7 @@
     "url": "https://youtube.com/shorts/xIA83-SdlnI",
     "title": "Protect your peace. It has no calendar access.",
     "published": "2026-12-06T03:36:35Z",
-    "views": 228,
+    "views": 230,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -798,7 +960,7 @@
     "url": "https://youtube.com/shorts/-cKvlE4YxKY",
     "title": "All things pass. Your to-do list is the exception.",
     "published": "2026-12-05T14:36:52Z",
-    "views": 149,
+    "views": 154,
     "likes": 5,
     "comments": 1,
     "privacy": "public",
@@ -810,7 +972,7 @@
     "url": "https://youtube.com/shorts/ZgaJDj0uCls",
     "title": "Peace comes from within. Within is quite noisy.",
     "published": "2026-12-05T08:36:38Z",
-    "views": 205,
+    "views": 206,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -858,7 +1020,7 @@
     "url": "https://youtube.com/shorts/wvDbE2bWnH8",
     "title": "Adulthood is realising the grown-ups were guessing too.",
     "published": "2026-12-04T03:37:16Z",
-    "views": 385,
+    "views": 383,
     "likes": 7,
     "comments": 0,
     "privacy": "public",
@@ -964,18 +1126,21 @@
   ]
  },
  "gaps": [
+  "Instagram /media returned 32 items; account media_count is 38 (0 open stories not included in /media)",
+  "Instagram account-level insights not available (token or metric denied): {\"error\":{\"message\":\"(#100) metric[0] must be one of the following values: reach, follower_count, website_clicks, profile_views, online_followers, accounts_engaged, total_interactions, likes, comments, shares, saves, replies, engaged_audien",
+  "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays",
   "YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the Analytics API is off): YouTube reports failed (403): { \"error\": { \"code\": 403, \"message\": \"YouTube Analytics API has not been used in project 513127741436 before or it is disabled. En"
  ],
  "variants": [
   {
    "variant": "A1-5s",
    "seconds": 5,
-   "n": 1,
-   "median_plays": 3,
-   "median_avg_watch_s": 0.67,
-   "median_shares": 0,
-   "still_median_plays": 9,
-   "status": "collecting (1/6)"
+   "n": 2,
+   "median_plays": 3.0,
+   "median_avg_watch_s": 1.47,
+   "median_shares": 0.0,
+   "still_median_plays": 6.0,
+   "status": "collecting (2/6)"
   },
   {
    "variant": "A0-7s",
@@ -984,7 +1149,7 @@
    "median_plays": 18.0,
    "median_avg_watch_s": 2.41,
    "median_shares": 0.5,
-   "still_median_plays": 9,
+   "still_median_plays": 6.0,
    "status": "control"
   },
   {
@@ -994,7 +1159,7 @@
    "median_plays": 11.0,
    "median_avg_watch_s": 1.42,
    "median_shares": 0.0,
-   "still_median_plays": 9,
+   "still_median_plays": 6.0,
    "status": "collecting (2/6)"
   }
  ],
