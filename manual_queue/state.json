@@ -934,10 +934,10 @@
       "kind": "reel",
       "folder": "027_q016",
       "planned": "2026-12-07T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgpA3KgMQeB/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-07T14:06:13+05:30",
       "text": "Failure is not the opposite of success. It's the free trial.",
       "caption_chars": 316,
       "files": [
@@ -959,7 +959,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18118952750034900"
     },
     {
       "seq": 28,

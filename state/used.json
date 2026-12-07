@@ -43,7 +43,8 @@
   "q161",
   "q177",
   "q187",
-  "q064"
+  "q064",
+  "q016"
  ],
  "history": [
   {
@@ -348,6 +349,14 @@
    "slot": "manual-ig-fb:2026-12-07T09:00",
    "ig": "https://www.instagram.com/reel/DgoegvqvZPu/",
    "fb": null
+  },
+  {
+   "id": "q016",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-07T14:00",
+   "ig": "https://www.instagram.com/reel/DgpA3KgMQeB/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -624,6 +633,13 @@
    "slot": "manual-ig-fb:2026-12-07T09:00",
    "mode": "music_only",
    "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "still_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-07T14:00",
+   "mode": "music_only",
+   "file": "music/airport_lounge.mp3",
    "sfx": [],
    "format": "still_reel"
   }
