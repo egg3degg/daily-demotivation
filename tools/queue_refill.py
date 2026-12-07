@@ -5,7 +5,7 @@
   python3 tools/queue_refill.py                   # apply duration changes + fill if < min_days_left
   python3 tools/queue_refill.py --force           # fill to target_days even if not short
   python3 tools/queue_refill.py --test-render 1   # render N would-be items into a temp dir (CI smoke test; no state change)
-  python3 tools/queue_refill.py --rebalance-themes [--plan]  # swap ~theme_mix of items due after swap_protect_hours
+  python3 tools/queue_refill.py --rebalance-themes [--plan]  # swap ~theme_mix of items due after swap_protect_hours\n  python3 tools/queue_refill.py --rebalance-themes --promote-yt-winners 5\n  python3 tools/queue_refill.py --rewrite-captions [--plan]  # refresh caption.txt on far-out unposted items
 
 1. Duration changes: an unposted still reel whose length no longer matches
    config still_seconds_by_slot (e.g. after the kill rule) is re-rendered in place
@@ -17,10 +17,13 @@
    footnote second punch + 'Link in bio.' + 5 hashtags, no #shorts, no follow-beg).
 3. Bank low (< bank_low_threshold unused lines) -> alert issue so new lines get written.
 4. Theme mix: new fills pick unused bank lines to approach config theme_mix
-   (philosophy ~20%, work ~25%). --rebalance-themes also swaps already-queued,
-   unposted items due after swap_protect_hours (default 24h). Work lines are
-   left alone when work is already at or above target. Length variants stay
-   with the slot.
+   (philosophy ~20%, work ~25%; money 0 is a hard avoid). --rebalance-themes also
+   swaps already-queued, unposted items due after swap_protect_hours (default 24h):
+   every avoided-theme (money) line is replaced with a life/philosophy line, and
+   --promote-yt-winners N places the top N YouTube lines (by views in
+   plans/metrics/latest.json, skipping any already posted on Instagram) into those
+   far-out slots first. Work lines are left alone when work is already at or above
+   target. Length variants stay with the slot.
 Writes GITHUB_OUTPUT changed=1 when manual_queue changed (the workflow then
 publishes queue-media and saves manual_queue/state.json with save_state.py)."""
 from __future__ import annotations
@@ -92,46 +95,181 @@ def pick_next(fmt: str, bank: dict, res: set[str], key: str, future: list[dict],
     return MQ.pick_item(fmt, bank, res, key, scheduled=sched)
 
 
-def rebalance_plan(qst: dict, bank: dict, reserved: set[str], blocked: dict[str, str],
-                   now: dt.datetime, cfg: dict) -> list[tuple[dict, dict]]:
-    """Pairs of (existing item, replacement quote) to move the future queue toward theme_mix."""
+def latest_metrics_path() -> Path | None:
+    latest = ROOT / "plans" / "metrics" / "latest.json"
+    if latest.exists():
+        return latest
+    dated = sorted((ROOT / "plans" / "metrics").glob("20*.json"))
+    return dated[-1] if dated else None
+
+
+def yt_winner_quotes(n: int, qst: dict, bank: dict) -> list[dict]:
+    """Top n YouTube Shorts by views from latest metrics, skipping lines already posted on IG."""
+    if n <= 0:
+        return []
+    path = latest_metrics_path()
+    if path is None:
+        return []
+    try:
+        data = json.loads(path.read_text())
+    except (json.JSONDecodeError, OSError):
+        return []
+    shorts = sorted((data.get("youtube") or {}).get("shorts") or [],
+                    key=lambda v: v.get("views") or 0, reverse=True)
+    quotes = {q["id"]: q for q in bank["quotes"]}
+    posted_ig = {it["qid"] for it in qst["items"] if it.get("ig") or it.get("status") == "posted"}
+    # used.json history may also record an IG permalink for a bonus/manual post.
+    try:
+        used = MQ.load_used()
+        for h in used.get("history") or []:
+            if h.get("ig") and h.get("id"):
+                posted_ig.add(h["id"])
+    except Exception:
+        pass
+    out, seen = [], set()
+    # Only the top N Shorts are candidates; already-on-IG lines are skipped, not replaced with #N+1.
+    for v in shorts[:n]:
+        qid = v.get("qid")
+        if not qid:
+            title = (v.get("title") or "").split("#")[0].strip().rstrip(".")
+            qid = next((q["id"] for q in bank["quotes"]
+                        if title and (title in q["text"] or q["text"].rstrip(".") in title)), None)
+        if not qid or qid in posted_ig or qid in seen or qid not in quotes:
+            continue
+        out.append(quotes[qid])
+        seen.add(qid)
+    return out
+
+
+def life_philosophy_pool(bank: dict, taken: set[str], blocked: dict[str, str]) -> list[dict]:
+    """Unused life/philosophy lines, philosophy first, that are not gate-blocked."""
     import theme_mix as tm
-    if not cfg.get("apply_theme_mix", True):
+    by_theme = {"philosophy": [], "life": []}
+    for q in bank["quotes"]:
+        if q["id"] in taken or q["id"] in blocked:
+            continue
+        th = tm.theme_of(q)
+        if th in by_theme:
+            by_theme[th].append(q)
+    return by_theme["philosophy"] + by_theme["life"]
+
+
+def credit_for(it: dict) -> str | None:
+    """Recover the CC music credit for a queued item so caption rewrites stay licensed."""
+    try:
+        import audio as A
+        lib = A.library()
+        track = (it.get("audio") or {}).get("track")
+        file = (it.get("audio") or {}).get("file")
+        for t in lib:
+            if track and t.get("title") == track:
+                return t.get("credit")
+            if file and t.get("file") == file:
+                return t.get("credit")
+    except Exception:
+        pass
+    cap = MQ.QUEUE_DIR / it["folder"] / "caption.txt"
+    if cap.exists():
+        for line in cap.read_text().splitlines():
+            if line.startswith("Music:"):
+                return line[len("Music:"):].strip()
+    return None
+
+
+def rewrite_item_caption(qst: dict, it: dict) -> bool:
+    """Rewrite caption.txt (and caption_chars) in place; do not re-encode the video."""
+    folder = MQ.QUEUE_DIR / it["folder"]
+    if not folder.exists():
+        return False
+    cap = MQ.build_caption(it.get("format") or "still_reel", it.get("text") or "",
+                           credit_for(it), qid=it.get("qid"))
+    old = (folder / "caption.txt").read_text() if (folder / "caption.txt").exists() else ""
+    if old.strip() == cap.strip():
+        return False
+    (folder / "caption.txt").write_text(cap + "\n")
+    it["caption_chars"] = len(cap)
+    # persist experiment caption label
+    if it.get("experiment"):
+        it["experiment"] = dict(it["experiment"])
+    qst["items"][qst["items"].index(it)] = it
+    return True
+
+
+def rebalance_plan(qst: dict, bank: dict, reserved: set[str], blocked: dict[str, str],
+                   now: dt.datetime, cfg: dict, promote_n: int = 0) -> list[tuple[dict, dict]]:
+    """Pairs of (existing item, replacement quote) to move the future queue toward theme_mix.
+
+    Avoided themes (target 0, e.g. money) on slots due after swap_protect_hours are
+    always replaced with life/philosophy lines. promote_n YouTube winners (not already
+    on Instagram) fill those slots first, even if they already appear in used.json from
+    a YouTube upload.
+    """
+    import theme_mix as tm
+    if not cfg.get("apply_theme_mix", True) and not promote_n:
         return []
     tgts = tm.targets()
-    if not tgts:
-        return []
     protect = now + dt.timedelta(hours=float(cfg.get("swap_protect_hours", 24)))
     future = future_items(qst, now)
     if not future:
         return []
     swappable = [it for it in future if parse_local(it["planned"]) > protect]
+    swappable.sort(key=lambda it: it["planned"])
     counts = theme_counts(future)
     n = len(future)
-    taken = set(reserved) | set(blocked)
+    queued_ids = {it.get("qid") for it in qst["items"]}
+    # Reserved includes used.json (YouTube-only ids). Avoided-theme replacements
+    # normally come from unused bank lines; YT winners are an explicit exception.
+    taken_unused = set(reserved) | set(blocked)
     pairs: list[tuple[dict, dict]] = []
+
+    promote = [q for q in yt_winner_quotes(promote_n, qst, bank) if q["id"] not in queued_ids]
+    avoid = tm.avoided()
+    donors_avoid = [it for it in swappable if tm.theme_of(it) in avoid]
+    replacements = list(promote)
+    pool = life_philosophy_pool(bank, taken_unused | {q["id"] for q in replacements}, blocked)
+    for q in pool:
+        if len(replacements) >= len(donors_avoid):
+            break
+        replacements.append(q)
+    if len(replacements) < len(donors_avoid):
+        print(f"warning: only {len(replacements)} life/philosophy replacements for "
+              f"{len(donors_avoid)} avoided-theme slot(s)")
+    for it, q in zip(donors_avoid, replacements):
+        taken_unused.add(q["id"])
+        pairs.append((it, q))
+
+    if not tgts:
+        return pairs
+
+    def already(seq: int) -> bool:
+        return seq in {a["seq"] for a, _ in pairs}
+
     for theme, tgt in tgts.items():
+        if tgt <= 0:
+            continue
         want = int(round(tgt * n))
-        have = counts.get(theme, 0)
+        have = counts.get(theme, 0) + sum(1 for _, q in pairs if tm.theme_of(q) == theme)
+        have -= sum(1 for a, _ in pairs if tm.theme_of(a) == theme)
         need = max(0, want - have)
         if need <= 0:
             continue
-        pool = [q for q in bank["quotes"] if q["id"] not in taken and tm.theme_of(q) == theme]
+        pool = [q for q in bank["quotes"] if q["id"] not in taken_unused and tm.theme_of(q) == theme]
 
         def can_donate(it: dict) -> bool:
-            if it["seq"] in {a["seq"] for a, _ in pairs}:
+            if already(it["seq"]):
                 return False
             src = tm.theme_of(it)
-            if src == theme:
+            if src == theme or src in avoid:
                 return False
             src_tgt = tgts.get(src)
             src_have = counts.get(src, 0) - sum(1 for a, _ in pairs if tm.theme_of(a) == src)
+            src_have += sum(1 for _, q in pairs if tm.theme_of(q) == src)
             # Never take a targeted theme below its floor (keeps work at ~25%).
-            if src_tgt is not None and src_have - 1 < int(round(src_tgt * n)):
+            if src_tgt is not None and src_tgt > 0 and src_have - 1 < int(round(src_tgt * n)):
                 return False
             return True
 
-        # Prefer untargeted themes (life/money/tech) so work is left alone when it is on target.
+        # Prefer untargeted themes (life/tech) so work is left alone when it is on target.
         preferred = [it for it in swappable if can_donate(it) and tm.theme_of(it) not in tgts]
         fallback = [it for it in swappable if can_donate(it) and it not in preferred]
         donors = preferred or fallback
@@ -139,12 +277,11 @@ def rebalance_plan(qst: dict, bank: dict, reserved: set[str], blocked: dict[str,
         for i in spread_indices(len(donors), k):
             it = donors[i]
             if not can_donate(it) or not pool:
-                # index may collide after a prior pick; take the next still-legal donor
                 it = next((d for d in donors if can_donate(d)), None)
                 if it is None or not pool:
                     break
             q = pool.pop(0)
-            taken.add(q["id"])
+            taken_unused.add(q["id"])
             pairs.append((it, q))
     return pairs
 
@@ -202,6 +339,10 @@ def main() -> int:
     ap.add_argument("--test-render", type=int, default=0, help="render N planned items into a temp dir, no state change")
     ap.add_argument("--rebalance-themes", action="store_true",
                     help="swap queued items due after swap_protect_hours to approach theme_mix")
+    ap.add_argument("--promote-yt-winners", type=int, default=0, metavar="N",
+                    help="with --rebalance-themes, place the top N YouTube lines (not already on IG) into far-out slots")
+    ap.add_argument("--rewrite-captions", action="store_true",
+                    help="rewrite caption.txt on unposted items due after swap_protect_hours")
     a = ap.parse_args()
     cfg = apc.get("refill")
     if not cfg.get("enabled", True):
@@ -248,7 +389,8 @@ def main() -> int:
     for qid, why in sorted(blocked.items()):
         print(f"  gate blocks {qid}: {why}")
 
-    swaps = rebalance_plan(qst, bank, reserved, blocked, now, cfg) if a.rebalance_themes else []
+    swaps = rebalance_plan(qst, bank, reserved, blocked, now, cfg,
+                           promote_n=a.promote_yt_winners) if a.rebalance_themes else []
     future = future_items(qst, now)
     mix_now = theme_counts(future)
     raw_mix = {k: v for k, v in (apc.get("theme_mix") or {}).items() if not str(k).startswith("_")}
@@ -265,6 +407,20 @@ def main() -> int:
             item = pick_next(fmt, bank, res, key, future, set(reserved)|set(blocked)); res.add(item["id"])
             cap = capmod.ig_caption(item["text"], qid=item["id"])
             print(f"  would add {key} {fmt} {item['id']} {capmod.still_seconds_for_slot(slot)}s: {item['text'][:70]}")
+        if a.rewrite_captions:
+            protect_cap = now + dt.timedelta(hours=float(cfg.get("swap_protect_hours", 24)))
+            ncap = 0
+            for it in MQ.scheduled_items(qst):
+                if is_posted(it):
+                    continue
+                try:
+                    due = parse_local(it["planned"])
+                except ValueError:
+                    continue
+                if due <= protect_cap:
+                    continue
+                ncap += 1
+            print(f"caption rewrites: {ncap} far-out unposted item(s) would get the current template")
         print(f"bank after: {len(free_now) - need} unused (alert below {cfg.get('bank_low_threshold', 20)})")
         print("plan only: nothing rendered or written")
         return 0
@@ -329,6 +485,26 @@ def main() -> int:
             qst["items"].append(rec); qst["next_seq"] = seq + 1
             MQ.save_qstate(qst); changed = True; added.append(rec)
         print(f"added {len(added)} item(s); queue now ends {qst['items'][-1]['planned']}")
+
+    if a.rewrite_captions:
+        protect_cap = now + dt.timedelta(hours=float(cfg.get("swap_protect_hours", 24)))
+        ncap = 0
+        for it in list(MQ.scheduled_items(qst)):
+            if is_posted(it):
+                continue
+            try:
+                due = parse_local(it["planned"])
+            except ValueError:
+                continue
+            if due <= protect_cap:
+                continue
+            live = next(x for x in qst["items"] if x["seq"] == it["seq"])
+            if rewrite_item_caption(qst, live):
+                ncap += 1
+                changed = True
+        if ncap:
+            MQ.save_qstate(qst)
+        print(f"caption rewrites: {ncap} far-out item(s) updated")
 
     free_after = sum(1 for q in bank["quotes"] if q["id"] not in MQ.reserved_ids(qst, used))
     low = int(cfg.get("bank_low_threshold", 20))

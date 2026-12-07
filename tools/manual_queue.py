@@ -182,7 +182,7 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str, scheduled: lis
 
 
 def build_caption(fmt: str, text: str, credit: str | None = None, qid: str | None = None) -> str:
-    """IG caption: line, short second punchline, link, at most 5 hashtags. No follow-beg, no #shorts, no questions."""
+    """IG caption: line, optional short punch, short CTA, 2–3 hashtags. No follow-beg, no #shorts, no questions."""
     try:
         return capmod.ig_caption(text, qid=qid, credit=credit, is_reel=(fmt in REEL_FORMATS))
     except ValueError as e:

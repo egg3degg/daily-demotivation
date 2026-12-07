@@ -70,6 +70,182 @@ def _get(url, params, tries=3):
     raise last
 
 
+HIGHWATER = METRICS_DIR / "plays_highwater.json"
+LATEST = METRICS_DIR / "latest.json"
+IG_MEDIA_FIELDS = "id,caption,permalink,timestamp,media_type,media_product_type"
+# Account-level insight names to try. Denied metrics are dropped and noted; they must not fail the job.
+IG_ACCOUNT_METRICS = [
+    "profile_views", "website_clicks", "accounts_engaged", "reach", "views",
+    "follower_count", "total_interactions", "follows", "profile_visits",
+]
+
+
+def load_highwater() -> dict:
+    """Per-post max-seen plays, seeded from every daily metrics file so a downward IG revision cannot shrink history."""
+    hw: dict = {}
+    if HIGHWATER.exists():
+        try:
+            hw = json.loads(HIGHWATER.read_text()) or {}
+        except json.JSONDecodeError:
+            hw = {}
+    for p in sorted(METRICS_DIR.glob("20*.json")):
+        try:
+            posts = (json.loads(p.read_text()).get("instagram") or {}).get("posts") or []
+        except (json.JSONDecodeError, OSError):
+            continue
+        for post in posts:
+            ig_id = str(post.get("ig_id") or "")
+            if not ig_id:
+                continue
+            rec = hw.get(ig_id) or {}
+            for key in ("plays", "plays_raw", "plays_max"):
+                val = post.get(key)
+                if isinstance(val, (int, float)):
+                    rec["plays_max"] = max(int(rec.get("plays_max") or 0), int(val))
+            rec["line"] = post.get("line") or rec.get("line")
+            rec["permalink"] = post.get("permalink") or rec.get("permalink")
+            rec["timestamp"] = post.get("timestamp") or rec.get("timestamp")
+            rec["qid"] = post.get("qid") or rec.get("qid")
+            hw[ig_id] = rec
+    return hw
+
+
+def save_highwater(hw: dict) -> None:
+    METRICS_DIR.mkdir(parents=True, exist_ok=True)
+    HIGHWATER.write_text(json.dumps(hw, indent=1) + "\n")
+
+
+def apply_highwater(posts: list[dict], hw: dict) -> dict:
+    for p in posts:
+        ig_id = str(p.get("ig_id") or "")
+        if not ig_id:
+            continue
+        rec = hw.get(ig_id) or {}
+        raw = p.get("plays")
+        if isinstance(raw, (int, float)):
+            rec["plays_max"] = max(int(rec.get("plays_max") or 0), int(raw))
+        rec["line"] = p.get("line") or rec.get("line")
+        rec["permalink"] = p.get("permalink") or rec.get("permalink")
+        rec["timestamp"] = p.get("timestamp") or rec.get("timestamp")
+        rec["qid"] = p.get("qid") or rec.get("qid")
+        hw[ig_id] = rec
+        p["plays_raw"] = raw
+        p["plays_max"] = rec.get("plays_max")
+    return hw
+
+
+def carry_missing_posts(posts: list[dict], hw: dict, gaps: list[str]) -> list[dict]:
+    """Keep previously seen posts that this fetch missed, so a short media page cannot shrink totals."""
+    seen = {str(p.get("ig_id")) for p in posts if p.get("ig_id")}
+    carried = 0
+    for ig_id, rec in hw.items():
+        if ig_id in seen:
+            continue
+        if not rec.get("permalink") and rec.get("plays_max") is None:
+            continue
+        posts.append({
+            "ig_id": ig_id, "permalink": rec.get("permalink"), "timestamp": rec.get("timestamp"),
+            "type": "carried", "line": rec.get("line") or "", "qid": rec.get("qid"),
+            "plays": rec.get("plays_max"), "plays_raw": None, "plays_max": rec.get("plays_max"),
+            "carried": True,
+        })
+        carried += 1
+    if carried:
+        gaps.append(f"Instagram media list missed {carried} previously seen post(s); totals include their max-seen plays")
+    return posts
+
+
+def fetch_all_ig_media(uid: str, tok: str, gaps: list[str]) -> list[dict]:
+    """Page the IG user media edge until it is exhausted (no small page cap)."""
+    media, seen = [], set()
+    url = f"{G}/{uid}/media"
+    params = {"fields": IG_MEDIA_FIELDS, "limit": 100, "access_token": tok}
+    for _ in range(50):
+        r = _get(url, params)
+        if r.status_code >= 400:
+            gaps.append(f"Instagram media list failed: {redact(r.text[:200])}")
+            break
+        j = r.json()
+        batch = j.get("data") or []
+        for m in batch:
+            mid = str(m.get("id") or "")
+            if mid and mid not in seen:
+                seen.add(mid)
+                media.append(m)
+        paging = j.get("paging") or {}
+        nxt = paging.get("next")
+        after = (paging.get("cursors") or {}).get("after")
+        if nxt:
+            url, params = nxt, None
+        elif after:
+            url = f"{G}/{uid}/media"
+            params = {"fields": IG_MEDIA_FIELDS, "limit": 100, "access_token": tok, "after": after}
+        else:
+            break
+        if not batch:
+            break
+    return media
+
+
+def pull_ig_account_insights(uid: str, tok: str, gaps: list[str]) -> dict:
+    """Best-effort account-level profile visits / follows. A denied metric is noted, not a crash."""
+    remaining = list(IG_ACCOUNT_METRICS)
+    out: dict = {}
+    denied: list[str] = []
+    # Prefer the last 7 days of daily values; some metrics want metric_type=total_value.
+    attempts = [
+        lambda metrics: {"metric": ",".join(metrics), "period": "day", "access_token": tok},
+        lambda metrics: {"metric": ",".join(metrics), "period": "day", "metric_type": "total_value", "access_token": tok},
+    ]
+    while remaining:
+        progressed = False
+        r = None
+        for make in attempts:
+            r = _get(f"{G}/{uid}/insights", make(remaining))
+            if r.status_code < 400:
+                break
+        if r is None or r.status_code >= 400:
+            msg = redact((r.text if r is not None else "no response")[:240])
+            # Drop a named metric and retry the rest.
+            dropped = None
+            for m in list(remaining):
+                if m in (r.text if r is not None else ""):
+                    dropped = m
+                    break
+            if dropped is None and remaining:
+                # If the whole batch is forbidden, record once and stop.
+                denied.extend(remaining)
+                gaps.append("Instagram account-level insights not available "
+                            f"(token or metric denied): {msg}")
+                break
+            remaining.remove(dropped)
+            denied.append(dropped)
+            progressed = True
+            continue
+        for row in (r.json().get("data") or []):
+            name = row.get("name")
+            values = row.get("values") or []
+            total = row.get("total_value") or {}
+            if isinstance(total, dict) and isinstance(total.get("value"), (int, float)):
+                out[name] = int(total["value"])
+            elif values:
+                nums = [v.get("value") for v in values if isinstance(v.get("value"), (int, float))]
+                out[name] = int(sum(nums))
+                if nums:
+                    out[f"{name}_latest"] = int(nums[-1])
+            if name in remaining:
+                remaining.remove(name)
+                progressed = True
+        if not progressed:
+            break
+    if denied and out:
+        gaps.append("Instagram account-level insights: denied " + ", ".join(denied)
+                    + "; recorded " + ", ".join(sorted(out)))
+    elif not out and not any("account-level insights" in g for g in gaps):
+        gaps.append("Instagram account-level profile visits/follows were not returned; per-post follows/visits are still shown when the media insights allow them")
+    return out
+
+
 def pull_ig(gaps: list[str]) -> dict:
     tok, uid = meta_creds()
     if not tok or not uid:
@@ -81,16 +257,22 @@ def pull_ig(gaps: list[str]) -> dict:
         gaps.append(f"Instagram account read failed: {redact(acct.text[:200])}")
         return {}
     acct = acct.json()
-    media, url, params = [], f"{G}/{uid}/media", {"fields": "id,caption,permalink,timestamp,media_type,media_product_type",
-                                                    "limit": 50, "access_token": tok}
-    for _ in range(6):
-        r = _get(url, params)
-        if r.status_code >= 400:
-            gaps.append(f"Instagram media list failed: {redact(r.text[:200])}"); break
-        j = r.json(); media += j.get("data") or []
-        url, params = (j.get("paging") or {}).get("next"), None
-        if not url:
-            break
+    media = fetch_all_ig_media(uid, tok, gaps)
+    fetched = len(media)
+    media_count = acct.get("media_count")
+    if isinstance(media_count, int) and fetched < media_count:
+        # Stories and some hidden/archived items count toward media_count but are not on /media.
+        stories_n = None
+        sr = _get(f"{G}/{uid}/stories", {"fields": "id", "limit": 100, "access_token": tok})
+        if sr.status_code < 400:
+            stories_n = len((sr.json().get("data") or []))
+        note = f"Instagram /media returned {fetched} items; account media_count is {media_count}"
+        if stories_n is not None:
+            note += f" ({stories_n} open stor" + ("y" if stories_n == 1 else "ies") + " not included in /media)"
+        else:
+            note += " (the gap is often stories or archived items; /stories could not be read)"
+        gaps.append(note)
+    account_insights = pull_ig_account_insights(uid, tok, gaps)
     by_ig = {str(it.get("ig_id")): it for it in load_qstate()["items"] if it.get("ig_id")}
     posts = []
     for m in media:
@@ -115,8 +297,13 @@ def pull_ig(gaps: list[str]) -> dict:
             "avg_watch_s": round(watch / 1000.0, 2) if isinstance(watch, (int, float)) else None,
             "error": raw.get("error"),
         })
+    hw = apply_highwater(posts, load_highwater())
+    posts = carry_missing_posts(posts, hw, gaps)
+    hw = apply_highwater(posts, hw)
+    save_highwater(hw)
     return {"username": acct.get("username"), "followers": acct.get("followers_count"),
-            "media_count": acct.get("media_count"), "posts": posts}
+            "media_count": acct.get("media_count"), "posts_fetched": fetched,
+            "account_insights": account_insights, "posts": posts}
 
 
 def pull_yt(gaps: list[str], today: dt.date) -> dict:
@@ -226,20 +413,48 @@ def render_review(now, data, prev, variant_rows, decisions, gaps) -> str:
     def delta(a, b):
         return f" ({'+' if (a or 0) - (b or 0) >= 0 else ''}{(a or 0) - (b or 0)} since {prev.get('date')})" if prev and a is not None and b is not None else ""
     ig_posts = ig.get("posts") or []
-    ig_total = sum(p.get("plays") or 0 for p in ig_posts)
-    pig_total = sum(p.get("plays") or 0 for p in pig.get("posts") or []) if pig else None
+    ig_total_raw = sum(p.get("plays_raw") if p.get("plays_raw") is not None else (p.get("plays") or 0) for p in ig_posts if not p.get("carried"))
+    ig_total_max = sum((p.get("plays_max") if p.get("plays_max") is not None else p.get("plays")) or 0 for p in ig_posts)
+    pig_posts = pig.get("posts") or [] if pig else []
+    pig_total_max = sum((p.get("plays_max") if p.get("plays_max") is not None else p.get("plays")) or 0 for p in pig_posts) if pig else None
     yt_total = sum(v.get("views") or 0 for v in yt.get("shorts") or [])
     pyt_total = sum(v.get("views") or 0 for v in pyt.get("shorts") or []) if pyt else None
+    n_posts = len([p for p in ig_posts if not p.get("carried")])
+    n_carried = sum(1 for p in ig_posts if p.get("carried"))
+    post_bit = f"{n_posts} posts"
+    if ig.get("media_count") is not None:
+        post_bit += f" (account media_count {ig.get('media_count')}"
+        if ig.get("posts_fetched") is not None:
+            post_bit += f", fetched {ig.get('posts_fetched')}"
+        post_bit += ")"
+    if n_carried:
+        post_bit += f", plus {n_carried} carried from earlier fetches"
+    ai = ig.get("account_insights") or {}
+    visits = ai.get("profile_views") if ai.get("profile_views") is not None else ai.get("profile_visits")
+    follows_acct = ai.get("follows") if ai.get("follows") is not None else ai.get("follower_count")
+    extra = []
+    if visits is not None:
+        extra.append(f"{visits} profile visits (account, period sum)")
+    if follows_acct is not None and "follows" in ai:
+        extra.append(f"{follows_acct} follows (account, period sum)")
+    extra_bit = (", " + ", ".join(extra)) if extra else ""
     L += ["## Headline", "",
           f"- Instagram @{ig.get('username') or '?'}: **{fmt_n(ig.get('followers'))} followers**{delta(ig.get('followers'), pig.get('followers'))}, "
-          f"{len(ig_posts)} posts, {ig_total} total plays{delta(ig_total, pig_total)}",
+          f"{post_bit}, {ig_total_max} total plays (max-seen; raw {ig_total_raw}){delta(ig_total_max, pig_total_max)}{extra_bit}",
           f"- YouTube: **{fmt_n(yt.get('subscribers'))} subscribers**{delta(yt.get('subscribers'), pyt.get('subscribers'))}, "
           f"{len(yt.get('shorts') or [])} Shorts, {yt_total} total views{delta(yt_total, pyt_total)}", ""]
     aged = [p for p in ig_posts if p.get("timestamp") and
             now - dt.datetime.fromisoformat(p["timestamp"].replace("+0000", "+00:00")).astimezone(IST) >= dt.timedelta(hours=24)]
     def ig_row(p):
+        plays = p.get("plays")
+        pmax = p.get("plays_max")
+        plays_s = fmt_n(plays)
+        if pmax is not None and plays is not None and pmax != plays:
+            plays_s = f"{fmt_n(plays)} (max {fmt_n(pmax)})"
+        elif plays is None and pmax is not None:
+            plays_s = f"max {fmt_n(pmax)}"
         return (f"| [{p['line'][:60]}]({p.get('permalink')}) | {p.get('format') or p.get('type') or ''} | {p.get('variant') or ''} | "
-                f"{fmt_n(p.get('plays'))} | {fmt_n(p.get('avg_watch_s'))} | {fmt_n(p.get('shares'))} | {fmt_n(p.get('saves'))} | {fmt_n(p.get('follows'))} |")
+                f"{plays_s} | {fmt_n(p.get('avg_watch_s'))} | {fmt_n(p.get('shares'))} | {fmt_n(p.get('saves'))} | {fmt_n(p.get('follows'))} |")
     hdr = ["| post | format | variant | plays | avg watch s | shares | saves | follows |", "|---|---|---|---|---|---|---|---|"]
     ranked = sorted((p for p in aged if p.get("plays") is not None), key=lambda p: p["plays"], reverse=True)
     L += [f"## Instagram top {top_n} (posts older than 24h)", ""] + hdr + [ig_row(p) for p in ranked[:top_n]] + [""]
@@ -320,7 +535,9 @@ def main() -> int:
     METRICS_DIR.mkdir(parents=True, exist_ok=True)
     prevs = sorted(p for p in METRICS_DIR.glob("*.json") if p.stem < today.isoformat())
     prev = json.loads(prevs[-1].read_text()) if prevs else None
-    (METRICS_DIR / f"{today.isoformat()}.json").write_text(json.dumps(data, indent=1) + "\n")
+    payload = json.dumps(data, indent=1) + "\n"
+    (METRICS_DIR / f"{today.isoformat()}.json").write_text(payload)
+    LATEST.write_text(payload)
     E.save_log(log)
     review = render_review(now, data, prev, rows, decisions, gaps)
     REVIEW.write_text(review)

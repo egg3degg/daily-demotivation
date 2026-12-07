@@ -17,19 +17,17 @@
     "still_reel"
   ],
   "captions": {
-    "ig_max_hashtags": 5,
+    "ig_max_hashtags": 3,
     "ig_tag_core": [
       "demotivation",
-      "deadpan",
-      "relatable",
-      "adulting"
+      "relatable"
     ],
     "yt_tag_core": [
       "Shorts",
       "demotivation"
     ],
-    "cta": "Link in bio.",
-    "default_footnote": "Filed under ordinary life.",
+    "cta": "Free PDF in bio.",
+    "default_footnote": "",
     "ig_template": [
       "{line}",
       "",
@@ -93,8 +91,9 @@
     "swap_protect_hours": 24
   },
   "theme_mix": {
-    "_doc": "Target share of future queue (and of YouTube picks) by theme. Other themes fill the remainder. Work stays ~25%; philosophy ~20%.",
+    "_doc": "Target share of future queue (and of YouTube picks) by theme. Work stays ~25%; philosophy ~20%. Money is 0: new fills and rebalances do not pick money lines while alternatives exist. Remainder is life/tech.",
     "philosophy": 0.2,
-    "work": 0.25
+    "work": 0.25,
+    "money": 0
   }
 }

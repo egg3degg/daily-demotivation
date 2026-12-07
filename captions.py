@@ -125,18 +125,22 @@ def theme_tag(qid: str | None, text: str = "", quote: dict | None = None) -> str
 
 
 def ig_hashtags(qid: str | None, text: str, is_reel: bool) -> str:
-    fifth = {"work": "officehumour", "money": "money"}.get(theme_tag(qid, text))
-    if not fifth:
-        fifth = "reels" if is_reel else "quotes"
-    tags = list(IG_TAG_CORE) + [fifth]
-    # Keep exactly 5, never include shorts.
-    tags = [t for t in tags if t.lower() != "shorts"][:IG_MAX_HASHTAGS]
-    return " ".join(f"#{t}" for t in tags)
+    """2–3 relevant tags (config ig_max_hashtags, hard-capped at 5). No #shorts, no #money."""
+    theme = theme_tag(qid, text)
+    extra = {"work": "officehumour", "philosophy": "philosophy", "tech": "deadpan"}.get(theme)
+    if not extra:
+        extra = "deadpan" if is_reel else "quotes"
+    tags = [t for t in list(IG_TAG_CORE) if t.lower() != "shorts"]
+    if extra and extra.lower() != "shorts" and extra not in tags:
+        tags.append(extra)
+    return " ".join(f"#{t}" for t in tags[:IG_MAX_HASHTAGS])
 
 
 def yt_hashtags(qid: str | None, text: str) -> str:
-    extra = {"work": "officehumour", "money": "money"}.get(theme_tag(qid, text), "adulting")
-    tags = list(YT_TAG_CORE) + [extra]
+    extra = {"work": "officehumour", "philosophy": "philosophy", "tech": "deadpan"}.get(
+        theme_tag(qid, text), "relatable")
+    tags = [t for t in list(YT_TAG_CORE) + [extra] if t]
+    # #Shorts stays in the description; cap at 3.
     return " ".join(f"#{t}" for t in tags[:3])
 
 
@@ -159,7 +163,7 @@ def ig_caption(text: str, qid: str | None = None, credit: str | None = None, is_
     parts = [str(t).format(**fields) for t in _CAP["ig_template"]]
     if credit:
         parts.extend(["", f"Music: {credit}"])
-    cap = "\n".join(parts)
+    cap = re.sub(r"\n{3,}", "\n\n", "\n".join(parts)).strip()
     if _hashtag_count(cap) > 5:
         raise ValueError(f"IG caption has {_hashtag_count(cap)} hashtags (max 5)")
     if "?" in footnote or "follow @" in cap.lower():
@@ -174,7 +178,7 @@ def yt_description(text: str, qid: str | None = None, credit: str | None = None)
     parts = [text.strip(), "", footnote, "", yt_hashtags(qid, text)]
     if credit:
         parts.extend(["", f"Music: {credit}"])
-    return "\n".join(parts)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(parts)).strip()
 
 
 def caption_for(kind: str, text: str, title: str | None = None, qid: str | None = None, credit: str | None = None):
