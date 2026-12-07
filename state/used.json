@@ -41,7 +41,8 @@
   "q066",
   "q176",
   "q161",
-  "q177"
+  "q177",
+  "q187"
  ],
  "history": [
   {
@@ -333,6 +334,11 @@
    "id": "q177",
    "kind": "reel",
    "slot": "2026-12-06T20:00"
+  },
+  {
+   "id": "q187",
+   "kind": "reel",
+   "slot": "2026-12-07T09:00"
   }
  ],
  "reel_audio": [
@@ -597,6 +603,12 @@
    "slot": "2026-12-06T20:00",
    "mode": "voice_music",
    "file": "music/sad_trio.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-07T09:00",
+   "mode": "music_only",
+   "file": "music/epic_unease.mp3",
    "sfx": []
   }
  ]
