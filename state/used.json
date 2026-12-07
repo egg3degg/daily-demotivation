@@ -44,7 +44,8 @@
   "q177",
   "q187",
   "q064",
-  "q016"
+  "q016",
+  "q159"
  ],
  "history": [
   {
@@ -357,6 +358,11 @@
    "slot": "manual-ig-fb:2026-12-07T14:00",
    "ig": "https://www.instagram.com/reel/DgpA3KgMQeB/",
    "fb": null
+  },
+  {
+   "id": "q159",
+   "kind": "reel",
+   "slot": "2026-12-07T14:00"
   }
  ],
  "reel_audio": [
@@ -642,6 +648,12 @@
    "file": "music/airport_lounge.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-07T14:00",
+   "mode": "voice_music",
+   "file": "music/monkeys_spinning_monkeys.mp3",
+   "sfx": []
   }
  ]
 }
