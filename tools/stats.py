@@ -75,8 +75,8 @@ LATEST = METRICS_DIR / "latest.json"
 IG_MEDIA_FIELDS = "id,caption,permalink,timestamp,media_type,media_product_type"
 # Account-level insight names to try. Denied metrics are dropped and noted; they must not fail the job.
 IG_ACCOUNT_METRICS = [
-    "profile_views", "website_clicks", "accounts_engaged", "reach", "views",
-    "follower_count", "total_interactions", "follows", "profile_visits",
+    "profile_views", "website_clicks", "accounts_engaged", "reach",
+    "follower_count", "total_interactions",
 ]
 
 
@@ -205,21 +205,31 @@ def pull_ig_account_insights(uid: str, tok: str, gaps: list[str]) -> dict:
             if r.status_code < 400:
                 break
         if r is None or r.status_code >= 400:
-            msg = redact((r.text if r is not None else "no response")[:240])
-            # Drop a named metric and retry the rest.
-            dropped = None
-            for m in list(remaining):
-                if m in (r.text if r is not None else ""):
-                    dropped = m
-                    break
-            if dropped is None and remaining:
-                # If the whole batch is forbidden, record once and stop.
-                denied.extend(remaining)
-                gaps.append("Instagram account-level insights not available "
-                            f"(token or metric denied): {msg}")
+            body = r.text if r is not None else ""
+            msg = redact(body[:240])
+            # If Graph lists allowed values, keep only the intersection.
+            # Do not treat names in that allow-list as "mentioned, so drop them".
+            dropped = []
+            low = body.lower()
+            if "must be one of the following values" in low:
+                allowed = {x.strip().strip(".") for x in body.split("values:")[-1].replace(".", ",").split(",") if x.strip()}
+                # Graph allow-lists are short tokens; ignore prose.
+                allowed = {x for x in allowed if re.match(r"^[a-z][a-z0-9_]+$", x)}
+                if allowed:
+                    dropped = [m for m in remaining if m not in allowed]
+                    remaining = [m for m in remaining if m in allowed]
+            if not dropped:
+                # Fall back: drop one invalid metric that is not merely cited in the allow-list.
+                for m in list(remaining):
+                    if m in body and "must be one of the following values" not in low:
+                        dropped = [m]; remaining.remove(m); break
+            if not dropped or not remaining:
+                denied.extend(dropped or remaining)
+                if not out:
+                    gaps.append("Instagram account-level insights not available "
+                                f"(token or metric denied): {msg}")
                 break
-            remaining.remove(dropped)
-            denied.append(dropped)
+            denied.extend(dropped)
             progressed = True
             continue
         for row in (r.json().get("data") or []):
