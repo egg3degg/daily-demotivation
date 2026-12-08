@@ -48,7 +48,8 @@
   "q159",
   "q126",
   "q178",
-  "q052"
+  "q052",
+  "q173"
  ],
  "history": [
   {
@@ -387,6 +388,11 @@
    "slot": "manual-ig-fb:2026-12-08T09:00",
    "ig": "https://www.instagram.com/reel/DgrDTrHOpwL/",
    "fb": null
+  },
+  {
+   "id": "q173",
+   "kind": "reel",
+   "slot": "2026-12-08T09:00"
   }
  ],
  "reel_audio": [
@@ -700,6 +706,12 @@
    "file": "music/local_forecast_elevator.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-08T09:00",
+   "mode": "voice_music",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": []
   }
  ]
 }
