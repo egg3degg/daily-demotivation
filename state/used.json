@@ -52,7 +52,8 @@
   "q173",
   "q121",
   "q132",
-  "q162"
+  "q162",
+  "q065"
  ],
  "history": [
   {
@@ -417,6 +418,11 @@
    "slot": "manual-ig-fb:2026-12-08T20:00",
    "ig": "https://www.instagram.com/reel/DgsO2V5BZkw/",
    "fb": null
+  },
+  {
+   "id": "q065",
+   "kind": "reel",
+   "slot": "2026-12-08T20:00"
   }
  ],
  "reel_audio": [
@@ -756,6 +762,12 @@
    "file": "music/epic_unease.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-08T20:00",
+   "mode": "music_only",
+   "file": "music/airport_lounge.mp3",
+   "sfx": []
   }
  ]
 }
