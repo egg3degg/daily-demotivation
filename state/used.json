@@ -50,7 +50,8 @@
   "q178",
   "q052",
   "q173",
-  "q121"
+  "q121",
+  "q132"
  ],
  "history": [
   {
@@ -402,6 +403,11 @@
    "slot": "manual-ig-fb:2026-12-08T14:00",
    "ig": "https://www.instagram.com/reel/Dgrlo-Sh4mn/",
    "fb": null
+  },
+  {
+   "id": "q132",
+   "kind": "reel",
+   "slot": "2026-12-08T14:00"
   }
  ],
  "reel_audio": [
@@ -728,6 +734,12 @@
    "file": "music/lobby_time.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-08T14:00",
+   "mode": "music_only",
+   "file": "music/epic_unease.mp3",
+   "sfx": []
   }
  ]
 }
