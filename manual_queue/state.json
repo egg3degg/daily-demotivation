@@ -1074,10 +1074,10 @@
       "kind": "reel",
       "folder": "031_q162",
       "planned": "2026-12-08T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgsO2V5BZkw/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-08T20:06:09+05:30",
       "text": "You have free will. The calendar has other plans.",
       "caption_chars": 266,
       "files": [
@@ -1099,7 +1099,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "17887672683525242"
     },
     {
       "seq": 32,
