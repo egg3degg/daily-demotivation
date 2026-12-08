@@ -1004,10 +1004,10 @@
       "kind": "reel",
       "folder": "029_q052",
       "planned": "2026-12-08T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgrDTrHOpwL/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-08T09:06:04+05:30",
       "text": "Every day is a gift. Please keep the receipt.",
       "caption_chars": 308,
       "files": [
@@ -1029,7 +1029,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18151167247575148"
     },
     {
       "seq": 30,
