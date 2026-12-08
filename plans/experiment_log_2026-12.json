@@ -106,7 +106,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-06T04:55:16+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 22,
+        "reach": 19,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.84,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-08T11:16:31+05:30"
+      }
     },
     {
       "seq": 18,
@@ -131,7 +141,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-06T04:55:17+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 9,
+        "reach": 9,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.722,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-08T11:16:31+05:30"
+      }
     },
     {
       "seq": 19,
@@ -245,7 +265,17 @@
       "seconds": 9,
       "theme": "work",
       "text": "A goal without a plan is just a wish. A plan without effort is just a document.",
-      "h24": null,
+      "h24": {
+        "plays": 4,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.828,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-08T11:16:32+05:30"
+      },
       "h72": null
     },
     {
@@ -260,7 +290,17 @@
       "seconds": 7,
       "theme": "philosophy",
       "text": "You were born for a reason. The reason has not been in touch.",
-      "h24": null,
+      "h24": {
+        "plays": 10,
+        "reach": 11,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.987,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-08T11:16:33+05:30"
+      },
       "h72": null
     },
     {
@@ -275,7 +315,17 @@
       "seconds": 5,
       "theme": "work",
       "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
-      "h24": null,
+      "h24": {
+        "plays": 8,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.49,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-08T11:16:34+05:30"
+      },
       "h72": null
     },
     {
@@ -283,9 +333,9 @@
       "qid": "q016",
       "planned": "2026-12-07T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-07T14:06:13+05:30",
+      "ig_id": "18118952750034900",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "life",
@@ -298,9 +348,9 @@
       "qid": "q126",
       "planned": "2026-12-07T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-07T20:06:02+05:30",
+      "ig_id": "17958718887038003",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "tech",
@@ -313,9 +363,9 @@
       "qid": "q052",
       "planned": "2026-12-08T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-08T09:06:04+05:30",
+      "ig_id": "18151167247575148",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "life",

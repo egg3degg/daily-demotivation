@@ -231,7 +231,7 @@
   "qid": "q078"
  },
  "18651776422059040": {
-  "plays_max": 9,
+  "plays_max": 10,
   "line": "You were born for a reason. The reason has not been in touch.",
   "permalink": "https://www.instagram.com/reel/DgnFQHVOBTP/",
   "timestamp": "2026-12-06T14:35:58+0000",
@@ -257,5 +257,26 @@
   "permalink": "https://www.instagram.com/reel/DgoegvqvZPu/",
   "timestamp": "2026-12-07T03:35:57+0000",
   "qid": "q064"
+ },
+ "18151167247575148": {
+  "plays_max": 0,
+  "line": "Every day is a gift. Please keep the receipt.",
+  "permalink": "https://www.instagram.com/reel/DgrDTrHOpwL/",
+  "timestamp": "2026-12-08T03:35:58+0000",
+  "qid": "q052"
+ },
+ "17958718887038003": {
+  "plays_max": 7,
+  "line": "Your phone knows everything about you. Still shows ads for what you just bought.",
+  "permalink": "https://www.instagram.com/reel/DgpqDvxs8Ep/",
+  "timestamp": "2026-12-07T14:35:56+0000",
+  "qid": "q126"
+ },
+ "18118952750034900": {
+  "plays_max": 1,
+  "line": "Failure is not the opposite of success. It's the free trial.",
+  "permalink": "https://www.instagram.com/reel/DgpA3KgMQeB/",
+  "timestamp": "2026-12-07T08:36:06+0000",
+  "qid": "q016"
  }
 }
