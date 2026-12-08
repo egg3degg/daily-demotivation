@@ -1039,10 +1039,10 @@
       "kind": "reel",
       "folder": "030_q121",
       "planned": "2026-12-08T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgrlo-Sh4mn/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-08T14:06:05+05:30",
       "text": "The meeting went well. Nobody can say what it was about.",
       "caption_chars": 284,
       "files": [
@@ -1064,7 +1064,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18106954226374081"
     },
     {
       "seq": 31,
