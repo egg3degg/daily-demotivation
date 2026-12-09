@@ -176,7 +176,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-07T05:04:03+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.177,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-09T08:23:51+05:30"
+      }
     },
     {
       "seq": 20,
@@ -201,7 +211,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-07T05:04:04+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-09T08:23:52+05:30"
+      }
     },
     {
       "seq": 21,
@@ -226,7 +246,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-07T05:04:05+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 27,
+        "reach": 23,
+        "likes": 0,
+        "shares": 1,
+        "saves": 0,
+        "avg_watch_s": 3.096,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-09T08:23:54+05:30"
+      }
     },
     {
       "seq": 23,
@@ -340,7 +370,17 @@
       "seconds": 9,
       "theme": "life",
       "text": "Failure is not the opposite of success. It's the free trial.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.858,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-09T08:23:55+05:30"
+      },
       "h72": null
     },
     {
@@ -355,7 +395,17 @@
       "seconds": 7,
       "theme": "tech",
       "text": "Your phone knows everything about you. Still shows ads for what you just bought.",
-      "h24": null,
+      "h24": {
+        "plays": 9,
+        "reach": 7,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.033,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-09T08:23:57+05:30"
+      },
       "h72": null
     },
     {
@@ -378,9 +428,9 @@
       "qid": "q121",
       "planned": "2026-12-08T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-08T14:06:05+05:30",
+      "ig_id": "18106954226374081",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "work",
@@ -393,9 +443,9 @@
       "qid": "q162",
       "planned": "2026-12-08T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-08T20:06:09+05:30",
+      "ig_id": "17887672683525242",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "philosophy",

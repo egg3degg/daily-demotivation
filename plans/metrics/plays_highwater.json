@@ -266,7 +266,7 @@
   "qid": "q052"
  },
  "17958718887038003": {
-  "plays_max": 7,
+  "plays_max": 9,
   "line": "Your phone knows everything about you. Still shows ads for what you just bought.",
   "permalink": "https://www.instagram.com/reel/DgpqDvxs8Ep/",
   "timestamp": "2026-12-07T14:35:56+0000",
@@ -278,5 +278,19 @@
   "permalink": "https://www.instagram.com/reel/DgpA3KgMQeB/",
   "timestamp": "2026-12-07T08:36:06+0000",
   "qid": "q016"
+ },
+ "17887672683525242": {
+  "plays_max": 1,
+  "line": "You have free will. The calendar has other plans.",
+  "permalink": "https://www.instagram.com/reel/DgsO2V5BZkw/",
+  "timestamp": "2026-12-08T14:36:03+0000",
+  "qid": "q162"
+ },
+ "18106954226374081": {
+  "plays_max": 9,
+  "line": "The meeting went well. Nobody can say what it was about.",
+  "permalink": "https://www.instagram.com/reel/Dgrlo-Sh4mn/",
+  "timestamp": "2026-12-08T08:35:58+0000",
+  "qid": "q121"
  }
 }
