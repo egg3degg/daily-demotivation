@@ -55,7 +55,8 @@
   "q162",
   "q065",
   "q085",
-  "q024"
+  "q024",
+  "q163"
  ],
  "history": [
   {
@@ -451,6 +452,14 @@
    "id": "q024",
    "kind": "reel",
    "slot": "2026-12-09T14:00"
+  },
+  {
+   "id": "q163",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-09T20:00",
+   "ig": "https://www.instagram.com/reel/DguzoxAgksX/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -825,6 +834,13 @@
    "mode": "music_only",
    "file": "music/carefree.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-09T20:00",
+   "mode": "music_only",
+   "file": "music/gymnopedie_no_1.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

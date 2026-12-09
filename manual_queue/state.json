@@ -1179,10 +1179,10 @@
       "kind": "reel",
       "folder": "034_q163",
       "planned": "2026-12-09T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DguzoxAgksX/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-09T20:06:04+05:30",
       "text": "Be present. Your mind is already in Thursday.",
       "caption_chars": 269,
       "files": [
@@ -1204,7 +1204,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18652470808059126"
     },
     {
       "seq": 35,
