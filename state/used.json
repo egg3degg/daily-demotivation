@@ -54,7 +54,8 @@
   "q132",
   "q162",
   "q065",
-  "q085"
+  "q085",
+  "q024"
  ],
  "history": [
   {
@@ -445,6 +446,11 @@
    "slot": "manual-ig-fb:2026-12-09T14:00",
    "ig": "https://www.instagram.com/reel/DguKcQhT99R/",
    "fb": null
+  },
+  {
+   "id": "q024",
+   "kind": "reel",
+   "slot": "2026-12-09T14:00"
   }
  ],
  "reel_audio": [
@@ -813,6 +819,12 @@
    "file": "music/impact_prelude.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-09T14:00",
+   "mode": "music_only",
+   "file": "music/carefree.mp3",
+   "sfx": []
   }
  ]
 }
