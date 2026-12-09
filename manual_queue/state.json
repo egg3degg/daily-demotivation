@@ -1109,10 +1109,10 @@
       "kind": "reel",
       "folder": "032_q177",
       "planned": "2026-12-09T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgtoHOWJewk/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-09T09:06:08+05:30",
       "text": "Time flies. Mostly when you had plans for it.",
       "caption_chars": 271,
       "files": [
@@ -1134,7 +1134,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18117653744169537"
     },
     {
       "seq": 33,

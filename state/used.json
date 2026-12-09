@@ -423,6 +423,14 @@
    "id": "q065",
    "kind": "reel",
    "slot": "2026-12-08T20:00"
+  },
+  {
+   "id": "q177",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-09T09:00",
+   "ig": "https://www.instagram.com/reel/DgtoHOWJewk/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -768,6 +776,13 @@
    "mode": "music_only",
    "file": "music/airport_lounge.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-09T09:00",
+   "mode": "music_only",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
