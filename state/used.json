@@ -437,6 +437,14 @@
    "id": "q085",
    "kind": "reel",
    "slot": "2026-12-09T09:00"
+  },
+  {
+   "id": "q130",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-09T14:00",
+   "ig": "https://www.instagram.com/reel/DguKcQhT99R/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -798,6 +806,13 @@
     "whoosh",
     "ding"
    ]
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-09T14:00",
+   "mode": "music_only",
+   "file": "music/impact_prelude.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

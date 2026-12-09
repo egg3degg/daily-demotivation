@@ -1144,10 +1144,10 @@
       "kind": "reel",
       "folder": "033_q130",
       "planned": "2026-12-09T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DguKcQhT99R/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-09T14:06:06+05:30",
       "text": "The brain can store anything. Mine chose song lyrics from 2009.",
       "caption_chars": 287,
       "files": [
@@ -1169,7 +1169,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18063778421801437"
     },
     {
       "seq": 34,
