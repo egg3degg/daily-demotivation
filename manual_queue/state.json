@@ -1284,10 +1284,10 @@
       "kind": "reel",
       "folder": "037_q087",
       "planned": "2026-12-10T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgxYb1eT6EN/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-10T20:06:07+05:30",
       "text": "'Competitive salary' means they checked. It's lower.",
       "caption_chars": 275,
       "files": [
@@ -1309,7 +1309,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18421933474093690"
     },
     {
       "seq": 38,
