@@ -281,7 +281,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-07T11:32:18+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.259,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:51+05:30"
+      }
     },
     {
       "seq": 24,
@@ -306,7 +316,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-08T11:16:32+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 4,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.828,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:52+05:30"
+      }
     },
     {
       "seq": 25,
@@ -331,7 +351,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-08T11:16:33+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 10,
+        "reach": 11,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.987,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:53+05:30"
+      }
     },
     {
       "seq": 26,
@@ -356,7 +386,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-08T11:16:34+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 8,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.49,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:54+05:30"
+      }
     },
     {
       "seq": 27,
@@ -420,7 +460,17 @@
       "seconds": 5,
       "theme": "life",
       "text": "Every day is a gift. Please keep the receipt.",
-      "h24": null,
+      "h24": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:56+05:30"
+      },
       "h72": null
     },
     {
@@ -435,7 +485,17 @@
       "seconds": 9,
       "theme": "work",
       "text": "The meeting went well. Nobody can say what it was about.",
-      "h24": null,
+      "h24": {
+        "plays": 9,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.693,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:57+05:30"
+      },
       "h72": null
     },
     {
@@ -450,7 +510,17 @@
       "seconds": 7,
       "theme": "philosophy",
       "text": "You have free will. The calendar has other plans.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.379,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:58+05:30"
+      },
       "h72": null
     },
     {
@@ -458,14 +528,24 @@
       "qid": "q177",
       "planned": "2026-12-09T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-09T09:06:08+05:30",
+      "ig_id": "18117653744169537",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "philosophy",
       "text": "Time flies. Mostly when you had plans for it.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.156,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-10T12:35:59+05:30"
+      },
       "h72": null
     },
     {
@@ -473,9 +553,9 @@
       "qid": "q130",
       "planned": "2026-12-09T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-09T14:06:06+05:30",
+      "ig_id": "18063778421801437",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "life",
@@ -488,9 +568,9 @@
       "qid": "q163",
       "planned": "2026-12-09T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-09T20:06:04+05:30",
+      "ig_id": "18652470808059126",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "philosophy",
@@ -503,9 +583,9 @@
       "qid": "q150",
       "planned": "2026-12-10T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-10T09:06:05+05:30",
+      "ig_id": "17911182954340818",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "life",
