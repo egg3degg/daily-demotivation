@@ -1214,10 +1214,10 @@
       "kind": "reel",
       "folder": "035_q150",
       "planned": "2026-12-10T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgwM50aKc-l/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-10T09:06:05+05:30",
       "text": "Patience is a virtue. Airports are the exam.",
       "caption_chars": 274,
       "files": [
@@ -1239,7 +1239,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "17911182954340818"
     },
     {
       "seq": 36,
