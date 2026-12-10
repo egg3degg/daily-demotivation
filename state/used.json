@@ -57,7 +57,8 @@
   "q085",
   "q024",
   "q163",
-  "q181"
+  "q181",
+  "q061"
  ],
  "history": [
   {
@@ -466,6 +467,11 @@
    "id": "q181",
    "kind": "reel",
    "slot": "2026-12-09T20:00"
+  },
+  {
+   "id": "q061",
+   "kind": "reel",
+   "slot": "2026-12-10T09:00"
   }
  ],
  "reel_audio": [
@@ -852,6 +858,12 @@
    "slot": "2026-12-09T20:00",
    "mode": "voice_music",
    "file": "music/gymnopedie_no_1.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-10T09:00",
+   "mode": "music_only",
+   "file": "music/epic_unease.mp3",
    "sfx": []
   }
  ]
