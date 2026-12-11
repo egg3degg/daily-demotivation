@@ -510,6 +510,14 @@
    "id": "q082",
    "kind": "reel",
    "slot": "2026-12-10T20:00"
+  },
+  {
+   "id": "q170",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-11T09:00",
+   "ig": "https://www.instagram.com/reel/Dgyxsk7Bwxu/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -940,6 +948,13 @@
    "sfx": [
     "subdrop"
    ]
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-11T09:00",
+   "mode": "music_only",
+   "file": "music/sad_trio.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

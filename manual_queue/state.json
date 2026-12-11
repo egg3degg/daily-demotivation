@@ -1319,10 +1319,10 @@
       "kind": "reel",
       "folder": "038_q170",
       "planned": "2026-12-11T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dgyxsk7Bwxu/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-11T09:06:03+05:30",
       "text": "Protect your peace. It has no calendar access.",
       "caption_chars": 261,
       "files": [
@@ -1344,7 +1344,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18141492232644010"
     },
     {
       "seq": 39,
