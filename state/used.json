@@ -65,7 +65,8 @@
   "q082",
   "q149",
   "q164",
-  "q049"
+  "q049",
+  "q015"
  ],
  "history": [
   {
@@ -539,6 +540,11 @@
    "id": "q049",
    "kind": "reel",
    "slot": "2026-12-11T14:00"
+  },
+  {
+   "id": "q015",
+   "kind": "reel",
+   "slot": "2026-12-11T20:00"
   }
  ],
  "reel_audio": [
@@ -997,6 +1003,12 @@
    "sfx": [
     "ding"
    ]
+  },
+  {
+   "slot": "2026-12-11T20:00",
+   "mode": "music_only",
+   "file": "music/impact_prelude.mp3",
+   "sfx": []
   }
  ]
 }
