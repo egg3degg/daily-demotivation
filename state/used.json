@@ -63,7 +63,8 @@
   "q096",
   "q087",
   "q082",
-  "q149"
+  "q149",
+  "q164"
  ],
  "history": [
   {
@@ -524,6 +525,14 @@
    "id": "q149",
    "kind": "reel",
    "slot": "2026-12-11T09:00"
+  },
+  {
+   "id": "q164",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-11T14:00",
+   "ig": "https://www.instagram.com/reel/DgzUBszp-NU/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -967,6 +976,13 @@
    "mode": "voice_music",
    "file": "music/gymnopedie_no_3.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-11T14:00",
+   "mode": "music_only",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

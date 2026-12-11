@@ -1354,10 +1354,10 @@
       "kind": "reel",
       "folder": "039_q164",
       "planned": "2026-12-11T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DgzUBszp-NU/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-11T14:06:06+05:30",
       "text": "The universe is listening. It just never calls back.",
       "caption_chars": 286,
       "files": [
@@ -1379,7 +1379,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18140841028648365"
     },
     {
       "seq": 40,
