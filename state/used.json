@@ -62,7 +62,8 @@
   "q150",
   "q096",
   "q087",
-  "q082"
+  "q082",
+  "q149"
  ],
  "history": [
   {
@@ -518,6 +519,11 @@
    "slot": "manual-ig-fb:2026-12-11T09:00",
    "ig": "https://www.instagram.com/reel/Dgyxsk7Bwxu/",
    "fb": null
+  },
+  {
+   "id": "q149",
+   "kind": "reel",
+   "slot": "2026-12-11T09:00"
   }
  ],
  "reel_audio": [
@@ -955,6 +961,12 @@
    "file": "music/sad_trio.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-11T09:00",
+   "mode": "voice_music",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": []
   }
  ]
 }
