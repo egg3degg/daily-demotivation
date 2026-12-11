@@ -1438,11 +1438,11 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1472,11 +1472,11 @@
         "track": "Lobby Time",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1540,11 +1540,11 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1574,11 +1574,11 @@
         "track": "Carefree",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1642,11 +1642,11 @@
         "track": "Local Forecast - Elevator",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1676,11 +1676,11 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1744,11 +1744,11 @@
         "track": "Volatile Reaction",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1778,11 +1778,11 @@
         "track": "Monkeys Spinning Monkeys",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1846,11 +1846,11 @@
         "track": "Epic Unease",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1880,11 +1880,11 @@
         "track": "Fluffing a Duck",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1948,11 +1948,11 @@
         "track": "Impact Prelude",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -1982,11 +1982,11 @@
         "track": "Airport Lounge",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -2050,11 +2050,11 @@
         "track": "Volatile Reaction",
         "sfx": [],
         "voice": null,
-        "seconds": 5
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A1-5s",
-        "seconds": 5,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "09:00",
         "format": "still_reel",
         "caption": "C1-footnote",
@@ -2084,11 +2084,11 @@
         "track": "Epic Unease",
         "sfx": [],
         "voice": null,
-        "seconds": 9
+        "seconds": 7
       },
       "experiment": {
-        "variant": "A2-9s",
-        "seconds": 9,
+        "variant": "A0-7s",
+        "seconds": 7,
         "slot": "14:00",
         "format": "still_reel",
         "caption": "C1-footnote",
