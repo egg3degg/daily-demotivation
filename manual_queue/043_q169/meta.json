@@ -1,0 +1,42 @@
+{
+  "seq": 43,
+  "qid": "q169",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "043_q169",
+  "planned": "2026-12-12T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Accept what you can't change. Starting with the weather.",
+  "caption_chars": 308,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/monkeys_spinning_monkeys.mp3",
+    "track": "Monkeys Spinning Monkeys",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "philosophy"
+  },
+  "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Monkeys Spinning Monkeys",
+    "seconds": 7,
+    "file": "music/monkeys_spinning_monkeys.mp3"
+  }
+}

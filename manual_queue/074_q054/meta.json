@@ -1,0 +1,42 @@
+{
+  "seq": 74,
+  "qid": "q054",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "074_q054",
+  "planned": "2026-12-23T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
+  "caption_chars": 289,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Airport Lounge",
+    "seconds": 7,
+    "file": "music/airport_lounge.mp3"
+  }
+}

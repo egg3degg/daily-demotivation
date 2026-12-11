@@ -1,0 +1,37 @@
+{
+  "seq": 22,
+  "qid": "q106",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "022_q106",
+  "planned": "bonus-test",
+  "status": "posted",
+  "ig": "https://www.instagram.com/reel/DgS9TLNOO54/",
+  "fb": "https://www.facebook.com/1499959049865082/videos/29995445703478257",
+  "posted_at": "2026-11-29T00:32:34+05:30",
+  "text": "Good news: life isn't a race. Bad news: rent still runs on a schedule, and it's faster than you.",
+  "caption_chars": 444,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/monkeys_spinning_monkeys.mp3",
+    "track": "Monkeys Spinning Monkeys",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "bonus": true,
+  "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
+  "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Monkeys Spinning Monkeys",
+    "seconds": 7,
+    "file": "music/monkeys_spinning_monkeys.mp3"
+  },
+  "ig_id": "18116609828622222",
+  "fb_id": "29995445703478257"
+}

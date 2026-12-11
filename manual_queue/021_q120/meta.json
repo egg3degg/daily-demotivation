@@ -1,0 +1,42 @@
+{
+  "seq": 21,
+  "qid": "q120",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "021_q120",
+  "planned": "2026-12-05T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The diet starts Monday. It's been Monday for three years.",
+  "caption_chars": 322,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/fluffing_a_duck.mp3",
+    "track": "Fluffing a Duck",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Fluffing a Duck",
+    "seconds": 7,
+    "file": "music/fluffing_a_duck.mp3"
+  }
+}

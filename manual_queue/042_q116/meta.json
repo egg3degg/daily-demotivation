@@ -1,0 +1,42 @@
+{
+  "seq": 42,
+  "qid": "q116",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "042_q116",
+  "planned": "2026-12-12T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "A free pizza is how a company says thank you without saying 'raise'.",
+  "caption_chars": 296,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Lobby Time",
+    "seconds": 7,
+    "file": "music/lobby_time.mp3"
+  }
+}

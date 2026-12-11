@@ -1,0 +1,42 @@
+{
+  "seq": 63,
+  "qid": "q021",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "063_q021",
+  "planned": "2026-12-19T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Good things come to those who wait. Great things come to those who were born rich.",
+  "caption_chars": 304,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Gymnopedie No 3",
+    "seconds": 7,
+    "file": "music/gymnopedie_no_3.mp3"
+  }
+}

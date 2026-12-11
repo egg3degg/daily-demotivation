@@ -1,0 +1,42 @@
+{
+  "seq": 70,
+  "qid": "q124",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "070_q124",
+  "planned": "2026-12-21T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Life is a journey. Mostly waiting at traffic lights.",
+  "caption_chars": 284,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Local Forecast - Elevator",
+    "seconds": 7,
+    "file": "music/local_forecast_elevator.mp3"
+  }
+}

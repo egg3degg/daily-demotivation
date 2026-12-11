@@ -1,0 +1,19 @@
+{
+  "seq": 11,
+  "qid": "ht001",
+  "format": "hot_take",
+  "kind": "hot_take",
+  "folder": "011_ht001",
+  "planned": "2026-12-02T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Nobody is behind. The timeline was a sales tactic.",
+  "caption_chars": 226,
+  "files": [
+    "hot_take.jpg"
+  ],
+  "credit": null,
+  "audio_full": null
+}

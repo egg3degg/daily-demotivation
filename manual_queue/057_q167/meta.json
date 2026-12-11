@@ -1,0 +1,42 @@
+{
+  "seq": 57,
+  "qid": "q167",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "057_q167",
+  "planned": "2026-12-17T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Control what you can. That's mostly the volume.",
+  "caption_chars": 267,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "philosophy"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Airport Lounge",
+    "seconds": 7,
+    "file": "music/airport_lounge.mp3"
+  }
+}

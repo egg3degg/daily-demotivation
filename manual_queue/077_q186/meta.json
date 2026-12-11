@@ -1,0 +1,42 @@
+{
+  "seq": 77,
+  "qid": "q186",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "077_q186",
+  "planned": "2026-12-24T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Your fate is in your hands. Your hands are full.",
+  "caption_chars": 266,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/impact_prelude.mp3",
+    "track": "Impact Prelude",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "philosophy"
+  },
+  "credit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Impact Prelude",
+    "seconds": 7,
+    "file": "music/impact_prelude.mp3"
+  }
+}

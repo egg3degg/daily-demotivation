@@ -1,0 +1,42 @@
+{
+  "seq": 82,
+  "qid": "q034",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "082_q034",
+  "planned": "2026-12-25T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Reach for the stars. Note: the stars are not hiring.",
+  "caption_chars": 281,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/epic_unease.mp3",
+    "track": "Epic Unease",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Epic Unease",
+    "seconds": 7,
+    "file": "music/epic_unease.mp3"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "seq": 53,
+  "qid": "q154",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "053_q154",
+  "planned": "2026-12-16T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'Limited time offer,' said the sign, for the fifth year.",
+  "caption_chars": 281,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/epic_unease.mp3",
+    "track": "Epic Unease",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Epic Unease",
+    "seconds": 7,
+    "file": "music/epic_unease.mp3"
+  }
+}
