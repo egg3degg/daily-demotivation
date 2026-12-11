@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 62,
+  "next_seq": 83,
   "items": [
     {
       "seq": 1,
@@ -2129,6 +2129,720 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
+      }
+    },
+    {
+      "seq": 62,
+      "qid": "q062",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "062_q062",
+      "planned": "2026-12-19T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Don't wait for the perfect moment. It was last Tuesday. You were busy.",
+      "caption_chars": 296,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 63,
+      "qid": "q021",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "063_q021",
+      "planned": "2026-12-19T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Good things come to those who wait. Great things come to those who were born rich.",
+      "caption_chars": 304,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 64,
+      "qid": "q050",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "064_q050",
+      "planned": "2026-12-19T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Don't be afraid of failure. Be afraid of the group chat finding out.",
+      "caption_chars": 288,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 65,
+      "qid": "q040",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "065_q040",
+      "planned": "2026-12-20T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Be a voice, not an echo. Echoes at least get a reply.",
+      "caption_chars": 272,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 66,
+      "qid": "q036",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "066_q036",
+      "planned": "2026-12-20T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "The best time to start was yesterday. The second best time is after lunch.",
+      "caption_chars": 291,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 67,
+      "qid": "q063",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "067_q063",
+      "planned": "2026-12-20T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Productivity tip: close all 47 tabs. Open 48 more.",
+      "caption_chars": 273,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 68,
+      "qid": "q171",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "068_q171",
+      "planned": "2026-12-21T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "The universe has a plan. You are not on the copy.",
+      "caption_chars": 265,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "philosophy"
+      }
+    },
+    {
+      "seq": 69,
+      "qid": "q152",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "069_q152",
+      "planned": "2026-12-21T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Seize the day. After a short nap.",
+      "caption_chars": 243,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 70,
+      "qid": "q124",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "070_q124",
+      "planned": "2026-12-21T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Life is a journey. Mostly waiting at traffic lights.",
+      "caption_chars": 284,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 71,
+      "qid": "q007",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "071_q007",
+      "planned": "2026-12-22T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Work smarter, not harder, they said. Then scheduled a meeting about it.",
+      "caption_chars": 307,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 72,
+      "qid": "q022",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "072_q022",
+      "planned": "2026-12-22T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Fake it till you make it. Then keep faking, it's working.",
+      "caption_chars": 271,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 73,
+      "qid": "q179",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "073_q179",
+      "planned": "2026-12-22T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "You chose this. You have no memory of choosing this.",
+      "caption_chars": 270,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "philosophy"
+      }
+    },
+    {
+      "seq": 74,
+      "qid": "q054",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "074_q054",
+      "planned": "2026-12-23T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
+      "caption_chars": 289,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 75,
+      "qid": "q109",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "075_q109",
+      "planned": "2026-12-23T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Your out-of-office reply is having a better holiday than you.",
+      "caption_chars": 295,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/fluffing_a_duck.mp3",
+        "track": "Fluffing a Duck",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 76,
+      "qid": "q026",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "076_q026",
+      "planned": "2026-12-23T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Today's goal: lower expectations and exceed them.",
+      "caption_chars": 274,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/volatile_reaction.mp3",
+        "track": "Volatile Reaction",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 77,
+      "qid": "q186",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "077_q186",
+      "planned": "2026-12-24T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Your fate is in your hands. Your hands are full.",
+      "caption_chars": 266,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/impact_prelude.mp3",
+        "track": "Impact Prelude",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "philosophy"
+      }
+    },
+    {
+      "seq": 78,
+      "qid": "q144",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "078_q144",
+      "planned": "2026-12-24T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Sleep: you're great at it, and still never get enough.",
+      "caption_chars": 291,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/monkeys_spinning_monkeys.mp3",
+        "track": "Monkeys Spinning Monkeys",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 79,
+      "qid": "q115",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "079_q115",
+      "planned": "2026-12-24T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Monday arrives on time. The only thing that does.",
+      "caption_chars": 275,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 80,
+      "qid": "q074",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "080_q074",
+      "planned": "2026-12-25T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Life is short. The loading screen is not.",
+      "caption_chars": 256,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "09:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "tech"
+      }
+    },
+    {
+      "seq": 81,
+      "qid": "q003",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "081_q003",
+      "planned": "2026-12-25T14:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Follow your dreams. They're still in bed.",
+      "caption_chars": 263,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "14:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      }
+    },
+    {
+      "seq": 82,
+      "qid": "q034",
+      "format": "still_reel",
+      "kind": "reel",
+      "folder": "082_q034",
+      "planned": "2026-12-25T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Reach for the stars. Note: the stars are not hiring.",
+      "caption_chars": 281,
+      "files": [
+        "reel.mp4"
+      ],
+      "audio": {
+        "mode": "music_only",
+        "file": "music/epic_unease.mp3",
+        "track": "Epic Unease",
+        "sfx": [],
+        "voice": null,
+        "seconds": 7
+      },
+      "experiment": {
+        "variant": "A0-7s",
+        "seconds": 7,
+        "slot": "20:00",
+        "format": "still_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
       }
     }
   ]
