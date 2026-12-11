@@ -421,7 +421,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-09T08:23:55+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.858,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:24+05:30"
+      }
     },
     {
       "seq": 28,
@@ -446,7 +456,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-09T08:23:57+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 9,
+        "reach": 7,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.033,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:25+05:30"
+      }
     },
     {
       "seq": 29,
@@ -471,7 +491,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-10T12:35:56+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:26+05:30"
+      }
     },
     {
       "seq": 30,
@@ -496,7 +526,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-10T12:35:57+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 9,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.693,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:27+05:30"
+      }
     },
     {
       "seq": 31,
@@ -560,7 +600,17 @@
       "seconds": 9,
       "theme": "life",
       "text": "The brain can store anything. Mine chose song lyrics from 2009.",
-      "h24": null,
+      "h24": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.891,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:28+05:30"
+      },
       "h72": null
     },
     {
@@ -575,7 +625,17 @@
       "seconds": 7,
       "theme": "philosophy",
       "text": "Be present. Your mind is already in Thursday.",
-      "h24": null,
+      "h24": {
+        "plays": 84,
+        "reach": 76,
+        "likes": 2,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.874,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:29+05:30"
+      },
       "h72": null
     },
     {
@@ -590,7 +650,17 @@
       "seconds": 5,
       "theme": "life",
       "text": "Patience is a virtue. Airports are the exam.",
-      "h24": null,
+      "h24": {
+        "plays": 6,
+        "reach": 6,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.025,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:30+05:30"
+      },
       "h72": null
     },
     {
@@ -598,14 +668,24 @@
       "qid": "q125",
       "planned": "2026-12-10T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-10T14:05:57+05:30",
+      "ig_id": "18108566549630361",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "life",
       "text": "Adulthood is realising the grown-ups were guessing too.",
-      "h24": null,
+      "h24": {
+        "plays": 48,
+        "reach": 45,
+        "likes": 2,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.757,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-11T14:10:31+05:30"
+      },
       "h72": null
     },
     {
@@ -613,9 +693,9 @@
       "qid": "q087",
       "planned": "2026-12-10T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-10T20:06:07+05:30",
+      "ig_id": "18421933474093690",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "work",
@@ -628,9 +708,9 @@
       "qid": "q170",
       "planned": "2026-12-11T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-11T09:06:03+05:30",
+      "ig_id": "18141492232644010",
       "variant": "A1-5s",
       "seconds": 5,
       "theme": "philosophy",
@@ -643,9 +723,9 @@
       "qid": "q164",
       "planned": "2026-12-11T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-11T14:06:06+05:30",
+      "ig_id": "18140841028648365",
       "variant": "A2-9s",
       "seconds": 9,
       "theme": "philosophy",
@@ -982,6 +1062,44 @@
       "text": "We're here for a blink. The blink includes admin.",
       "h24": null,
       "h72": null
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-12-11T14:09+05:30",
+      "text": "Dropped A1-5s (5s) after n=6: median avg watch 2.14s < 3.0s. Slots 09:00 switched to control 7s for future queue items and YouTube.",
+      "data": {
+        "variant": "A1-5s",
+        "at": "2026-12-11T14:09+05:30",
+        "n": 6,
+        "median_plays": 3.0,
+        "still_median_plays": 6,
+        "median_avg_watch_s": 2.14,
+        "reasons": [
+          "median avg watch 2.14s < 3.0s"
+        ],
+        "slots_switched_to_control": [
+          "09:00"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T14:09+05:30",
+      "text": "Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.",
+      "data": {
+        "variant": "A2-9s",
+        "at": "2026-12-11T14:09+05:30",
+        "n": 7,
+        "median_plays": 4,
+        "still_median_plays": 6,
+        "median_avg_watch_s": 1.76,
+        "reasons": [
+          "median avg watch 1.76s < 3.0s"
+        ],
+        "slots_switched_to_control": [
+          "14:00"
+        ]
+      }
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "_doc": "Autopilot tunables. Edit, commit, push: every workflow reads this on its next run. See plans/AUTOPILOT.md. Missing keys fall back to the defaults in autopilot_config.py.",
   "still_seconds_by_slot": {
-    "09:00": 5,
-    "14:00": 9,
+    "09:00": 7,
+    "14:00": 7,
     "20:00": 7
   },
   "still_variant_names": {
@@ -77,7 +77,36 @@
     "min_n": 6,
     "plays_ratio": 0.5,
     "min_avg_watch_s": 3.0,
-    "killed": []
+    "killed": [
+      {
+        "variant": "A1-5s",
+        "at": "2026-12-11T14:09+05:30",
+        "n": 6,
+        "median_plays": 3.0,
+        "still_median_plays": 6,
+        "median_avg_watch_s": 2.14,
+        "reasons": [
+          "median avg watch 2.14s < 3.0s"
+        ],
+        "slots_switched_to_control": [
+          "09:00"
+        ]
+      },
+      {
+        "variant": "A2-9s",
+        "at": "2026-12-11T14:09+05:30",
+        "n": 7,
+        "median_plays": 4,
+        "still_median_plays": 6,
+        "median_avg_watch_s": 1.76,
+        "reasons": [
+          "median avg watch 1.76s < 3.0s"
+        ],
+        "slots_switched_to_control": [
+          "14:00"
+        ]
+      }
+    ]
   },
   "refill": {
     "enabled": true,

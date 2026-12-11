@@ -22,16 +22,16 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 24 | 2026-12-06T14:00 | q066 | A2-9s | 9 | work | 4 / 2.8s / 0 / — | 4 / 2.8s / 0 / — |
 | 25 | 2026-12-06T20:00 | q161 | A0-7s | 7 | philosophy | 10 / 2.0s / 0 / — | 10 / 2.0s / 0 / — |
 | 26 | 2026-12-07T09:00 | q064 | A1-5s | 5 | work | 8 / 2.5s / 0 / — | 8 / 2.5s / 0 / — |
-| 27 | 2026-12-07T14:00 | q016 | A2-9s | 9 | life | 1 / 0.9s / 0 / — | — |
-| 28 | 2026-12-07T20:00 | q126 | A0-7s | 7 | tech | 9 / 3.0s / 0 / — | — |
-| 29 | 2026-12-08T09:00 | q052 | A1-5s | 5 | life | 0 / 0.0s / 0 / — | — |
-| 30 | 2026-12-08T14:00 | q121 | A2-9s | 9 | work | 9 / 1.7s / 0 / — | — |
+| 27 | 2026-12-07T14:00 | q016 | A2-9s | 9 | life | 1 / 0.9s / 0 / — | 1 / 0.9s / 0 / — |
+| 28 | 2026-12-07T20:00 | q126 | A0-7s | 7 | tech | 9 / 3.0s / 0 / — | 9 / 3.0s / 0 / — |
+| 29 | 2026-12-08T09:00 | q052 | A1-5s | 5 | life | 0 / 0.0s / 0 / — | 0 / 0.0s / 0 / — |
+| 30 | 2026-12-08T14:00 | q121 | A2-9s | 9 | work | 9 / 1.7s / 0 / — | 9 / 1.7s / 0 / — |
 | 31 | 2026-12-08T20:00 | q162 | A0-7s | 7 | philosophy | 1 / 1.4s / 0 / — | — |
 | 32 | 2026-12-09T09:00 | q177 | A1-5s | 5 | philosophy | 1 / 3.2s / 0 / — | — |
-| 33 | 2026-12-09T14:00 | q130 | A2-9s | 9 | life | — | — |
-| 34 | 2026-12-09T20:00 | q163 | A0-7s | 7 | philosophy | — | — |
-| 35 | 2026-12-10T09:00 | q150 | A1-5s | 5 | life | — | — |
-| 36 | 2026-12-10T14:00 | q125 | A2-9s | 9 | life | — | — |
+| 33 | 2026-12-09T14:00 | q130 | A2-9s | 9 | life | 2 / 1.9s / 0 / — | — |
+| 34 | 2026-12-09T20:00 | q163 | A0-7s | 7 | philosophy | 84 / 1.9s / 0 / — | — |
+| 35 | 2026-12-10T09:00 | q150 | A1-5s | 5 | life | 6 / 2.0s / 0 / — | — |
+| 36 | 2026-12-10T14:00 | q125 | A2-9s | 9 | life | 48 / 1.8s / 0 / — | — |
 | 37 | 2026-12-10T20:00 | q087 | A0-7s | 7 | work | — | — |
 | 38 | 2026-12-11T09:00 | q170 | A1-5s | 5 | philosophy | — | — |
 | 39 | 2026-12-11T14:00 | q164 | A2-9s | 9 | philosophy | — | — |
@@ -57,5 +57,10 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 59 | 2026-12-18T09:00 | q084 | A1-5s | 5 | life | — | — |
 | 60 | 2026-12-18T14:00 | q153 | A2-9s | 9 | life | — | — |
 | 61 | 2026-12-18T20:00 | q168 | A0-7s | 7 | philosophy | — | — |
+
+## Decisions (automatic kill rule, tools/stats.py)
+
+- 2026-12-11T14:09+05:30: Dropped A1-5s (5s) after n=6: median avg watch 2.14s < 3.0s. Slots 09:00 switched to control 7s for future queue items and YouTube.
+- 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
