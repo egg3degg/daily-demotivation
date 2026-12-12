@@ -70,7 +70,8 @@
   "q017",
   "q012",
   "q011",
-  "q116"
+  "q116",
+  "q111"
  ],
  "history": [
   {
@@ -578,6 +579,11 @@
    "slot": "manual-ig-fb:2026-12-12T14:00",
    "ig": "https://www.instagram.com/reel/Dg141DRAd9z/",
    "fb": null
+  },
+  {
+   "id": "q111",
+   "kind": "reel",
+   "slot": "2026-12-12T14:00"
   }
  ],
  "reel_audio": [
@@ -1069,6 +1075,12 @@
    "file": "music/lobby_time.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-12T14:00",
+   "mode": "music_only",
+   "file": "music/sad_trio.mp3",
+   "sfx": []
   }
  ]
 }
