@@ -1424,10 +1424,10 @@
       "kind": "reel",
       "folder": "041_q012",
       "planned": "2026-12-12T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg1WfTUzFiZ/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-12T09:06:03+05:30",
       "text": "Enjoy the journey. The destination has a waiting list.",
       "caption_chars": 278,
       "files": [
@@ -1449,7 +1449,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "18768821620059893"
     },
     {
       "seq": 42,
