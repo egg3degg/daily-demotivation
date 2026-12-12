@@ -71,7 +71,8 @@
   "q012",
   "q011",
   "q116",
-  "q111"
+  "q111",
+  "q169"
  ],
  "history": [
   {
@@ -584,6 +585,14 @@
    "id": "q111",
    "kind": "reel",
    "slot": "2026-12-12T14:00"
+  },
+  {
+   "id": "q169",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-12T20:00",
+   "ig": "https://www.instagram.com/reel/Dg2iBKyN9lh/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1081,6 +1090,13 @@
    "mode": "music_only",
    "file": "music/sad_trio.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-12T20:00",
+   "mode": "music_only",
+   "file": "music/monkeys_spinning_monkeys.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }

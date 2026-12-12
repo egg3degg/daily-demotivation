@@ -1494,10 +1494,10 @@
       "kind": "reel",
       "folder": "043_q169",
       "planned": "2026-12-12T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg2iBKyN9lh/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-12T20:06:06+05:30",
       "text": "Accept what you can't change. Starting with the weather.",
       "caption_chars": 290,
       "files": [
@@ -1519,7 +1519,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "18120391172102685"
     },
     {
       "seq": 44,
