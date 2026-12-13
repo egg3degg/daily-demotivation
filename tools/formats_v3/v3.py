@@ -122,7 +122,17 @@ def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict
         for u in same: last[u["item"]] = max(last.get(u["item"], ""), u.get("key") or "")
         cand = sorted([x for x in items if not near_other(x["id"]) and x.get("qid") not in posted_lines] or items, key=lambda x: last.get(x["id"], ""))
         return cand[0]
-    return cand[0]   # bank order; same-platform use only, so one platform's picks never reshuffle the other's
+    # theme mix: work humour ~ config theme_mix.work (25%). Over this platform's last 6 v3 posts, if work is already at or
+    # above target, prefer a non-work item (corporate_translator is all work, so it always counts).
+    target = float((apc.get("theme_mix") or {}).get("work", 0.25))
+    prev = sorted((u for u in uses if u["platform"] == platform and (u.get("key") or "") < key), key=lambda u: u.get("key") or "")[-6:]
+    def theme(u):
+        try: return item_by_id(u["format"], u["item"]).get("theme")
+        except StopIteration: return None
+    share = sum(theme(u) == "work" for u in prev) / len(prev) if prev else 0.0
+    if share >= target:
+        cand = sorted(cand, key=lambda x: x.get("theme") == "work")   # stable: bank order within each group
+    return cand[0]   # same-platform use only, so one platform's picks never reshuffle the other's
 
 # ---------- copy helpers ----------
 def number(fmt: str, item: dict) -> int:
