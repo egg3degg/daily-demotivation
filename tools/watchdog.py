@@ -233,7 +233,7 @@ def main() -> int:
         problems.append(f"Instagram queue nearly empty ({days} days left)")
     if free < int(rcfg.get("bank_low_threshold", 20)):
         problems.append(f"Line bank is low: {free} unused lines (< {rcfg.get('bank_low_threshold', 20)}). New lines need writing.")
-    mfiles = sorted(METRICS_DIR.glob("*.json")) if METRICS_DIR.exists() else []
+    mfiles = sorted(METRICS_DIR.glob("20*.json")) if METRICS_DIR.exists() else []
     if mfiles:
         age_h = (now.date() - dt.date.fromisoformat(mfiles[-1].stem)).days * 24
         if age_h > int(cfg.get("stats_stale_hours", 36)):
