@@ -1529,10 +1529,10 @@
       "kind": "reel",
       "folder": "044_q165",
       "planned": "2026-12-13T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg37SPQJotR/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-13T09:05:54+05:30",
       "text": "Follow your inner voice. It also has no idea.",
       "caption_chars": 270,
       "files": [
@@ -1554,7 +1554,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "philosophy"
-      }
+      },
+      "ig_id": "17922396441552552"
     },
     {
       "seq": 45,

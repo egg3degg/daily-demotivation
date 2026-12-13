@@ -73,7 +73,8 @@
   "q116",
   "q111",
   "q169",
-  "q073"
+  "q073",
+  "q165"
  ],
  "history": [
   {
@@ -599,6 +600,14 @@
    "id": "q073",
    "kind": "reel",
    "slot": "2026-12-12T20:00"
+  },
+  {
+   "id": "q165",
+   "kind": "reel",
+   "format": "still_reel",
+   "slot": "manual-ig-fb:2026-12-13T09:00",
+   "ig": "https://www.instagram.com/reel/Dg37SPQJotR/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1112,6 +1121,13 @@
     "whoosh",
     "subdrop"
    ]
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-13T09:00",
+   "mode": "music_only",
+   "file": "music/airport_lounge.mp3",
+   "sfx": [],
+   "format": "still_reel"
   }
  ]
 }
