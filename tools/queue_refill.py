@@ -210,12 +210,13 @@ def v3_record(seq: int, key: str, r: dict, folder: Path) -> dict:
            "status": "queued", "ig": None, "fb": None, "posted_at": None, "text": r["text"],
            "caption_chars": len(r["ig_caption"]), "files": files,
            "v3": {"format": r["format"], "item": r["item"]},
-           "audio": {"mode": "v3", "file": r["music"]["file"], "track": r["music"]["track"], "sfx": [], "voice": "narrator", "seconds": secs}}
+           "audio": ({"mode": "v3", "file": r["music"]["file"], "track": r["music"]["track"], "sfx": [], "voice": "narrator", "seconds": secs}
+                     if r["kind"] == "reel" else None)}
     if r.get("fallback_from"): rec["v3"]["fallback_from"] = r["fallback_from"]
     rec["experiment"] = capmod.experiment_record(key, fmt, r["qid"], r["text"], seconds=secs)
     if r.get("theme"): rec["experiment"]["theme"] = r["theme"]
     (folder / "caption.txt").write_text(r["ig_caption"] + "\n")
-    (folder / "meta.json").write_text(json.dumps({**rec, "credit": r["music"]["credit"], "yt_title": r["yt_title"]}, indent=2) + "\n")
+    (folder / "meta.json").write_text(json.dumps({**rec, "credit": r["music"]["credit"] if r["kind"] == "reel" else None, "yt_title": r["yt_title"]}, indent=2) + "\n")
     return rec
 
 def v3_plan_slots(qst: dict, targets: list[tuple[int | None, str]]) -> list[tuple]:
@@ -232,8 +233,14 @@ def v3_render_many(plan: list[tuple], workdir: Path, jobs: int) -> list[dict]:
     args = [(key, fmt, iid, str(workdir / f"{i:03d}_{fmt}"), nb) for i, (seq, key, fmt, iid, nb, _) in enumerate(plan)]
     if jobs > 1 and len(args) > 1:
         from concurrent.futures import ProcessPoolExecutor
-        with ProcessPoolExecutor(max_workers=jobs) as ex:
-            return list(ex.map(_v3_render_job, args))
+        # one process per render (video_reel holds ~4 GB of frames); a crashed worker fails only its own item
+        with ProcessPoolExecutor(max_workers=jobs, max_tasks_per_child=1) as ex:
+            futs = [ex.submit(_v3_render_job, x) for x in args]
+            out = []
+            for f in futs:
+                try: out.append(f.result())
+                except Exception as e: out.append({"error": f"{type(e).__name__}: {e}"})
+            return out
     return [_v3_render_job(x) for x in args]
 
 def v3_swap(qst: dict, now: dt.datetime, cfg: dict, plan_only: bool, jobs: int = 1, archive: str | None = None) -> int:
@@ -277,7 +284,7 @@ def v3_swap(qst: dict, now: dt.datetime, cfg: dict, plan_only: bool, jobs: int =
         rec["replaced"] = {"qid": live["qid"], "format": live.get("format"), "folder": live["folder"]}
         qst["items"][qst["items"].index(live)] = rec
         MQ.save_qstate(qst); n += 1
-        print(f"  swapped seq {seq} {key} -> {folder.name} ({rec['format']}, {rec['kind']}, {rec['audio']['seconds']}s)")
+        print(f"  swapped seq {seq} {key} -> {folder.name} ({rec['format']}, {rec['kind']}, {(rec.get('audio') or {}).get('seconds')}s)")
     shutil.rmtree(work, ignore_errors=True)
     print(f"v3 swap: {n} item(s) re-rendered")
     return n

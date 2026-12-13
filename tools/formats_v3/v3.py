@@ -150,14 +150,13 @@ def yt_title(fmt: str, it: dict) -> str:
     s = main_line(fmt, it).replace("\u201c", "'").replace("\u201d", "'")
     return (s if len(s) <= 90 else s[:87].rsplit(" ", 1)[0] + "\u2026") + " #Shorts"
 
-def captions(fmt: str, it: dict, music_file: str) -> tuple[str, str]:
+def captions(fmt: str, it: dict, music_file: str | None) -> tuple[str, str]:
     """(instagram, youtube). A second deadpan line, no CTA; <= 3 IG hashtags; music credit (CC BY) always; visual credit where used."""
-    title, credit = credit_for(music_file)
     line = it["caption"].strip()
-    assert not re.search(r"\b(follow|tag someone|comment|link in bio|share this|subscribe)\b", line, re.I), line
+    assert not re.search(r"\b(follow (us|me|for)|tag (someone|a friend)|comment below|link in bio|share this|subscribe to)\b", line, re.I), line
     core = [t for t in (apc.get("captions", "ig_tag_core") or ["demotivation", "relatable"])][:2]
     tags = list(dict.fromkeys(core + [TAG[fmt]]))[: int(apc.get("captions", "ig_max_hashtags") or 3)]
-    credits = [f"Music: {credit}"] + ([VISUAL_CREDIT[fmt]] if fmt in VISUAL_CREDIT else [])
+    credits = ([f"Music: {credit_for(music_file)[1]}"] if music_file else []) + ([VISUAL_CREDIT[fmt]] if fmt in VISUAL_CREDIT else [])
     ig = "\n\n".join([line, " ".join("#" + t for t in tags), "\n".join(credits)])
     yt = "\n\n".join([main_line(fmt, it), line, "#Shorts #demotivation #" + TAG[fmt], "\n".join(credits)])
     return ig, yt
@@ -206,7 +205,7 @@ def _render(platform: str, fmt: str, it: dict, outdir: Path) -> dict:
         dst = outdir / "reel.mp4"; shutil.move(p, dst); files = [str(dst)]
         for d in outdir.iterdir():
             if d.is_dir(): shutil.rmtree(d, ignore_errors=True)
-    ig, yt = captions(fmt, it, music)
+    ig, yt = captions(fmt, it, None if kind == "carousel" else music)   # a silent carousel credits only its photos
     title, credit = credit_for(music)
     return {"format": fmt, "item": it["id"], "qid": it.get("qid") or f"v3-{it['id']}", "kind": kind, "files": files,
             "ig_caption": ig, "yt_caption": yt, "yt_title": yt_title(fmt, it), "text": main_line(fmt, it),

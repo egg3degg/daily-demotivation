@@ -71,7 +71,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           KOKORO_DIR: models
-          V3_JOBS: "3"
+          V3_JOBS: "2"
         run: |
           set -euo pipefail
           if [ -n "$DRY" ]; then
