@@ -1599,10 +1599,10 @@
       "kind": "reel",
       "folder": "046_q101",
       "planned": "2026-12-13T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg5G0CSuSp6/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-13T20:06:02+05:30",
       "text": "Nobody reads the terms and conditions. The terms were counting on it.",
       "caption_chars": 293,
       "files": [
@@ -1624,7 +1624,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "ig_id": "17974091324973598"
     },
     {
       "seq": 47,
