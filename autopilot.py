@@ -57,6 +57,18 @@ def pick(kind, key, bank, state):
     used = set(state["used"]) | reserved_ids()
     pool = bank["carousels"] if kind == "carousel" else [q for q in bank["quotes"] if kind == "quote" or g.reel_ok(q)]
     free = [x for x in pool if x["id"] not in used]
+    # 13 Dec master-craft swap: bank lines marked "held" (old worn cliche-twist and abstract philosophy
+    # lines) are not picked for YouTube slots more than swap_protect_hours (24h) ahead. Slots inside
+    # that window keep their original pick. Falls back to held lines only if nothing else is left.
+    held = {x["id"] for x in pool if x.get("held")}
+    if held:
+        try:
+            slot_t = dt.datetime.fromisoformat(key).replace(tzinfo=IST)
+            far = slot_t > dt.datetime.now(IST) + dt.timedelta(hours=float(apc.get("refill").get("swap_protect_hours", 24)))
+        except (ValueError, AttributeError):
+            far = True
+        if far:
+            free = [x for x in free if x["id"] not in held] or free
     if not free:
         print(f"WARN pool '{kind}' exhausted - recycling. Run refill.py / add quotes.", file=sys.stderr)
         ids = {x["id"] for x in pool}; state["used"] = [u for u in state["used"] if u not in ids]; free = pool

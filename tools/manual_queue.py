@@ -176,6 +176,8 @@ def pick_item(fmt: str, bank: dict, reserved: set[str], key: str, scheduled: lis
     else:  # still_reel or quote: all unused quotes; theme mix may pick philosophy (reel_ok true)
         pool = [q for q in quotes if q["id"] not in reserved]
         prefer_long = True
+    # 13 Dec: never refill the IG queue with bank lines marked "held" while other lines exist.
+    pool = [q for q in pool if not q.get("held")] or pool
     if not pool:
         sys.exit(f"bank exhausted for format={fmt}; run refill.py or lower --n")
     return tm.pick(pool, key, scheduled or [], prefer_not_reel_ok=prefer_long)

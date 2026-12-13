@@ -1696,17 +1696,17 @@
     },
     {
       "seq": 49,
-      "qid": "q039",
+      "qid": "q206",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "049_q039",
+      "folder": "049_q206",
       "planned": "2026-12-14T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Smile. It costs nothing, unlike everything else.",
-      "caption_chars": 279,
+      "text": "'We should catch up soon' is how adults say goodbye for a year.",
+      "caption_chars": 248,
       "files": [
         "reel.mp4"
       ],
@@ -1725,7 +1725,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "life"
       }
     },
     {
@@ -1764,17 +1764,17 @@
     },
     {
       "seq": 51,
-      "qid": "q025",
+      "qid": "q207",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "051_q025",
+      "folder": "051_q207",
       "planned": "2026-12-15T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Your only limit is you. And the budget. And Mondays.",
-      "caption_chars": 288,
+      "text": "'Self-care' used to be called staying in. Then someone found a way to sell it.",
+      "caption_chars": 277,
       "files": [
         "reel.mp4"
       ],
@@ -1793,22 +1793,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "life"
       }
     },
     {
       "seq": 52,
-      "qid": "q033",
+      "qid": "q188",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "052_q033",
+      "folder": "052_q188",
       "planned": "2026-12-15T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Life begins at the end of your comfort zone. It also gets cold there.",
-      "caption_chars": 287,
+      "text": "You're late because of traffic. They're late because that's the kind of person they are.",
+      "caption_chars": 271,
       "files": [
         "reel.mp4"
       ],
@@ -1866,17 +1866,17 @@
     },
     {
       "seq": 54,
-      "qid": "q166",
+      "qid": "q189",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "054_q166",
+      "folder": "054_q189",
       "planned": "2026-12-16T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "You get one life. The schedule is packed.",
-      "caption_chars": 274,
+      "text": "Every 'quick question' comes with a screen share.",
+      "caption_chars": 244,
       "files": [
         "reel.mp4"
       ],
@@ -1895,7 +1895,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "philosophy"
+        "theme": "work"
       }
     },
     {
@@ -1934,17 +1934,17 @@
     },
     {
       "seq": 56,
-      "qid": "q046",
+      "qid": "q191",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "056_q046",
+      "folder": "056_q191",
       "planned": "2026-12-17T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Pressure makes diamonds. Mostly it makes headaches.",
-      "caption_chars": 281,
+      "text": "Nobody's monitoring you at home. You're doing it for free.",
+      "caption_chars": 252,
       "files": [
         "reel.mp4"
       ],
@@ -1963,22 +1963,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "work"
       }
     },
     {
       "seq": 57,
-      "qid": "q167",
+      "qid": "q190",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "057_q167",
+      "folder": "057_q190",
       "planned": "2026-12-17T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Control what you can. That's mostly the volume.",
-      "caption_chars": 267,
+      "text": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic.",
+      "caption_chars": 279,
       "files": [
         "reel.mp4"
       ],
@@ -1997,7 +1997,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "philosophy"
+        "theme": "work"
       }
     },
     {
@@ -2104,17 +2104,17 @@
     },
     {
       "seq": 61,
-      "qid": "q168",
+      "qid": "q192",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "061_q168",
+      "folder": "061_q192",
       "planned": "2026-12-18T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "We're here for a blink. The blink includes admin.",
-      "caption_chars": 282,
+      "text": "A raise feels wonderful until you hear what the new hire is getting.",
+      "caption_chars": 272,
       "files": [
         "reel.mp4"
       ],
@@ -2133,22 +2133,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "philosophy"
+        "theme": "work"
       }
     },
     {
       "seq": 62,
-      "qid": "q062",
+      "qid": "q193",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "062_q062",
+      "folder": "062_q193",
       "planned": "2026-12-19T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Don't wait for the perfect moment. It was last Tuesday. You were busy.",
-      "caption_chars": 296,
+      "text": "Overtime is dedication. Exhaustion is passion. Leaving on time is a conversation.",
+      "caption_chars": 276,
       "files": [
         "reel.mp4"
       ],
@@ -2167,22 +2167,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "work"
       }
     },
     {
       "seq": 63,
-      "qid": "q021",
+      "qid": "q194",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "063_q021",
+      "folder": "063_q194",
       "planned": "2026-12-19T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Good things come to those who wait. Great things come to those who were born rich.",
-      "caption_chars": 304,
+      "text": "You only hear advice from the people it worked for. That's why it sounds so reliable.",
+      "caption_chars": 275,
       "files": [
         "reel.mp4"
       ],
@@ -2240,17 +2240,17 @@
     },
     {
       "seq": 65,
-      "qid": "q040",
+      "qid": "q195",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "065_q040",
+      "folder": "065_q195",
       "planned": "2026-12-20T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Be a voice, not an echo. Echoes at least get a reply.",
-      "caption_chars": 272,
+      "text": "You finished the terrible film because you'd already lost an hour. Now you've lost two.",
+      "caption_chars": 270,
       "files": [
         "reel.mp4"
       ],
@@ -2274,17 +2274,17 @@
     },
     {
       "seq": 66,
-      "qid": "q036",
+      "qid": "q196",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "066_q036",
+      "folder": "066_q196",
       "planned": "2026-12-20T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "The best time to start was yesterday. The second best time is after lunch.",
-      "caption_chars": 291,
+      "text": "Every upgrade feels amazing for about three weeks. Then it's just your phone.",
+      "caption_chars": 267,
       "files": [
         "reel.mp4"
       ],
@@ -2303,7 +2303,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "tech"
       }
     },
     {
@@ -2342,17 +2342,17 @@
     },
     {
       "seq": 68,
-      "qid": "q171",
+      "qid": "q197",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "068_q171",
+      "folder": "068_q197",
       "planned": "2026-12-21T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "The universe has a plan. You are not on the copy.",
-      "caption_chars": 265,
+      "text": "Buying the running shoes feels so much like running.",
+      "caption_chars": 237,
       "files": [
         "reel.mp4"
       ],
@@ -2371,22 +2371,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "philosophy"
+        "theme": "life"
       }
     },
     {
       "seq": 69,
-      "qid": "q152",
+      "qid": "q198",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "069_q152",
+      "folder": "069_q198",
       "planned": "2026-12-21T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Seize the day. After a short nap.",
-      "caption_chars": 243,
+      "text": "Hobby: something you loved until someone said you could sell it.",
+      "caption_chars": 253,
       "files": [
         "reel.mp4"
       ],
@@ -2410,17 +2410,17 @@
     },
     {
       "seq": 70,
-      "qid": "q124",
+      "qid": "q199",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "070_q124",
+      "folder": "070_q199",
       "planned": "2026-12-21T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Life is a journey. Mostly waiting at traffic lights.",
-      "caption_chars": 284,
+      "text": "Wake up. The 'family size' packet is the old normal size.",
+      "caption_chars": 257,
       "files": [
         "reel.mp4"
       ],
@@ -2444,17 +2444,17 @@
     },
     {
       "seq": 71,
-      "qid": "q007",
+      "qid": "q200",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "071_q007",
+      "folder": "071_q200",
       "planned": "2026-12-22T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Work smarter, not harder, they said. Then scheduled a meeting about it.",
-      "caption_chars": 307,
+      "text": "Two-step verification: proving you're you, using a phone that's in another room.",
+      "caption_chars": 279,
       "files": [
         "reel.mp4"
       ],
@@ -2473,22 +2473,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "tech"
       }
     },
     {
       "seq": 72,
-      "qid": "q022",
+      "qid": "q201",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "072_q022",
+      "folder": "072_q201",
       "planned": "2026-12-22T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Fake it till you make it. Then keep faking, it's working.",
-      "caption_chars": 271,
+      "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
+      "caption_chars": 270,
       "files": [
         "reel.mp4"
       ],
@@ -2507,22 +2507,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "tech"
       }
     },
     {
       "seq": 73,
-      "qid": "q179",
+      "qid": "q202",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "073_q179",
+      "folder": "073_q202",
       "planned": "2026-12-22T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "You chose this. You have no memory of choosing this.",
-      "caption_chars": 270,
+      "text": "Wanting things is tiring. Having them is boring. Shopping is the bit in between.",
+      "caption_chars": 268,
       "files": [
         "reel.mp4"
       ],
@@ -2546,17 +2546,17 @@
     },
     {
       "seq": 74,
-      "qid": "q054",
+      "qid": "q203",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "074_q054",
+      "folder": "074_q203",
       "planned": "2026-12-23T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
-      "caption_chars": 289,
+      "text": "Future you is a stranger you keep handing the bill to.",
+      "caption_chars": 243,
       "files": [
         "reel.mp4"
       ],
@@ -2614,17 +2614,17 @@
     },
     {
       "seq": 76,
-      "qid": "q026",
+      "qid": "q204",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "076_q026",
+      "folder": "076_q204",
       "planned": "2026-12-23T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Today's goal: lower expectations and exceed them.",
-      "caption_chars": 274,
+      "text": "I bought a planner to get organised. It's in the drawer with the other planners.",
+      "caption_chars": 272,
       "files": [
         "reel.mp4"
       ],
@@ -2648,17 +2648,17 @@
     },
     {
       "seq": 77,
-      "qid": "q186",
+      "qid": "q205",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "077_q186",
+      "folder": "077_q205",
       "planned": "2026-12-24T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Your fate is in your hands. Your hands are full.",
-      "caption_chars": 266,
+      "text": "Spend a bit more for free delivery. Congratulations, you've saved by spending.",
+      "caption_chars": 267,
       "files": [
         "reel.mp4"
       ],
@@ -2677,22 +2677,22 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "philosophy"
+        "theme": "life"
       }
     },
     {
       "seq": 78,
-      "qid": "q144",
+      "qid": "q208",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "078_q144",
+      "folder": "078_q208",
       "planned": "2026-12-24T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Sleep: you're great at it, and still never get enough.",
-      "caption_chars": 291,
+      "text": "You've misjudged how long things take every single time. This time you've made a plan.",
+      "caption_chars": 285,
       "files": [
         "reel.mp4"
       ],
@@ -2784,17 +2784,17 @@
     },
     {
       "seq": 81,
-      "qid": "q003",
+      "qid": "q209",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "081_q003",
+      "folder": "081_q209",
       "planned": "2026-12-25T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Follow your dreams. They're still in bed.",
-      "caption_chars": 263,
+      "text": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
+      "caption_chars": 256,
       "files": [
         "reel.mp4"
       ],
@@ -2818,17 +2818,17 @@
     },
     {
       "seq": 82,
-      "qid": "q034",
+      "qid": "q210",
       "format": "still_reel",
       "kind": "reel",
-      "folder": "082_q034",
+      "folder": "082_q210",
       "planned": "2026-12-25T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Reach for the stars. Note: the stars are not hiring.",
-      "caption_chars": 281,
+      "text": "Payday is the one day a month you're the person you pretend to be.",
+      "caption_chars": 252,
       "files": [
         "reel.mp4"
       ],
@@ -2847,7 +2847,7 @@
         "format": "still_reel",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "life"
       }
     }
   ]

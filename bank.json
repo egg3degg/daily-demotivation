@@ -14,7 +14,9 @@
   {
    "id": "q003",
    "text": "Follow your dreams. They're still in bed.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q004",
@@ -24,7 +26,9 @@
   {
    "id": "q005",
    "text": "Failure builds character. Success builds a house. Pick one.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q006",
@@ -34,7 +38,9 @@
   {
    "id": "q007",
    "text": "Work smarter, not harder, they said. Then scheduled a meeting about it.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q008",
@@ -44,12 +50,16 @@
   {
    "id": "q009",
    "text": "Be the change you wish to see. Starting after one more episode.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q010",
    "text": "Your potential is limitless. Your motivation has a battery saver on.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q011",
@@ -64,12 +74,16 @@
   {
    "id": "q013",
    "text": "Rome wasn't built in a day. You also won't finish your to-do list in one.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q014",
    "text": "Nothing is impossible. Except getting up when the alarm says so.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q015",
@@ -99,17 +113,23 @@
   {
    "id": "q020",
    "text": "Stay positive. Your phone is at 2%, but stay positive.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q021",
    "text": "Good things come to those who wait. Great things come to those who were born rich.",
-   "reel_ok": false
+   "reel_ok": false,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q022",
    "text": "Fake it till you make it. Then keep faking, it's working.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q023",
@@ -124,12 +144,16 @@
   {
    "id": "q025",
    "text": "Your only limit is you. And the budget. And Mondays.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q026",
    "text": "Today's goal: lower expectations and exceed them.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q027",
@@ -144,12 +168,16 @@
   {
    "id": "q029",
    "text": "Make today count. Mostly the hours until bedtime.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q030",
    "text": "You can't pour from an empty cup. You can, however, stare at it.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q031",
@@ -164,7 +192,9 @@
   {
    "id": "q033",
    "text": "Life begins at the end of your comfort zone. It also gets cold there.",
-   "reel_ok": false
+   "reel_ok": false,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q034",
@@ -179,7 +209,9 @@
   {
    "id": "q036",
    "text": "The best time to start was yesterday. The second best time is after lunch.",
-   "reel_ok": false
+   "reel_ok": false,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q037",
@@ -194,17 +226,23 @@
   {
    "id": "q039",
    "text": "Smile. It costs nothing, unlike everything else.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q040",
    "text": "Be a voice, not an echo. Echoes at least get a reply.",
-   "reel_ok": false
+   "reel_ok": false,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q041",
    "text": "Your future self will thank you. Your future self is also tired.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q042",
@@ -219,7 +257,9 @@
   {
    "id": "q044",
    "text": "Take it one day at a time. Today was a bad one to pick.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q045",
@@ -229,7 +269,9 @@
   {
    "id": "q046",
    "text": "Pressure makes diamonds. Mostly it makes headaches.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q047",
@@ -264,12 +306,16 @@
   {
    "id": "q053",
    "text": "Do something today that your future self will ignore.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q054",
    "text": "Rise and grind. Or rise and scroll. The outcome is similar.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q055",
@@ -279,7 +325,9 @@
   {
    "id": "q056",
    "text": "Plan your work and work your plan. Then ignore both on Friday.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q057",
@@ -309,7 +357,9 @@
   {
    "id": "q062",
    "text": "Don't wait for the perfect moment. It was last Tuesday. You were busy.",
-   "reel_ok": false
+   "reel_ok": false,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q063",
@@ -349,7 +399,9 @@
   {
    "id": "q070",
    "text": "Be fearless. Except at 1% battery.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q071",
@@ -359,7 +411,9 @@
   {
    "id": "q072",
    "text": "Breathe in confidence. Breathe out doubt. Check phone. Repeat.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q073",
@@ -719,7 +773,9 @@
   {
    "id": "q144",
    "text": "Sleep: you're great at it, and still never get enough.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q145",
@@ -739,7 +795,9 @@
   {
    "id": "q148",
    "text": "Happiness can't be bought. But a snack comes close.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q149",
@@ -759,7 +817,9 @@
   {
    "id": "q152",
    "text": "Seize the day. After a short nap.",
-   "reel_ok": true
+   "reel_ok": true,
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q153",
@@ -835,19 +895,25 @@
    "id": "q166",
    "text": "You get one life. The schedule is packed.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q167",
    "text": "Control what you can. That's mostly the volume.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q168",
    "text": "We're here for a blink. The blink includes admin.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q169",
@@ -865,13 +931,17 @@
    "id": "q171",
    "text": "The universe has a plan. You are not on the copy.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q172",
    "text": "Sit with your thoughts. They will not sit still.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q173",
@@ -889,7 +959,9 @@
    "id": "q175",
    "text": "Make peace with uncertainty. Uncertainty already has.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q176",
@@ -913,13 +985,17 @@
    "id": "q179",
    "text": "You chose this. You have no memory of choosing this.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q180",
    "text": "Fate knocked. You thought it was the neighbours.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q181",
@@ -931,7 +1007,9 @@
    "id": "q182",
    "text": "Speak it into existence. Existence has a backlog.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q183",
@@ -955,13 +1033,383 @@
    "id": "q186",
    "text": "Your fate is in your hands. Your hands are full.",
    "reel_ok": true,
-   "theme": "philosophy"
+   "theme": "philosophy",
+   "held": true,
+   "held_reason": "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"
   },
   {
    "id": "q187",
    "text": "Begin again. You already have, several times.",
    "reel_ok": true,
    "theme": "philosophy"
+  },
+  {
+   "id": "q188",
+   "text": "You're late because of traffic. They're late because that's the kind of person they are.",
+   "reel_ok": false,
+   "theme": "life",
+   "content_theme": "relationships",
+   "mechanism": "unknown knowledge: actor-observer bias",
+   "source_inspiration": "La Rochefoucauld; attribution research",
+   "candidate_id": "c014",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 9
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q189",
+   "text": "Every 'quick question' comes with a screen share.",
+   "reel_ok": true,
+   "theme": "work",
+   "content_theme": "work",
+   "mechanism": "specific shared moment / euphemism-bust",
+   "source_inspiration": "Seinfeld; Carlin",
+   "candidate_id": "c001",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q190",
+   "text": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic.",
+   "reel_ok": false,
+   "theme": "work",
+   "content_theme": "work",
+   "mechanism": "unknown knowledge: Parkinson's law in plain words",
+   "source_inspiration": "Parkinson's law",
+   "candidate_id": "c002",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q191",
+   "text": "Nobody's monitoring you at home. You're doing it for free.",
+   "reel_ok": true,
+   "theme": "work",
+   "content_theme": "work",
+   "mechanism": "self-policing",
+   "source_inspiration": "conditioning theme (non-conspiracy)",
+   "candidate_id": "c007",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q192",
+   "text": "A raise feels wonderful until you hear what the new hire is getting.",
+   "reel_ok": true,
+   "theme": "work",
+   "content_theme": "work",
+   "mechanism": "unknown knowledge: social comparison",
+   "source_inspiration": "social comparison research",
+   "candidate_id": "c011",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q193",
+   "text": "Overtime is dedication. Exhaustion is passion. Leaving on time is a conversation.",
+   "reel_ok": false,
+   "theme": "work",
+   "content_theme": "work",
+   "mechanism": "slogan inversion triad (1984 nod)",
+   "source_inspiration": "Orwell, 1984 slogans",
+   "candidate_id": "c006",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q194",
+   "text": "You only hear advice from the people it worked for. That's why it sounds so reliable.",
+   "reel_ok": false,
+   "theme": "life",
+   "content_theme": "self-improvement",
+   "mechanism": "unknown knowledge: survivorship bias",
+   "source_inspiration": "survivorship bias; Taleb",
+   "candidate_id": "c030",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q195",
+   "text": "You finished the terrible film because you'd already lost an hour. Now you've lost two.",
+   "reel_ok": false,
+   "theme": "life",
+   "content_theme": "life",
+   "mechanism": "unknown knowledge: sunk cost",
+   "source_inspiration": "sunk cost fallacy",
+   "candidate_id": "c026",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q196",
+   "text": "Every upgrade feels amazing for about three weeks. Then it's just your phone.",
+   "reel_ok": true,
+   "theme": "tech",
+   "content_theme": "tech",
+   "mechanism": "unknown knowledge: hedonic adaptation",
+   "source_inspiration": "hedonic treadmill",
+   "candidate_id": "c033",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q197",
+   "text": "Buying the running shoes feels so much like running.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "self-improvement",
+   "mechanism": "unknown knowledge: moral licensing, plainly",
+   "source_inspiration": "moral licensing; Wright",
+   "candidate_id": "c053",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q198",
+   "text": "Hobby: something you loved until someone said you could sell it.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "self-improvement",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "candidate_id": "c057",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q199",
+   "text": "Wake up. The 'family size' packet is the old normal size.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "money",
+   "mechanism": "deadpan conspiracy voice about ordinary life",
+   "source_inspiration": "shrinkflation",
+   "candidate_id": "c043",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q200",
+   "text": "Two-step verification: proving you're you, using a phone that's in another room.",
+   "reel_ok": true,
+   "theme": "tech",
+   "content_theme": "tech",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "candidate_id": "c048",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q201",
+   "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
+   "reel_ok": false,
+   "theme": "tech",
+   "content_theme": "tech",
+   "mechanism": "misdirection + specific moment",
+   "source_inspiration": "Hedberg; Seinfeld",
+   "candidate_id": "c050",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q202",
+   "text": "Wanting things is tiring. Having them is boring. Shopping is the bit in between.",
+   "reel_ok": true,
+   "theme": "philosophy",
+   "content_theme": "philosophy",
+   "mechanism": "pessimism about desire and boredom",
+   "source_inspiration": "Schopenhauer",
+   "candidate_id": "c037",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q203",
+   "text": "Future you is a stranger you keep handing the bill to.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "money",
+   "mechanism": "unknown knowledge: present bias / future-self research",
+   "source_inspiration": "Hershfield future-self studies",
+   "candidate_id": "c036",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q204",
+   "text": "I bought a planner to get organised. It's in the drawer with the other planners.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "self-improvement",
+   "mechanism": "one-line misdirection",
+   "source_inspiration": "Steven Wright; Hedberg",
+   "candidate_id": "c055",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q205",
+   "text": "Spend a bit more for free delivery. Congratulations, you've saved by spending.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "money",
+   "mechanism": "literal reading of the offer",
+   "source_inspiration": "Carlin; Bierce",
+   "candidate_id": "c040",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q206",
+   "text": "'We should catch up soon' is how adults say goodbye for a year.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "relationships",
+   "mechanism": "euphemism-bust",
+   "source_inspiration": "Carlin; Seinfeld",
+   "candidate_id": "c016",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q207",
+   "text": "'Self-care' used to be called staying in. Then someone found a way to sell it.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "self-improvement",
+   "mechanism": "euphemism-bust (doublespeak of wellness)",
+   "source_inspiration": "Orwell; Carlin",
+   "candidate_id": "c056",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q208",
+   "text": "You've misjudged how long things take every single time. This time you've made a plan.",
+   "reel_ok": false,
+   "theme": "life",
+   "content_theme": "life",
+   "mechanism": "unknown knowledge: planning fallacy, understatement",
+   "source_inspiration": "planning fallacy; Twain",
+   "candidate_id": "c028",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q209",
+   "text": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "life",
+   "mechanism": "unknown knowledge: spotlight effect",
+   "source_inspiration": "spotlight effect research",
+   "candidate_id": "c020",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q210",
+   "text": "Payday is the one day a month you're the person you pretend to be.",
+   "reel_ok": true,
+   "theme": "life",
+   "content_theme": "money",
+   "mechanism": "resigned confession",
+   "source_inspiration": "Vonnegut; La Rochefoucauld",
+   "candidate_id": "c042",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "added": "2026-12-13"
   }
  ],
  "carousels": [
