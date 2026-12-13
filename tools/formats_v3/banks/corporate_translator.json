@@ -1,0 +1,237 @@
+{
+ "_doc": "Format 3. Team-chat mock-up. msgs: [sender, initials, time, what they say, what they mean]. First three play in the reel; all go in the carousel.",
+ "items": [
+  {
+   "id": "ct01",
+   "theme": "work",
+   "hook": "POV: your manager is typing…",
+   "msgs": [
+    [
+     "Priya",
+     "PS",
+     "9:02 AM",
+     "We're like a family here.",
+     "Nobody leaves at six."
+    ],
+    [
+     "Dev",
+     "DK",
+     "6:47 PM",
+     "Quick call?",
+     "There goes your evening."
+    ],
+    [
+     "Priya",
+     "PS",
+     "6:48 PM",
+     "Let's take this offline.",
+     "Not in front of the client."
+    ]
+   ],
+   "caption": "Translation is free. Leaving at six is not."
+  },
+  {
+   "id": "ct02",
+   "theme": "work",
+   "hook": "POV: Friday, 5:58 p.m.",
+   "msgs": [
+    [
+     "Arjun",
+     "AM",
+     "5:58 PM",
+     "Got a sec?",
+     "Cancel your plans."
+    ],
+    [
+     "Arjun",
+     "AM",
+     "5:59 PM",
+     "Just a heads-up.",
+     "This is now your problem."
+    ],
+    [
+     "Meera",
+     "MI",
+     "6:03 PM",
+     "Happy to help!",
+     "This is the last time."
+    ]
+   ],
+   "caption": "Have a great weekend, as they say on Monday."
+  },
+  {
+   "id": "ct03",
+   "theme": "work",
+   "hook": "POV: first week at a new job.",
+   "msgs": [
+    [
+     "HR",
+     "HR",
+     "10:00 AM",
+     "We'll get you a laptop soon.",
+     "Use your phone for now."
+    ],
+    [
+     "Kabir",
+     "KR",
+     "10:14 AM",
+     "Your buddy will show you around.",
+     "Your buddy left last week."
+    ],
+    [
+     "HR",
+     "HR",
+     "10:20 AM",
+     "We love new ideas here.",
+     "Put them in the folder nobody opens."
+    ]
+   ],
+   "caption": "The welcome lunch is next month. Probably."
+  },
+  {
+   "id": "ct04",
+   "theme": "work",
+   "hook": "POV: the surprise all-hands meeting.",
+   "msgs": [
+    [
+     "Leadership",
+     "LT",
+     "4:00 PM",
+     "We're like a rocket ship!",
+     "Nobody knows where we're landing."
+    ],
+    [
+     "Leadership",
+     "LT",
+     "4:02 PM",
+     "Some teams are being merged.",
+     "Two teams. One desk."
+    ],
+    [
+     "Leadership",
+     "LT",
+     "4:30 PM",
+     "Questions? No? Great.",
+     "We didn't leave time for questions."
+    ]
+   ],
+   "caption": "There were snacks. That's how you knew."
+  },
+  {
+   "id": "ct05",
+   "theme": "work",
+   "hook": "POV: you asked for one day off.",
+   "msgs": [
+    [
+     "Priya",
+     "PS",
+     "11:05 AM",
+     "Of course! Just make sure everything's covered.",
+     "So, no."
+    ],
+    [
+     "Priya",
+     "PS",
+     "11:06 AM",
+     "Can you stay reachable?",
+     "You'll be working from the beach."
+    ],
+    [
+     "Dev",
+     "DK",
+     "11:30 AM",
+     "Enjoy your break!",
+     "See you on the group chat."
+    ]
+   ],
+   "caption": "Out of office. Not out of reach."
+  },
+  {
+   "id": "ct06",
+   "theme": "work",
+   "hook": "POV: the meeting invite has no agenda.",
+   "msgs": [
+    [
+     "Rohan",
+     "RS",
+     "2:00 PM",
+     "Let's align.",
+     "Let's have a meeting about the meeting."
+    ],
+    [
+     "Rohan",
+     "RS",
+     "2:01 PM",
+     "Quick sync?",
+     "Fifty minutes."
+    ],
+    [
+     "Rohan",
+     "RS",
+     "2:50 PM",
+     "Any other business?",
+     "Please say no."
+    ]
+   ],
+   "caption": "Action item: schedule a follow-up."
+  },
+  {
+   "id": "ct07",
+   "theme": "work",
+   "hook": "POV: your colleague is ‘just following up’.",
+   "msgs": [
+    [
+     "Neha",
+     "NB",
+     "9:15 AM",
+     "Bumping this to the top of your inbox.",
+     "I can see you're online."
+    ],
+    [
+     "Neha",
+     "NB",
+     "9:16 AM",
+     "Let me know if anything's unclear!",
+     "Everything is unclear."
+    ],
+    [
+     "Neha",
+     "NB",
+     "3:40 PM",
+     "Circling back on this.",
+     "Third time. I'm counting."
+    ]
+   ],
+   "caption": "Kindest regards, increasingly."
+  },
+  {
+   "id": "ct08",
+   "theme": "work",
+   "hook": "POV: appraisal season.",
+   "msgs": [
+    [
+     "Manager",
+     "MG",
+     "3:00 PM",
+     "You're a great culture fit.",
+     "You don't ask for raises."
+    ],
+    [
+     "Manager",
+     "MG",
+     "3:05 PM",
+     "We really value your feedback.",
+     "It's been logged. Somewhere."
+    ],
+    [
+     "Manager",
+     "MG",
+     "3:10 PM",
+     "Here's a stretch goal.",
+     "Here's the goal."
+    ]
+   ],
+   "caption": "Meets expectations. Exceeds them quietly, for free."
+  }
+ ]
+}

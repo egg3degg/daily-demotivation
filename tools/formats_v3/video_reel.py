@@ -16,7 +16,7 @@ def clip_frames(path, seconds, slow=1.15, size=(1188, 2112)):
     n = len(raw) // (w * h * 3); return [raw[i * w * h * 3:(i + 1) * w * h * 3] for i in range(n)], size
 
 def build(line=LINE, name="video_reel"):
-    A = assets(); frames, (cw, ch) = clip_frames(A[line["clip"]], SECONDS)
+    A = assets([line["clip"]]); frames, (cw, ch) = clip_frames(A[line["clip"]], SECONDS)
     setup_v = voice(line["setup"], SYSTEM_VOICE); punch_v = voice(line["punch"], SYSTEM_VOICE)
     t_setup_v = 0.25; t_punch = max(2.1, t_setup_v + dur(setup_v) + 0.55)
     vig, gn = vignette(REEL, 0.7), grain_arr(REEL, 7)

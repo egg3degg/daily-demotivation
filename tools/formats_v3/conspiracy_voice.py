@@ -1,5 +1,6 @@
 """Format 5, conspiracy_voice: 'They don't want you to know' series. Deadpan hushed narrator, slow zoom on a mundane
 object/room, redacted-document reveal and a red string between two pinned notes. No real theories, people or groups."""
+import re
 import numpy as np
 from PIL import Image, ImageDraw
 from common import *
@@ -10,23 +11,47 @@ COPY = dict(pov="POV: the invite said 15 minutes.", hook="They don't want you to
 SECONDS = 9.6
 
 def doc_layers(lines, size=REEL, y0=900):
-    """paper card with mono text; returns (card, bars) where bars cover the [bracketed] words"""
-    W = size[0]; f = font("mono_b", 58); x0, x1 = 130, W - 130
+    """paper card with mono text (wrapped); returns (card, bars) where bars cover the [bracketed] words"""
+    W = size[0]; x0, x1 = 130, W - 130; maxw = x1 - x0 - 80
+    toks = []   # (text, redacted) word tokens, with a line break marker between memo lines
+    for ln in lines:
+        for part in re.split(r"(\[[^\]]*\])", ln):
+            if not part: continue
+            red = part.startswith("[")
+            for w in part.strip("[]").split():
+                if not red and toks and toks[-1][0] != "\n" and not re.search(r"\w", w):
+                    toks[-1] = (toks[-1][0] + w, toks[-1][1])   # keep trailing punctuation on the word before it
+                else: toks.append((w, red))
+        toks.append(("\n", False))
+    for fs in (58, 52, 46, 40):
+        f = font("mono_b", fs); sp = f.getlength(" "); rows, cur, w = [], [], 0
+        for tok, red in toks:
+            if tok == "\n":
+                if cur: rows.append(cur); cur, w = [], 0
+                continue
+            tw = f.getlength(tok)
+            if cur and w + sp + tw > maxw: rows.append(cur); cur, w = [], 0
+            cur.append((tok, red, tw)); w += (sp if len(cur) > 1 else 0) + tw
+        if cur: rows.append(cur)
+        if len(rows) <= 4: break
+    lead = int(fs * 1.55); h = 130 + lead * len(rows) + 20
     card = layer(size); d = ImageDraw.Draw(card)
-    d.rectangle([x0, y0, x1, y0 + 330], fill=BONE + (250,))
-    fm = font("mono", 24); d.text((x0 + 40, y0 + 30), f"MEMO \u00b7 INTERNAL \u00b7 NOT FOR DISTRIBUTION", font=fm, fill=(120, 114, 106, 255))
+    d.rectangle([x0, y0, x1, y0 + h], fill=BONE + (250,))
+    fm = font("mono", 24); d.text((x0 + 40, y0 + 30), "MEMO \u00b7 INTERNAL \u00b7 NOT FOR DISTRIBUTION", font=fm, fill=(120, 114, 106, 255))
     d.rectangle([x0 + 40, y0 + 70, x1 - 40, y0 + 71], fill=(120, 114, 106, 255))
     bars = []; y = y0 + 110
-    for ln in lines:
-        x = x0 + 40; parts = ln.replace("[", "|[").replace("]", "]|").split("|")
-        for p in parts:
-            if not p: continue
-            txt = p.strip("[]"); w = f.getlength(txt)
-            d.text((x, y), txt, font=f, fill=INK + (255,))
-            if p.startswith("["): bars.append((x - 6, y + 8, x + w + 6, y + 70))
-            x += w
-        y += 90
-    return card, bars
+    for row in rows:
+        x = x0 + 40; run = None
+        for tok, red, tw in row:
+            d.text((x, y), tok, font=f, fill=INK + (255,))
+            if red:
+                run = [run[0], x + tw] if run else [x, x + tw]
+            elif run:
+                bars.append((run[0] - 6, y + 6, run[1] + 6, y + fs + 12)); run = None
+            x += tw + sp
+        if run: bars.append((run[0] - 6, y + 6, run[1] + 6, y + fs + 12))
+        y += lead
+    return card, bars, y0 + h
 
 def note(text, cx, cy, size=REEL, rot=0):
     f = font("mono_b", 30); w = f.getlength(text) + 56
@@ -38,15 +63,15 @@ def note(text, cx, cy, size=REEL, rot=0):
     return L, pin
 
 def reel(c=COPY, name="conspiracy_voice"):
-    A = assets(); src = grade(cover(Image.open(A[c["photo"]]), (1296, 2304), (0.55, 0.5)), sat=0.3, bright=0.5, warm=0.03)
+    A = assets([c["photo"]]); src = grade(cover(Image.open(A[c["photo"]]), (1296, 2304), (0.55, 0.5)), sat=0.3, bright=0.5, warm=0.03)
     vig = vignette(REEL, 0.85); gn = grain_arr(REEL, 9)
     hdr = layer(); d = ImageDraw.Draw(hdr); fm = font("mono", 26)
     s = f"FILE {c['file_no']}  \u00b7  DECLASSIFIED"; pv, pb = hook_layer(c["pov"]); s = "THEY DON'T WANT YOU TO KNOW  ·  " + s
     d.text(((1080 - fm.getlength(s)) / 2, pb + 26), s, font=fm, fill=DIM + (255,))
     hook = layer(); d = ImageDraw.Draw(hook); fh = font("serif", 92)
     draw_lines(d, bwrap(curly(c["hook"]), fh, 860), fh, 540, 560, BONE + (255,), 104)
-    card, bars = doc_layers(c["doc"])
-    n1, p1 = note(c["notes"][0], 330, 1330, rot=3); n2, p2 = note(c["notes"][1], 720, 1420, rot=-2)
+    card, bars, cb = doc_layers(c["doc"])
+    ny = max(1330, cb + 100); n1, p1 = note(c["notes"][0], 330, ny, rot=3); n2, p2 = note(c["notes"][1], 720, ny + 90, rot=-2)
     v1 = voice(c["hook"], SYSTEM_VOICE, speed=0.8); v2 = voice(c["voice"], SYSTEM_VOICE, speed=0.8)
     t1 = 0.3; t_card = 1.4; t_p = max(2.3, t1 + dur(v1) + 0.35); t_notes = t_p + dur(v2) + 0.5; t_string = t_notes + 0.7
 

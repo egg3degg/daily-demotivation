@@ -1,0 +1,104 @@
+{
+ "_doc": "Format 2. word, pron, pos, defn (the punch), see (optional), hook, caption.",
+ "items": [
+  {
+   "id": "d01",
+   "theme": "work",
+   "word": "deadline",
+   "pron": "\\ˈded-ˌlīn\\",
+   "pos": "noun",
+   "defn": "The exact moment the work begins.",
+   "see": "See also: tonight, “quick extension?”, 3 a.m.",
+   "hook": "POV: it's due tomorrow and you just opened the file.",
+   "caption": "Also known as: the creative process."
+  },
+  {
+   "id": "d02",
+   "theme": "work",
+   "word": "inbox zero",
+   "pron": "\\ˈin-ˌbäks ˈzir-ō\\",
+   "pos": "noun",
+   "defn": "A place you visited once, on holiday, with the Wi-Fi off.",
+   "see": "See also: myth, Monday, 214 unread.",
+   "hook": "POV: Monday, 9:01 a.m., 214 unread.",
+   "caption": "It's lovely there. We hear."
+  },
+  {
+   "id": "d03",
+   "theme": "life",
+   "word": "gym bag",
+   "pron": "\\ˈjim ˌbag\\",
+   "pos": "noun",
+   "defn": "A bag that goes to work and back, untouched.",
+   "see": "See also: good intentions, the boot of the car.",
+   "hook": "POV: you packed your gym kit ‘just in case’.",
+   "caption": "It's very well travelled. Very unexercised."
+  },
+  {
+   "id": "d04",
+   "theme": "work",
+   "word": "out of office",
+   "pron": "\\ˌau̇t-əv-ˈȯ-fəs\\",
+   "pos": "noun",
+   "defn": "An email saying you're away, sent while you check your email.",
+   "see": "See also: holiday (partial), “just one thing”.",
+   "hook": "POV: day one of your holiday, 7 a.m.",
+   "caption": "Auto-reply on. Brain still at the desk."
+  },
+  {
+   "id": "d05",
+   "theme": "tech",
+   "word": "charger",
+   "pron": "\\ˈchär-jər\\",
+   "pos": "noun",
+   "defn": "The one thing you own that is always in another room.",
+   "see": "See also: 2%, the long way to the kitchen.",
+   "hook": "POV: 2% battery and you're already in bed.",
+   "caption": "It's fine. You'll remember it tomorrow at 1%."
+  },
+  {
+   "id": "d06",
+   "theme": "tech",
+   "word": "unsubscribe",
+   "pron": "\\ˌən-səb-ˈskrīb\\",
+   "pos": "verb",
+   "defn": "To receive three more emails confirming you left.",
+   "see": "See also: “we're sorry to see you go”.",
+   "hook": "POV: you tried to leave a mailing list.",
+   "caption": "They'll miss you. Weekly."
+  },
+  {
+   "id": "d07",
+   "theme": "work",
+   "word": "reply-all",
+   "pron": "\\ri-ˈplī-ˌȯl\\",
+   "pos": "noun",
+   "defn": "How forty people find out you said “Thanks!”",
+   "see": "See also: regret, the recall button that never works.",
+   "hook": "POV: you hit the wrong button.",
+   "caption": "Thirty-nine of them replied-all to say “please remove me”."
+  },
+  {
+   "id": "d08",
+   "theme": "tech",
+   "word": "notification",
+   "pron": "\\ˌnō-tə-fə-ˈkā-shən\\",
+   "pos": "noun",
+   "defn": "A small sound that ends whatever you were doing.",
+   "see": "See also: focus (former), 47 minutes later.",
+   "hook": "POV: you finally started concentrating.",
+   "caption": "It was a reminder to drink water. You were drinking water."
+  },
+  {
+   "id": "d09",
+   "theme": "tech",
+   "word": "password",
+   "pron": "\\ˈpas-ˌwərd\\",
+   "pos": "noun",
+   "defn": "Something you reset more often than you use.",
+   "see": "See also: “Forgot password?”, your pet's name plus 2.",
+   "hook": "POV: ‘Forgot password?’ again.",
+   "caption": "The new one can't be any of your old ones. Bold of it."
+  }
+ ]
+}

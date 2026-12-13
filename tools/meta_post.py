@@ -313,6 +313,8 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
     pf = preflight(sec)
     rec = load_item(seq)
     fmt = rec.get("format") or rec.get("kind")
+    # formats v3 (format "v3_<name>") post by kind: reel -> reel.mp4, carousel -> slide_N.jpg
+    pfmt = ("carousel" if rec.get("kind") == "carousel" else "voice_reel") if str(fmt).startswith("v3_") else fmt
     result = {
         "seq": seq, "qid": rec["qid"], "format": fmt, "dry_run": dry,
         "page": pf["page_name"], "ig_username": pf["ig_username"],
@@ -380,12 +382,12 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
                 publish_limit_or_exit(pf, 1)
             ttl = "1h" if dry else "24h"
             hosted = []
-            if fmt in REEL_FORMATS:
+            if pfmt in REEL_FORMATS:
                 print("IG: resumable reel upload…", flush=True)
                 cid = ig_create_reel(files[0], cap, uid, tok)
                 result["ig_container"] = cid
                 result["ig_status"] = "FINISHED"
-            elif fmt == "carousel":
+            elif pfmt == "carousel":
                 print(f"IG: hosting {len(files)} slides on litterbox ({ttl})…", flush=True)
                 hosted = host_public_files(files, ttl=ttl, tag=f"{rec['folder']}-{int(time.time())}")
                 result["hosted"] = hosted
@@ -414,7 +416,7 @@ def run(seq: int, dry: bool, do_ig: bool, do_fb: bool) -> dict:
             if dry:
                 print("FB: skipped in dry-run (photo/video endpoints publish immediately)", flush=True)
                 result["fb"] = "skipped_dry_run"
-            elif fmt in REEL_FORMATS:
+            elif pfmt in REEL_FORMATS:
                 print("FB: uploading video…", flush=True)
                 fid = fb_video(files[0], cap, pid, tok)
                 url = fb_permalink(fid, tok, pid)

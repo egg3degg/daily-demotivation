@@ -1,0 +1,267 @@
+"""Formats v3 runtime: format rotation, content-bank picks, rendering and captions for both platforms.
+
+Used by autopilot.py (YouTube, one slot per run) and tools/queue_refill.py (Instagram queue, pre-rendered).
+  python tools/formats_v3/v3.py plan [days]          # print the YT + IG rotation from config v3.start
+  python tools/formats_v3/v3.py render yt 2026-12-15T09:00 OUTDIR   # render one slot (no posting)
+
+Rotation: FORMATS in a fixed cycle over consecutive 09/14/20 IST slots from config v3.start, with Instagram offset by
+v3.ig_offset so the two platforms show different formats in the same slot. A cycle of 7 never repeats a format back to
+back and gives every format 3 posts per platform within 21 slots.
+Items: least-used item of that format on the platform; never the same item on both platforms within 3 days.
+Fallback: if a stock asset can't be fetched (Commons down), the slot renders a code-drawn format instead of failing."""
+from __future__ import annotations
+import datetime as dt, json, os, re, shutil, sys, traceback
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(ROOT))
+import autopilot_config as apc
+
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+SLOTS = ["09:00", "14:00", "20:00"]
+FORMATS = ["video_reel", "dictionary", "corporate_translator", "poster_carousel", "conspiracy_voice", "coded_animation", "chat_mockup"]
+ASSET_FORMATS = {"video_reel", "poster_carousel", "conspiracy_voice"}
+FALLBACKS = ["coded_animation", "chat_mockup", "dictionary", "corporate_translator"]
+MUSIC = {  # rotated by item index; all Kevin MacLeod, CC BY 4.0 (credited in every caption)
+    "video_reel": ["gymnopedie_no_1.mp3", "gymnopedie_no_3.mp3", "sad_trio.mp3"],
+    "dictionary": ["gymnopedie_no_3.mp3", "airport_lounge.mp3"],
+    "corporate_translator": ["local_forecast_elevator.mp3", "lobby_time.mp3"],
+    "poster_carousel": ["impact_prelude.mp3", "gymnopedie_no_1.mp3"],
+    "conspiracy_voice": ["epic_unease.mp3", "volatile_reaction.mp3"],
+    "coded_animation": ["sad_trio.mp3", "lobby_time.mp3"],
+    "chat_mockup": ["airport_lounge.mp3", "carefree.mp3"],
+}
+TAG = {"video_reel": "deadpan", "dictionary": "wordoftheday", "corporate_translator": "corporatelife", "poster_carousel": "officehumor",
+       "conspiracy_voice": "deadpan", "coded_animation": "mondaymood", "chat_mockup": "relatable"}
+VISUAL_CREDIT = {
+    "video_reel": "Footage: Wikimedia Commons (public domain / CC0).",
+    "poster_carousel": "Photos: Unsplash and US public-domain images via Wikimedia Commons (CC0 / public domain).",
+    "conspiracy_voice": "Photo: Unsplash via Wikimedia Commons (CC0).",
+}
+SERIES = {"dictionary": "The Demotivational Dictionary", "corporate_translator": "Corporate Translator",
+          "conspiracy_voice": "They Don't Want You To Know", "coded_animation": "The System", "chat_mockup": "Texts From Future You"}
+
+
+def cfg() -> dict:
+    return apc.get("v3") or {}
+
+def parse_key(key: str) -> dt.datetime:
+    return dt.datetime.fromisoformat(key).replace(tzinfo=IST)
+
+def start_key() -> str:
+    return cfg().get("start", "2026-12-14T20:00")
+
+def enabled_for(key: str) -> bool:
+    c = cfg()
+    if not c.get("enabled") or key[11:16] not in SLOTS: return False
+    try: return parse_key(key) >= parse_key(start_key())
+    except ValueError: return False
+
+def slot_index(key: str) -> int:
+    s = parse_key(start_key()); t = parse_key(key)
+    return (t.date() - s.date()).days * 3 + SLOTS.index(key[11:16]) - SLOTS.index(start_key()[11:16])
+
+def format_for(platform: str, key: str) -> str:
+    fm = cfg().get("formats") or FORMATS
+    off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
+    return fm[(slot_index(key) + off) % len(fm)]
+
+def bank(fmt: str) -> list[dict]:
+    return json.loads((HERE / "banks" / f"{fmt}.json").read_text())["items"]
+
+def item_by_id(fmt: str, iid: str) -> dict:
+    return next(x for x in bank(fmt) if x["id"] == iid)
+
+# ---------- usage across both platforms ----------
+def usage() -> list[dict]:
+    """[{platform, key, format, item}] from YouTube receipts and the Instagram queue."""
+    out = []
+    pub = ROOT / "state" / "published.json"
+    if pub.exists():
+        for k, r in json.loads(pub.read_text()).items():
+            if (r.get("v3") or {}).get("item"): out.append({"platform": "yt", "key": k, **r["v3"]})
+    q = ROOT / "manual_queue" / "state.json"
+    if q.exists():
+        for it in json.loads(q.read_text()).get("items", []):
+            if (it.get("v3") or {}).get("item"): out.append({"platform": "ig", "key": it.get("planned"), **it["v3"]})
+    return out
+
+def lines_used(platform: str) -> set[str]:
+    """bank.json qids already posted or planned on this platform (video_reel reuses bank lines)."""
+    ids = set()
+    try:
+        st = json.loads((ROOT / "state" / "used.json").read_text())
+        for h in st.get("history", []):
+            ig = str(h.get("slot", "")).startswith("manual")
+            if (platform == "ig") == ig: ids.add(h.get("id"))
+        if platform == "yt": ids |= {r.get("item") for r in json.loads((ROOT / "state" / "published.json").read_text()).values()}
+    except Exception: pass
+    if platform == "ig":
+        try:
+            for it in json.loads((ROOT / "manual_queue" / "state.json").read_text()).get("items", []):
+                if it.get("status") == "posted" or it.get("ig"): ids.add(it.get("qid"))
+        except Exception: pass
+    return ids
+
+def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict:
+    items = bank(fmt); uses = usage() + list(extra); t = parse_key(key)
+    other = "ig" if platform == "yt" else "yt"
+    def near_other(iid):
+        for u in uses:
+            if u["platform"] == other and u["format"] == fmt and u["item"] == iid:
+                try:
+                    if abs(parse_key(u["key"]) - t) < dt.timedelta(days=3): return True
+                except Exception: return True
+        return False
+    same = [u for u in uses if u["platform"] == platform and u["format"] == fmt and u.get("key") != key]
+    used_here = {u["item"] for u in same}
+    posted_lines = lines_used(platform) if fmt == "video_reel" else set()
+    cand = [x for x in items if x["id"] not in used_here and not near_other(x["id"]) and x.get("qid") not in posted_lines]
+    if not cand:   # bank exhausted on this platform: reuse the least-recently used item (still never near the other platform)
+        last = {}
+        for u in same: last[u["item"]] = max(last.get(u["item"], ""), u.get("key") or "")
+        cand = sorted([x for x in items if not near_other(x["id"]) and x.get("qid") not in posted_lines] or items, key=lambda x: last.get(x["id"], ""))
+        return cand[0]
+    return cand[0]   # bank order; same-platform use only, so one platform's picks never reshuffle the other's
+
+# ---------- copy helpers ----------
+def number(fmt: str, item: dict) -> int:
+    return [x["id"] for x in bank(fmt)].index(item["id"]) + 1
+
+def music_for(fmt: str, item: dict) -> str:
+    m = MUSIC[fmt]; return m[(number(fmt, item) - 1) % len(m)]
+
+def credit_for(music_file: str) -> tuple[str, str]:
+    lib = json.loads((ROOT / "music" / "library.json").read_text())
+    t = next(x for x in lib if os.path.basename(x["file"]) == music_file)
+    return t["title"], t["credit"]
+
+def main_line(fmt: str, it: dict) -> str:
+    if fmt == "video_reel": return f"{it['setup']} {it['punch']}"
+    if fmt == "dictionary": return f"{it['word'][0].upper() + it['word'][1:]} ({it['pos']}): {it['defn']}"
+    if fmt == "corporate_translator": return f"\u201c{it['msgs'][0][3]}\u201d = {it['msgs'][0][4]}"
+    if fmt == "poster_carousel": return f"{it['slides'][-1][1]}: {it['slides'][-1][2]}"
+    if fmt == "conspiracy_voice": return f"They don't want you to know: {it['voice']}"
+    if fmt == "coded_animation": return it["title"] if it["type"] == "pie" else f"{it['label']}\u2026 {it['title']}."
+    if fmt == "chat_mockup": return "Texts From Future You: " + next(t[1:] for _, t in it["thread"] if t.startswith("*"))
+    return ""
+
+def yt_title(fmt: str, it: dict) -> str:
+    s = main_line(fmt, it).replace("\u201c", "'").replace("\u201d", "'")
+    return (s if len(s) <= 90 else s[:87].rsplit(" ", 1)[0] + "\u2026") + " #Shorts"
+
+def captions(fmt: str, it: dict, music_file: str) -> tuple[str, str]:
+    """(instagram, youtube). A second deadpan line, no CTA; <= 3 IG hashtags; music credit (CC BY) always; visual credit where used."""
+    title, credit = credit_for(music_file)
+    line = it["caption"].strip()
+    assert not re.search(r"\b(follow|tag someone|comment|link in bio|share this|subscribe)\b", line, re.I), line
+    core = [t for t in (apc.get("captions", "ig_tag_core") or ["demotivation", "relatable"])][:2]
+    tags = list(dict.fromkeys(core + [TAG[fmt]]))[: int(apc.get("captions", "ig_max_hashtags") or 3)]
+    credits = [f"Music: {credit}"] + ([VISUAL_CREDIT[fmt]] if fmt in VISUAL_CREDIT else [])
+    ig = "\n\n".join([line, " ".join("#" + t for t in tags), "\n".join(credits)])
+    yt = "\n\n".join([main_line(fmt, it), line, "#Shorts #demotivation #" + TAG[fmt], "\n".join(credits)])
+    return ig, yt
+
+# ---------- render ----------
+def _jpg(png: str, out: Path) -> str:
+    from PIL import Image
+    Image.open(png).convert("RGB").save(out, quality=92); return str(out)
+
+def _render(platform: str, fmt: str, it: dict, outdir: Path) -> dict:
+    import common
+    common.OUT = str(outdir); outdir.mkdir(parents=True, exist_ok=True)
+    music = music_for(fmt, it); n = number(fmt, it); kind = "reel"; files = []
+    name = fmt
+    if fmt == "video_reel":
+        import video_reel as M
+        p, tp = M.build(dict(it, music=music), name)
+    elif fmt == "dictionary":
+        import dictionary as M
+        p, tp = M.reel(dict(it, no=n, music=music), name)
+    elif fmt == "corporate_translator":
+        import corporate_translator as M
+        p, tp, _ = M.reel(it["msgs"][:3], name, hook=it["hook"], series=f"{SERIES[fmt]} #{n:02d}", music=music)
+    elif fmt == "poster_carousel":
+        import poster_carousel as M
+        if platform == "ig":
+            pngs = M.carousel(it["slides"], name, hook=it["hook"]); kind = "carousel"; tp = None
+            files = [_jpg(s, outdir / f"slide_{i + 1}.jpg") for i, s in enumerate(pngs)]
+            for s in pngs: os.remove(s)
+            p = None
+        else:
+            p, tp = M.reel(it["slides"], name, hook=it["hook"], music=music)
+    elif fmt == "conspiracy_voice":
+        import conspiracy_voice as M
+        p, tp = M.reel(dict(it, hook="They don't want you to know this.", music=music, file_no=f"{n:04d}"), name)
+    elif fmt == "coded_animation":
+        import coded_animation as M
+        c = dict(it, music=music, series=f"{SERIES[fmt]} \u00b7 Log #{n:02d}")
+        p, tp = (M.weekend_pie if it["type"] == "pie" else M.motivation_loading)(c, name)
+    elif fmt == "chat_mockup":
+        import chat_mockup as M
+        p, tp, _ = M.reel(name, hook=it["hook"], series=f"{SERIES[fmt]} #{n:02d}", thread=it["thread"], music=music)
+    else:
+        raise KeyError(fmt)
+    if p:
+        dst = outdir / "reel.mp4"; shutil.move(p, dst); files = [str(dst)]
+        for d in outdir.iterdir():
+            if d.is_dir(): shutil.rmtree(d, ignore_errors=True)
+    ig, yt = captions(fmt, it, music)
+    title, credit = credit_for(music)
+    return {"format": fmt, "item": it["id"], "qid": it.get("qid") or f"v3-{it['id']}", "kind": kind, "files": files,
+            "ig_caption": ig, "yt_caption": yt, "yt_title": yt_title(fmt, it), "text": main_line(fmt, it),
+            "music": {"file": f"music/{music}", "track": title, "credit": credit}, "punch_s": tp, "theme": it.get("theme")}
+
+def render_slot(platform: str, key: str, outdir, fmt: str | None = None, item_id: str | None = None, extra=(), neighbours=()) -> dict:
+    """Render the v3 post for a slot. Falls back to a code-drawn format if stock assets can't be fetched."""
+    outdir = Path(outdir); fmt = fmt or format_for(platform, key)
+    it = item_by_id(fmt, item_id) if item_id else pick_item(platform, fmt, key, extra)
+    try:
+        r = _render(platform, fmt, it, outdir)
+    except Exception as e:
+        if fmt not in ASSET_FORMATS: raise
+        print(f"WARN v3 {fmt} failed ({type(e).__name__}: {str(e)[:200]}); falling back to a coded format", file=sys.stderr)
+        traceback.print_exc()
+        fb = next(f for f in FALLBACKS if f not in neighbours and f != fmt)
+        shutil.rmtree(outdir, ignore_errors=True)
+        it = pick_item(platform, fb, key, extra)
+        r = _render(platform, fb, it, outdir); r["fallback_from"] = fmt
+    return r
+
+def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
+    """Predicted YouTube picks for future v3 slots (no receipt yet) up to until_key, so Instagram plans avoid them."""
+    extra = list(extra or []); out = []
+    pub = ROOT / "state" / "published.json"; done = set(json.loads(pub.read_text())) if pub.exists() else set()
+    now = dt.datetime.now(IST); s = max(parse_key(start_key()), now - dt.timedelta(hours=8))
+    d = s.date()
+    while True:
+        for sl in SLOTS:
+            key = f"{d.isoformat()}T{sl}"
+            if key > until_key: return out
+            if parse_key(key) < parse_key(start_key()) or key in done or parse_key(key) < now - dt.timedelta(hours=8): continue
+            f = format_for("yt", key); it = pick_item("yt", f, key, extra + out)
+            out.append({"platform": "yt", "key": key, "format": f, "item": it["id"]})
+        d += dt.timedelta(days=1)
+
+def neighbours(platform: str, key: str) -> list[str]:
+    i = slot_index(key); fm = cfg().get("formats") or FORMATS; off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
+    return [fm[(i - 1 + off) % len(fm)], fm[(i + 1 + off) % len(fm)]]
+
+def plan(days: int = 7, start: str | None = None) -> list[tuple]:
+    s = parse_key(start or start_key()); rows = []; extra = []
+    for d in range(days):
+        for sl in SLOTS:
+            key = f"{(s.date() + dt.timedelta(days=d)).isoformat()}T{sl}"
+            if parse_key(key) < s: continue
+            for plat in ("yt", "ig"):
+                f = format_for(plat, key); it = pick_item(plat, f, key, extra)
+                extra.append({"platform": plat, "key": key, "format": f, "item": it["id"]})
+                rows.append((key, plat, f, it["id"], main_line(f, it)))
+    return rows
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a and a[0] == "plan":
+        for r in plan(int(a[1]) if len(a) > 1 else 7): print(" | ".join(str(x) for x in r))
+    elif a and a[0] == "render":
+        r = render_slot(a[1], a[2], a[3]); print(json.dumps({k: v for k, v in r.items() if k not in ("ig_caption", "yt_caption")}, indent=1)); print(r["ig_caption"]); print("----"); print(r["yt_caption"])

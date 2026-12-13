@@ -16,13 +16,13 @@ PIE = dict(hook="POV: Sunday, 11:58 p.m.", title="Where my weekend went",
                  ("Choosing what to watch", 24), ("Dreading Monday", 17.5), ("Actually productive", 0.5)],
            note="(replied to one email)", music="sad_trio.mp3")
 
-def base_bg(hook, extra=None):
+def base_bg(hook, series=SERIES):
     hk, hb = hook_layer(hook); img = Image.new("RGBA", REEL, INK + (255,))
-    img = put(put(put(img, vignette(REEL, 0.3)), hk), series_layer(SERIES, hb + 26))
+    img = put(put(put(img, vignette(REEL, 0.3)), hk), series_layer(series, hb + 26))
     return img, hb
 
 def weekend_pie(c=PIE, name="coded_animation_weekend_pie"):
-    bg, hb = base_bg(c["hook"])
+    bg, hb = base_bg(c["hook"], c.get("series", SERIES))
     tl = layer(); d = ImageDraw.Draw(tl); ft = font("serif", 84)
     draw_lines(d, [c["title"]], ft, 540, hb + 80, BONE + (255,), 90)
     cx, cy, R = 540, hb + 470, 290; SS = 2
@@ -63,8 +63,7 @@ def weekend_pie(c=PIE, name="coded_animation_weekend_pie"):
             f = fpb if punch else fl
             d.text((150, y), lab, font=f, fill=(ACCENT if punch else BONE) + (a,))
             shown = pct * clamp(prog(t, ts, 0.5)) if not punch else pct
-            s = (f"{shown:.1f}%" if punch else f"{shown:.0f}%") if not (pct % 1) == 0 or punch else f"{shown:.0f}%"
-            if pct == 17.5: s = f"{shown:.1f}%"
+            s = f"{shown:.1f}%" if (pct % 1) else f"{shown:.0f}%"
             fpp = fpb if punch else fp
             d.text((984 - fpp.getlength(s), y), s, font=fpp, fill=(ACCENT if punch else BONE) + (a,))
         img = Image.alpha_composite(img, L)
@@ -72,7 +71,7 @@ def weekend_pie(c=PIE, name="coded_animation_weekend_pie"):
         return put(img, hnd, 0.85).convert("RGB")
 
     seconds = 9.0; sil = tmp_mp4(); render(sil, seconds, frame)
-    v1 = voice(c["title"] + ".", SYSTEM_VOICE); v2 = voice("Actually productive. Half a percent.", SYSTEM_VOICE)
+    v1 = voice(c["title"] + ".", SYSTEM_VOICE); v2 = voice(c.get("punch_voice", "Actually productive. Half a percent."), SYSTEM_VOICE)
     ticks = [(sfx("key", i), sweep_t0 + (sweep_t1 - sweep_t0) * s, -14) for i, s in enumerate(starts[:-1])]
     a = mix(seconds, voices=[(v1, 0.2), (v2, t_punch + 0.15)], music=c["music"], music_db=-19, duck=[(t_punch - .05, t_punch + 1.4, -9)],
             cues=ticks + [(sfx("hit"), t_punch - 0.02, -5), (sfx("key", 9), t_note, -14)])
@@ -84,7 +83,7 @@ LOAD = dict(hook="POV: Monday, 8:59 a.m.", label="Loading motivation",
             buttons=("Later", "Much later"), after="Next attempt: Monday", music="lobby_time.mp3")
 
 def motivation_loading(c=LOAD, name="coded_animation_motivation_loading"):
-    bg, hb = base_bg(c["hook"]); W = 1080
+    bg, hb = base_bg(c["hook"], c.get("series", SERIES)); W = 1080
     x0, x1, by = 140, 940, hb + 420
     lab = layer(); d = ImageDraw.Draw(lab); f = font("sans_m", 52); d.text((x0, by - 100), c["label"], font=f, fill=BONE + (255,))
     t99, t_pop, t_click, t_reset = 2.0, 2.5, 5.9, 6.25
@@ -135,11 +134,11 @@ def motivation_loading(c=LOAD, name="coded_animation_motivation_loading"):
         return put(img, hnd, 0.85).convert("RGB")
 
     seconds = 9.2; sil = tmp_mp4(); render(sil, seconds, frame)
-    v1 = voice("Update required.", SYSTEM_VOICE); v2 = voice("Next attempt. Monday.", SYSTEM_VOICE)
+    v1 = voice(c.get("voice1", "Update required."), SYSTEM_VOICE); v2 = voice(c.get("voice2", "Next attempt. Monday."), SYSTEM_VOICE)
     ticks = [(sfx("key", i), x, -15) for i, x in enumerate(np.cumsum(0.06 + 0.12 * np.linspace(0, 1, 14) ** 2)) if x < t99]
     a = mix(seconds, voices=[(v1, t_pop + 0.4), (v2, t_reset + 0.45)], music=c["music"], music_db=-20,
             duck=[(t_pop - .05, t_pop + 1.5, -9), (t_reset, seconds, -6)],
-            cues=ticks + [(sfx("buzz"), t_pop, -13), (sfx("click"), t_click, -6), (repo_sfx("subdrop"), t_reset, -10)])
+            cues=ticks + [(sfx("buzz"), t_pop, -16), (sfx("click"), t_click, -6), (repo_sfx("subdrop"), t_reset, -10)])
     return mux(sil, a, out_path("coded_animation", f"{name}.mp4")), t_pop
 
 if __name__ == "__main__":

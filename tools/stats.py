@@ -316,6 +316,18 @@ def pull_ig(gaps: list[str]) -> dict:
             "account_insights": account_insights, "posts": posts}
 
 
+def yt_format_of(key: str, rec: dict) -> str:
+    """Format of a YouTube receipt: v3 receipts carry it; older slots follow the old voice/music/still rotation."""
+    if rec.get("format"):
+        return "v3_" + rec["format"] if rec.get("v3") else rec["format"]
+    try:
+        d, s = key.split("T"); fm = apc.get("yt_format_rotation") or ["voice_reel", "music_reel", "still_reel"]
+        if s not in ("09:00", "14:00", "20:00"): return "voice_reel"
+        return fm[((dt.date.fromisoformat(d) - dt.date(2026, 11, 29)).days + ["09:00", "14:00", "20:00"].index(s)) % len(fm)]
+    except Exception:
+        return "untracked"
+
+
 def pull_yt(gaps: list[str], today: dt.date) -> dict:
     import yt_rest
     if not yt_rest.have_creds():
@@ -330,6 +342,7 @@ def pull_yt(gaps: list[str], today: dt.date) -> dict:
         return {}
     pubs = json.loads((ROOT / "state" / "published.json").read_text())
     slot_by_vid = {r.get("yt"): (k, r.get("item")) for k, r in pubs.items() if r.get("yt")}
+    fmt_by_vid = {r.get("yt"): yt_format_of(k, r) for k, r in pubs.items() if r.get("yt")}
     an, err = yt_rest.analytics_avg_view((today - dt.timedelta(days=60)).isoformat(), today.isoformat())
     if err:
         gaps.append("YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the "
@@ -339,7 +352,7 @@ def pull_yt(gaps: list[str], today: dt.date) -> dict:
         slot, item = slot_by_vid.get(vid, (None, None))
         vids.append({"id": vid, "url": f"https://youtube.com/shorts/{vid}", "title": s["title"], "published": s["published"],
                      "views": s["views"], "likes": s["likes"], "comments": s["comments"], "privacy": s["privacy"],
-                     "slot": slot, "qid": item, **(an.get(vid) or {})})
+                     "slot": slot, "qid": item, "format": fmt_by_vid.get(vid, "untracked"), **(an.get(vid) or {})})
     return {"subscribers": ch.get("subscribers"), "channel_views": ch.get("views"), "videos": ch.get("videos"), "shorts": vids}
 
 
@@ -494,6 +507,12 @@ def render_review(now, data, prev, variant_rows, decisions, gaps) -> str:
             groups.setdefault(p.get(key) or "untracked", []).append(p)
         return sorted(((k, len(v), med([x.get("plays") for x in v]), med([x.get("avg_watch_s") for x in v])) for k, v in groups.items()),
                       key=lambda t: -(t[2] or 0))
+    ytg = {}
+    for v in yt.get("shorts") or []:
+        ytg.setdefault(v.get("format") or "untracked", []).append(v.get("views"))
+    L += ["", "## YouTube views by format", "", "| format | n | median views | total views |", "|---|---|---|---|"]
+    L += [f"| {k} | {len(v)} | {fmt_n(med(v))} | {fmt_n(sum(x or 0 for x in v))} |"
+          for k, v in sorted(ytg.items(), key=lambda kv: -(med(kv[1]) or 0))] or ["| (no data) | | | |"]
     for key, title in (("format", "format"), ("theme", "theme")):
         L += ["", f"## Instagram median plays by {title}", "", f"| {title} | n | median plays | median avg watch s |", "|---|---|---|---|"]
         L += [f"| {k} | {n} | {fmt_n(mp)} | {fmt_n(mw)} |" for k, n, mp, mw in by(key)]

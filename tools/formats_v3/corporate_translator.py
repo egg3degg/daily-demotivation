@@ -12,6 +12,7 @@ MSGS = [("Priya", "PS", "9:02 AM", "We're like a family here.", "Nobody leaves a
         ("Priya", "PS", "6:48 PM", "Let's take this offline.", "Let's never speak of this again."),
         ("HR", "HR", "Mon 9:00 AM", "Exciting opportunity for growth!", "Same salary. More work.")]
 AV = {"PS": (92, 88, 83), "DK": (120, 92, 70), "HR": (70, 84, 92)}
+AVP = [(92, 88, 83), (120, 92, 70), (70, 84, 92), (96, 78, 92), (78, 96, 80)]
 MUSIC = "local_forecast_elevator.mp3"
 
 def window(size, y0, y1, title="# team-updates"):
@@ -26,7 +27,7 @@ def message(size, y, m):
     """-> (msg_layer, translation_layer, bottom_y)"""
     name, ini, tm, say, mean = m; W = size[0]; x = 196
     a = layer(size); d = ImageDraw.Draw(a)
-    avatar(d, (104, y), 34, ini, AV[ini] + (255,), BONE + (255,), square=True)
+    avatar(d, (104, y), 34, ini, AV.get(ini, AVP[sum(map(ord, ini)) % len(AVP)]) + (255,), BONE + (255,), square=True)
     fn = font("sans_sb", 34); d.text((x, y - 2), name, font=fn, fill=BONE + (255,))
     d.text((x + fn.getlength(name) + 18, y + 4), tm, font=font("sans", 28), fill=DIM + (255,))
     fb = font("sans", 44); yy = draw_lines(d, bwrap(curly(say), fb, W - x - 110), fb, x, y + 48, BONE + (255,), 58, align="left")
@@ -38,8 +39,8 @@ def message(size, y, m):
     draw_lines(d, lines, fm, x + 28, yy + 64, BONE + (255,), 58, align="left")
     return a, b, yy + 14 + h
 
-def reel(msgs=MSGS[:3], name="corporate_translator"):
-    hk, hb = hook_layer(HOOK); ser = series_layer(SERIES, hb + 26)
+def reel(msgs=MSGS[:3], name="corporate_translator", hook=HOOK, series=SERIES, music=MUSIC):
+    hk, hb = hook_layer(hook); ser = series_layer(series, hb + 26)
     wy0 = hb + 90; win = window(REEL, wy0, SAFE["bottom"] - 40)
     base = put(put(put(Image.new("RGBA", REEL, INK + (255,)), vignette(REEL, 0.3)), win), ser)
     base = add_grain(put(base, hk), grain_arr(REEL, 4)).convert("RGBA")
@@ -61,10 +62,10 @@ def reel(msgs=MSGS[:3], name="corporate_translator"):
         voices += [(b["vs"], b["t"] + 0.12), (b["vm"], b["tm"] + 0.08)]
         cues += [(sfx("click", i), b["t"], -14), (sfx("hit", i), b["tm"] - 0.02, -6)]
         duck += [(b["tm"] - 0.05, b["tm"] + 0.9, -8)]
-    a = mix(seconds, voices=voices, music=MUSIC, music_db=-19, duck=duck, cues=cues)
+    a = mix(seconds, voices=voices, music=music, music_db=-19, duck=duck, cues=cues)
     return mux(sil, a, out_path(name, f"{name}.mp4")), beats[0]["tm"], seconds
 
-def carousel(msgs=MSGS, name="corporate_translator"):
+def carousel(msgs=MSGS, name="corporate_translator", hook=HOOK, series=SERIES):
     size = CAROUSEL; paths = []
     img = Image.new("RGBA", size, INK + (255,)); l = layer(size); d = ImageDraw.Draw(l)
     ft = font("serif", 128); fs = font("sans", 44)
@@ -72,10 +73,10 @@ def carousel(msgs=MSGS, name="corporate_translator"):
     d.rectangle([100, y + 30, 180, y + 34], fill=ACCENT + (255,))
     draw_lines(d, ["What they say.", "What they mean."], fs, 100, y + 80, DIM + (255,), 60, align="left")
     ff = font("sans_sb", 28); d.text((100, size[1] - 200), spaced("VOL. 1   \u00b7   SWIPE \u2192", 1), font=ff, fill=ACCENT + (255,))
-    hk, _ = hook_layer(HOOK, size, y=120)
+    hk, _ = hook_layer(hook, size, y=120)
     img = put(put(put(img, l), hk), handle_layer(size)); p = out_path(name, "carousel", "slide_1.png"); img.convert("RGB").save(p); paths.append(p)
     for i, m in enumerate(msgs):
-        img = Image.new("RGBA", size, INK + (255,)); img = put(img, series_layer(SERIES, 90, size))
+        img = Image.new("RGBA", size, INK + (255,)); img = put(img, series_layer(series, 90, size))
         a, b, y2 = message(size, 0, m); h = y2 + 140
         y0 = (size[1] - h) / 2 - 10; img = put(img, window(size, y0, y0 + h))
         a, b, _ = message(size, y0 + 140, m); img = put(put(put(img, a), b), handle_layer(size))

@@ -1,0 +1,233 @@
+{
+ "_doc": "Format 7. 'Texts From Future You'. thread: [sender, text]; sender me|fy; '*' marks a punch line (soft hit). Timing is automatic.",
+ "items": [
+  {
+   "id": "cm01",
+   "theme": "life",
+   "hook": "POV: you text your future self about New Year's resolutions.",
+   "thread": [
+    [
+     "me",
+     "Big plans for 2027. New year, new me."
+    ],
+    [
+     "fy",
+     "I've seen 2027."
+    ],
+    [
+     "fy",
+     "*Same you. Better excuses."
+    ],
+    [
+     "me",
+     "What about the gym?"
+    ],
+    [
+     "fy",
+     "You'll pay for it."
+    ],
+    [
+     "fy",
+     "*Annually."
+    ]
+   ],
+   "caption": "Future You says hi. Then cancels."
+  },
+  {
+   "id": "cm02",
+   "theme": "life",
+   "hook": "POV: you're about to buy another online course.",
+   "thread": [
+    [
+     "me",
+     "Should I buy this course? It's on sale."
+    ],
+    [
+     "fy",
+     "You bought one last year."
+    ],
+    [
+     "fy",
+     "*You're on lesson 2."
+    ],
+    [
+     "me",
+     "This one's different."
+    ],
+    [
+     "fy",
+     "*Lesson 1, then."
+    ]
+   ],
+   "caption": "The certificate is beautiful. Allegedly."
+  },
+  {
+   "id": "cm03",
+   "theme": "life",
+   "hook": "POV: it's 1 a.m. and you're still up.",
+   "thread": [
+    [
+     "me",
+     "Going to sleep now, promise."
+    ],
+    [
+     "fy",
+     "I'm you at 7 a.m."
+    ],
+    [
+     "fy",
+     "*I'm not angry. Just tired."
+    ],
+    [
+     "me",
+     "One more video."
+    ],
+    [
+     "fy",
+     "*I can hear it."
+    ]
+   ],
+   "caption": "7 a.m. you has left a voice note. It's just a sigh."
+  },
+  {
+   "id": "cm04",
+   "theme": "life",
+   "hook": "POV: you're making weekend plans.",
+   "thread": [
+    [
+     "me",
+     "This weekend I'm sorting my life out."
+    ],
+    [
+     "fy",
+     "Saturday you sleep till noon."
+    ],
+    [
+     "fy",
+     "*Sunday you feel bad about Saturday."
+    ],
+    [
+     "me",
+     "And my life?"
+    ],
+    [
+     "fy",
+     "*Next weekend."
+    ]
+   ],
+   "caption": "Next weekend is also fully booked. By this."
+  },
+  {
+   "id": "cm05",
+   "theme": "life",
+   "hook": "POV: you're about to text your ex.",
+   "thread": [
+    [
+     "me",
+     "Should I text them?"
+    ],
+    [
+     "fy",
+     "No."
+    ],
+    [
+     "fy",
+     "*I've seen the reply."
+    ],
+    [
+     "me",
+     "Is it good?"
+    ],
+    [
+     "fy",
+     "*It says ‘haha’."
+    ]
+   ],
+   "caption": "Lowercase, too."
+  },
+  {
+   "id": "cm06",
+   "theme": "work",
+   "hook": "POV: replying to a work email at 11 p.m.",
+   "thread": [
+    [
+     "me",
+     "Just sending one quick email."
+    ],
+    [
+     "fy",
+     "I'm you tomorrow morning."
+    ],
+    [
+     "fy",
+     "*They replied at 11:04."
+    ],
+    [
+     "me",
+     "And?"
+    ],
+    [
+     "fy",
+     "*Now it's a thread."
+    ]
+   ],
+   "caption": "Twelve replies. Nobody has said anything."
+  },
+  {
+   "id": "cm07",
+   "theme": "life",
+   "hook": "POV: first day at the gym.",
+   "thread": [
+    [
+     "me",
+     "Starting the gym today!"
+    ],
+    [
+     "fy",
+     "I'm you in three weeks."
+    ],
+    [
+     "fy",
+     "*The bag is still in the car."
+    ],
+    [
+     "me",
+     "And the membership?"
+    ],
+    [
+     "fy",
+     "*Still going. Unlike us."
+    ]
+   ],
+   "caption": "The bag has really seen the city though."
+  },
+  {
+   "id": "cm08",
+   "theme": "work",
+   "hook": "POV: Monday, 8 a.m., new-week energy.",
+   "thread": [
+    [
+     "me",
+     "New week, new me."
+    ],
+    [
+     "fy",
+     "I'm Friday you."
+    ],
+    [
+     "fy",
+     "*Same you. Less sleep."
+    ],
+    [
+     "me",
+     "Anything good happen?"
+    ],
+    [
+     "fy",
+     "*Someone brought cake on Wednesday."
+    ]
+   ],
+   "caption": "It wasn't for us. We had some anyway."
+  }
+ ]
+}

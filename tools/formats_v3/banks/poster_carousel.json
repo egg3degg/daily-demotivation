@@ -1,0 +1,229 @@
+{
+ "_doc": "Format 4. Three earnest posters then a flip. slides: [photo key, TITLE, subtitle]. IG = carousel; YouTube = quick-cut reel.",
+ "items": [
+  {
+   "id": "p01",
+   "theme": "work",
+   "hook": "POV: HR just put up the new office posters.",
+   "slides": [
+    [
+     "sunrise",
+     "Ambition",
+     "Every great climb starts before sunrise."
+    ],
+    [
+     "summit",
+     "Perseverance",
+     "The path is steep. Keep going."
+    ],
+    [
+     "climber",
+     "Achievement",
+     "And one day, you reach the top."
+    ],
+    [
+     "meeting",
+     "Promotion",
+     "Welcome to the top. There's a meeting at nine."
+    ]
+   ],
+   "caption": "The view from the top is mostly a projector."
+  },
+  {
+   "id": "p02",
+   "theme": "life",
+   "hook": "POV: New Year's resolutions, day one.",
+   "slides": [
+    [
+     "road",
+     "Discipline",
+     "Small steps, every single day."
+    ],
+    [
+     "waves",
+     "Consistency",
+     "Show up again and again."
+    ],
+    [
+     "lake",
+     "Transformation",
+     "Become who you were meant to be."
+    ],
+    [
+     "sofa",
+     "January 3rd",
+     "Who you were meant to be is on the sofa."
+    ]
+   ],
+   "caption": "Day three is the real resolution."
+  },
+  {
+   "id": "p03",
+   "theme": "work",
+   "hook": "POV: the company announced Wellness Week.",
+   "slides": [
+    [
+     "pebbles",
+     "Balance",
+     "Find your centre."
+    ],
+    [
+     "forest",
+     "Mindfulness",
+     "Breathe. Be present."
+    ],
+    [
+     "tree",
+     "Gratitude",
+     "Notice the good things."
+    ],
+    [
+     "meeting_quiet",
+     "Wellness Week",
+     "Mandatory session at 7 p.m. Bring a notebook."
+    ]
+   ],
+   "caption": "Please rate your relaxation from one to five."
+  },
+  {
+   "id": "p04",
+   "theme": "life",
+   "hook": "POV: Monday morning, 8:59.",
+   "slides": [
+    [
+     "bird",
+     "Vision",
+     "See further than others."
+    ],
+    [
+     "lighthouse",
+     "Focus",
+     "Fix your eyes on what matters."
+    ],
+    [
+     "road",
+     "Drive",
+     "Never stop moving forward."
+    ],
+    [
+     "traffic",
+     "Monday",
+     "Moving forward at four kilometres an hour."
+    ]
+   ],
+   "caption": "Your vision is the car in front."
+  },
+  {
+   "id": "p05",
+   "theme": "work",
+   "hook": "POV: you just joined a startup.",
+   "slides": [
+    [
+     "stars",
+     "Innovation",
+     "Dream bigger than anyone before you."
+    ],
+    [
+     "summit",
+     "Teamwork",
+     "Together, we go further."
+    ],
+    [
+     "climber",
+     "Leadership",
+     "Lead from the front."
+    ],
+    [
+     "open_office",
+     "Flat Hierarchy",
+     "Everyone reports to the founder's mood."
+    ]
+   ],
+   "caption": "The org chart is a vibe."
+  },
+  {
+   "id": "p06",
+   "theme": "life",
+   "hook": "POV: it's 11 p.m. and you'll ‘start tomorrow’.",
+   "slides": [
+    [
+     "waves",
+     "Courage",
+     "Take the first step."
+    ],
+    [
+     "waterfall",
+     "Momentum",
+     "Keep going. Never look back."
+    ],
+    [
+     "sunrise",
+     "Purpose",
+     "Wake up with a reason."
+    ],
+    [
+     "bedroom",
+     "Snooze",
+     "Courage, in nine-minute instalments."
+    ]
+   ],
+   "caption": "Tomorrow has been very busy lately."
+  },
+  {
+   "id": "p07",
+   "theme": "life",
+   "hook": "POV: the group project.",
+   "slides": [
+    [
+     "canoe",
+     "Unity",
+     "Many hands. One goal."
+    ],
+    [
+     "bridge",
+     "Trust",
+     "Lean on each other."
+    ],
+    [
+     "climber",
+     "Success",
+     "Share the view."
+    ],
+    [
+     "cafeteria",
+     "Group Project",
+     "One person did it. Everyone presented it."
+    ]
+   ],
+   "caption": "Thank you to the whole team, especially the one."
+  },
+  {
+   "id": "p08",
+   "theme": "tech",
+   "hook": "POV: you’re ‘just checking your phone’.",
+   "slides": [
+    [
+     "tree",
+     "Patience",
+     "Great things take time."
+    ],
+    [
+     "lake",
+     "Stillness",
+     "Be calm. Be here."
+    ],
+    [
+     "lighthouse",
+     "Clarity",
+     "Know exactly what you want."
+    ],
+    [
+     "phone",
+     "Screen Time",
+     "Six hours, eleven minutes. Daily average."
+    ]
+   ],
+   "caption": "Up 14% from last week. Well done, apparently."
+  }
+ ]
+}

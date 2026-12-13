@@ -1,0 +1,133 @@
+{
+ "_doc": "Format 5. Hushed System voice; memo lines with [redacted] words revealed on the punch; two pinned notes; photo key. No real theories, people or groups.",
+ "items": [
+  {
+   "id": "cv01",
+   "theme": "work",
+   "pov": "POV: the invite said 15 minutes.",
+   "doc": [
+    "The [quick] sync",
+    "was never [quick]."
+   ],
+   "voice": "The quick sync was never quick.",
+   "notes": [
+    "INVITE: 15 min",
+    "ENDED: 1 h 10 min"
+   ],
+   "photo": "meeting_quiet",
+   "caption": "Nobody has ever left a quick sync. Draw your own conclusions."
+  },
+  {
+   "id": "cv02",
+   "theme": "life",
+   "pov": "POV: you kept the box ‘just in case’.",
+   "doc": [
+    "You will [never] need the box.",
+    "The box knows."
+   ],
+   "voice": "You will never need the box. The box knows.",
+   "notes": [
+    "KEPT: the box, 2019",
+    "NEEDED: never"
+   ],
+   "photo": "bedroom",
+   "caption": "The box has outlived the thing that came in it."
+  },
+  {
+   "id": "cv03",
+   "theme": "tech",
+   "pov": "POV: your laptop says ‘restart in 15 minutes’.",
+   "doc": [
+    "‘Remind me later’",
+    "means [now]."
+   ],
+   "voice": "Remind me later means now.",
+   "notes": [
+    "LATER: 10:00",
+    "RESTARTED: 10:01, mid-call"
+   ],
+   "photo": "open_office",
+   "caption": "It installed 47 updates. You noticed none of them."
+  },
+  {
+   "id": "cv04",
+   "theme": "work",
+   "pov": "POV: the team lunch is ‘optional’.",
+   "doc": [
+    "‘Optional’",
+    "means [attendance is taken]."
+   ],
+   "voice": "Optional means attendance is taken.",
+   "notes": [
+    "INVITE: ‘no pressure!’",
+    "ATTENDANCE: noted"
+   ],
+   "photo": "cafeteria",
+   "caption": "The pressure was optional too. It came anyway."
+  },
+  {
+   "id": "cv05",
+   "theme": "tech",
+   "pov": "POV: you closed 40 tabs to ‘focus’.",
+   "doc": [
+    "You will reopen",
+    "[all forty] by lunch."
+   ],
+   "voice": "You will reopen all forty by lunch.",
+   "notes": [
+    "CLOSED: 9:00 AM",
+    "REOPENED: 11:30 AM"
+   ],
+   "photo": "phone",
+   "caption": "One of them was playing music. Somewhere."
+  },
+  {
+   "id": "cv06",
+   "theme": "work",
+   "pov": "POV: every meeting room is booked.",
+   "doc": [
+    "The meeting room",
+    "was booked by [someone who left in 2023]."
+   ],
+   "voice": "The meeting room was booked by someone who left in 2023.",
+   "notes": [
+    "ROOM: Everest, booked",
+    "ORGANISER: account disabled"
+   ],
+   "photo": "meeting",
+   "caption": "Recurring. Every Tuesday. Forever."
+  },
+  {
+   "id": "cv07",
+   "theme": "work",
+   "pov": "POV: the meeting could have been an email.",
+   "doc": [
+    "The follow-up email",
+    "is [another meeting]."
+   ],
+   "voice": "The follow-up email is another meeting.",
+   "notes": [
+    "MEETING: 60 min",
+    "FOLLOW-UP: ‘quick call?’"
+   ],
+   "photo": "meeting",
+   "caption": "The cycle continues. Bring a pen."
+  },
+  {
+   "id": "cv08",
+   "theme": "life",
+   "pov": "POV: ‘I'll remember it, no need to write it down.’",
+   "doc": [
+    "You will [not] remember it.",
+    "You will remember [saying that]."
+   ],
+   "voice": "You will not remember it. You will remember saying that.",
+   "notes": [
+    "NOTES TAKEN: none",
+    "REMEMBERED: the confidence"
+   ],
+   "photo": "open_office",
+   "caption": "The confidence was very memorable."
+  }
+ ]
+}

@@ -31,8 +31,18 @@ def bubble(who, text, size=REEL):
     draw_lines(d, lines, f, PAD, PAD - 6, fg + (255,), int(FB * 1.3), align="left")
     return b
 
-def reel(name="chat_mockup"):
-    hk, hb = hook_layer(HOOK); ser = series_layer(SERIES, hb + 26)
+def timed(thread):
+    """[(sender, text)] -> [(sender, text, t)]: replies after typing dots, punch lines get an extra beat."""
+    out, t = [], 0.0
+    for i, (who, text) in enumerate(thread):
+        if i: t += 1.25 if who == "fy" else 1.9
+        if i and text.startswith("*") and thread[i - 1][1].startswith("*"): t += 0.4
+        out.append((who, text, round(t, 2)))
+    return out
+
+def reel(name="chat_mockup", hook=HOOK, series=SERIES, thread=None, music=MUSIC):
+    THREAD = timed(thread) if thread else globals()["THREAD"]
+    hk, hb = hook_layer(hook); ser = series_layer(series, hb + 26)
     W = REEL[0]; top = hb + 80
     base = Image.new("RGBA", REEL, INK + (255,)); d = ImageDraw.Draw(base)
     d.rectangle([0, top, W, top + 120], fill=INK2 + (255,))
@@ -80,7 +90,7 @@ def reel(name="chat_mockup"):
         else:
             cues += [(sfx("key", 10 * i + j), max(0, it["t"] - 0.55 + j * 0.09), -16) for j in range(5) if it["t"] - 0.55 + j * 0.09 >= 0]
             cues.append((sfx("swish", i), it["t"], -18))
-    a = mix(seconds, voices=voices, music=MUSIC, music_db=-20, duck=duck, cues=cues)
+    a = mix(seconds, voices=voices, music=music, music_db=-20, duck=duck, cues=cues)
     return mux(sil, a, out_path(name, f"{name}.mp4")), items[2]["t"], seconds
 
 if __name__ == "__main__":

@@ -43,7 +43,7 @@ jobs:
     # scheduled runs are skipped silently until DRY_RUN=false; manual runs always work (dry unless 'live' ticked)
     if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -61,6 +61,12 @@ jobs:
         run: |
           mkdir -p models
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSL --retry 3 -o models/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - name: Cache formats v3 stock assets (Wikimedia Commons CC0/PD)
+        uses: actions/cache@v4
+        with:
+          path: out/formats_v3_assets
+          key: v3-assets-${{ hashFiles('tools/formats_v3/fetch_assets.py') }}
+          restore-keys: v3-assets-
       - name: Post due slot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -81,3 +87,13 @@ jobs:
         if: always()
         run: |
           python3 tools/save_state.py -m "state: receipts [skip ci]" state/published.json state/used.json
+      - name: Keep the rendered post (manual dry runs)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.live != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-${{ github.run_id }}
+          path: |
+            out/**/*.mp4
+            out/**/*.jpg
+          retention-days: 7
+          if-no-files-found: ignore

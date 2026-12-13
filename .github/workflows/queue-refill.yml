@@ -29,7 +29,7 @@ jobs:
   refill:
     if: github.event_name == 'workflow_dispatch' || vars.DRY_RUN == 'false'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'false' && '1' || '' }}
       FORCE: ${{ github.event.inputs.force == 'true' && '1' || '' }}
@@ -49,10 +49,29 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
+      - name: Cache Kokoro TTS model (Apache-2.0, ~350 MB)
+        id: kcache
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+      - name: Download Kokoro model
+        if: steps.kcache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSL --retry 3 -o models/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - name: Cache formats v3 stock assets (Wikimedia Commons CC0/PD)
+        uses: actions/cache@v4
+        with:
+          path: out/formats_v3_assets
+          key: v3-assets-${{ hashFiles('tools/formats_v3/fetch_assets.py') }}
+          restore-keys: v3-assets-
       - name: Refill / re-render
         id: refill
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          KOKORO_DIR: models
+          V3_JOBS: "3"
         run: |
           set -euo pipefail
           if [ -n "$DRY" ]; then

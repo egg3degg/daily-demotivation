@@ -110,7 +110,7 @@
   },
   "refill": {
     "enabled": true,
-    "format": "still_reel",
+    "format": "v3",
     "min_days_left": 7,
     "target_days": 14,
     "bank_low_threshold": 20,
@@ -124,5 +124,20 @@
     "philosophy": 0.12,
     "work": 0.25,
     "money": 0
+  },
+  "v3": {
+    "_doc": "Formats v3 (tools/formats_v3/v3.py): from 'start' every 09/14/20 IST slot rotates through 'formats' (YouTube offset 0, Instagram offset ig_offset so the platforms differ per slot). Items come from tools/formats_v3/banks/*.json. enabled=false returns YouTube to yt_format_rotation and the IG refill must then be set back to a non-v3 refill.format.",
+    "enabled": true,
+    "start": "2026-12-14T20:00",
+    "ig_offset": 3,
+    "formats": [
+      "video_reel",
+      "dictionary",
+      "corporate_translator",
+      "poster_carousel",
+      "conspiracy_voice",
+      "coded_animation",
+      "chat_mockup"
+    ]
   }
 }

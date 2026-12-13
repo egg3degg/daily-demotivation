@@ -1,0 +1,105 @@
+{
+ "_doc": "Format 1 lines come from bank.json (qid). hook = frame-one POV; setup on screen at 0 s, punch at ~2.2 s. clip = fetch_assets key.",
+ "items": [
+  {
+   "id": "vr01",
+   "qid": "q177",
+   "theme": "life",
+   "clip": "clock",
+   "hook": "POV: you blinked and it's Sunday night.",
+   "setup": "Time flies.",
+   "punch": "Mostly when you had plans for it.",
+   "caption": "The plans are fine. They're just in a better place now."
+  },
+  {
+   "id": "vr02",
+   "qid": "q190",
+   "theme": "work",
+   "clip": "clock",
+   "hook": "POV: the deadline just moved to tomorrow.",
+   "setup": "Give a task a week and it takes a week.",
+   "punch": "Give it a day and it takes a day and a panic.",
+   "caption": "The panic is included. Free of charge."
+  },
+  {
+   "id": "vr03",
+   "qid": "q201",
+   "theme": "tech",
+   "clip": "rain",
+   "hook": "POV: you only wanted to check the time.",
+   "setup": "You picked up your phone to check the time.",
+   "punch": "Now you know what a stranger had for lunch.",
+   "caption": "You still don't know the time."
+  },
+  {
+   "id": "vr04",
+   "qid": "q195",
+   "theme": "life",
+   "clip": "rain",
+   "hook": "POV: the film is bad and you're an hour in.",
+   "setup": "You finished the terrible film because you'd already lost an hour.",
+   "punch": "Now you've lost two.",
+   "caption": "The sequel is already in your recommendations."
+  },
+  {
+   "id": "vr05",
+   "qid": "q188",
+   "theme": "life",
+   "clip": "bus_night",
+   "hook": "POV: you and a colleague are both ten minutes late.",
+   "setup": "You're late because of traffic.",
+   "punch": "They're late because that's the kind of person they are.",
+   "caption": "Your traffic was very real. Theirs was a choice."
+  },
+  {
+   "id": "vr06",
+   "qid": "q206",
+   "theme": "life",
+   "clip": "bus_night",
+   "hook": "POV: you bump into an old friend at the bus stop.",
+   "setup": "'We should catch up soon'",
+   "punch": "is how adults say goodbye for a year.",
+   "caption": "See you next December, probably."
+  },
+  {
+   "id": "vr07",
+   "qid": "q209",
+   "theme": "life",
+   "clip": "clouds",
+   "hook": "POV: new haircut, zero comments.",
+   "setup": "Nobody remembers your bad haircut.",
+   "punch": "Nobody remembers your good one either.",
+   "caption": "The mirror noticed. That's something."
+  },
+  {
+   "id": "vr08",
+   "qid": "q208",
+   "theme": "life",
+   "clip": "clock",
+   "hook": "POV: you've written a to-do list for Saturday.",
+   "setup": "You've misjudged how long things take every single time.",
+   "punch": "This time you've made a plan.",
+   "caption": "The plan also has a plan. It's called Sunday."
+  },
+  {
+   "id": "vr09",
+   "qid": "q130",
+   "theme": "life",
+   "clip": "clouds",
+   "hook": "POV: you forgot your PIN but not the chorus.",
+   "setup": "The brain can store anything.",
+   "punch": "Mine chose song lyrics from 2009.",
+   "caption": "Storage full. All of it is the bridge."
+  },
+  {
+   "id": "vr10",
+   "qid": "q170",
+   "theme": "work",
+   "clip": "sunset",
+   "hook": "POV: someone booked a meeting over your lunch.",
+   "setup": "Protect your peace.",
+   "punch": "It has no calendar access.",
+   "caption": "Your peace has been moved to Thursday."
+  }
+ ]
+}

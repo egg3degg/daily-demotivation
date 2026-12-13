@@ -302,7 +302,7 @@ def render_item(fmt: str, item: dict, folder: Path, plan: dict | None) -> dict:
 def media_files(it: dict, folder: Path) -> list[Path]:
     fmt = it.get("format") or ("music_reel" if (it.get("audio") or {}).get("mode") == "music_only"
                                else "voice_reel" if it.get("kind") == "reel" else it.get("kind") or "quote")
-    if fmt == "carousel":
+    if fmt == "carousel" or it.get("kind") == "carousel":   # v3_poster_carousel on Instagram is kind carousel
         return sorted(folder.glob("slide*.jpg"), key=lambda p: int("".join(c for c in p.stem if c.isdigit()) or "0"))
     if fmt in REEL_FORMATS or it.get("kind") == "reel":
         p = folder / "reel.mp4"
@@ -512,6 +512,8 @@ def cmd_next(args) -> int:
     files = [str(p) for p in media_files(it, folder)]
     cap_path = folder / "caption.txt"
     fmt = it.get("format") or it.get("kind")
+    if str(fmt).startswith("v3_"):   # formats v3: posted by kind (reel.mp4 or slide_N.jpg)
+        fmt = "carousel" if it.get("kind") == "carousel" else "voice_reel"
     out = {
         "seq": it["seq"],
         "qid": it["qid"],

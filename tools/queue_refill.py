@@ -6,6 +6,10 @@
   python3 tools/queue_refill.py --force           # fill to target_days even if not short
   python3 tools/queue_refill.py --test-render 1   # render N would-be items into a temp dir (CI smoke test; no state change)
   python3 tools/queue_refill.py --rebalance-themes [--plan]  # swap ~theme_mix of items due after swap_protect_hours\n  python3 tools/queue_refill.py --rebalance-themes --promote-yt-winners 5\n  python3 tools/queue_refill.py --rewrite-captions [--plan]  # refresh caption.txt on far-out unposted items
+  python3 tools/queue_refill.py --v3-swap [--plan] [--jobs 6] [--archive DIR]  # re-render unposted items due after
+                                                  # swap_protect_hours as formats v3 (old folders moved to DIR, not deleted)
+With refill.format "v3" (config), fills render formats v3 (tools/formats_v3/v3.py rotation) and every normal run also
+re-renders any far-out non-v3 item as v3 (protected slots inside swap_protect_hours are never touched).
 
 1. Duration changes: an unposted still reel whose length no longer matches
    config still_seconds_by_slot (e.g. after the kill rule) is re-rendered in place
@@ -176,10 +180,113 @@ def credit_for(it: dict) -> str | None:
     return None
 
 
+# ---------- formats v3 ----------
+def _v3():
+    sys.path.insert(0, str(ROOT / "tools" / "formats_v3"))
+    import v3
+    return v3
+
+def _v3_render_job(args):
+    key, fmt, item_id, outdir, nb = args
+    try:
+        return _v3().render_slot("ig", key, outdir, fmt=fmt, item_id=item_id, neighbours=nb)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        return {"error": f"{type(e).__name__}: {e}"}
+
+def _duration(p: Path):
+    import subprocess
+    try:
+        return round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                                          capture_output=True, text=True).stdout.strip()), 1)
+    except Exception:
+        return None
+
+def v3_record(seq: int, key: str, r: dict, folder: Path) -> dict:
+    files = [Path(f).name for f in r["files"]]
+    secs = _duration(folder / "reel.mp4") if r["kind"] == "reel" else None
+    fmt = "v3_" + r["format"]
+    rec = {"seq": seq, "qid": r["qid"], "format": fmt, "kind": r["kind"], "folder": folder.name, "planned": key,
+           "status": "queued", "ig": None, "fb": None, "posted_at": None, "text": r["text"],
+           "caption_chars": len(r["ig_caption"]), "files": files,
+           "v3": {"format": r["format"], "item": r["item"]},
+           "audio": {"mode": "v3", "file": r["music"]["file"], "track": r["music"]["track"], "sfx": [], "voice": "narrator", "seconds": secs}}
+    if r.get("fallback_from"): rec["v3"]["fallback_from"] = r["fallback_from"]
+    rec["experiment"] = capmod.experiment_record(key, fmt, r["qid"], r["text"], seconds=secs)
+    if r.get("theme"): rec["experiment"]["theme"] = r["theme"]
+    (folder / "caption.txt").write_text(r["ig_caption"] + "\n")
+    (folder / "meta.json").write_text(json.dumps({**rec, "credit": r["music"]["credit"], "yt_title": r["yt_title"]}, indent=2) + "\n")
+    return rec
+
+def v3_plan_slots(qst: dict, targets: list[tuple[int | None, str]]) -> list[tuple]:
+    """[(seq or None, key)] -> [(seq, key, fmt, item_id, neighbours, line)] with picks made in order."""
+    v3 = _v3(); out = []
+    extra = v3.simulate_yt(max((k for _, k in targets), default="")) if targets else []   # keep the platforms apart
+    for seq, key in targets:
+        fmt = v3.format_for("ig", key); it = v3.pick_item("ig", fmt, key, extra)
+        extra.append({"platform": "ig", "key": key, "format": fmt, "item": it["id"]})
+        out.append((seq, key, fmt, it["id"], v3.neighbours("ig", key), v3.main_line(fmt, it)))
+    return out
+
+def v3_render_many(plan: list[tuple], workdir: Path, jobs: int) -> list[dict]:
+    args = [(key, fmt, iid, str(workdir / f"{i:03d}_{fmt}"), nb) for i, (seq, key, fmt, iid, nb, _) in enumerate(plan)]
+    if jobs > 1 and len(args) > 1:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(max_workers=jobs) as ex:
+            return list(ex.map(_v3_render_job, args))
+    return [_v3_render_job(x) for x in args]
+
+def v3_swap(qst: dict, now: dt.datetime, cfg: dict, plan_only: bool, jobs: int = 1, archive: str | None = None) -> int:
+    v3 = _v3()
+    cut = now + dt.timedelta(hours=float(cfg.get("swap_protect_hours", 24)))
+    targets = []
+    for it in MQ.scheduled_items(qst):
+        if is_posted(it) or it.get("v3"):
+            continue
+        try:
+            due = parse_local(it["planned"])
+        except ValueError:
+            continue
+        if due > cut and v3.enabled_for(it["planned"]):
+            targets.append(it)
+    plan = v3_plan_slots(qst, [(it["seq"], it["planned"]) for it in targets])
+    print(f"v3 swap: {len(plan)} unposted item(s) due after {cut:%Y-%m-%d %H:%M} IST")
+    for (seq, key, fmt, iid, _, line), it in zip(plan, targets):
+        print(f"  {'would swap' if plan_only else 'swap'} seq {seq} {key} {it.get('format')} {it['qid']} -> v3 {fmt} {iid}: {line[:70]}")
+    if plan_only or not plan:
+        return 0
+    work = Path(tempfile.mkdtemp(prefix="v3swap_", dir=str(ROOT / "out") if (ROOT / "out").exists() else None))
+    results = v3_render_many(plan, work, jobs)
+    arch = Path(archive) if archive else None
+    n = 0
+    for (seq, key, fmt, iid, _, _), it, r in zip(plan, targets, results):
+        if r.get("error"):
+            print(f"  ERROR seq {seq} {key} {fmt} {iid}: {r['error']} (left as it was)", file=sys.stderr); continue
+        live = next(x for x in qst["items"] if x["seq"] == seq)
+        old = MQ.QUEUE_DIR / live["folder"]
+        if old.exists():
+            if arch:
+                arch.mkdir(parents=True, exist_ok=True); shutil.move(str(old), str(arch / old.name))
+            else:
+                shutil.rmtree(old)   # CI: the old media are rebuildable from bank.json; locally pass --archive
+        folder = MQ.QUEUE_DIR / f"{seq:03d}_{r['qid']}"
+        if folder.exists():
+            shutil.rmtree(folder)
+        shutil.move(str(Path(r["files"][0]).parent), str(folder))
+        rec = v3_record(seq, key, r, folder)
+        rec["replaced"] = {"qid": live["qid"], "format": live.get("format"), "folder": live["folder"]}
+        qst["items"][qst["items"].index(live)] = rec
+        MQ.save_qstate(qst); n += 1
+        print(f"  swapped seq {seq} {key} -> {folder.name} ({rec['format']}, {rec['kind']}, {rec['audio']['seconds']}s)")
+    shutil.rmtree(work, ignore_errors=True)
+    print(f"v3 swap: {n} item(s) re-rendered")
+    return n
+
+
 def rewrite_item_caption(qst: dict, it: dict) -> bool:
     """Rewrite caption.txt (and caption_chars) in place; do not re-encode the video."""
     folder = MQ.QUEUE_DIR / it["folder"]
-    if not folder.exists():
+    if not folder.exists() or it.get("v3"):   # v3 captions come from the content banks
         return False
     cap = MQ.build_caption(it.get("format") or "still_reel", it.get("text") or "",
                            credit_for(it), qid=it.get("qid"))
@@ -343,6 +450,9 @@ def main() -> int:
                     help="with --rebalance-themes, place the top N YouTube lines (not already on IG) into far-out slots")
     ap.add_argument("--rewrite-captions", action="store_true",
                     help="rewrite caption.txt on unposted items due after swap_protect_hours")
+    ap.add_argument("--v3-swap", action="store_true", help="re-render unposted items due after swap_protect_hours as formats v3")
+    ap.add_argument("--jobs", type=int, default=int(os.environ.get("V3_JOBS", "2")), help="parallel v3 renders")
+    ap.add_argument("--archive", help="move replaced item folders here instead of removing them")
     a = ap.parse_args()
     cfg = apc.get("refill")
     if not cfg.get("enabled", True):
@@ -352,6 +462,11 @@ def main() -> int:
     bank = json.load(open(ROOT / "bank.json"))
     changed = False
     fmt = cfg.get("format", "still_reel")
+    if a.v3_swap:
+        n = v3_swap(qst, now, cfg, a.plan, a.jobs, a.archive)
+        if n and os.environ.get("GITHUB_OUTPUT"):
+            open(os.environ["GITHUB_OUTPUT"], "a").write("changed=1\n")
+        return 0
 
     # 1. duration changes
     protect = now + dt.timedelta(hours=float(cfg.get("protect_hours", 3)))
@@ -389,7 +504,7 @@ def main() -> int:
     for qid, why in sorted(blocked.items()):
         print(f"  gate blocks {qid}: {why}")
 
-    swaps = rebalance_plan(qst, bank, reserved, blocked, now, cfg,
+    swaps = rebalance_plan({**qst, "items": [x for x in qst["items"] if not x.get("v3")]}, bank, reserved, blocked, now, cfg,
                            promote_n=a.promote_yt_winners) if a.rebalance_themes else []
     future = future_items(qst, now)
     mix_now = theme_counts(future)
@@ -402,7 +517,11 @@ def main() -> int:
     if a.plan:
         res = set(reserved) | set(blocked)
         start = dt.date.fromisoformat(qst.get("start") or MQ.START_DEFAULT.isoformat())
-        for day, slot, _f in MQ.next_slots(qst, need, start):
+        if fmt == "v3":
+            v3_swap(qst, now, cfg, True)
+            for seq, key, f3, iid, _, line in v3_plan_slots(qst, [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, need, start)]):
+                print(f"  would add {key} v3 {f3} {iid}: {line[:70]}")
+        for day, slot, _f in ([] if fmt == "v3" else MQ.next_slots(qst, need, start)):
             key = f"{day.isoformat()}T{slot}"
             item = pick_next(fmt, bank, res, key, future, set(reserved)|set(blocked)); res.add(item["id"])
             cap = capmod.ig_caption(item["text"], qid=item["id"])
@@ -429,6 +548,17 @@ def main() -> int:
         tmp = Path(tempfile.mkdtemp(prefix="refill_test_"))
         res = set(reserved) | set(blocked)
         start = dt.date.fromisoformat(qst.get("start") or MQ.START_DEFAULT.isoformat())
+        if fmt == "v3":
+            slots = [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, a.test_render, start)]
+            if not slots:   # queue is full: test-render the next swap-eligible slot's format instead
+                slots = [(None, (now + dt.timedelta(days=2)).strftime("%Y-%m-%dT09:00"))]
+            for (seq, key, f3, iid, nb, line), r in zip(p := v3_plan_slots(qst, slots), v3_render_many(p, tmp, 1)):
+                if r.get("error"): print(f"test-render v3 {key} {f3} {iid} FAILED: {r['error']}"); return 1
+                f0 = Path(r["files"][0])
+                print(f"test-render v3 {key} {r['format']} {r['item']} -> {[Path(x).name for x in r['files']]} {f0.stat().st_size} bytes"
+                      f"{', ' + str(_duration(f0)) + 's' if f0.suffix == '.mp4' else ''}: {line[:70]}")
+                print("---- caption ----\n" + r["ig_caption"] + "\n-----------------")
+            shutil.rmtree(tmp, ignore_errors=True); print("test render only: queue state untouched"); return 0
         for day, slot, _f in MQ.next_slots(qst, a.test_render, start):
             key = f"{day.isoformat()}T{slot}"
             item = pick_next(fmt, bank, res, key, future, set(reserved)|set(blocked)); res.add(item["id"])
@@ -463,6 +593,25 @@ def main() -> int:
             print(f"swapped seq {rec['seq']} {rec['planned']} {it['qid']} -> {rec['qid']} "
                   f"{(rec.get('audio') or {}).get('seconds')}s {rec['experiment']['variant']}: {rec['text'][:60]}")
         future = future_items(qst, now)
+
+    if fmt == "v3":
+        if v3_swap(qst, now, cfg, False, a.jobs):
+            changed = True
+        if need:
+            start = dt.date.fromisoformat(qst.get("start") or MQ.START_DEFAULT.isoformat())
+            slots = [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, need, start)]
+            plan3 = v3_plan_slots(qst, slots); tmp3 = Path(tempfile.mkdtemp(prefix="v3fill_"))
+            for (_, key, f3, iid, _, line), r in zip(plan3, v3_render_many(plan3, tmp3, a.jobs)):
+                if r.get("error"):
+                    print(f"ERROR v3 fill {key} {f3} {iid}: {r['error']}", file=sys.stderr); break
+                seq = qst["next_seq"]; folder = MQ.QUEUE_DIR / f"{seq:03d}_{r['qid']}"
+                if folder.exists(): shutil.rmtree(folder)
+                shutil.move(str(Path(r["files"][0]).parent), str(folder))
+                rec = v3_record(seq, key, r, folder); qst["items"].append(rec); qst["next_seq"] = seq + 1
+                MQ.save_qstate(qst); changed = True
+                print(f"render {seq:03d} {key} v3 {r['format']} {r['item']}: {line[:60]}", flush=True)
+            shutil.rmtree(tmp3, ignore_errors=True)
+        need = 0
 
     if need:
         res = set(reserved) | set(blocked)

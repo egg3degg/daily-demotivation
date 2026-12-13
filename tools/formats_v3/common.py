@@ -281,19 +281,29 @@ def _lufs(path, af=None):
                        capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
 
-def mux(silent_mp4, mono, out_mp4, target=-14.0):
-    """Gain to target LUFS, then a brickwall limiter at -1.5 dBTP; one corrective pass (loudnorm's linear mode
-    falls back to dynamic on short clips and lands ~2 LU low, so we do it by hand). AAC stereo 48 kHz."""
+def _tp(path):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r); return float(tp[-1]) if tp else -99.0
+
+def mux(silent_mp4, mono, out_mp4, target=-14.0, max_tp=-2.0):
+    """Gain to target LUFS, then a brickwall limiter at -2.6 dBFS; corrective passes by hand (loudnorm's linear mode
+    falls back to dynamic on short clips and lands ~2 LU low). After the AAC encode the true peak is measured and, if it
+    is above max_tp (harsh synth cues overshoot between samples), gain and ceiling come down and it is re-encoded."""
     wav = out_mp4 + ".mix.wav"; write_wav(wav, mono)
-    g = target - _lufs(wav)
+    g = target - _lufs(wav); lim = -2.6
     for _ in range(3):
-        af = f"volume={g:.2f}dB,alimiter=limit={db(-2.2):.4f}:attack=3:release=60:level=false"
+        af = f"volume={g:.2f}dB,alimiter=limit={db(lim):.4f}:attack=3:release=60:level=false"
         err = target - _lufs(wav, af)
         if abs(err) < 0.25: break
         g += err
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent_mp4, "-i", wav, "-filter_complex",
-                    f"[1:a]aresample=48000,{af},aformat=channel_layouts=stereo[a]", "-map", "0:v", "-map", "[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out_mp4], check=True)
+    for _ in range(4):
+        af = f"volume={g:.2f}dB,alimiter=limit={db(lim):.4f}:attack=1:release=60:level=false"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent_mp4, "-i", wav, "-filter_complex",
+                        f"[1:a]aresample=48000,{af},aformat=channel_layouts=stereo[a]", "-map", "0:v", "-map", "[a]",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out_mp4], check=True)
+        over = _tp(out_mp4) - max_tp
+        if over <= -0.1: break
+        lim -= over + 0.3; g -= (over + 0.3) / 2
     os.remove(wav); os.remove(silent_mp4)
     return out_mp4
 
@@ -312,9 +322,9 @@ def out_path(*p):
 
 def tmp_mp4(): return tempfile.mktemp(suffix=".mp4", dir=OUT)
 
-def assets():
+def assets(keys=None):
     from fetch_assets import fetch
-    return fetch(ASSET_CACHE)
+    return fetch(ASSET_CACHE, keys)
 
 def grain_arr(size, amount=7, seed=0):
     """static film grain as an int16 offset array (added per frame)"""

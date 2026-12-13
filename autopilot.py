@@ -150,16 +150,49 @@ def post_all(kind, item, files, cap, yt_title, key, rec, live, persist=lambda: N
         step("yt", yt)
     return errs
 
+def _v3_on(key):
+    sys.path.insert(0, os.path.join(ROOT, "tools", "formats_v3")); import v3
+    return v3.enabled_for(key)
+
+def run_v3(a, key, pubs, rec, state):
+    """Formats v3 (config v3.enabled, slots from v3.start): rotate the seven v3 formats and render one mp4 per slot.
+    The format and bank item are pinned in the receipt before upload, so a retry re-renders the same post."""
+    sys.path.insert(0, os.path.join(ROOT, "tools", "formats_v3")); import v3
+    pin = rec.get("v3") or {}
+    outdir = os.path.join(a.out, key.replace(":", ""))
+    r = v3.render_slot("yt", key, outdir, fmt=pin.get("format"), item_id=pin.get("item"), neighbours=v3.neighbours("yt", key))
+    print(f"[{key}] v3 format: {r['format']}{' (fallback from ' + r['fallback_from'] + ')' if r.get('fallback_from') else ''}; "
+          f"item {r['item']} ({r['qid']}); music: {r['music']['track']}; punch at {r['punch_s'] and round(r['punch_s'], 1)}s")
+    print(f"   title: {r['yt_title']}")
+    def persist():
+        if not a.live: return
+        rec.update({"item": r["qid"], "kind": "reel", "format": r["format"], "v3": {"format": r["format"], "item": r["item"]}})
+        pubs[key] = rec; os.makedirs(os.path.dirname(PUB), exist_ok=True)
+        tmp = PUB + ".tmp"; json.dump(pubs, open(tmp, "w"), indent=1); os.replace(tmp, PUB)
+    persist()
+    errs = post_all("reel", {"id": r["qid"]}, r["files"], r["yt_caption"], r["yt_title"], key, rec, a.live, persist)
+    if a.live:
+        rec["done"] = not errs; persist()
+        if r["qid"] not in state["used"]:
+            state["used"].append(r["qid"])
+            state["history"].append({"id": r["qid"], "kind": "reel", "slot": key, "format": "v3_" + r["format"], "v3_item": r["item"]})
+            state.setdefault("reel_audio", []).append({"slot": key, "mode": "v3", "file": r["music"]["file"], "sfx": []})
+            g.save_state(state)
+    if errs: sys.exit(1)
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--live", action="store_true"); ap.add_argument("--slot"); ap.add_argument("--plan", type=int)
     ap.add_argument("--out", default=os.path.join(ROOT, "out")); ap.add_argument("--silent", action="store_true", help="force music-only reels")
     ap.add_argument("--kind", choices=["quote", "carousel", "reel"]); ap.add_argument("--item"); ap.add_argument("--audio", help="JSON audio plan override")
     a = ap.parse_args(); bank = g.load_bank(); state = g.load_state()
     if a.plan:
+        sys.path.insert(0, os.path.join(ROOT, "tools", "formats_v3")); import v3
         st = {"used": list(state["used"])}; today = max(EPOCH, dt.datetime.now(IST).date())
         for d in range(a.plan):
             day = today + dt.timedelta(days=d); row = []
             for s in SLOTS:
+                if v3.enabled_for(f"{day}T{s}"):
+                    f = v3.format_for("yt", f"{day}T{s}"); row.append(f"{s} v3:{f:20}"); continue
                 k = kind_for(day, s); fmt = yt_format(day, s); it = pick(k, f"{day}T{s}", bank, st); st["used"].append(it["id"])
                 row.append(f"{s} {fmt:11} {it['id']} {(it.get('text') or it['title'])[:50]}")
             print(day.strftime("%a %Y-%m-%d"), " | ".join(row))
@@ -175,6 +208,10 @@ def main():
     rec = pubs.get(key, {})
     kind = a.kind or kind_for(day, slot)
     if rec.get("done"): print(f"[{key}] already done"); return
+    if not (a.kind or a.item or a.audio or a.silent) and ("v3" in rec or ("item" not in rec and slot in SLOTS and _v3_on(key))):
+        if a.live and not platforms("reel"):
+            print(f"[{key}] v3: no YouTube platform configured (secrets missing) - skipped"); return
+        return run_v3(a, key, pubs, rec, state)
     if a.live and not platforms(kind):
         print(f"[{key}] {kind}: no YouTube platform configured (secrets missing or not a reel) - skipped, quote not used up"); return
     if a.item: item = next(x for x in (bank["carousels"] if kind == "carousel" else bank["quotes"]) if x["id"] == a.item)

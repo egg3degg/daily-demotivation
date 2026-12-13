@@ -1,0 +1,257 @@
+{
+ "_doc": "Format 6. The System's code-drawn gags. type=pie (segments sum to 100; last = punch) or type=system (loading bar to 99% then a dialog).",
+ "items": [
+  {
+   "id": "ca01",
+   "type": "pie",
+   "theme": "life",
+   "hook": "POV: Sunday, 11:58 p.m.",
+   "title": "Where my weekend went",
+   "segs": [
+    [
+     "Sleeping in to “recharge”",
+     31
+    ],
+    [
+     "Planning a productive Sunday",
+     27
+    ],
+    [
+     "Choosing what to watch",
+     24
+    ],
+    [
+     "Dreading Monday",
+     17.5
+    ],
+    [
+     "Actually productive",
+     0.5
+    ]
+   ],
+   "note": "(replied to one email)",
+   "punch_voice": "Actually productive. Half a percent.",
+   "caption": "The email said “noted, thanks.” It counts."
+  },
+  {
+   "id": "ca02",
+   "type": "system",
+   "theme": "life",
+   "hook": "POV: Monday, 8:59 a.m.",
+   "label": "Loading motivation",
+   "status": [
+    [
+     0,
+     "Finding reasons…"
+    ],
+    [
+     0.8,
+     "Ignoring reasons…"
+    ],
+    [
+     1.5,
+     "Almost there…"
+    ]
+   ],
+   "title": "Update required",
+   "body": "Motivation needs to restart to install updates. Estimated time: Monday.",
+   "buttons": [
+    "Later",
+    "Much later"
+   ],
+   "after": "Next attempt: Monday",
+   "voice1": "Update required.",
+   "voice2": "Next attempt. Monday.",
+   "caption": "Restarting since 2019."
+  },
+  {
+   "id": "ca03",
+   "type": "pie",
+   "theme": "work",
+   "hook": "POV: lunch break, 1 to 2 p.m., officially.",
+   "title": "Where my lunch break went",
+   "segs": [
+    [
+     "Deciding what to eat",
+     38
+    ],
+    [
+     "Waiting for it",
+     27
+    ],
+    [
+     "Answering “quick” messages",
+     24
+    ],
+    [
+     "Scrolling",
+     10.5
+    ],
+    [
+     "Actually eating",
+     0.5
+    ]
+   ],
+   "note": "(at the desk, during a call)",
+   "punch_voice": "Actually eating. Half a percent.",
+   "caption": "The sandwich was very supportive."
+  },
+  {
+   "id": "ca04",
+   "type": "system",
+   "theme": "work",
+   "hook": "POV: Sunday, 10 p.m.",
+   "label": "Preparing for Monday",
+   "status": [
+    [
+     0,
+     "Checking calendar…"
+    ],
+    [
+     0.8,
+     "Reading emails…"
+    ],
+    [
+     1.5,
+     "Regretting…"
+    ]
+   ],
+   "title": "Not enough space",
+   "body": "Monday needs 7 days of energy. You have 2 hours left.",
+   "buttons": [
+    "Ignore",
+    "Ignore"
+   ],
+   "after": "Monday will install automatically at 9:00",
+   "voice1": "Not enough space.",
+   "voice2": "Monday will install automatically.",
+   "caption": "Both buttons were a formality."
+  },
+  {
+   "id": "ca05",
+   "type": "pie",
+   "theme": "life",
+   "hook": "POV: you said ‘early night’ at 9 p.m.",
+   "title": "My early night",
+   "segs": [
+    [
+     "One more episode",
+     34
+    ],
+    [
+     "Phone in bed",
+     41
+    ],
+    [
+     "Getting ready for bed",
+     12
+    ],
+    [
+     "Replaying a chat from 2014",
+     12.5
+    ],
+    [
+     "Sleeping",
+     0.5
+    ]
+   ],
+   "note": "(from 2:10 a.m.)",
+   "punch_voice": "Sleeping. Half a percent.",
+   "caption": "Tonight, definitely. Same pie."
+  },
+  {
+   "id": "ca06",
+   "type": "system",
+   "theme": "life",
+   "hook": "POV: ‘one more episode’.",
+   "label": "Going to sleep",
+   "status": [
+    [
+     0,
+     "Finding the remote…"
+    ],
+    [
+     0.8,
+     "Next episode in 5…"
+    ],
+    [
+     1.5,
+     "Almost asleep…"
+    ]
+   ],
+   "title": "Sleep postponed",
+   "body": "Your body requested sleep three hours ago. Request has been queued.",
+   "buttons": [
+    "Later",
+    "Next episode"
+   ],
+   "after": "Next attempt: after this one",
+   "voice1": "Sleep postponed.",
+   "voice2": "Next attempt. After this one.",
+   "caption": "Your body has filed a complaint. It's in the queue too."
+  },
+  {
+   "id": "ca07",
+   "type": "pie",
+   "theme": "life",
+   "hook": "POV: day off, big plans.",
+   "title": "How I spent my day off",
+   "segs": [
+    [
+     "Sleeping in",
+     29
+    ],
+    [
+     "Errands I'd been avoiding",
+     26
+    ],
+    [
+     "Deciding what to do",
+     23
+    ],
+    [
+     "Feeling bad about not doing it",
+     21.5
+    ],
+    [
+     "The big plans",
+     0.5
+    ]
+   ],
+   "note": "(moved to the next day off)",
+   "punch_voice": "The big plans. Half a percent.",
+   "caption": "The next day off is fully booked with these plans."
+  },
+  {
+   "id": "ca08",
+   "type": "system",
+   "theme": "work",
+   "hook": "POV: you open the laptop to ‘quickly reply’.",
+   "label": "Sending quick reply",
+   "status": [
+    [
+     0,
+     "Opening inbox…"
+    ],
+    [
+     0.8,
+     "Reading 47 new emails…"
+    ],
+    [
+     1.5,
+     "Forgetting why you came…"
+    ]
+   ],
+   "title": "Reply not sent",
+   "body": "You were going to type “Thanks!”. Three hours have passed.",
+   "buttons": [
+    "Try again",
+    "Tomorrow"
+   ],
+   "after": "Status: drafting since 10:02",
+   "voice1": "Reply not sent.",
+   "voice2": "Drafting since ten oh two.",
+   "caption": "The draft is coming along nicely."
+  }
+ ]
+}
