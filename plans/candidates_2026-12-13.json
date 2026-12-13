@@ -1,0 +1,966 @@
+{
+ "date": "2026-12-13",
+ "status": "candidates for owner review - NOT in bank.json or queue",
+ "count": 63,
+ "lines": [
+  {
+   "id": "c001",
+   "line": "Every 'quick question' comes with a screen share.",
+   "theme": "work",
+   "mechanism": "specific shared moment / euphemism-bust",
+   "source_inspiration": "Seinfeld; Carlin",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c002",
+   "line": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic.",
+   "theme": "work",
+   "mechanism": "unknown knowledge: Parkinson's law in plain words",
+   "source_inspiration": "Parkinson's law",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c003",
+   "line": "Judge a team by hours online and they'll get very good at being online.",
+   "theme": "work",
+   "mechanism": "unknown knowledge: Goodhart's law",
+   "source_inspiration": "Goodhart's law; Taleb",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c004",
+   "line": "The company calls its people its greatest asset. Assets get depreciated.",
+   "theme": "work",
+   "mechanism": "euphemism taken literally",
+   "source_inspiration": "Orwell; Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c005",
+   "line": "'The role has been made redundant.' Notice how nobody made it.",
+   "theme": "work",
+   "mechanism": "doublespeak: passive voice hides the actor",
+   "source_inspiration": "Orwell, Politics and the English Language",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c006",
+   "line": "Overtime is dedication. Exhaustion is passion. Leaving on time is a conversation.",
+   "theme": "work",
+   "mechanism": "slogan inversion triad (1984 nod)",
+   "source_inspiration": "Orwell, 1984 slogans",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c007",
+   "line": "Nobody's monitoring you at home. You're doing it for free.",
+   "theme": "work",
+   "mechanism": "self-policing",
+   "source_inspiration": "conditioning theme (non-conspiracy)",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c008",
+   "line": "A busy calendar is the most respectable way to avoid your actual work.",
+   "theme": "work",
+   "mechanism": "compressed maxim",
+   "source_inspiration": "Taleb; La Rochefoucauld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c009",
+   "line": "Be kind to the person on the help desk. They didn't build the system either.",
+   "theme": "work",
+   "mechanism": "resigned kindness",
+   "source_inspiration": "Vonnegut",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 7,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c010",
+   "line": "Somewhere there's a form that fixes everything. You need a different form to get it.",
+   "theme": "work",
+   "mechanism": "bureaucratic absurdity",
+   "source_inspiration": "Douglas Adams",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c011",
+   "line": "A raise feels wonderful until you hear what the new hire is getting.",
+   "theme": "work",
+   "mechanism": "unknown knowledge: social comparison",
+   "source_inspiration": "social comparison research",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c012",
+   "line": "Open your eyes. Every 'quick sync' on your calendar is booked for an hour.",
+   "theme": "work",
+   "mechanism": "deadpan conspiracy voice about ordinary life",
+   "source_inspiration": "owner idea",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c013",
+   "line": "The meeting to reduce meetings has been moved to a recurring slot.",
+   "theme": "work",
+   "mechanism": "bureaucratic irony",
+   "source_inspiration": "Douglas Adams; The Office",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c014",
+   "line": "You're late because of traffic. They're late because that's the kind of person they are.",
+   "theme": "relationships",
+   "mechanism": "unknown knowledge: actor-observer bias",
+   "source_inspiration": "La Rochefoucauld; attribution research",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c015",
+   "line": "'I'm easy, you choose' is how every argument about dinner begins.",
+   "theme": "relationships",
+   "mechanism": "specific shared moment",
+   "source_inspiration": "Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c016",
+   "line": "'We should catch up soon' is how adults say goodbye for a year.",
+   "theme": "relationships",
+   "mechanism": "euphemism-bust",
+   "source_inspiration": "Carlin; Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c017",
+   "line": "Every group chat is three people talking and nine people on mute.",
+   "theme": "relationships",
+   "mechanism": "specific shared moment",
+   "source_inspiration": "Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c018",
+   "line": "'On my way' is sent the moment you start looking for your keys.",
+   "theme": "life",
+   "mechanism": "specific shared moment / confession",
+   "source_inspiration": "Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 10,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c019",
+   "line": "Most advice is people describing what they wish they'd done.",
+   "theme": "life",
+   "mechanism": "maxim about self-deception",
+   "source_inspiration": "La Rochefoucauld; Lichtenberg",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c020",
+   "line": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
+   "theme": "life",
+   "mechanism": "unknown knowledge: spotlight effect",
+   "source_inspiration": "spotlight effect research",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c021",
+   "line": "Everything you're anxious about will be forgotten. So will everything you're proud of.",
+   "theme": "philosophy",
+   "mechanism": "elegant despair, symmetric",
+   "source_inspiration": "Cioran",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c022",
+   "line": "You don't need a morning routine. You need to go to bed.",
+   "theme": "self-improvement",
+   "mechanism": "flat contrarian refusal",
+   "source_inspiration": "Fran Lebowitz",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c023",
+   "line": "Normal is just whatever was already happening when you arrived.",
+   "theme": "philosophy",
+   "mechanism": "conditioning: the inherited normal",
+   "source_inspiration": "conditioning theme (non-conspiracy); Lichtenberg",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c024",
+   "line": "You defend your schedule as if you chose it.",
+   "theme": "philosophy",
+   "mechanism": "conditioning: self-policing",
+   "source_inspiration": "conditioning theme (non-conspiracy)",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c025",
+   "line": "Nobody made you want the bigger TV. You just watched a lot of TV.",
+   "theme": "money",
+   "mechanism": "conditioning: programmed wants, said plainly",
+   "source_inspiration": "conditioning theme (non-conspiracy); Carlin on advertising",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c026",
+   "line": "You finished the terrible film because you'd already lost an hour. Now you've lost two.",
+   "theme": "life",
+   "mechanism": "unknown knowledge: sunk cost",
+   "source_inspiration": "sunk cost fallacy",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c027",
+   "line": "People remember a holiday by its best moment and its last day. So, the airport.",
+   "theme": "life",
+   "mechanism": "unknown knowledge: peak-end rule",
+   "source_inspiration": "Kahneman peak-end rule",
+   "source": "own",
+   "scores": {
+    "makes_sense": 7,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c028",
+   "line": "You've misjudged how long things take every single time. This time you've made a plan.",
+   "theme": "life",
+   "mechanism": "unknown knowledge: planning fallacy, understatement",
+   "source_inspiration": "planning fallacy; Twain",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c029",
+   "line": "Your best week was mostly luck. So was your worst. Nobody wants to hear either.",
+   "theme": "philosophy",
+   "mechanism": "unknown knowledge: regression to the mean",
+   "source_inspiration": "regression to the mean; Taleb",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c030",
+   "line": "You only hear advice from the people it worked for. That's why it sounds so reliable.",
+   "theme": "self-improvement",
+   "mechanism": "unknown knowledge: survivorship bias",
+   "source_inspiration": "survivorship bias; Taleb",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c031",
+   "line": "The less you know about a job, the easier it looks. See also: cooking shows.",
+   "theme": "life",
+   "mechanism": "unknown knowledge: illusion of competence (Dunning-Kruger, hedged)",
+   "source_inspiration": "Dunning-Kruger; Twain",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c032",
+   "line": "The newer the life hack, the sooner it disappears. Sleep has been around for a while.",
+   "theme": "self-improvement",
+   "mechanism": "unknown knowledge: Lindy effect",
+   "source_inspiration": "Lindy effect; Taleb",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c033",
+   "line": "Every upgrade feels amazing for about three weeks. Then it's just your phone.",
+   "theme": "tech",
+   "mechanism": "unknown knowledge: hedonic adaptation",
+   "source_inspiration": "hedonic treadmill",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c034",
+   "line": "Buy one nice thing and suddenly everything else you own looks tired.",
+   "theme": "money",
+   "mechanism": "unknown knowledge: Diderot effect",
+   "source_inspiration": "Diderot effect",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c035",
+   "line": "Most people's retirement plan is whichever box was already ticked.",
+   "theme": "money",
+   "mechanism": "unknown knowledge: default effect",
+   "source_inspiration": "default effect research",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c036",
+   "line": "Future you is a stranger you keep handing the bill to.",
+   "theme": "money",
+   "mechanism": "unknown knowledge: present bias / future-self research",
+   "source_inspiration": "Hershfield future-self studies",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c037",
+   "line": "Wanting things is tiring. Having them is boring. Shopping is the bit in between.",
+   "theme": "philosophy",
+   "mechanism": "pessimism about desire and boredom",
+   "source_inspiration": "Schopenhauer",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c038",
+   "line": "Your savings are doing fine. They're just getting smaller, very politely.",
+   "theme": "money",
+   "mechanism": "deadpan understatement",
+   "source_inspiration": "Twain",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c039",
+   "line": "A subscription is a decision you make once and pay for forever.",
+   "theme": "money",
+   "mechanism": "compressed truth",
+   "source_inspiration": "Taleb",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c040",
+   "line": "Spend a bit more for free delivery. Congratulations, you've saved by spending.",
+   "theme": "money",
+   "mechanism": "literal reading of the offer",
+   "source_inspiration": "Carlin; Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c041",
+   "line": "A 'was' price is there to make you feel clever.",
+   "theme": "money",
+   "mechanism": "unknown knowledge: anchoring",
+   "source_inspiration": "anchoring effect",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c042",
+   "line": "Payday is the one day a month you're the person you pretend to be.",
+   "theme": "money",
+   "mechanism": "resigned confession",
+   "source_inspiration": "Vonnegut; La Rochefoucauld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c043",
+   "line": "Wake up. The 'family size' packet is the old normal size.",
+   "theme": "money",
+   "mechanism": "deadpan conspiracy voice about ordinary life",
+   "source_inspiration": "shrinkflation",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c044",
+   "line": "Do the maths. With three queues, another one is faster two times out of three.",
+   "theme": "life",
+   "mechanism": "deadpan conspiracy voice + unknown knowledge (probability)",
+   "source_inspiration": "probability; Seinfeld queue observation",
+   "source": "own",
+   "scores": {
+    "makes_sense": 7,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c045",
+   "line": "Connect the dots. Every 'free' app has a very expensive office.",
+   "theme": "tech",
+   "mechanism": "deadpan conspiracy voice about ordinary life",
+   "source_inspiration": "attention economy",
+   "source": "own",
+   "scores": {
+    "makes_sense": 7,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c046",
+   "line": "Notice the 'skip ad' button turns up just after the brand name.",
+   "theme": "tech",
+   "mechanism": "deadpan conspiracy voice about ordinary life",
+   "source_inspiration": "ad design",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c047",
+   "line": "Every app update promises improvements. It moved the button you used.",
+   "theme": "tech",
+   "mechanism": "specific shared moment",
+   "source_inspiration": "Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c048",
+   "line": "Two-step verification: proving you're you, using a phone that's in another room.",
+   "theme": "tech",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c049",
+   "line": "The unsubscribe link is always the smallest writing in the email.",
+   "theme": "tech",
+   "mechanism": "stating the unsaid",
+   "source_inspiration": "Carlin",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c050",
+   "line": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
+   "theme": "tech",
+   "mechanism": "misdirection + specific moment",
+   "source_inspiration": "Hedberg; Seinfeld",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c051",
+   "line": "Mindfulness: noticing, calmly, that you're on your phone again.",
+   "theme": "self-improvement",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c052",
+   "line": "You watched a 40-minute video on beating procrastination. Well done.",
+   "theme": "self-improvement",
+   "mechanism": "deadpan understatement",
+   "source_inspiration": "Twain; Wright",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c053",
+   "line": "Buying the running shoes feels so much like running.",
+   "theme": "self-improvement",
+   "mechanism": "unknown knowledge: moral licensing, plainly",
+   "source_inspiration": "moral licensing; Wright",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c054",
+   "line": "Every habit app is just one more place to record that you didn't.",
+   "theme": "self-improvement",
+   "mechanism": "stating the unsaid",
+   "source_inspiration": "Carlin",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c055",
+   "line": "I bought a planner to get organised. It's in the drawer with the other planners.",
+   "theme": "self-improvement",
+   "mechanism": "one-line misdirection",
+   "source_inspiration": "Steven Wright; Hedberg",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 9,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c056",
+   "line": "'Self-care' used to be called staying in. Then someone found a way to sell it.",
+   "theme": "self-improvement",
+   "mechanism": "euphemism-bust (doublespeak of wellness)",
+   "source_inspiration": "Orwell; Carlin",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c057",
+   "line": "Hobby: something you loved until someone said you could sell it.",
+   "theme": "self-improvement",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 9
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c058",
+   "line": "Wellness: being tired, but with an app.",
+   "theme": "self-improvement",
+   "mechanism": "cynical redefinition",
+   "source_inspiration": "Bierce",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 7
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c059",
+   "line": "Hustle culture renamed tiredness 'the grind' so you'd be proud of it.",
+   "theme": "work",
+   "mechanism": "doublespeak",
+   "source_inspiration": "Orwell",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c060",
+   "line": "You'll wait years for life to start. Spoiler: this was it.",
+   "theme": "philosophy",
+   "mechanism": "elegant despair",
+   "source_inspiration": "Cioran; Vonnegut",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c061",
+   "line": "Nobody is watching you as closely as you think. That's the good news and the bad news.",
+   "theme": "philosophy",
+   "mechanism": "unknown knowledge: spotlight effect, antithesis",
+   "source_inspiration": "spotlight effect; Wilde",
+   "source": "own",
+   "scores": {
+    "makes_sense": 8,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c062",
+   "line": "Motivational speakers get paid whether you succeed or not. Notice who's hustling.",
+   "theme": "self-improvement",
+   "mechanism": "follow the money",
+   "source_inspiration": "peer agent",
+   "source": "peer",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 7,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  },
+  {
+   "id": "c063",
+   "line": "Your five-year plan is a weather forecast with more confidence.",
+   "theme": "work",
+   "mechanism": "deflating comparison",
+   "source_inspiration": "peer agent",
+   "source": "peer",
+   "scores": {
+    "makes_sense": 9,
+    "relatable": 8,
+    "clever_true": 8
+   },
+   "gates": "voice_check ok; dedupe vs bank ok; famous_additions ok; web phrase check ok"
+  }
+ ],
+ "dropped": [
+  {
+   "line": "All employees are equal. Some of them get to leave at five.",
+   "source": "own",
+   "why": "clever<7; Animal Farm nod too thin"
+  },
+  {
+   "line": "'Let's take this offline' means 'let's take this nowhere'.",
+   "source": "own",
+   "why": "too close to our own 'circle back' line (q083)"
+  },
+  {
+   "line": "Inbox: a to-do list that other people write for you.",
+   "source": "own",
+   "why": "web: exact line already on LinkedIn ('An inbox is a to-do list that other people write for you')"
+  },
+  {
+   "line": "Everyone wants an honest friend until the friend is honest.",
+   "source": "own",
+   "why": "web: matches the 'everybody wants X until...' meme template"
+  },
+  {
+   "line": "Nice car. Same traffic.",
+   "source": "own",
+   "why": "web: same idea is a popular r/Showerthoughts post"
+  },
+  {
+   "line": "The cage got very comfortable. It has Wi-Fi now, and a loyalty card.",
+   "source": "own",
+   "why": "relatable<7"
+  },
+  {
+   "line": "Ask yourself why 'only 2 left in stock' has said 2 all week.",
+   "source": "own",
+   "why": "web: 'only 2 left in stock' is an existing meme/showerthought"
+  },
+  {
+   "line": "Success stories are written by survivors. The other 99 are still on LinkedIn, just quieter.",
+   "source": "peer",
+   "why": "confusing ('the other 99'); duplicates c-survivorship"
+  },
+  {
+   "line": "'Work smarter, not harder' was invented by someone who did neither and sold a course.",
+   "source": "peer",
+   "why": "logic wobbles ('did neither'); clever<7"
+  },
+  {
+   "line": "The early bird gets the worm. Read that again and ask what you actually wanted.",
+   "source": "peer",
+   "why": "weak twist; proverb opening"
+  },
+  {
+   "line": "Nobody on their deathbed wished they'd answered more emails. Most of them were still answering them.",
+   "source": "peer",
+   "why": "leans on the famous deathbed/office quote and jokes about dying"
+  },
+  {
+   "line": "Passion is what your boss calls the unpaid part.",
+   "source": "peer",
+   "why": "same joke as bank q100 ('Overtime is called passion when they don't pay it')"
+  },
+  {
+   "line": "You miss 100% of the shots you don't take. You also avoid 100% of the embarrassing ones.",
+   "source": "peer",
+   "why": "riff on banned cliché 'you miss 100% of the shots'"
+  },
+  {
+   "line": "A goal without a plan is a wish. A goal with a plan is a wish with a spreadsheet.",
+   "source": "peer",
+   "why": "gate: too close to bank q066"
+  },
+  {
+   "line": "Hard work pays off eventually. Laziness pays off right now.",
+   "source": "peer",
+   "why": "gate: near-copy of Despair, Inc. 'Procrastination' poster"
+  }
+ ]
+}
