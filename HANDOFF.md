@@ -1,7 +1,7 @@
 # Daily Dose of Demotivation: full handoff
 
 **Repo:** <https://github.com/egg3degg/daily-demotivation> (public, default branch `main`)
-**Written:** Mon 7 Dec 2026, about 13:45 IST (UTC+5:30). All times below are IST unless marked UTC.
+**Written:** Mon 7 Dec 2026, about 13:45 IST (UTC+5:30). **Updated:** Sun 13 Dec 2026, about 19:30 IST, with the 13 Dec content reset and formats v3 (see section 8A). All times below are IST unless marked UTC.
 **Audience:** a coding-capable agent (Hermes, under WSL on the owner's Windows PC) that is taking this project over completely. You have no access to the previous operator's chat history or memory, so everything you need is here or in the files this document points to.
 **Convention:** "the owner" is the person who owns the accounts and gives approvals. There are **no secret values** in this file, only secret *names*.
 
@@ -9,7 +9,7 @@
 
 ## 1. Summary and what "healthy" looks like
 
-Daily Dose of Demotivation is a deadpan, anti-motivation humour brand: one-line "motivational" posters that deflate themselves ("Time flies. Mostly when you had plans for it."). It runs as a **free, fully automatic pipeline**: three posts a day (09:00, 14:00, 20:00 IST) to Instagram `@the.daily.demotivation` and YouTube Shorts `@thedailydemotivation`, driven by GitHub Actions, nudged by a Cloudflare Worker, supervised by a watchdog, and measured by a daily stats job. The product side is a $7 / ₹299 PDF bundle on Dodo Payments plus a free "Permission Slip to Quit" PDF behind an email form. A paid "Personal Demotivation Roast" service is built but not launched.
+Daily Dose of Demotivation is a deadpan, anti-motivation humour brand: one-line "motivational" posters that deflate themselves ("Time flies. Mostly when you had plans for it."). **Since 13 Dec 2026 the writing is "honest truth" humour** (one specific, true observation about a moment people have lived, after Carlin, Taleb, Orwell and others; section 8A), and **from 14 Dec 2026 20:00 IST the still cards are replaced by a rotation of seven motion-first formats** (formats v3, section 8A). It runs as a **free, fully automatic pipeline**: three posts a day (09:00, 14:00, 20:00 IST) to Instagram `@the.daily.demotivation` and YouTube Shorts `@thedailydemotivation`, driven by GitHub Actions, nudged by a Cloudflare Worker, supervised by a watchdog, and measured by a daily stats job. The product side is a $7 / ₹299 PDF bundle on Dodo Payments plus a free "Permission Slip to Quit" PDF behind an email form. A paid "Personal Demotivation Roast" service is built but not launched.
 
 Goal today: grow reach and followers (Instagram has 0 followers and very low reach; YouTube is growing slowly), without spending money and without breaking brand rules.
 
@@ -18,9 +18,10 @@ Goal today: grow reach and followers (Instagram has 0 followers and very low rea
 - Every slot of today has a YouTube receipt in `state/published.json` and an Instagram receipt (`status: "posted"` with an `ig` URL) in `manual_queue/state.json`. Nothing is more than about 40 minutes late.
 - `gh run list` shows the latest `post`, `meta-post`, `watchdog` and `stats` runs as `success`.
 - No open GitHub issue labelled `autopilot-alert` (see the note on stale issue #2 in section 9).
-- The Instagram queue has at least 7 days left (`queue_days_left` in `state/watchdog.json`, currently 11.6) and the unused bank has at least 20 lines (`bank_free`, currently 111).
+- The Instagram queue has at least 7 days left (`queue_days_left` in `state/watchdog.json`, 12.3 at the 13 Dec 12:55 check) and the unused bank has at least 20 lines (`bank_free`, 76 at the same check; v3 formats mostly draw from their own banks in `tools/formats_v3/banks/`).
 - `plans/review_latest.md` is less than 36 hours old and its Headline shows numbers, not errors.
 - Repo variable `DRY_RUN` is exactly `false` (if it is anything else, most scheduled jobs skip **silently**).
+- From 14 Dec 20:00 IST, posted items carry a v3 format (`format: "v3_<name>"` in `manual_queue/state.json`, `v3: {format, item}` in YouTube receipts). If a v3 render fails repeatedly, see the rollback in section 8A.
 
 ---
 
@@ -30,7 +31,7 @@ Logins are **not in this repo**. They live in the owner's password manager and i
 
 | Account / service | Identifier (public) | Used for | Where its credential lives |
 |---|---|---|---|
-| Instagram (Creator account) | `@the.daily.demotivation` | Reels (still-card reels), formerly quotes/carousels | Posting uses `META_PAGE_TOKEN` + `IG_USER_ID` in **GitHub Actions secrets**. The app login is in the owner's password manager. |
+| Instagram (Creator account) | `@the.daily.demotivation` | Reels and v3 carousels (formats v3 from 14 Dec 20:00; before that still-card reels, and earlier quotes/carousels) | Posting uses `META_PAGE_TOKEN` + `IG_USER_ID` in **GitHub Actions secrets**. The app login is in the owner's password manager. |
 | Facebook Page | "Daily Dose of Demotivation" (Page ID is in `SETUP.md`) | **Posting is OFF** (`META_FB=0` in `meta-post.yml`) since 3 Dec 20:00 (about zero views) | Same `META_PAGE_TOKEN`, `FB_PAGE_ID` secrets |
 | YouTube channel | `@thedailydemotivation`, channel ID `UCZoeHFfTtc_xcLTl-ljNfXQ` | Shorts | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` in GitHub secrets. The uploader refuses to post unless the token's channel matches the ID above (`YT_EXPECTED_CHANNEL_ID` can override). |
 | Google Cloud project (OAuth client for YouTube) | reported as project ID `my-youtube-bot-506618`; the 403 error text names project number `513127741436` | YouTube Data API; the **Analytics API is not enabled** (see section 9) | Owner's Google account (password manager) |
@@ -38,7 +39,7 @@ Logins are **not in this repo**. They live in the owner's password manager and i
 | GitHub | owner `egg3degg` | Repo, Actions, secrets, issues | `gh auth login` (token lives in the local gh config, never in the repo) |
 | Cloudflare | account holding Workers `ddd-post-dispatcher` and `ddd-signup`, KV `ddd-signups` | Dispatcher cron, email signup, DNS for the store site | Owner's Cloudflare login / API token (to be re-created on Hermes' side) |
 | Dodo Payments | brand "Daily Dose of Demotivation" | $7 / ₹299 bundle, discount `FIRST50DD`, future roast product | Owner's Dodo login |
-| Gemini (Google AI Studio free key) | n/a | Weekly extra bank lines (`refill.yml`), roast candidate lines (`tools/roast.py`) | `GEMINI_API_KEY` GitHub secret (optional; jobs skip quietly without it) |
+| Gemini (Google AI Studio free key) | n/a | Formerly weekly extra bank lines (`refill.yml`, **disabled manually**, confirmed 13 Dec, after its unchecked "philosophy" lines were judged weak); roast candidate lines (`tools/roast.py`) | `GEMINI_API_KEY` GitHub secret (optional; jobs skip quietly without it) |
 | Store site | <https://demotivation.shaolinpanda.com/> (separate repo `egg3degg/daily-demotivation-store`, GitHub Pages via `CNAME`) | Store, `/free/`, `/links/`, `/roast/` (not linked yet), `/privacy/`, `/terms/`, `/thanks/` | Public repo, no secrets |
 | Obsidian vault (owner's notes) | owner's PC | Learnings and project notes live here | Local files; Hermes already knows its location from the owner's own setup |
 
@@ -56,7 +57,7 @@ Repo variable: `DRY_RUN` = `false`.
 
 ### Local-only things on the previous operator's computer (not in git, will not be in your clone)
 
-`secrets/` (git-ignored; local copies of IDs and tokens), `models/` (Kokoro TTS model), `pilot/` (on-camera pilot pack) and the untracked planning notes `claude_brief.md`, `claude_mentorship_reply.md`, `gemini_mentorship_reply.md` (referenced by `plans/two_week_plan_2026-12-03.md`), `manual_queue/<seq>_<id>/` media (the real copies live on the orphan branch `queue-media`), `product/` (built PDFs and the bundle ZIP), `store-site/` (a clone of the store repo), `out/`, `out_roasts/`, `.venv/`, plus some uncommitted work in progress (section 8). Everything needed to run is re-creatable from the repo plus the secrets listed above.
+`secrets/` (git-ignored; local copies of IDs and tokens), `models/` (Kokoro TTS model), `pilot/` (on-camera pilot pack) and the untracked planning notes `claude_brief.md`, `claude_mentorship_reply.md`, `gemini_mentorship_reply.md` (referenced by `plans/two_week_plan_2026-12-03.md`), `manual_queue/<seq>_<id>/` media (the real copies live on the orphan branch `queue-media`), `product/` (built PDFs and the bundle ZIP), `store-site/` (a clone of the store repo), `out/`, `out_roasts/`, `.venv/`, plus some uncommitted work in progress (the old `motion_reel` v2 experiment in section 8, now superseded by formats v3, which **is** in git). Everything needed to run is re-creatable from the repo plus the secrets listed above.
 
 ---
 
@@ -105,12 +106,12 @@ Cron strings are UTC. IST = UTC + 5:30.
 
 | Workflow | Schedule (UTC cron) | IST equivalent | Manual inputs | What it does |
 |---|---|---|---|---|
-| `post.yml` ("post") | `17,47 3-18 * * *`; `35 3,8,14 * * *`; `5 4,9,15 * * *`. Also Worker dispatches with `live=true`. | Every 30 min 08:47 to 00:17 (next day); 09:05, 14:05, 20:05; 09:35, 14:35, 20:35 | `live` (bool, default false), `slot` (e.g. `2026-12-07T14:00`), `kind` (quote/carousel/reel, only for a custom slot time), `item` (bank id e.g. `q019`), `audio` (JSON audio plan) | **YouTube only.** Renders the due slot's reel (Kokoro voice, music, SFX, art) and uploads. Scheduled runs skip unless `vars.DRY_RUN == 'false'`. A manual run is **dry unless `live=true`**. A slot stays due until the next slot starts. Saves `state/published.json` and `state/used.json`. |
+| `post.yml` ("post") | `17,47 3-18 * * *`; `35 3,8,14 * * *`; `5 4,9,15 * * *`. Also Worker dispatches with `live=true`. | Every 30 min 08:47 to 00:17 (next day); 09:05, 14:05, 20:05; 09:35, 14:35, 20:35 | `live` (bool, default false), `slot` (e.g. `2026-12-07T14:00`), `kind` (quote/carousel/reel, only for a custom slot time), `item` (bank id e.g. `q019`), `audio` (JSON audio plan) | **YouTube only.** Renders the due slot's reel (Kokoro voice, music, SFX, art) and uploads. **From `v3.start` (14 Dec 20:00 IST) it renders the slot's v3 format instead** while `v3.enabled` is true. Scheduled runs skip unless `vars.DRY_RUN == 'false'`. A manual run is **dry unless `live=true`**. A slot stays due until the next slot starts. Saves `state/published.json` and `state/used.json`. |
 | `meta-post.yml` ("meta-post") | same three crons as `post.yml` (backup). Worker dispatches with `dry_run=false`. | same | `dry_run` (bool, **default true**), `seq` (queue sequence number) | **Instagram** from the pre-rendered queue. Facebook disabled (`META_FB: "0"`). Fetches `queue-media`, never lets it overwrite `manual_queue/state.json`. Only slots at or after `META_CUTOVER` (`2026-11-30T20:00`). Catch-up is same IST day only. A manual run is dry unless `dry_run=false`. Saves `manual_queue/state.json`, `state/used.json`. Retries once, then opens/updates an alert issue. |
 | `watchdog.yml` | `20 4,9,15 * * *`; `0,20 18 * * *`; `50 4,9,15 * * *` | 09:50, 14:50, 20:50; 23:30, 23:50; 10:20, 15:20, 21:20 | `dry_run` (default true, read-only), `now` (pretend IST time, e.g. `2026-12-04T23:30`) | Checks every due slot today (grace 40 min). A missing receipt is re-dispatched **live once** (marker in `state/watchdog.json`). Reports duplicates (never deletes), auth failures, a short queue (dispatches `queue-refill.yml`), a low bank, stale stats. Maintains **one** issue labelled `autopilot-alert`, auto-closed after 24 healthy hours. |
-| `stats.yml` | `30 17 * * *` | 23:00 daily | `dry_run` (default true: commits nothing, never edits config) | Pulls Instagram insights (fully paged `/media`) and YouTube stats. Writes `plans/metrics/YYYY-MM-DD.json`, `plans/metrics/latest.json`, `plans/review_latest.md`, refreshes `plans/experiment_log_2026-12.*`, keeps `plans/metrics/plays_highwater.json` (max-seen plays so totals never drop when Instagram revises a number), applies the kill rule. Alerts on failure. |
-| `queue-refill.yml` | `30 4 * * 0` | Sundays 10:00 | `dry_run` (default true), `force` (fill to `target_days` even if not short) | Re-renders queued still reels whose length no longer matches config, fills the Instagram queue to `target_days` (14) from **unused** bank lines only (dedupe + famous-line gates, theme mix), publishes `queue-media`, then union-merges `manual_queue/state.json`. Alert on failure or low bank. |
-| `refill.yml` | `0 3 * * 0` | Sundays 08:30 | none | Older job: asks Gemini for new lines, dedupes against the bank, commits `bank.json`. Skips quietly without `GEMINI_API_KEY`. Gated on `DRY_RUN=false`. |
+| `stats.yml` | `30 17 * * *` | 23:00 daily | `dry_run` (default true: commits nothing, never edits config) | Pulls Instagram insights (fully paged `/media`) and YouTube stats. Since 13 Dec the review also has **by-format tables** ("Instagram median plays by format", "YouTube views by format"), with v3 formats named `v3_<name>`; this is the scorecard for the format test. Writes `plans/metrics/YYYY-MM-DD.json`, `plans/metrics/latest.json`, `plans/review_latest.md`, refreshes `plans/experiment_log_2026-12.*`, keeps `plans/metrics/plays_highwater.json` (max-seen plays so totals never drop when Instagram revises a number), applies the kill rule. Alerts on failure. |
+| `queue-refill.yml` | `30 4 * * 0` | Sundays 10:00 | `dry_run` (default true), `force` (fill to `target_days` even if not short) | **While `refill.format` is `"v3"`, fills with v3 formats** (`tools/formats_v3/v3.py`; `--v3-swap` re-renders unposted items due after `swap_protect_hours`). Otherwise re-renders queued still reels whose length no longer matches config, fills the Instagram queue to `target_days` (14) from **unused** bank lines only (dedupe + famous-line gates, theme mix), publishes `queue-media`, then union-merges `manual_queue/state.json`. Alert on failure or low bank. |
+| `refill.yml` | `0 3 * * 0` | Sundays 08:30 | none | Older job: asks Gemini for new lines, dedupes against the bank, commits `bank.json`. **Disabled manually** (`gh workflow list --all` shows `disabled_manually`). Do not re-enable without the owner's yes: its lines passed the originality gates but failed the "does it make sense" test (craft study, section 8A). |
 
 ### Cloudflare Workers
 
@@ -222,7 +223,8 @@ python3 dedupe.py                                       # audit the bank for nea
 | Duplicate post (same line twice) | Two triggers raced before a receipt landed, or a manual run was repeated | **Never delete automatically.** Report to the owner. Instagram deletion is not possible through the API (the token lacks `instagram_manage_contents`); the owner deletes in the app. After a decision, add the Instagram shortcode or YouTube id to `watchdog.acknowledged_duplicates` in `config/autopilot.json` so the alert stops. The 5 Dec cleanup list is already there. |
 | Queue short (`queue_days_left` under 7) | Refill did not run or bank is exhausted | `gh workflow run queue-refill.yml -f dry_run=false -f force=true`. If the bank is low, add lines (section 6). |
 | `meta-post` fails with missing media | Queue state lists items whose media is not on `queue-media` | `bash tools/publish_queue_media.sh` from a clone that has the rendered folders, or re-run the refill workflow (re-renders from state). |
-| Bank low (fewer than 20 unused lines) | Normal consumption | Write new lines through the gates (section 6). `refill.yml` can also add Gemini lines if `GEMINI_API_KEY` is set. |
+| Bank low (fewer than 20 unused lines) | Normal consumption | Write new lines through the gates (section 6). `refill.yml` (Gemini) is disabled and should stay off; add lines by hand after review. |
+| A v3 format fails to render or posts badly | Asset download from Wikimedia Commons fails, a bank item is malformed, or a renderer bug | Commons failures already fall back to a code-drawn format, so a post should not fail. Check `gh run view <id> --log-failed`, run `python3 tools/formats_v3/check_banks.py` and `python3 tools/formats_v3/v3.py plan 3`. If v3 keeps breaking live posts, roll back (section 8A). Do not delete any post that went out wrong; report it. |
 | Instagram post count looks stuck, totals fall | Old bug: only the first page of `/media` was read, and Instagram revises play counts | Fixed 7 Dec. Stats now page fully and use `plays_highwater.json`. `media_count` can still exceed the number returned by `/media` (38 vs 32 on 7 Dec). The difference is noted in the review "gaps", not an error. |
 | Stats say "YouTube Analytics API has not been used in project … or it is disabled" (403) | Analytics API is off and the token lacks `yt-analytics.readonly` | Free fix: enable **YouTube Analytics API** in the Cloud project, add the scope, re-consent (needs the owner's Google sign-in). Until then there is no YouTube watch time. |
 | `git push` rejected | A bot pushed a state commit | `git pull --rebase`, then push. For state files use `python3 tools/save_state.py ...`, never hand-merge JSON. |
@@ -245,33 +247,34 @@ python3 dedupe.py                                       # audit the bank for nea
 }
 ```
 
-- Today: **187 quotes** (172 `reel_ok`, 27 with `theme: "philosophy"`, ids `q161` to `q187`), 28 carousels, 6 hot takes. Only reel-OK quotes are used now (still reels). Carousels and hot takes were used earlier and are retired from the queue.
+- On 13 Dec 2026 (evening): **210 quotes**. The 23 new "master-craft" lines are `q188` to `q210` (16 `reel_ok`; `q188`, `q190`, `q193`, `q194`, `q195`, `q201` and `q208` are `reel_ok: false` because they are too long for the old 80-character reel cap, so they are Instagram-only in the old reel formats). **40 old worn lines are marked `"held": true`** (`held_reason`: "old worn cliche-twist / abstract philosophy line (13 Dec content reset)"); held lines are skipped for YouTube picks more than 24 h ahead, and fall back only if nothing else is left. Earlier: 187 quotes, 28 carousels, 6 hot takes. Carousels and hot takes were used earlier and are retired from the queue.
 - Quotes without a `theme` field get a theme from `captions.theme_tag()`: work ids listed in `voice/work_rebalance_2026-12-03.json` → `work`; money keywords → `money`; tech keywords → `tech`; everything else → `life`. Themes: `work`, `money`, `tech`, `life`, `philosophy` (plus art themes for backgrounds: time, dreams, sleep, journey, gym, love, general).
 - `reel_ok: false` means the line is too long or unsuited to a 5 to 9 second reel.
 - IDs are never reused or renumbered, because receipts refer to them. Do not edit the text of a line that has already been posted or is queued.
 
 ### Theme mix and queue rules (`config/autopilot.json`)
 
-`theme_mix`: philosophy 0.20, work 0.25, **money 0 (hard avoid, no money lines while alternatives exist)**; the remainder is life and tech. Used by both the Instagram refill and the YouTube picker. `refill`: `target_days` 14, `min_days_left` 7, `bank_low_threshold` 20, `protect_hours` 3, `swap_protect_hours` 24.
+`theme_mix`: philosophy **0.12** (cut from 0.20 on 13 Dec: weakest theme), work 0.25, **money 0 (hard avoid, no money lines while alternatives exist)**; the remainder is life and tech. Used by both the Instagram refill and the YouTube picker. `refill`: `target_days` 14, `min_days_left` 7, `bank_low_threshold` 20, `protect_hours` 3, `swap_protect_hours` 24.
 
 **Captions** (current rule, 7 Dec): the line, an optional short second punch (footnote), a CTA that is **empty until the bio link is live**, and **3 hashtags** (hard cap 5, never `#shorts` on Instagram, no follow-begging, no questions). Template in `captions.ig_template`. The music credit line is appended automatically for CC-BY tracks. Note: `plans/AUTOPILOT.md` and the docstring in `tools/queue_refill.py` still mention `Free PDF in bio.` or "Link in bio"; the config is the source of truth and is currently empty.
 
 **Still-reel length test:** 09:00 = 5 s (A1), 14:00 = 9 s (A2), 20:00 = 7 s (A0, control). Kill rule (`kill_rule`): after at least 6 posts per variant, a non-control variant is dropped if its median plays are under half the still-reel median or its median average watch is under 3.0 s. Dropping switches its slots to the control length and triggers a re-render. No variant has been killed yet (`killed: []`).
 
-**YouTube formats** rotate through `voice_reel`, `music_reel`, `still_reel`. Voices (Kokoro-82M, runs on CPU): `narrator` 70%, `receptionist` 20%, `trailer` 10%, with Edge-TTS as fallback. Audio mode mix: voice+music 45%, music-only 45%, voice-only 10%.
+**YouTube formats** rotated through `voice_reel`, `music_reel`, `still_reel` until 14 Dec 20:00 IST; after that every slot uses the v3 rotation (section 8A) while `v3.enabled` is true. Voices (Kokoro-82M, runs on CPU): `narrator` 70%, `receptionist` 20%, `trailer` 10%, with Edge-TTS as fallback. Audio mode mix: voice+music 45%, music-only 45%, voice-only 10%.
 
 ### Originality gates (every line, no exceptions)
 
 1. `python3 voice_check.py "<line>"`: similarity against `voice/famous.json` (keyword Jaccard 0.42, text ratio 0.72). Must print `ok`.
 2. `python3 dedupe.py`: similarity against our own bank. Must report 0 duplicates.
-3. Human-voice test from `BRAND_VOICE.md`: plain, instantly relatable, punch inside the first 2 seconds of a reel, original technique not borrowed material, no philosopher names, no self-harm or suicide angles, no private details about real people.
-4. Rejected near-misses go into `voice/famous.json` so they are never reintroduced.
+3. Since 13 Dec, also check against the extra famous list `plans/famous_additions_2026-12-13.json` (Despair, Inc. captions, classic quotes and laws) and web-search the line's distinctive phrase; a hit means drop it. Apply the craft rules: truth first, instant sense, send test, prefer an observation to a proverb twist, and score 1-10 for makes sense / relatable / clever-true, cutting anything under 7.
+4. Human-voice test from `BRAND_VOICE.md`: plain, instantly relatable, punch inside the first 2 seconds of a reel, original technique not borrowed material, no philosopher names, no self-harm or suicide angles, no private details about real people.
+5. Rejected near-misses go into `voice/famous.json` so they are never reintroduced.
 
 ### How to add lines
 
 1. Write candidates following `BRAND_VOICE.md` (20 calibration examples are at the bottom).
 2. Gate each one (commands above). Drop anything flagged.
-3. Append to `bank.json` with the next free id (`q188`, ...), `"reel_ok": true`, and a `theme`.
+3. Append to `bank.json` with the next free id (`q211`, ...), `"reel_ok": true`, and a `theme`. For v3 format banks (`tools/formats_v3/banks/*.json`), gate with `python3 tools/formats_v3/check_banks.py`.
 4. Re-run `python3 voice_check.py` and `python3 dedupe.py` on the whole bank (0 and 0).
 5. Commit (`bank: add q188-q19x, <why>`), push, then `gh workflow run queue-refill.yml -f dry_run=false -f force=true` if the queue needs them.
 6. Record the batch in `voice/` (a short dated note like `voice/PHILOSOPHY_2026-12-05.md`).
@@ -290,6 +293,18 @@ python3 dedupe.py                                       # audit the bank for nea
 ---
 
 ## 8. Current numbers, experiments and decisions log
+
+### Numbers (daily review of Sun 13 Dec 12:31 IST; `plans/review_latest.md`)
+
+| | Value |
+|---|---|
+| Instagram followers | **0** |
+| Instagram plays | **1,358** total (max-seen; raw 1,290), 50 posts fetched of 56 in `media_count` |
+| Instagram by format (median plays) | still_reel 7 (n=28, median avg watch 1.94 s), voice_reel 15.5, music_reel 20; quote/carousel/hot_take 0-2 |
+| Instagram by theme (median plays) | tech 63.5, work 8, money 7.5, life 5.5, philosophy 2.5 |
+| YouTube | **2** subscribers, **3,493** views, 36 Shorts |
+| Queue / bank | `queue_days_left` 12.3, `bank_free` 76 (watchdog 13 Dec 12:55); 37 Instagram items queued through 25 Dec 20:00 |
+| Length test | A1-5s and A2-9s killed on 11 Dec (avg watch under 3 s); all slots 7 s |
 
 ### Numbers (daily review of Mon 7 Dec 11:34 IST; `plans/metrics/latest.json`)
 
@@ -329,7 +344,78 @@ python3 dedupe.py                                       # audit the bank for nea
 | 3 Dec | Facebook posting **off** (`META_FB=0`, about zero views). Instagram still-reel-only queue to 18 Dec. Lines reworked for plain, instantly relatable humour with the punch in the first 2 seconds. Still-reel length test 5/7/9 s. Email signup Worker added. |
 | 4 Dec | Watchdog, daily stats/review, kill rule, queue refill and `config/autopilot.json` added. A one-off cleanup of duplicate YouTube Shorts was run through a temporary workflow and then removed. |
 | 5 Dec | 27 philosophy lines added (`q161` to `q187`) with 20% theme mix. IG 09:00 slot failed with "account restricted" (issue #2); the 09:00 slot went out about 5 hours late. Duplicates cleaned, kept-copy list in `watchdog.acknowledged_duplicates`. |
+| 11 Dec | Kill rule dropped the 5 s and 9 s still-reel variants; all slots 7 s. |
+| 13 Dec | Philosophy share cut 0.20 to 0.12 (weakest theme). Watchdog fix: only date-named metrics files count for stats staleness. |
+| 13 Dec | Owner: posts aren't working; wants videos, images or something different, and better, more relatable writing. Craft rewrite: 63 candidates, 23 added as `q188`-`q210`, 40 worn lines held. Gemini `refill.yml` disabled. |
+| 13 Dec | Competitor research (8A.3). Formats v3 built and wired in, live from 14 Dec 20:00 IST. Owner: "plan something for this week and execute yourself". Rebrand idea parked until after the scorecard. |
 | 7 Dec | Money lines cut (`theme_mix.money = 0`), YouTube winners promoted into far-out Instagram slots, captions shortened, stats fixed (full paging, high-water plays, profile visits). `Free PDF in bio.` removed from 32 later captions because the bio link is not live yet. Instagram Account Status checked: clean. Decided **not** to add "Follow for daily disappointment" (no follow-begging). Decided **not** to change the bio before the owner reviews it. Decided to keep 3 posts a day and keep work at 25%. Started `motion_reel` v2 (samples first). |
+
+---
+
+## 8A. Update of 13 Dec 2026: content reset, formats v3, competitor research, this week's plan
+
+On 13 Dec the owner said the posts "are not working", asked for "videos or images or something completely different", said the content "is not good or relatable or clever, it doesn't even make sense", and pointed to George Carlin, Nassim Taleb, legendary writers, twisted philosophers, Orwell and the usable ideas of David Icke. He then said "plan something for this week and execute yourself, don't ask me". Everything below was done under that instruction, inside the standing rules in section 10.
+
+### 8A.1 New lines: the craft rewrite
+
+- **Study:** `plans/craft_study_2026-12.md`. It records the *mechanisms* taken from each writer (never their words): Carlin (truth-telling, euphemism-busting), Taleb (compressed aphorism, inversion), Wilde, Twain, Bierce (cynical redefinition, which became the Dictionary format), Vonnegut, Adams, Cioran, Schopenhauer, La Rochefoucauld, Wright/Hedberg (misdirection), Seinfeld (recognition humour), Lebowitz, Orwell (doublespeak, at most 2 nods), a deadpan "conspiracy voice" about ordinary true facts, and the usable non-conspiracy ideas (conditioning, self-policing, taught wants). Despair, Inc. posters were studied to avoid them. "Unknown knowledge" used: Parkinson's law, Goodhart's law, actor-observer bias, spotlight effect, sunk cost, planning fallacy, survivorship bias, Lindy effect, hedonic adaptation, future-self research, anchoring and others.
+- **Diagnosis of the old bank:** about 60% used one skeleton (motivational cliché, then a deflating twist); the weekly Gemini refill added abstract philosophy lines that pass the similarity gates but fail "does it make sense". The winners were one specific, true observation that makes sense on first read.
+- **Candidates:** 63 passed the gates (`plans/candidates_2026-12-13.json`); the best 20 plus 5 runners-up are in `plans/candidates_best20.md` (commit `2333a50`).
+- **Added (commit `6a4b64a`):** 23 lines as **`q188` to `q210`**. Two of the best 20 (#7 "'The role has been made redundant.' Notice how nobody made it." and #13 "Nobody made you want the bigger TV...") were left out after a review found they don't land on first read; the runners-up "'We should catch up soon' is how adults say goodbye for a year." (q206) and "'Self-care' used to be called staying in. Then someone found a way to sell it." (q207) replaced them. 23 far-out Instagram slots were swapped to new lines; the later v3 re-render replaced most of those still reels, but the new lines also feed `video_reel` and the YouTube picks.
+- **Held:** 40 old worn lines marked `"held": true` in `bank.json` (skipped for YouTube picks more than 24 h ahead).
+- **YouTube rule (commit `59b5537`):** `autopilot.py` lets YouTube use `q188` to `q210` even if they are in the Instagram queue, provided the Instagram slot is **at least 72 h (3 days)** away from the YouTube slot either way (`CROSS_PLATFORM_GAP_DAYS = 3`). For slots more than 24 h out it prefers the new lines. All other lines keep the never-on-both-platforms rule.
+- **`refill.yml` (Gemini) is disabled manually.** New lines are written and reviewed by hand.
+
+### 8A.2 Formats v3 (commits `e344383` samples, `c956d6d`, `4e0b7fd`, `922f1af`)
+
+Code: `tools/formats_v3/` (read `README.md` and `CREDITS.md` there). Runtime: `v3.py`.
+
+| Format | What it is |
+|---|---|
+| `video_reel` | Wikimedia Commons stock clip with push-in and grade; POV/situation hook on frame one, setup at 0 s, punch at about 2.2 s. Lines come from `bank.json`. |
+| `dictionary` | "Demotivational Dictionary" paper entry (Bierce-style redefinition), reel plus a 1080x1350 post card. |
+| `corporate_translator` | Team-chat mock-up: what they say / what they mean; reel plus a 5-slide carousel. |
+| `poster_carousel` | Four classic motivational posters, with the flip on the last. Instagram posts it as a carousel; YouTube as a quick-cut reel. |
+| `conspiracy_voice` | "They don't want you to know": slow zoom, redacted memo, red string, hushed voice. Ordinary true facts only, no real theories, people or groups. |
+| `coded_animation` | Motion graphics drawn entirely in code: "Where my weekend went" pie chart, "Loading motivation..." bar that stalls and hits a dialog. |
+| `chat_mockup` | "Texts From Future You" phone chat. |
+
+- **Rotation:** `config/autopilot.json` → `v3`: `enabled: true`, `start: "2026-12-14T20:00"`, `ig_offset: 3`, seven `formats`. `format_for(platform, slot)` rotates them over the 09/14/20 IST slots; Instagram is offset by 3 so the two platforms show different formats in the same slot. Picks are theme-aware (work humour about 25-30%).
+- **Content banks:** `tools/formats_v3/banks/*.json`, 61 items in total (chat_mockup 8, coded_animation 8, conspiracy_voice 8, corporate_translator 8, dictionary 9, poster_carousel 8, video_reel 10). Gate new items with `python3 tools/formats_v3/check_banks.py`.
+- **Voice:** one recurring deadpan narrator, **"The System"** (Kokoro `narrator` blend); corporate messages use `receptionist`.
+- **Look:** off-black #141413, bone #ECE7DE, one brick accent #B23A2A; DM Serif Display, Inter, Space Mono.
+- **Assets and licences:** stock footage and photos come only from **Wikimedia Commons, CC0 / public domain** (`fetch_assets.py` refuses anything else; nothing is committed, and if Commons is unreachable the render falls back to a code-drawn format). Music is **Kevin MacLeod, CC BY 4.0**, and **the credit line is in every caption** that uses a track. Sound effects are synthesised (CC0). Fonts are OFL.
+- **Live from 14 Dec 2026 20:00 IST** on both platforms. The Instagram queue items from 14 Dec 20:00 on were re-rendered as v3 (34 items, then 20 re-planned; old still-reel folders archived off-branch). The slots 13 Dec 20:00, 14 Dec 09:00 and 14 Dec 14:00 are still old still reels. As of this update v3 has only passed dry runs; the first real v3 post is 14 Dec 20:00.
+- **Rollback:** set `v3.enabled` to `false` in `config/autopilot.json` **and** set `refill.format` back to `"still_reel"`, commit, push. Then re-render future Instagram items (`gh workflow run queue-refill.yml -f dry_run=false`) if they must go back to stills. Already-rendered v3 items stay in the queue until swapped.
+- **Plan preview:** `python3 tools/formats_v3/v3.py plan 7`. Samples and a contact sheet were made on 13 Dec (the contact sheet is in the handoff pack as `formats_v3_contact_sheet.png`).
+- The older uncommitted `motion_reel` v2 experiment (section 8) is **superseded** by formats v3.
+
+### 8A.3 Competitor research (`plans/competitor_research_2026-12-13.md`, commit `5f12464`)
+
+13 accounts profiled (Corporate Natalie, Corporate Bro, Work memes, Corporate Dudes, G Plus Animation, Unspirational, Texts From Your Existentialist, Despair Inc., dril, and the Indian pages Corporate World, Aiyyo Shraddha, Sahil Shah, Kanan Gill). What they do better:
+1. **Open on a POV or situation** in frame one, not a proverb to decode (our still reels: median average watch 1.94 s).
+2. **Motion**, and often people or a character, on screen.
+3. **Recurring characters and named series** bring viewers back.
+4. **Familiar-object staging**: tweet-style cards, chat bubbles, emails.
+5. **Length follows the content** (15-180 s), not a fixed 7 s.
+6. **Caption as a second joke**, never a request to follow.
+7. **Seasonal hooks** (Mondays, year-end, appraisals, New Year).
+
+Posting 3 times a day is not the gap; most big accounts post about once a day. Unspirational, the closest to our old still cards, has slowed down. Red flags to avoid: follow-begging, tag bait, auto-DM funnels, reposted clips.
+
+### 8A.4 This week's plan (13-19 Dec 2026)
+
+The owner asked the operator to plan and execute the week itself.
+- **Sun-Mon 13-14 Dec:** new lines in (done, 8A.1). Formats v3 wired in (done, 8A.2).
+- **From Mon 14 Dec 20:00:** posts rotate through the seven v3 formats on Instagram and YouTube; still cards retired.
+- **Through the week:** each format gets **at least 3 posts**, then score **per format** using the by-format tables in `plans/review_latest.md` (median plays/views, average watch, shares, saves). Drop the weakest format(s) from the rotation (remove from `v3.formats`) and give the winners more slots. **Thursday 17 Dec** is the scorecard review.
+- **Wed-Thu:** build **"Demotivate Me"**, a free web toy on the owner's Cloudflare setup: someone types a goal and gets a deadpan put-down card they can share. Keep it brand-only, free, no auto-DMs, no data collection beyond what's needed. Other ideas parked: sticker packs, a weekly "Least Achievement Award", a Monday email, "Escape the Meeting".
+- **Songs:** lyrics for short deadpan jingles will be written for the owner to sing and record himself later. No AI-sung versions unless he asks.
+- **Rebrand idea** ("Daily Dose of Truth" or "Daily Dose of Honesty") is **parked until after the scorecard**. Current view: keep "Daily Dose of Demotivation" (it is the distinctive hook) and, at most, add a tagline such as "Uncomfortably honest", or make "Uncomfortable Truths" a series. Nothing changes without the owner.
+
+### 8A.5 Rules reaffirmed on 13 Dec
+
+3 posts a day at 09:00, 14:00 and 20:00 IST; `captions.cta` is `""`; at most 3 Instagram hashtags (`captions.ig_max_hashtags: 3`); repo variable `DRY_RUN` must be exactly `false`; never delete posts without the owner's yes; no spending or outreach without his yes; the bio stays brand-only and unchanged until he reviews it; classy, with no bait or follow-begging.
 
 ---
 
@@ -341,11 +427,12 @@ python3 dedupe.py                                       # audit the bank for nea
 2. **YouTube Analytics re-auth:** enable the YouTube Analytics API in the Google Cloud project, add `yt-analytics.readonly`, re-consent (his Google sign-in), update `YT_REFRESH_TOKEN`. Free.
 3. **7-video on-camera pilot** (3 deadpan skits, 2 fake luxury commercials, 2 hybrids; scripts and shot lists are in `pilot/pilot_pack.md`/`.pdf`, which is **untracked and only on the previous operator's computer**; ask the owner to export it or have it regenerated). The decisions waiting for him are listed in `plans/two_week_plan_2026-12-03.md` section 14.
 4. **Roast service launch** once Dodo approves the product, plus the terms and privacy additions.
-5. **Approval of the three `motion_reel` samples** (section 8), then the 50/50 test.
+5. ~~Approval of the three `motion_reel` samples~~ Superseded on 13 Dec by formats v3 (section 8A), which the owner delegated ("up to you", "execute yourself"). Score formats per 8A.4.
 6. **ComfyUI/AI video clips** (his PC) were suggested as a step up from stills; they need his PC on, so they wait for 17 Dec.
 7. **Instagram "restricted" error follow-up:** if it returns, he may need to review Account Status in the app.
 
 **Known gaps (technical):**
+- A free Pexels (or Pixabay) API key would add stock-footage variety to `video_reel`; today it uses only a few Wikimedia Commons clips. Ask the owner before creating any account or key.
 
 - YouTube Analytics API not enabled in the Cloud project (403), so no YouTube watch time.
 - Instagram token lacks `instagram_manage_contents`, so posts cannot be deleted through the API.
@@ -353,7 +440,7 @@ python3 dedupe.py                                       # audit the bank for nea
 - Instagram `follower_count` insight is denied. `/media` returns fewer items than `media_count`.
 - GitHub drops scheduled runs. The Worker covers posting; the watchdog, stats and refill schedules rely on GitHub cron plus the watchdog's backup crons.
 - **Stale alert:** GitHub issue #2 ("IG/FB post failed: 2026-12-05T09:00 seq 19 q078") was still open on 7 Dec even though posting has been healthy since. Confirm health, then close it with a comment. (The watchdog closes its own issue after 24 healthy hours, but this one was opened by `meta-post.yml`.)
-- The older `refill.yml` job can add Gemini-written lines weekly. `plans/AUTOPILOT.md` lists "writing new lines" under "never automatic". Decide with the owner whether to keep it on.
+- The older `refill.yml` job (Gemini lines, weekly) is now **disabled manually**. `plans/AUTOPILOT.md` lists "writing new lines" under "never automatic". Keep it off unless the owner says otherwise.
 - Facebook Page is dormant and not linked from the bio; leave as is.
 
 ---
@@ -457,21 +544,28 @@ A copy-paste prompt for the owner to give Hermes. The same text is saved as `HER
 ```text
 You are taking over a live project from another operator. Be careful: it posts to real accounts three times a day, runs on its own, and you can break it.
 
-PROJECT: "Daily Dose of Demotivation", a deadpan anti-motivation humour brand. Instagram @the.daily.demotivation and YouTube Shorts @thedailydemotivation, posting at 09:00, 14:00 and 20:00 IST. Free pipeline: GitHub Actions plus a Cloudflare Worker. Repo: https://github.com/egg3degg/daily-demotivation (public).
+PROJECT: "Daily Dose of Demotivation", a deadpan anti-motivation humour brand owned by the owner. Instagram @the.daily.demotivation and YouTube Shorts @thedailydemotivation, posting at 09:00, 14:00 and 20:00 IST. Free pipeline: GitHub Actions plus a Cloudflare Worker. Repo: https://github.com/egg3degg/daily-demotivation (public). Since 13 Dec 2026 the content is "honest truth" humour from a craft rewrite, and from 14 Dec 2026 20:00 IST posts rotate through seven motion-first "formats v3" instead of still cards (HANDOFF.md section 8A).
 
-STEP 1 - SET UP. In WSL, inside your own home directory (not /mnt/c), clone the repo and read HANDOFF.md at the repo root completely, before touching anything. Then read README.md, plans/AUTOPILOT.md, BRAND_VOICE.md, config/autopilot.json and plans/review_latest.md. Install the local tools listed in HANDOFF.md section 11 and run gh auth login (I will do any browser sign-in you need; ask me).
+STEP 1 - SET UP. In WSL, inside your own home directory (not /mnt/c), clone the repo and read HANDOFF.md at the repo root completely, before touching anything. Then read README.md, plans/AUTOPILOT.md, BRAND_VOICE.md, config/autopilot.json, plans/review_latest.md, plans/craft_study_2026-12.md, plans/competitor_research_2026-12-13.md, and tools/formats_v3/README.md with tools/formats_v3/CREDITS.md. Install the local tools listed in HANDOFF.md section 11 and run gh auth login (I will do any browser sign-in you need; ask me).
 
-STEP 2 - VERIFY, WITHOUT CHANGING ANYTHING. Run the verification steps in HANDOFF.md section 11.5: gh secret list (names only), gh run list, gh issue list -l autopilot-alert, and the dry runs of watchdog, stats, meta-post, post and queue-refill. Then confirm one real slot posts on time. Never print, paste or log a secret value, anywhere.
+STEP 2 - VERIFY, WITHOUT CHANGING ANYTHING. Run the verification steps in HANDOFF.md section 11.5: gh secret list (names only), gh run list, gh issue list -l autopilot-alert, and the dry runs of watchdog, stats, meta-post, post and queue-refill. Also run python3 tools/formats_v3/v3.py plan 3 and python3 tools/formats_v3/check_banks.py. Then confirm one real slot posts on time, in the v3 format the plan shows. Never print, paste or log a secret value, anywhere.
 
-STEP 3 - FOLLOW THE RULES in HANDOFF.md section 10. In short: free first (quote any cost and wait for my yes); classy, not cheap; no bait, no follow-begging, no auto-DMs; plain, instantly relatable lines with the punch in the first 2 seconds and about 25 percent work humour; every new line passes voice_check.py and dedupe.py; bio is brand-only. Never delete posts, spend money, do outreach, change the bio or re-enable Facebook without my direct yes. Never force-push main; pull --rebase first.
+STEP 3 - FOLLOW THE RULES in HANDOFF.md section 10. In short: free first (quote any cost and wait for my yes); classy, not cheap; no bait, no follow-begging, no auto-DMs; plain, instantly relatable lines with the punch in the first 2 seconds and about 25 percent work humour; every new line passes voice_check.py and dedupe.py (and check_banks.py for v3 banks); 3 posts a day; captions.cta stays ""; at most 3 Instagram hashtags; repo variable DRY_RUN must be exactly 'false'; bio is brand-only and stays unchanged until I review it. Never delete posts, spend money, do outreach, change the bio or re-enable Facebook without my direct yes. Never force-push main; pull --rebase first. Your limits: no wallet keys, no spending, no deletions and no outreach without my yes.
 
 STEP 4 - TAKE SINGLE OWNERSHIP. Only one agent may operate this pipeline. Ask me to confirm that the Grok Bot demotivation check-in routine is paused, then record the cut-over time (IST) in the decisions log in HANDOFF.md, commit and push. Do not add a second dispatcher or run live posts from your machine; use gh workflow run.
 
-STEP 5 - DAILY AND WEEKLY DUTY. Follow the runbook in HANDOFF.md section 4 each day, read plans/review_latest.md, fix problems using the troubleshooting table in section 5, and keep HANDOFF.md current. Save learnings to my Obsidian vault.
+STEP 5 - DAILY AND WEEKLY DUTY, AND SAVING LEARNINGS TO OBSIDIAN.
+- Each day: follow the runbook in HANDOFF.md section 4, read plans/review_latest.md (including the by-format tables), fix problems using the troubleshooting table in section 5, and keep HANDOFF.md current.
+- Each week (Thursday review): score the v3 formats and follow the plan in HANDOFF.md section 8A.4.
+- Save learnings to my Obsidian vault (the owner will tell you where it is), in a folder such as "Projects/Daily Dose of Demotivation/". Do this after any meaningful piece of work (a fix, a content batch, a format change, a rollback) and at every project milestone (first v3 post, the format scorecard, the "Demotivate Me" toy, my return on 17 Dec).
+- Each learning note is Markdown, named by date, e.g. "2026-12-17 Format scorecard.md". It covers: what was tried, what worked, what did not, the numbers (plays, views, watch time, followers, by format), decisions and why, dates and times in IST, and links or paths to the related repo files and commits. Link notes to each other with [[wikilinks]]. Never put secrets, tokens or passwords in a note.
+- On your first run, create "Projects/Daily Dose of Demotivation/00 Handoff summary.md" in the vault, summarising this handoff plus plans/craft_study_2026-12.md, plans/competitor_research_2026-12-13.md and tools/formats_v3/README.md. The private handoff pack has ready-made notes for this folder.
+- If the vault is not reachable, keep the notes in a local folder and copy them into the vault when it is available. Tell me if that happens.
+- Also record decisions in the decisions log of HANDOFF.md, in the same commit as the change.
 
-STEP 6 - OPEN ITEMS. Do not start anything in section 9 that waits for me (bio and link, YouTube Analytics re-auth, on-camera pilot, roast launch). I am back on 17 Dec 2026. The in-progress motion_reel format is not in git; rebuild it from the spec in section 8, make 3 samples and show me before any live use.
+STEP 6 - OPEN ITEMS AND THIS WEEK'S PLAN. Do not start anything in section 9 that waits for me (bio and link, YouTube Analytics re-auth, on-camera pilot, roast launch). I am back on 17 Dec 2026. The old motion_reel idea was superseded by formats v3, which are in git. This week (13-19 Dec): let each v3 format get at least 3 posts, then score per format and drop the weakest; build the free "Demotivate Me" web toy on Cloudflare; prepare song lyrics for me to sing later. The rebrand idea ("Daily Dose of Truth") is parked until after the scorecard; do not change the name. If v3 breaks live posts, roll back by setting v3.enabled=false and refill.format="still_reel" in config/autopilot.json, and tell me.
 
-REPORT BACK to me in plain language: what you verified, what is healthy, anything you could not verify or that looks wrong, the cut-over time, and what you need from me. Keep it short.
+REPORT BACK to me in plain language: what you verified, what is healthy, anything you could not verify or that looks wrong, the cut-over time, which vault notes you saved, and what you need from me. Keep it short.
 ```
 
 ---
