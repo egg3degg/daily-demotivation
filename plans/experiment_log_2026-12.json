@@ -666,7 +666,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-11T14:10:29+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 84,
+        "reach": 76,
+        "likes": 2,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.874,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-13T12:32:45+05:30"
+      }
     },
     {
       "seq": 35,
@@ -691,7 +701,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-11T14:10:30+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 6,
+        "reach": 6,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.025,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-13T12:32:46+05:30"
+      }
     },
     {
       "seq": 36,
@@ -805,7 +825,17 @@
       "seconds": 7,
       "theme": "life",
       "text": "Start each day with gratitude. Mainly that the alarm can't fire you.",
-      "h24": null,
+      "h24": {
+        "plays": 5,
+        "reach": 4,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.98,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-13T12:32:47+05:30"
+      },
       "h72": null
     },
     {
@@ -820,7 +850,17 @@
       "seconds": 7,
       "theme": "life",
       "text": "Enjoy the journey. The destination has a waiting list.",
-      "h24": null,
+      "h24": {
+        "plays": 8,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.419,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-13T12:32:47+05:30"
+      },
       "h72": null
     },
     {
@@ -843,9 +883,9 @@
       "qid": "q169",
       "planned": "2026-12-12T20:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-12T20:06:06+05:30",
+      "ig_id": "18120391172102685",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "philosophy",
@@ -858,9 +898,9 @@
       "qid": "q165",
       "planned": "2026-12-13T09:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-13T09:05:54+05:30",
+      "ig_id": "17922396441552552",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "philosophy",

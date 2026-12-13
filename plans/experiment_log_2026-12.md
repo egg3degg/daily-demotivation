@@ -29,14 +29,14 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 31 | 2026-12-08T20:00 | q162 | A0-7s | 7 | philosophy | 1 / 1.4s / 0 / — | 1 / 1.4s / 0 / — |
 | 32 | 2026-12-09T09:00 | q177 | A1-5s | 5 | philosophy | 1 / 3.2s / 0 / — | 1 / 3.2s / 0 / — |
 | 33 | 2026-12-09T14:00 | q130 | A2-9s | 9 | life | 2 / 1.9s / 0 / — | 2 / 1.9s / 0 / — |
-| 34 | 2026-12-09T20:00 | q163 | A0-7s | 7 | philosophy | 84 / 1.9s / 0 / — | — |
-| 35 | 2026-12-10T09:00 | q150 | A1-5s | 5 | life | 6 / 2.0s / 0 / — | — |
+| 34 | 2026-12-09T20:00 | q163 | A0-7s | 7 | philosophy | 84 / 1.9s / 0 / — | 84 / 1.9s / 0 / — |
+| 35 | 2026-12-10T09:00 | q150 | A1-5s | 5 | life | 6 / 2.0s / 0 / — | 6 / 2.0s / 0 / — |
 | 36 | 2026-12-10T14:00 | q125 | A2-9s | 9 | life | 48 / 1.8s / 0 / — | — |
 | 37 | 2026-12-10T20:00 | q087 | A0-7s | 7 | work | 3 / 1.4s / 0 / — | — |
 | 38 | 2026-12-11T09:00 | q170 | A1-5s | 5 | philosophy | 4 / 1.5s / 0 / — | — |
 | 39 | 2026-12-11T14:00 | q164 | A2-9s | 9 | philosophy | 0 / 0.0s / 0 / — | — |
-| 40 | 2026-12-11T20:00 | q017 | A0-7s | 7 | life | — | — |
-| 41 | 2026-12-12T09:00 | q012 | A0-7s | 7 | life | — | — |
+| 40 | 2026-12-11T20:00 | q017 | A0-7s | 7 | life | 5 / 4.0s / 0 / — | — |
+| 41 | 2026-12-12T09:00 | q012 | A0-7s | 7 | life | 8 / 1.4s / 0 / — | — |
 | 42 | 2026-12-12T14:00 | q116 | A0-7s | 7 | work | — | — |
 | 43 | 2026-12-12T20:00 | q169 | A0-7s | 7 | philosophy | — | — |
 | 44 | 2026-12-13T09:00 | q165 | A0-7s | 7 | philosophy | — | — |
@@ -85,8 +85,3 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
-
-## Checkpoint changes
-
-- 2026-12-13 10:20 IST: Fixed watchdog crash (failing on every run since 9 Dec): it read plans/metrics/plays_highwater.json as a dated file. Now only 20*.json count for stats staleness. Verified with a dry-run watchdog (success, no problems).
-- 2026-12-13 10:20 IST: theme_mix.philosophy 0.20 -> 0.12. Reason: philosophy is the weakest Instagram theme (median 2.5 plays, n=6) vs tech 63.5 (n=4), work 8, life 5. Affects new fills only; revert by setting it back to 0.2.

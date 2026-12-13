@@ -350,14 +350,14 @@
   "qid": "q125"
  },
  "18133526026860865": {
-  "plays_max": 0,
+  "plays_max": 117,
   "line": "A free pizza is how a company says thank you without saying 'raise'.",
   "permalink": "https://www.instagram.com/reel/Dg141DRAd9z/",
   "timestamp": "2026-12-12T08:36:03+0000",
   "qid": "q116"
  },
  "18768821620059893": {
-  "plays_max": 5,
+  "plays_max": 8,
   "line": "Enjoy the journey. The destination has a waiting list.",
   "permalink": "https://www.instagram.com/reel/Dg1WfTUzFiZ/",
   "timestamp": "2026-12-12T03:35:58+0000",
@@ -369,5 +369,19 @@
   "permalink": "https://www.instagram.com/reel/Dgz9OHph6iU/",
   "timestamp": "2026-12-11T14:35:55+0000",
   "qid": "q017"
+ },
+ "17922396441552552": {
+  "plays_max": 19,
+  "line": "Follow your inner voice. It also has no idea.",
+  "permalink": "https://www.instagram.com/reel/Dg37SPQJotR/",
+  "timestamp": "2026-12-13T03:35:49+0000",
+  "qid": "q165"
+ },
+ "18120391172102685": {
+  "plays_max": 7,
+  "line": "Accept what you can't change. Starting with the weather.",
+  "permalink": "https://www.instagram.com/reel/Dg2iBKyN9lh/",
+  "timestamp": "2026-12-12T14:35:57+0000",
+  "qid": "q169"
  }
 }
