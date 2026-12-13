@@ -76,7 +76,8 @@
   "q073",
   "q165",
   "q123",
-  "q077"
+  "q077",
+  "q131"
  ],
  "history": [
   {
@@ -623,6 +624,11 @@
    "slot": "manual-ig-fb:2026-12-13T14:00",
    "ig": "https://www.instagram.com/reel/Dg4dnt7hTIY/",
    "fb": null
+  },
+  {
+   "id": "q131",
+   "kind": "reel",
+   "slot": "2026-12-13T14:00"
   }
  ],
  "reel_audio": [
@@ -1156,6 +1162,14 @@
    "file": "music/carefree.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-13T14:00",
+   "mode": "voice_music",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": [
+    "subdrop"
+   ]
   }
  ]
 }
