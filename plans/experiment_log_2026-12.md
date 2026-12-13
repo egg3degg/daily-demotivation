@@ -85,3 +85,8 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
+
+## Checkpoint changes
+
+- 2026-12-13 10:20 IST: Fixed watchdog crash (failing on every run since 9 Dec): it read plans/metrics/plays_highwater.json as a dated file. Now only 20*.json count for stats staleness. Verified with a dry-run watchdog (success, no problems).
+- 2026-12-13 10:20 IST: theme_mix.philosophy 0.20 -> 0.12. Reason: philosophy is the weakest Instagram theme (median 2.5 plays, n=6) vs tech 63.5 (n=4), work 8, life 5. Affects new fills only; revert by setting it back to 0.2.

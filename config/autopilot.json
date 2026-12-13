@@ -120,8 +120,8 @@
     "swap_protect_hours": 24
   },
   "theme_mix": {
-    "_doc": "Target share of future queue (and of YouTube picks) by theme. Work stays ~25%; philosophy ~20%. Money is 0: new fills and rebalances do not pick money lines while alternatives exist. Remainder is life/tech.",
-    "philosophy": 0.2,
+    "_doc": "Target share of future queue (and of YouTube picks) by theme. Work stays ~25%; philosophy ~12% (cut 13 Dec: weakest theme). Money is 0: new fills and rebalances do not pick money lines while alternatives exist. Remainder is life/tech.",
+    "philosophy": 0.12,
     "work": 0.25,
     "money": 0
   }
