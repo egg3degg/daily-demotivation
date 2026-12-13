@@ -50,6 +50,36 @@ def reserved_ids():
     try: return {it["qid"] for it in json.load(open(p)).get("items", []) if it.get("qid")}
     except Exception: return set()
 
+# 13 Dec owner-proxy decision: the never-on-both-platforms rule is relaxed ONLY for the new
+# master-craft lines. YouTube may use one that is queued (or posted) on Instagram if that
+# Instagram slot is at least CROSS_PLATFORM_GAP_DAYS away from the YouTube slot, either way.
+MASTER_CRAFT_IDS = frozenset(f"q{n}" for n in range(188, 211))
+CROSS_PLATFORM_GAP_DAYS = 3
+
+def ig_slot_times() -> dict:
+    """qid -> Instagram planned datetime (IST) for every manual-queue item."""
+    p = os.path.join(ROOT, "manual_queue", "state.json")
+    out = {}
+    try:
+        for it in json.load(open(p)).get("items", []):
+            if it.get("qid") and it.get("planned"):
+                try:
+                    t = dt.datetime.fromisoformat(it["planned"])
+                except ValueError:
+                    continue   # bonus items carry a non-date label such as "bonus-test"
+                out[it["qid"]] = t.replace(tzinfo=IST) if t.tzinfo is None else t.astimezone(IST)
+    except Exception:
+        pass
+    return out
+
+def cross_platform_ok(qid: str, slot_t, ig_times: dict) -> bool:
+    if qid not in MASTER_CRAFT_IDS:
+        return False
+    ig_t = ig_times.get(qid)
+    if ig_t is None:
+        return True
+    return abs(slot_t - ig_t) >= dt.timedelta(days=CROSS_PLATFORM_GAP_DAYS)
+
 def pick(kind, key, bank, state):
     """Pick a YouTube line. IG queue ids stay reserved so the same line is never on both.
     Theme mix is applied against already-used YouTube quotes (IG has its own mix)."""
@@ -57,18 +87,32 @@ def pick(kind, key, bank, state):
     used = set(state["used"]) | reserved_ids()
     pool = bank["carousels"] if kind == "carousel" else [q for q in bank["quotes"] if kind == "quote" or g.reel_ok(q)]
     free = [x for x in pool if x["id"] not in used]
+    try:
+        slot_t = dt.datetime.fromisoformat(key).replace(tzinfo=IST)
+    except (ValueError, AttributeError):
+        slot_t = None
+    far = slot_t is not None and slot_t > dt.datetime.now(IST) + dt.timedelta(hours=float(apc.get("refill").get("swap_protect_hours", 24)))
+    yt_done = {h.get("id") for h in state.get("history", []) if not str(h.get("slot", "")).startswith("manual")}
+    if far:
+        # Let YouTube use master-craft lines that are only blocked by the Instagram queue,
+        # when the Instagram slot is >= 3 days from this YouTube slot. Lines already posted on
+        # YouTube (history) or picked earlier in this run/simulation (state["used"]) stay blocked.
+        ig_times = ig_slot_times()
+        blocked_hard = set(state["used"]) | yt_done
+        freed = [x for x in pool if x["id"] not in blocked_hard and x["id"] in used
+                 and cross_platform_ok(x["id"], slot_t, ig_times)]
+        free = free + freed
     # 13 Dec master-craft swap: bank lines marked "held" (old worn cliche-twist and abstract philosophy
     # lines) are not picked for YouTube slots more than swap_protect_hours (24h) ahead. Slots inside
     # that window keep their original pick. Falls back to held lines only if nothing else is left.
     held = {x["id"] for x in pool if x.get("held")}
-    if held:
-        try:
-            slot_t = dt.datetime.fromisoformat(key).replace(tzinfo=IST)
-            far = slot_t > dt.datetime.now(IST) + dt.timedelta(hours=float(apc.get("refill").get("swap_protect_hours", 24)))
-        except (ValueError, AttributeError):
-            far = True
-        if far:
-            free = [x for x in free if x["id"] not in held] or free
+    if held and far:
+        free = [x for x in free if x["id"] not in held] or free
+    # Prefer new master-craft lines over old non-held lines for YouTube slots > swap_protect_hours out.
+    if far:
+        new_lines = [x for x in free if x["id"] in MASTER_CRAFT_IDS]
+        if new_lines:
+            free = new_lines
     if not free:
         print(f"WARN pool '{kind}' exhausted - recycling. Run refill.py / add quotes.", file=sys.stderr)
         ids = {x["id"] for x in pool}; state["used"] = [u for u in state["used"] if u not in ids]; free = pool
