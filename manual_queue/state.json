@@ -1564,10 +1564,10 @@
       "kind": "reel",
       "folder": "045_q077",
       "planned": "2026-12-13T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg4dnt7hTIY/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-13T14:06:04+05:30",
       "text": "'Exciting opportunity' means the last person left. Quickly.",
       "caption_chars": 282,
       "files": [
@@ -1589,7 +1589,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18084310994398013"
     },
     {
       "seq": 46,
