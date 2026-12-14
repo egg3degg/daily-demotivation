@@ -31,53 +31,53 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 33 | 2026-12-09T14:00 | q130 | A2-9s | 9 | life | 2 / 1.9s / 0 / — | 2 / 1.9s / 0 / — |
 | 34 | 2026-12-09T20:00 | q163 | A0-7s | 7 | philosophy | 84 / 1.9s / 0 / — | 84 / 1.9s / 0 / — |
 | 35 | 2026-12-10T09:00 | q150 | A1-5s | 5 | life | 6 / 2.0s / 0 / — | 6 / 2.0s / 0 / — |
-| 36 | 2026-12-10T14:00 | q125 | A2-9s | 9 | life | 48 / 1.8s / 0 / — | — |
-| 37 | 2026-12-10T20:00 | q087 | A0-7s | 7 | work | 3 / 1.4s / 0 / — | — |
-| 38 | 2026-12-11T09:00 | q170 | A1-5s | 5 | philosophy | 4 / 1.5s / 0 / — | — |
+| 36 | 2026-12-10T14:00 | q125 | A2-9s | 9 | life | 48 / 1.8s / 0 / — | 48 / 1.8s / 0 / — |
+| 37 | 2026-12-10T20:00 | q087 | A0-7s | 7 | work | 3 / 1.4s / 0 / — | 3 / 1.4s / 0 / — |
+| 38 | 2026-12-11T09:00 | q170 | A1-5s | 5 | philosophy | 4 / 1.5s / 0 / — | 4 / 1.5s / 0 / — |
 | 39 | 2026-12-11T14:00 | q164 | A2-9s | 9 | philosophy | 0 / 0.0s / 0 / — | — |
 | 40 | 2026-12-11T20:00 | q017 | A0-7s | 7 | life | 5 / 4.0s / 0 / — | — |
 | 41 | 2026-12-12T09:00 | q012 | A0-7s | 7 | life | 8 / 1.4s / 0 / — | — |
-| 42 | 2026-12-12T14:00 | q116 | A0-7s | 7 | work | — | — |
-| 43 | 2026-12-12T20:00 | q169 | A0-7s | 7 | philosophy | — | — |
-| 44 | 2026-12-13T09:00 | q165 | A0-7s | 7 | philosophy | — | — |
+| 42 | 2026-12-12T14:00 | q116 | A0-7s | 7 | work | 117 / 2.7s / 0 / — | — |
+| 43 | 2026-12-12T20:00 | q169 | A0-7s | 7 | philosophy | 7 / 3.2s / 0 / — | — |
+| 44 | 2026-12-13T09:00 | q165 | A0-7s | 7 | philosophy | 19 / 1.5s / 0 / — | — |
 | 45 | 2026-12-13T14:00 | q077 | A0-7s | 7 | work | — | — |
 | 46 | 2026-12-13T20:00 | q101 | A0-7s | 7 | life | — | — |
 | 47 | 2026-12-14T09:00 | q048 | A0-7s | 7 | work | — | — |
 | 48 | 2026-12-14T14:00 | q114 | A0-7s | 7 | work | — | — |
-| 49 | 2026-12-14T20:00 | q039 | A0-7s | 7 | work | — | — |
-| 50 | 2026-12-15T09:00 | q117 | A0-7s | 7 | work | — | — |
-| 51 | 2026-12-15T14:00 | q025 | A0-7s | 7 | work | — | — |
-| 52 | 2026-12-15T20:00 | q033 | A0-7s | 7 | life | — | — |
-| 53 | 2026-12-16T09:00 | q154 | A0-7s | 7 | life | — | — |
-| 54 | 2026-12-16T14:00 | q166 | A0-7s | 7 | philosophy | — | — |
-| 55 | 2026-12-16T20:00 | q099 | A0-7s | 7 | tech | — | — |
-| 56 | 2026-12-17T09:00 | q046 | A0-7s | 7 | life | — | — |
-| 57 | 2026-12-17T14:00 | q167 | A0-7s | 7 | philosophy | — | — |
+| 49 | 2026-12-14T20:00 | v3-p01 | other-v3_poster_carousel | — | work | — | — |
+| 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | — | — |
+| 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | — | — |
+| 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | — | — |
+| 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | — | — |
+| 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
+| 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | — | — |
+| 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | — | — |
 | 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | — | — |
-| 59 | 2026-12-18T09:00 | q084 | A0-7s | 7 | life | — | — |
-| 60 | 2026-12-18T14:00 | q153 | A0-7s | 7 | life | — | — |
-| 61 | 2026-12-18T20:00 | q168 | A0-7s | 7 | philosophy | — | — |
-| 62 | 2026-12-19T09:00 | q062 | A0-7s | 7 | life | — | — |
-| 63 | 2026-12-19T14:00 | q021 | A0-7s | 7 | life | — | — |
-| 64 | 2026-12-19T20:00 | q050 | A0-7s | 7 | life | — | — |
-| 65 | 2026-12-20T09:00 | q040 | A0-7s | 7 | life | — | — |
-| 66 | 2026-12-20T14:00 | q036 | A0-7s | 7 | life | — | — |
-| 67 | 2026-12-20T20:00 | q063 | A0-7s | 7 | life | — | — |
-| 68 | 2026-12-21T09:00 | q171 | A0-7s | 7 | philosophy | — | — |
-| 69 | 2026-12-21T14:00 | q152 | A0-7s | 7 | life | — | — |
-| 70 | 2026-12-21T20:00 | q124 | A0-7s | 7 | life | — | — |
-| 71 | 2026-12-22T09:00 | q007 | A0-7s | 7 | work | — | — |
-| 72 | 2026-12-22T14:00 | q022 | A0-7s | 7 | life | — | — |
-| 73 | 2026-12-22T20:00 | q179 | A0-7s | 7 | philosophy | — | — |
-| 74 | 2026-12-23T09:00 | q054 | A0-7s | 7 | life | — | — |
-| 75 | 2026-12-23T14:00 | q109 | A0-7s | 7 | work | — | — |
-| 76 | 2026-12-23T20:00 | q026 | A0-7s | 7 | life | — | — |
-| 77 | 2026-12-24T09:00 | q186 | A0-7s | 7 | philosophy | — | — |
-| 78 | 2026-12-24T14:00 | q144 | A0-7s | 7 | life | — | — |
-| 79 | 2026-12-24T20:00 | q115 | A0-7s | 7 | work | — | — |
-| 80 | 2026-12-25T09:00 | q074 | A0-7s | 7 | tech | — | — |
-| 81 | 2026-12-25T14:00 | q003 | A0-7s | 7 | life | — | — |
-| 82 | 2026-12-25T20:00 | q034 | A0-7s | 7 | work | — | — |
+| 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | — | — |
+| 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | — | — |
+| 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | — | — |
+| 63 | 2026-12-19T14:00 | v3-p02 | other-v3_poster_carousel | — | life | — | — |
+| 64 | 2026-12-19T20:00 | v3-cv01 | other-v3_conspiracy_voice | 9.6 | work | — | — |
+| 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | — | — |
+| 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | — | — |
+| 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | — | — |
+| 68 | 2026-12-21T09:00 | v3-d05 | other-v3_dictionary | 8.2 | tech | — | — |
+| 69 | 2026-12-21T14:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
+| 70 | 2026-12-21T20:00 | v3-p04 | other-v3_poster_carousel | — | life | — | — |
+| 71 | 2026-12-22T09:00 | v3-cv02 | other-v3_conspiracy_voice | 9.6 | life | — | — |
+| 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | — | — |
+| 73 | 2026-12-22T20:00 | v3-cm05 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 74 | 2026-12-23T09:00 | q209 | other-v3_video_reel | 9.2 | life | — | — |
+| 75 | 2026-12-23T14:00 | v3-d06 | other-v3_dictionary | 8.2 | tech | — | — |
+| 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
+| 77 | 2026-12-24T09:00 | v3-p08 | other-v3_poster_carousel | — | tech | — | — |
+| 78 | 2026-12-24T14:00 | v3-cv04 | other-v3_conspiracy_voice | 9.6 | work | — | — |
+| 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | — | — |
+| 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | — | — |
+| 82 | 2026-12-25T20:00 | v3-d08 | other-v3_dictionary | 8.2 | tech | — | — |
 
 ## Decisions (automatic kill rule, tools/stats.py)
 
@@ -85,7 +85,3 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
-
-## Controlled tests
-
-- **rerun_test** — seq 58, 2026-12-17T20:00 IST, q116 "A free pizza is how a company says thank you without saying 'raise'." re-posted as a v3 video_reel (hook: POV: the office ordered pizza.). Baseline: seq 42, 2026-12-12T14:00 IST, still card, 117 plays. Compare at Thursday's scorecard. Replaced v3-ca05 (coded animation) in that slot.

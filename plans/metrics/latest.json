@@ -1,19 +1,97 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T12:31+05:30",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T12:39+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 56,
-  "posts_fetched": 50,
+  "media_count": 59,
+  "posts_fetched": 53,
   "account_insights": {
    "profile_views": 0,
    "website_clicks": 0,
    "accounts_engaged": 0,
-   "reach": 130,
+   "reach": 126,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "17971015407247898",
+    "permalink": "https://www.instagram.com/reel/Dg6gFOwBBdm/",
+    "timestamp": "2026-12-14T03:35:59+0000",
+    "type": "REELS",
+    "line": "Not all who wander are lost. Some just left their phone charger at home.",
+    "seq": 47,
+    "qid": "q048",
+    "format": "still_reel",
+    "planned": "2026-12-14T09:00",
+    "variant": "A0-7s",
+    "seconds": 7,
+    "theme": "work",
+    "plays": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 0.0,
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
+   },
+   {
+    "ig_id": "17974091324973598",
+    "permalink": "https://www.instagram.com/reel/Dg5G0CSuSp6/",
+    "timestamp": "2026-12-13T14:35:56+0000",
+    "type": "REELS",
+    "line": "Nobody reads the terms and conditions. The terms were counting on it.",
+    "seq": 46,
+    "qid": "q101",
+    "format": "still_reel",
+    "planned": "2026-12-13T20:00",
+    "variant": "A0-7s",
+    "seconds": 7,
+    "theme": "life",
+    "plays": 5,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 1.07,
+    "error": null,
+    "plays_raw": 5,
+    "plays_max": 5
+   },
+   {
+    "ig_id": "18084310994398013",
+    "permalink": "https://www.instagram.com/reel/Dg4dnt7hTIY/",
+    "timestamp": "2026-12-13T08:35:59+0000",
+    "type": "REELS",
+    "line": "'Exciting opportunity' means the last person left. Quickly.",
+    "seq": 45,
+    "qid": "q077",
+    "format": "still_reel",
+    "planned": "2026-12-13T14:00",
+    "variant": "A0-7s",
+    "seconds": 7,
+    "theme": "work",
+    "plays": 4,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 1.52,
+    "error": null,
+    "plays_raw": 4,
+    "plays_max": 4
+   },
    {
     "ig_id": "17922396441552552",
     "permalink": "https://www.instagram.com/reel/Dg37SPQJotR/",
@@ -1378,44 +1456,86 @@
  },
  "youtube": {
   "subscribers": 2,
-  "channel_views": 3433,
-  "videos": 36,
+  "channel_views": 3532,
+  "videos": 38,
   "shorts": [
+   {
+    "id": "wGLYSfsZLvI",
+    "url": "https://youtube.com/shorts/wGLYSfsZLvI",
+    "title": "The news is just anxiety with a logo.",
+    "published": "2026-12-14T03:36:38Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-14T09:00",
+    "qid": "q092",
+    "format": "voice_reel"
+   },
+   {
+    "id": "k_CR1-vWIqs",
+    "url": "https://youtube.com/shorts/k_CR1-vWIqs",
+    "title": "Spend a bit more for free delivery. Congratulations, you've saved by spending.",
+    "published": "2026-12-13T14:36:42Z",
+    "views": 13,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-13T20:00",
+    "qid": "q205",
+    "format": "music_reel"
+   },
+   {
+    "id": "VWNE4FUklKk",
+    "url": "https://youtube.com/shorts/VWNE4FUklKk",
+    "title": "Your password must contain a capital, a number and a will to live.",
+    "published": "2026-12-13T08:36:50Z",
+    "views": 30,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-13T14:00",
+    "qid": "q131",
+    "format": "voice_reel"
+   },
    {
     "id": "uNCcWf0xAzo",
     "url": "https://youtube.com/shorts/uNCcWf0xAzo",
     "title": "'I'm fine,' said the phone, at 1%.",
     "published": "2026-12-13T03:36:24Z",
-    "views": 54,
+    "views": 50,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-13T09:00",
-    "qid": "q123"
+    "qid": "q123",
+    "format": "still_reel"
    },
    {
     "id": "H029CD-olhM",
     "url": "https://youtube.com/shorts/H029CD-olhM",
     "title": "The sky is the limit. Unless there's a layover.",
     "published": "2026-12-12T14:36:31Z",
-    "views": 8,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-12T20:00",
-    "qid": "q073"
+    "qid": "q073",
+    "format": "voice_reel"
    },
    {
     "id": "vlx6ZRwvZCM",
     "url": "https://youtube.com/shorts/vlx6ZRwvZCM",
     "title": "The new manager has a vision. It involves your weekend.",
     "published": "2026-12-12T08:36:36Z",
-    "views": 74,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-12T14:00",
-    "qid": "q111"
+    "qid": "q111",
+    "format": "still_reel"
    },
    {
     "id": "EIHntJrpaXo",
@@ -1427,7 +1547,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-12T09:00",
-    "qid": "q011"
+    "qid": "q011",
+    "format": "music_reel"
    },
    {
     "id": "9zvW5ruDjRk",
@@ -1439,7 +1560,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-11T20:00",
-    "qid": "q015"
+    "qid": "q015",
+    "format": "still_reel"
    },
    {
     "id": "MlmHG5h8hWU",
@@ -1451,19 +1573,21 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-11T14:00",
-    "qid": "q049"
+    "qid": "q049",
+    "format": "music_reel"
    },
    {
     "id": "a01L910QCVQ",
     "url": "https://youtube.com/shorts/a01L910QCVQ",
     "title": "Fortune favours the bold. The rest of us read the reviews first.",
     "published": "2026-12-11T03:36:51Z",
-    "views": 88,
+    "views": 87,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-11T09:00",
-    "qid": "q149"
+    "qid": "q149",
+    "format": "voice_reel"
    },
    {
     "id": "BtfPSd862Ac",
@@ -1475,19 +1599,21 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-10T20:00",
-    "qid": "q082"
+    "qid": "q082",
+    "format": "music_reel"
    },
    {
     "id": "Gfp0BfTyBbY",
     "url": "https://youtube.com/shorts/Gfp0BfTyBbY",
     "title": "A side hustle is a second job that came with a motivational quote.",
     "published": "2026-12-10T08:36:57Z",
-    "views": 7,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-10T14:00",
-    "qid": "q096"
+    "qid": "q096",
+    "format": "voice_reel"
    },
    {
     "id": "v4GkSf9nbdM",
@@ -1499,7 +1625,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-10T09:00",
-    "qid": "q061"
+    "qid": "q061",
+    "format": "still_reel"
    },
    {
     "id": "2IYj7mqaG74",
@@ -1511,7 +1638,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-09T20:00",
-    "qid": "q181"
+    "qid": "q181",
+    "format": "voice_reel"
    },
    {
     "id": "adUunLfhu5Q",
@@ -1523,7 +1651,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-09T14:00",
-    "qid": "q024"
+    "qid": "q024",
+    "format": "still_reel"
    },
    {
     "id": "RDo2zAm0Jug",
@@ -1535,7 +1664,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-09T09:00",
-    "qid": "q085"
+    "qid": "q085",
+    "format": "music_reel"
    },
    {
     "id": "6dvWw0KQty0",
@@ -1547,19 +1677,21 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-08T20:00",
-    "qid": "q065"
+    "qid": "q065",
+    "format": "still_reel"
    },
    {
     "id": "XO8KI8prExI",
     "url": "https://youtube.com/shorts/XO8KI8prExI",
     "title": "'We value your privacy,' said the pop-up, covering the whole screen.",
     "published": "2026-12-08T08:37:24Z",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-08T14:00",
-    "qid": "q132"
+    "qid": "q132",
+    "format": "music_reel"
    },
    {
     "id": "b1nN4ysltKA",
@@ -1571,7 +1703,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-08T09:00",
-    "qid": "q173"
+    "qid": "q173",
+    "format": "voice_reel"
    },
    {
     "id": "y-lX5CJv4Vc",
@@ -1583,7 +1716,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-07T20:00",
-    "qid": "q178"
+    "qid": "q178",
+    "format": "music_reel"
    },
    {
     "id": "WpsyZQqqBak",
@@ -1595,7 +1729,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-07T14:00",
-    "qid": "q159"
+    "qid": "q159",
+    "format": "voice_reel"
    },
    {
     "id": "FOS5MZGvrUA",
@@ -1607,7 +1742,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-07T09:00",
-    "qid": "q187"
+    "qid": "q187",
+    "format": "still_reel"
    },
    {
     "id": "jFsoz6h4hQQ",
@@ -1619,7 +1755,8 @@
     "comments": 1,
     "privacy": "public",
     "slot": "2026-12-06T20:00",
-    "qid": "q177"
+    "qid": "q177",
+    "format": "voice_reel"
    },
    {
     "id": "IDl6GY3a5gw",
@@ -1631,7 +1768,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-06T14:00",
-    "qid": "q176"
+    "qid": "q176",
+    "format": "still_reel"
    },
    {
     "id": "xIA83-SdlnI",
@@ -1643,7 +1781,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-06T09:00",
-    "qid": "q170"
+    "qid": "q170",
+    "format": "music_reel"
    },
    {
     "id": "-cKvlE4YxKY",
@@ -1655,7 +1794,8 @@
     "comments": 1,
     "privacy": "public",
     "slot": "2026-12-05T20:00",
-    "qid": "q184"
+    "qid": "q184",
+    "format": "still_reel"
    },
    {
     "id": "ZgaJDj0uCls",
@@ -1667,7 +1807,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-05T14:00",
-    "qid": "q185"
+    "qid": "q185",
+    "format": "music_reel"
    },
    {
     "id": "DZMj-zZoK4M",
@@ -1679,7 +1820,8 @@
     "comments": 1,
     "privacy": "public",
     "slot": "2026-12-05T09:00",
-    "qid": "q129"
+    "qid": "q129",
+    "format": "voice_reel"
    },
    {
     "id": "ZH0kQa8_GZc",
@@ -1691,7 +1833,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-04T20:00",
-    "qid": "q130"
+    "qid": "q130",
+    "format": "music_reel"
    },
    {
     "id": "tRxHYKU9qzQ",
@@ -1703,7 +1846,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-04T14:00",
-    "qid": "q128"
+    "qid": "q128",
+    "format": "voice_reel"
    },
    {
     "id": "wvDbE2bWnH8",
@@ -1715,7 +1859,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-04T09:00",
-    "qid": "q125"
+    "qid": "q125",
+    "format": "still_reel"
    },
    {
     "id": "xePlzeEUroY",
@@ -1727,7 +1872,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-03T14:00",
-    "qid": "q008"
+    "qid": "q008",
+    "format": "still_reel"
    },
    {
     "id": "wOUA0r-cbWc",
@@ -1739,7 +1885,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-03T20:00",
-    "qid": "q032"
+    "qid": "q032",
+    "format": "voice_reel"
    },
    {
     "id": "7w4KXgq7mZ0",
@@ -1751,7 +1898,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-03T09:00",
-    "qid": "q083"
+    "qid": "q083",
+    "format": "music_reel"
    },
    {
     "id": "tIQGfKmfg6A",
@@ -1763,7 +1911,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-02T14:00",
-    "qid": "q047"
+    "qid": "q047",
+    "format": "music_reel"
    },
    {
     "id": "U3CIL5mloC4",
@@ -1775,7 +1924,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-02T09:00",
-    "qid": "q090"
+    "qid": "q090",
+    "format": "voice_reel"
    },
    {
     "id": "alS-Y1jI5l8",
@@ -1787,7 +1937,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-01T20:00",
-    "qid": "q043"
+    "qid": "q043",
+    "format": "music_reel"
    },
    {
     "id": "H00arcLY5PQ",
@@ -1799,7 +1950,8 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-01T14:00",
-    "qid": "q038"
+    "qid": "q038",
+    "format": "voice_reel"
    },
    {
     "id": "E_GqW6nMfLs",
@@ -1811,12 +1963,13 @@
     "comments": 0,
     "privacy": "public",
     "slot": "2026-11-28T21:50",
-    "qid": "q019"
+    "qid": "q019",
+    "format": "voice_reel"
    }
   ]
  },
  "gaps": [
-  "Instagram /media returned 50 items; account media_count is 56 (0 open stories not included in /media)",
+  "Instagram /media returned 53 items; account media_count is 59 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays",
   "YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the Analytics API is off): YouTube reports failed (403): { \"error\": { \"code\": 403, \"message\": \"YouTube Analytics API has not been used in project 513127741436 before or it is disabled. En"
@@ -1829,17 +1982,17 @@
    "median_plays": 3,
    "median_avg_watch_s": 2.02,
    "median_shares": 0,
-   "still_median_plays": 4.5,
+   "still_median_plays": 6,
    "status": "killed"
   },
   {
    "variant": "A0-7s",
    "seconds": 7,
-   "n": 9,
-   "median_plays": 9,
-   "median_avg_watch_s": 1.87,
-   "median_shares": 0,
-   "still_median_plays": 4.5,
+   "n": 12,
+   "median_plays": 9.0,
+   "median_avg_watch_s": 1.93,
+   "median_shares": 0.0,
+   "still_median_plays": 6,
    "status": "control"
   },
   {
@@ -1849,7 +2002,7 @@
    "median_plays": 3.0,
    "median_avg_watch_s": 1.73,
    "median_shares": 0.0,
-   "still_median_plays": 4.5,
+   "still_median_plays": 6,
    "status": "killed"
   }
  ],
