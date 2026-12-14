@@ -1105,18 +1105,26 @@
     },
     {
       "seq": 58,
-      "qid": "q103",
+      "qid": "q116",
       "planned": "2026-12-17T20:00",
-      "format": "still_reel",
+      "format": "v3_video_reel",
       "status": "queued",
       "posted_at": null,
       "ig_id": null,
-      "variant": "A0-7s",
-      "seconds": 7,
-      "theme": "life",
-      "text": "Traffic is just everyone agreeing to be late together.",
+      "variant": "rerun_test",
+      "seconds": 9.2,
+      "theme": "work",
+      "text": "A free pizza is how a company says thank you without saying 'raise'.",
       "h24": null,
-      "h72": null
+      "h72": null,
+      "tag": "rerun_test",
+      "rerun_of": {
+        "seq": 42,
+        "qid": "q116",
+        "format": "still_reel",
+        "planned": "2026-12-12T14:00",
+        "plays": 117
+      }
     },
     {
       "seq": 59,
@@ -1514,6 +1522,28 @@
         "slots_switched_to_control": [
           "14:00"
         ]
+      }
+    }
+  ],
+  "controlled_tests": [
+    {
+      "tag": "rerun_test",
+      "seq": 58,
+      "planned": "2026-12-17T20:00",
+      "qid": "q116",
+      "format": "v3_video_reel",
+      "line": "A free pizza is how a company says thank you without saying 'raise'.",
+      "hook": "POV: the office ordered pizza.",
+      "baseline": {
+        "seq": 42,
+        "planned": "2026-12-12T14:00",
+        "format": "still_reel",
+        "plays": 117
+      },
+      "compare": "Thursday scorecard: rerun plays (24h/72h) vs original 117 plays, to tell whether IG reach or the lines limit growth.",
+      "replaced": {
+        "qid": "v3-ca05",
+        "format": "v3_coded_animation"
       }
     }
   ]

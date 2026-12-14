@@ -100,6 +100,18 @@
    "setup": "Protect your peace.",
    "punch": "It has no calendar access.",
    "caption": "Your peace has been moved to Thursday."
+  },
+  {
+   "id": "vr11",
+   "qid": "q116",
+   "theme": "work",
+   "clip": "sunset",
+   "manual_only": true,
+   "hook": "POV: the office ordered pizza.",
+   "setup": "A free pizza is how a company says thank you",
+   "punch": "without saying 'raise'.",
+   "caption": "The raise is still being looked into. By the pizza.",
+   "note": "rerun_test: controlled re-post of IG winner q116 (117 plays as still card, 12 Dec 14:00) in v3 video_reel, IG 17 Dec 20:00. Never auto-picked."
   }
  ]
 }

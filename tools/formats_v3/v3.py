@@ -104,7 +104,8 @@ def lines_used(platform: str) -> set[str]:
     return ids
 
 def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict:
-    items = bank(fmt); uses = usage() + list(extra); t = parse_key(key)
+    items = [x for x in bank(fmt) if not x.get("manual_only")]   # manual_only items (e.g. rerun tests) are placed by hand only
+    uses = usage() + list(extra); t = parse_key(key)
     other = "ig" if platform == "yt" else "yt"
     def near_other(iid):
         for u in uses:

@@ -53,7 +53,7 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 55 | 2026-12-16T20:00 | q099 | A0-7s | 7 | tech | — | — |
 | 56 | 2026-12-17T09:00 | q046 | A0-7s | 7 | life | — | — |
 | 57 | 2026-12-17T14:00 | q167 | A0-7s | 7 | philosophy | — | — |
-| 58 | 2026-12-17T20:00 | q103 | A0-7s | 7 | life | — | — |
+| 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | — | — |
 | 59 | 2026-12-18T09:00 | q084 | A0-7s | 7 | life | — | — |
 | 60 | 2026-12-18T14:00 | q153 | A0-7s | 7 | life | — | — |
 | 61 | 2026-12-18T20:00 | q168 | A0-7s | 7 | philosophy | — | — |
@@ -85,3 +85,7 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
+
+## Controlled tests
+
+- **rerun_test** — seq 58, 2026-12-17T20:00 IST, q116 "A free pizza is how a company says thank you without saying 'raise'." re-posted as a v3 video_reel (hook: POV: the office ordered pizza.). Baseline: seq 42, 2026-12-12T14:00 IST, still card, 117 plays. Compare at Thursday's scorecard. Replaced v3-ca05 (coded animation) in that slot.

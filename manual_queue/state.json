@@ -2077,45 +2077,55 @@
     },
     {
       "seq": 58,
-      "qid": "v3-ca05",
-      "format": "v3_coded_animation",
+      "qid": "q116",
+      "format": "v3_video_reel",
       "kind": "reel",
-      "folder": "058_v3-ca05",
+      "folder": "058_q116",
       "planned": "2026-12-17T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "My early night",
-      "caption_chars": 216,
+      "text": "A free pizza is how a company says thank you without saying 'raise'.",
+      "caption_chars": 291,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "coded_animation",
-        "item": "ca05"
+        "format": "video_reel",
+        "item": "vr11"
       },
       "audio": {
         "mode": "v3",
-        "file": "music/sad_trio.mp3",
-        "track": "Sad Trio",
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.0
+        "seconds": 9.2
       },
       "experiment": {
-        "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "variant": "rerun_test",
+        "seconds": 9.2,
         "slot": "20:00",
-        "format": "v3_coded_animation",
+        "format": "v3_video_reel",
         "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "hook": "pov-situation-frame1",
+        "theme": "work",
+        "tag": "rerun_test"
+      },
+      "rerun_test": {
+        "original_seq": 42,
+        "original_qid": "q116",
+        "original_format": "still_reel",
+        "original_planned": "2026-12-12T14:00",
+        "original_ig": "https://www.instagram.com/reel/Dg141DRAd9z/",
+        "baseline_plays": 117,
+        "purpose": "controlled test: same winning line, new v3 video_reel format; compare plays vs 117 at Thursday scorecard"
       },
       "replaced": {
-        "qid": "v3-ca03",
+        "qid": "v3-ca05",
         "format": "v3_coded_animation",
-        "folder": "058_v3-ca03"
+        "folder": "058_v3-ca05"
       }
     },
     {
