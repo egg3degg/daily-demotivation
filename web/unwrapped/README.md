@@ -2,7 +2,7 @@
 
 A free, shareable web toy for Daily Dose of Demotivation (@the.daily.demotivation). It's a deadpan, generic "year in review" parody and the first merged version of "Demotivate Me".
 
-**Live:** https://ddd-unwrapped.shambhala-casting.workers.dev (Cloudflare Worker `ddd-unwrapped`, free plan, workers.dev, no DNS)
+**Live:** https://demotivation.shaolinpanda.com/unwrapped/ (static files on GitHub Pages, repo egg3degg/daily-demotivation-store, `unwrapped/`). The earlier workers.dev URL is disabled.
 
 ## What it does
 - Optional first name plus 4 multiple-choice answers (days, phone habit, gym status, January resolution).
