@@ -1634,10 +1634,10 @@
       "kind": "reel",
       "folder": "047_q048",
       "planned": "2026-12-14T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg6gFOwBBdm/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-14T09:06:07+05:30",
       "text": "Not all who wander are lost. Some just left their phone charger at home.",
       "caption_chars": 314,
       "files": [
@@ -1659,7 +1659,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "17971015407247898"
     },
     {
       "seq": 48,
