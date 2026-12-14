@@ -82,7 +82,8 @@
   "q205",
   "q048",
   "q092",
-  "q114"
+  "q114",
+  "q105"
  ],
  "history": [
   {
@@ -668,6 +669,11 @@
    "slot": "manual-ig-fb:2026-12-14T14:00",
    "ig": "https://www.instagram.com/reel/Dg7CaclJ6MV/",
    "fb": null
+  },
+  {
+   "id": "q105",
+   "kind": "reel",
+   "slot": "2026-12-14T14:00"
   }
  ],
  "reel_audio": [
@@ -1245,6 +1251,12 @@
    "file": "music/impact_prelude.mp3",
    "sfx": [],
    "format": "still_reel"
+  },
+  {
+   "slot": "2026-12-14T14:00",
+   "mode": "music_only",
+   "file": "music/monkeys_spinning_monkeys.mp3",
+   "sfx": []
   }
  ]
 }
