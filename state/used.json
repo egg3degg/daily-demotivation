@@ -84,7 +84,8 @@
   "q092",
   "q114",
   "q105",
-  "v3-p01"
+  "v3-p01",
+  "q190"
  ],
  "history": [
   {
@@ -683,6 +684,13 @@
    "slot": "manual-ig-fb:2026-12-14T20:00",
    "ig": "https://www.instagram.com/p/Dg7rpTclVQV/",
    "fb": null
+  },
+  {
+   "id": "q190",
+   "kind": "reel",
+   "slot": "2026-12-14T20:00",
+   "format": "v3_video_reel",
+   "v3_item": "vr02"
   }
  ],
  "reel_audio": [
@@ -1265,6 +1273,12 @@
    "slot": "2026-12-14T14:00",
    "mode": "music_only",
    "file": "music/monkeys_spinning_monkeys.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-14T20:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_3.mp3",
    "sfx": []
   }
  ]
