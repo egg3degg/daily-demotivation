@@ -83,7 +83,8 @@
   "q048",
   "q092",
   "q114",
-  "q105"
+  "q105",
+  "v3-p01"
  ],
  "history": [
   {
@@ -674,6 +675,14 @@
    "id": "q105",
    "kind": "reel",
    "slot": "2026-12-14T14:00"
+  },
+  {
+   "id": "v3-p01",
+   "kind": "carousel",
+   "format": "v3_poster_carousel",
+   "slot": "manual-ig-fb:2026-12-14T20:00",
+   "ig": "https://www.instagram.com/p/Dg7rpTclVQV/",
+   "fb": null
   }
  ],
  "reel_audio": [

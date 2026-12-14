@@ -1704,10 +1704,10 @@
       "kind": "carousel",
       "folder": "049_v3-p01",
       "planned": "2026-12-14T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/Dg7rpTclVQV/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-14T20:06:01+05:30",
       "text": "Promotion: Welcome to the top. There's a meeting at nine.",
       "caption_chars": 174,
       "files": [
@@ -1734,7 +1734,8 @@
         "qid": "v3-p02",
         "format": "v3_poster_carousel",
         "folder": "049_v3-p02"
-      }
+      },
+      "ig_id": "17919273015509003"
     },
     {
       "seq": 50,
