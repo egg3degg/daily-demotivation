@@ -1669,10 +1669,10 @@
       "kind": "reel",
       "folder": "048_q114",
       "planned": "2026-12-14T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg7CaclJ6MV/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-14T14:06:04+05:30",
       "text": "Alarm set for 6 AM by a much more optimistic person.",
       "caption_chars": 287,
       "files": [
@@ -1694,7 +1694,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "ig_id": "18350048734259150"
     },
     {
       "seq": 49,
