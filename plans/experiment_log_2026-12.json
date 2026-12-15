@@ -841,7 +841,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-12T14:27:06+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:08+05:30"
+      }
     },
     {
       "seq": 40,
@@ -866,7 +876,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-13T12:32:47+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 5,
+        "reach": 4,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.98,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:09+05:30"
+      }
     },
     {
       "seq": 41,
@@ -891,7 +911,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-13T12:32:47+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 8,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.419,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:09+05:30"
+      }
     },
     {
       "seq": 42,
@@ -916,7 +946,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-14T12:41:15+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 117,
+        "reach": 102,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.748,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:10+05:30"
+      }
     },
     {
       "seq": 43,
@@ -980,7 +1020,17 @@
       "seconds": 7,
       "theme": "work",
       "text": "'Exciting opportunity' means the last person left. Quickly.",
-      "h24": null,
+      "h24": {
+        "plays": 4,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.522,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:11+05:30"
+      },
       "h72": null
     },
     {
@@ -995,7 +1045,17 @@
       "seconds": 7,
       "theme": "life",
       "text": "Nobody reads the terms and conditions. The terms were counting on it.",
-      "h24": null,
+      "h24": {
+        "plays": 5,
+        "reach": 4,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.066,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:11+05:30"
+      },
       "h72": null
     },
     {
@@ -1010,7 +1070,17 @@
       "seconds": 7,
       "theme": "work",
       "text": "Not all who wander are lost. Some just left their phone charger at home.",
-      "h24": null,
+      "h24": {
+        "plays": 24,
+        "reach": 23,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.463,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:12+05:30"
+      },
       "h72": null
     },
     {
@@ -1018,14 +1088,24 @@
       "qid": "q114",
       "planned": "2026-12-14T14:00",
       "format": "still_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-14T14:06:04+05:30",
+      "ig_id": "18350048734259150",
       "variant": "A0-7s",
       "seconds": 7,
       "theme": "work",
       "text": "Alarm set for 6 AM by a much more optimistic person.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.712,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-15T18:58:13+05:30"
+      },
       "h72": null
     },
     {
@@ -1033,9 +1113,9 @@
       "qid": "v3-p01",
       "planned": "2026-12-14T20:00",
       "format": "v3_poster_carousel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-14T20:06:01+05:30",
+      "ig_id": "17919273015509003",
       "variant": "other-v3_poster_carousel",
       "seconds": null,
       "theme": "work",
@@ -1048,9 +1128,9 @@
       "qid": "v3-cv03",
       "planned": "2026-12-15T09:00",
       "format": "v3_conspiracy_voice",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-15T09:06:14+05:30",
+      "ig_id": "18134371135865175",
       "variant": "other-v3_conspiracy_voice",
       "seconds": 9.6,
       "theme": "tech",
@@ -1063,9 +1143,9 @@
       "qid": "v3-ca02",
       "planned": "2026-12-15T14:00",
       "format": "v3_coded_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-15T14:06:15+05:30",
+      "ig_id": "18109295822533183",
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "life",
