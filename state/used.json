@@ -87,7 +87,8 @@
   "v3-p01",
   "q190",
   "v3-cv03",
-  "v3-d03"
+  "v3-d03",
+  "v3-ca02"
  ],
  "history": [
   {
@@ -708,6 +709,14 @@
    "slot": "2026-12-15T09:00",
    "format": "v3_dictionary",
    "v3_item": "d03"
+  },
+  {
+   "id": "v3-ca02",
+   "kind": "reel",
+   "format": "v3_coded_animation",
+   "slot": "manual-ig-fb:2026-12-15T14:00",
+   "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1310,6 +1319,13 @@
    "mode": "v3",
    "file": "music/gymnopedie_no_3.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-15T14:00",
+   "mode": "v3",
+   "file": "music/lobby_time.mp3",
+   "sfx": [],
+   "format": "v3_coded_animation"
   }
  ]
 }

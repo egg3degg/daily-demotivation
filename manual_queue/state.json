@@ -1788,10 +1788,10 @@
       "kind": "reel",
       "folder": "051_v3-ca02",
       "planned": "2026-12-15T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-15T14:06:15+05:30",
       "text": "Loading motivation\u2026 Update required.",
       "caption_chars": 210,
       "files": [
@@ -1822,7 +1822,8 @@
       "v3": {
         "format": "coded_animation",
         "item": "ca02"
-      }
+      },
+      "ig_id": "18109295822533183"
     },
     {
       "seq": 52,
