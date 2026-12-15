@@ -281,5 +281,16 @@
   },
   "yt": "t3XEVJ7F3ck",
   "done": true
+ },
+ "2026-12-15T20:00": {
+  "item": "v3-p02",
+  "kind": "reel",
+  "format": "poster_carousel",
+  "v3": {
+   "format": "poster_carousel",
+   "item": "p02"
+  },
+  "yt": "mlO4ju4mefw",
+  "done": true
  }
 }
