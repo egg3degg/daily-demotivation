@@ -270,5 +270,16 @@
   },
   "yt": "LfKRm3tPp4s",
   "done": true
+ },
+ "2026-12-15T14:00": {
+  "item": "v3-ct01",
+  "kind": "reel",
+  "format": "corporate_translator",
+  "v3": {
+   "format": "corporate_translator",
+   "item": "ct01"
+  },
+  "yt": "t3XEVJ7F3ck",
+  "done": true
  }
 }
