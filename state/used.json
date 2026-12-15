@@ -89,7 +89,8 @@
   "v3-cv03",
   "v3-d03",
   "v3-ca02",
-  "v3-ct01"
+  "v3-ct01",
+  "v3-cm02"
  ],
  "history": [
   {
@@ -725,6 +726,14 @@
    "slot": "2026-12-15T14:00",
    "format": "v3_corporate_translator",
    "v3_item": "ct01"
+  },
+  {
+   "id": "v3-cm02",
+   "kind": "reel",
+   "format": "v3_chat_mockup",
+   "slot": "manual-ig-fb:2026-12-15T20:00",
+   "ig": "https://www.instagram.com/reel/Dg-QZephpIU/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1340,6 +1349,13 @@
    "mode": "v3",
    "file": "music/local_forecast_elevator.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-15T20:00",
+   "mode": "v3",
+   "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "v3_chat_mockup"
   }
  ]
 }

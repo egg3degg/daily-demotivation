@@ -1832,10 +1832,10 @@
       "kind": "reel",
       "folder": "052_v3-cm02",
       "planned": "2026-12-15T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg-QZephpIU/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-15T20:06:03+05:30",
       "text": "Texts From Future You: You're on lesson 2.",
       "caption_chars": 214,
       "files": [
@@ -1866,7 +1866,8 @@
       "v3": {
         "format": "chat_mockup",
         "item": "cm02"
-      }
+      },
+      "ig_id": "18662499229011796"
     },
     {
       "seq": 53,
