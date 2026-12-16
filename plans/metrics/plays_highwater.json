@@ -434,7 +434,7 @@
   "qid": "q114"
  },
  "17977925895180312": {
-  "plays_max": 13,
+  "plays_max": 14,
   "line": "The sequel is already in your recommendations.",
   "permalink": "https://www.instagram.com/reel/Dg_prdlgxKQ/",
   "timestamp": "2026-12-16T03:36:05+0000",
@@ -446,5 +446,19 @@
   "permalink": "https://www.instagram.com/reel/Dg-QZephpIU/",
   "timestamp": "2026-12-15T14:35:54+0000",
   "qid": "v3-cm02"
+ },
+ "18133037320920758": {
+  "plays_max": 47,
+  "line": "The welcome lunch is next month. Probably.",
+  "permalink": "https://www.instagram.com/reel/DhA1M8sh2nO/",
+  "timestamp": "2026-12-16T14:36:00+0000",
+  "qid": "v3-ct03"
+ },
+ "18351211576262119": {
+  "plays_max": 2,
+  "line": "It's lovely there. We hear.",
+  "permalink": "https://www.instagram.com/reel/DhAL_zvCL22/",
+  "timestamp": "2026-12-16T08:35:55+0000",
+  "qid": "v3-d02"
  }
 }

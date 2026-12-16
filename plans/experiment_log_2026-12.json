@@ -1051,7 +1051,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-15T18:58:11+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 4,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.522,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-17T05:01:36+05:30"
+      }
     },
     {
       "seq": 46,
@@ -1076,7 +1086,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-15T18:58:11+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 5,
+        "reach": 4,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.066,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-17T05:01:37+05:30"
+      }
     },
     {
       "seq": 47,
@@ -1190,7 +1210,17 @@
       "seconds": 9.2,
       "theme": "life",
       "text": "Loading motivation\u2026 Update required.",
-      "h24": null,
+      "h24": {
+        "plays": 31,
+        "reach": 24,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 4.287,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-17T05:01:38+05:30"
+      },
       "h72": null
     },
     {
@@ -1205,7 +1235,17 @@
       "seconds": 8.1,
       "theme": "life",
       "text": "Texts From Future You: You're on lesson 2.",
-      "h24": null,
+      "h24": {
+        "plays": 11,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.533,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-17T05:01:39+05:30"
+      },
       "h72": null
     },
     {
@@ -1228,9 +1268,9 @@
       "qid": "v3-d02",
       "planned": "2026-12-16T14:00",
       "format": "v3_dictionary",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-16T14:06:02+05:30",
+      "ig_id": "18351211576262119",
       "variant": "other-v3_dictionary",
       "seconds": 8.2,
       "theme": "work",
@@ -1243,9 +1283,9 @@
       "qid": "v3-ct03",
       "planned": "2026-12-16T20:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-16T20:06:12+05:30",
+      "ig_id": "18133037320920758",
       "variant": "other-v3_corporate_translator",
       "seconds": 15.7,
       "theme": "work",

@@ -40,14 +40,14 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 42 | 2026-12-12T14:00 | q116 | A0-7s | 7 | work | 117 / 2.7s / 0 / — | 117 / 2.7s / 0 / — |
 | 43 | 2026-12-12T20:00 | q169 | A0-7s | 7 | philosophy | 7 / 3.2s / 0 / — | 7 / 3.2s / 0 / — |
 | 44 | 2026-12-13T09:00 | q165 | A0-7s | 7 | philosophy | 19 / 1.5s / 0 / — | 19 / 1.5s / 0 / — |
-| 45 | 2026-12-13T14:00 | q077 | A0-7s | 7 | work | 4 / 1.5s / 0 / — | — |
-| 46 | 2026-12-13T20:00 | q101 | A0-7s | 7 | life | 5 / 1.1s / 0 / — | — |
+| 45 | 2026-12-13T14:00 | q077 | A0-7s | 7 | work | 4 / 1.5s / 0 / — | 4 / 1.5s / 0 / — |
+| 46 | 2026-12-13T20:00 | q101 | A0-7s | 7 | life | 5 / 1.1s / 0 / — | 5 / 1.1s / 0 / — |
 | 47 | 2026-12-14T09:00 | q048 | A0-7s | 7 | work | 24 / 1.5s / 0 / — | — |
 | 48 | 2026-12-14T14:00 | q114 | A0-7s | 7 | work | 1 / 0.7s / 0 / — | — |
 | 49 | 2026-12-14T20:00 | v3-p01 | other-v3_poster_carousel | — | work | 0 / — / 0 / 0 | — |
 | 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | 1 / 0.8s / 0 / — | — |
-| 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | — | — |
-| 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | 31 / 4.3s / 0 / — | — |
+| 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | 11 / 2.5s / 0 / — | — |
 | 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | — | — |
 | 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | — | — |
 | 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
