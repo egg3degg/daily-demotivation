@@ -95,7 +95,8 @@
   "v3-cv02",
   "q195",
   "v3-d02",
-  "v3-ca01"
+  "v3-ca01",
+  "v3-ct03"
  ],
  "history": [
   {
@@ -776,6 +777,14 @@
    "slot": "2026-12-16T14:00",
    "format": "v3_coded_animation",
    "v3_item": "ca01"
+  },
+  {
+   "id": "v3-ct03",
+   "kind": "reel",
+   "format": "v3_corporate_translator",
+   "slot": "manual-ig-fb:2026-12-16T20:00",
+   "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1430,6 +1439,13 @@
    "mode": "v3",
    "file": "music/sad_trio.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-16T20:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [],
+   "format": "v3_corporate_translator"
   }
  ]
 }

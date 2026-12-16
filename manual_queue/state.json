@@ -1964,10 +1964,10 @@
       "kind": "reel",
       "folder": "055_v3-ct03",
       "planned": "2026-12-16T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-16T20:06:12+05:30",
       "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
       "caption_chars": 248,
       "files": [
@@ -1998,7 +1998,8 @@
       "v3": {
         "format": "corporate_translator",
         "item": "ct03"
-      }
+      },
+      "ig_id": "18133037320920758"
     },
     {
       "seq": 56,
