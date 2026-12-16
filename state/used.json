@@ -96,7 +96,8 @@
   "q195",
   "v3-d02",
   "v3-ca01",
-  "v3-ct03"
+  "v3-ct03",
+  "v3-cm01"
  ],
  "history": [
   {
@@ -785,6 +786,13 @@
    "slot": "manual-ig-fb:2026-12-16T20:00",
    "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
    "fb": null
+  },
+  {
+   "id": "v3-cm01",
+   "kind": "reel",
+   "slot": "2026-12-16T20:00",
+   "format": "v3_chat_mockup",
+   "v3_item": "cm01"
   }
  ],
  "reel_audio": [
@@ -1446,6 +1454,12 @@
    "file": "music/local_forecast_elevator.mp3",
    "sfx": [],
    "format": "v3_corporate_translator"
+  },
+  {
+   "slot": "2026-12-16T20:00",
+   "mode": "v3",
+   "file": "music/airport_lounge.mp3",
+   "sfx": []
   }
  ]
 }
