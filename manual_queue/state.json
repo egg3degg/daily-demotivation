@@ -1920,10 +1920,10 @@
       "kind": "reel",
       "folder": "054_v3-d02",
       "planned": "2026-12-16T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhAL_zvCL22/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-16T14:06:02+05:30",
       "text": "Inbox zero (noun): A place you visited once, on holiday, with the Wi-Fi off.",
       "caption_chars": 221,
       "files": [
@@ -1954,7 +1954,8 @@
         "qid": "v3-d03",
         "format": "v3_dictionary",
         "folder": "054_v3-d03"
-      }
+      },
+      "ig_id": "18351211576262119"
     },
     {
       "seq": 55,

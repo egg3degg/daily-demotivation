@@ -93,7 +93,8 @@
   "v3-cm02",
   "v3-p02",
   "v3-cv02",
-  "q195"
+  "q195",
+  "v3-d02"
  ],
  "history": [
   {
@@ -759,6 +760,14 @@
    "slot": "manual-ig-fb:2026-12-16T09:00",
    "ig": "https://www.instagram.com/reel/Dg_prdlgxKQ/",
    "fb": null
+  },
+  {
+   "id": "v3-d02",
+   "kind": "reel",
+   "format": "v3_dictionary",
+   "slot": "manual-ig-fb:2026-12-16T14:00",
+   "ig": "https://www.instagram.com/reel/DhAL_zvCL22/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1400,6 +1409,13 @@
    "file": "music/gymnopedie_no_1.mp3",
    "sfx": [],
    "format": "v3_video_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-16T14:00",
+   "mode": "v3",
+   "file": "music/airport_lounge.mp3",
+   "sfx": [],
+   "format": "v3_dictionary"
   }
  ]
 }
