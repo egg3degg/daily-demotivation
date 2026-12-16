@@ -94,7 +94,8 @@
   "v3-p02",
   "v3-cv02",
   "q195",
-  "v3-d02"
+  "v3-d02",
+  "v3-ca01"
  ],
  "history": [
   {
@@ -768,6 +769,13 @@
    "slot": "manual-ig-fb:2026-12-16T14:00",
    "ig": "https://www.instagram.com/reel/DhAL_zvCL22/",
    "fb": null
+  },
+  {
+   "id": "v3-ca01",
+   "kind": "reel",
+   "slot": "2026-12-16T14:00",
+   "format": "v3_coded_animation",
+   "v3_item": "ca01"
   }
  ],
  "reel_audio": [
@@ -1416,6 +1424,12 @@
    "file": "music/airport_lounge.mp3",
    "sfx": [],
    "format": "v3_dictionary"
+  },
+  {
+   "slot": "2026-12-16T14:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
+   "sfx": []
   }
  ]
 }
