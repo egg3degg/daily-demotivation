@@ -406,7 +406,7 @@
   "qid": "q077"
  },
  "18109295822533183": {
-  "plays_max": 30,
+  "plays_max": 31,
   "line": "Restarting since 2019.",
   "permalink": "https://www.instagram.com/reel/Dg9nOVDzE95/",
   "timestamp": "2026-12-15T08:36:08+0000",
@@ -432,5 +432,19 @@
   "permalink": "https://www.instagram.com/reel/Dg7CaclJ6MV/",
   "timestamp": "2026-12-14T08:35:58+0000",
   "qid": "q114"
+ },
+ "17977925895180312": {
+  "plays_max": 13,
+  "line": "The sequel is already in your recommendations.",
+  "permalink": "https://www.instagram.com/reel/Dg_prdlgxKQ/",
+  "timestamp": "2026-12-16T03:36:05+0000",
+  "qid": "q195"
+ },
+ "18662499229011796": {
+  "plays_max": 11,
+  "line": "The certificate is beautiful. Allegedly.",
+  "permalink": "https://www.instagram.com/reel/Dg-QZephpIU/",
+  "timestamp": "2026-12-15T14:35:54+0000",
+  "qid": "v3-cm02"
  }
 }

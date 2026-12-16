@@ -981,7 +981,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-14T12:41:16+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 7,
+        "reach": 6,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.196,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-16T13:39:12+05:30"
+      }
     },
     {
       "seq": 44,
@@ -1006,7 +1016,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-14T12:41:17+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 19,
+        "reach": 19,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.535,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-16T13:39:13+05:30"
+      }
     },
     {
       "seq": 45,
@@ -1120,7 +1140,17 @@
       "seconds": null,
       "theme": "work",
       "text": "Promotion: Welcome to the top. There's a meeting at nine.",
-      "h24": null,
+      "h24": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": null,
+        "follows": 0,
+        "profile_visits": 0,
+        "fetched_at": "2026-12-16T13:39:14+05:30"
+      },
       "h72": null
     },
     {
@@ -1135,7 +1165,17 @@
       "seconds": 9.6,
       "theme": "tech",
       "text": "They don't want you to know: Remind me later means now.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.792,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-16T13:39:15+05:30"
+      },
       "h72": null
     },
     {
@@ -1158,9 +1198,9 @@
       "qid": "v3-cm02",
       "planned": "2026-12-15T20:00",
       "format": "v3_chat_mockup",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-15T20:06:03+05:30",
+      "ig_id": "18662499229011796",
       "variant": "other-v3_chat_mockup",
       "seconds": 8.1,
       "theme": "life",
@@ -1173,9 +1213,9 @@
       "qid": "q195",
       "planned": "2026-12-16T09:00",
       "format": "v3_video_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-16T09:06:16+05:30",
+      "ig_id": "17977925895180312",
       "variant": "other-v3_video_reel",
       "seconds": 9.2,
       "theme": "life",
