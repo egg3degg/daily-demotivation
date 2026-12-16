@@ -91,7 +91,8 @@
   "v3-ca02",
   "v3-ct01",
   "v3-cm02",
-  "v3-p02"
+  "v3-p02",
+  "v3-cv02"
  ],
  "history": [
   {
@@ -742,6 +743,13 @@
    "slot": "2026-12-15T20:00",
    "format": "v3_poster_carousel",
    "v3_item": "p02"
+  },
+  {
+   "id": "v3-cv02",
+   "kind": "reel",
+   "slot": "2026-12-16T09:00",
+   "format": "v3_conspiracy_voice",
+   "v3_item": "cv02"
   }
  ],
  "reel_audio": [
@@ -1369,6 +1377,12 @@
    "slot": "2026-12-15T20:00",
    "mode": "v3",
    "file": "music/gymnopedie_no_1.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-16T09:00",
+   "mode": "v3",
+   "file": "music/volatile_reaction.mp3",
    "sfx": []
   }
  ]
