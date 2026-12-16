@@ -1876,10 +1876,10 @@
       "kind": "reel",
       "folder": "053_q195",
       "planned": "2026-12-16T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/Dg_prdlgxKQ/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-16T09:06:16+05:30",
       "text": "You finished the terrible film because you'd already lost an hour. Now you've lost two.",
       "caption_chars": 286,
       "files": [
@@ -1910,7 +1910,8 @@
       "v3": {
         "format": "video_reel",
         "item": "vr04"
-      }
+      },
+      "ig_id": "17977925895180312"
     },
     {
       "seq": 54,

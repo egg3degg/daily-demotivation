@@ -92,7 +92,8 @@
   "v3-ct01",
   "v3-cm02",
   "v3-p02",
-  "v3-cv02"
+  "v3-cv02",
+  "q195"
  ],
  "history": [
   {
@@ -750,6 +751,14 @@
    "slot": "2026-12-16T09:00",
    "format": "v3_conspiracy_voice",
    "v3_item": "cv02"
+  },
+  {
+   "id": "q195",
+   "kind": "reel",
+   "format": "v3_video_reel",
+   "slot": "manual-ig-fb:2026-12-16T09:00",
+   "ig": "https://www.instagram.com/reel/Dg_prdlgxKQ/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1384,6 +1393,13 @@
    "mode": "v3",
    "file": "music/volatile_reaction.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-16T09:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_1.mp3",
+   "sfx": [],
+   "format": "v3_video_reel"
   }
  ]
 }
