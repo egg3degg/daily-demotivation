@@ -1121,7 +1121,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-15T18:58:12+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 24,
+        "reach": 23,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.463,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-18T02:58:15+05:30"
+      }
     },
     {
       "seq": 48,
@@ -1146,7 +1156,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-15T18:58:13+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.712,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-18T02:58:16+05:30"
+      }
     },
     {
       "seq": 49,
@@ -1171,7 +1191,17 @@
         "profile_visits": 0,
         "fetched_at": "2026-12-16T13:39:14+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": null,
+        "follows": 0,
+        "profile_visits": 0,
+        "fetched_at": "2026-12-18T02:58:17+05:30"
+      }
     },
     {
       "seq": 50,
@@ -1260,7 +1290,17 @@
       "seconds": 9.2,
       "theme": "life",
       "text": "You finished the terrible film because you'd already lost an hour. Now you've lost two.",
-      "h24": null,
+      "h24": {
+        "plays": 14,
+        "reach": 12,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 4.697,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-18T02:58:18+05:30"
+      },
       "h72": null
     },
     {
@@ -1275,7 +1315,17 @@
       "seconds": 8.2,
       "theme": "work",
       "text": "Inbox zero (noun): A place you visited once, on holiday, with the Wi-Fi off.",
-      "h24": null,
+      "h24": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.295,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-18T02:58:18+05:30"
+      },
       "h72": null
     },
     {
@@ -1290,7 +1340,17 @@
       "seconds": 15.7,
       "theme": "work",
       "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
-      "h24": null,
+      "h24": {
+        "plays": 73,
+        "reach": 60,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 7.495,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-18T02:58:19+05:30"
+      },
       "h72": null
     },
     {
@@ -1298,9 +1358,9 @@
       "qid": "v3-p06",
       "planned": "2026-12-17T09:00",
       "format": "v3_poster_carousel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-17T09:06:10+05:30",
+      "ig_id": "18138041107742719",
       "variant": "other-v3_poster_carousel",
       "seconds": null,
       "theme": "life",
@@ -1313,9 +1373,9 @@
       "qid": "v3-cv05",
       "planned": "2026-12-17T14:00",
       "format": "v3_conspiracy_voice",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-17T14:06:11+05:30",
+      "ig_id": "18275982166305916",
       "variant": "other-v3_conspiracy_voice",
       "seconds": 9.6,
       "theme": "tech",
@@ -1328,9 +1388,9 @@
       "qid": "q116",
       "planned": "2026-12-17T20:00",
       "format": "v3_video_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-17T20:06:11+05:30",
+      "ig_id": "18114130352194286",
       "variant": "rerun_test",
       "seconds": 9.2,
       "theme": "work",

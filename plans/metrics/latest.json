@@ -1,19 +1,97 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T05:00+05:30",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T02:57+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 68,
-  "posts_fetched": 61,
+  "media_count": 72,
+  "posts_fetched": 64,
   "account_insights": {
    "profile_views": 0,
    "website_clicks": 0,
    "accounts_engaged": 0,
-   "reach": 84,
+   "reach": 72,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "18114130352194286",
+    "permalink": "https://www.instagram.com/reel/DhDaAVJPQ2z/",
+    "timestamp": "2026-12-17T14:36:04+0000",
+    "type": "REELS",
+    "line": "The raise is still being looked into. By the pizza.",
+    "seq": 58,
+    "qid": "q116",
+    "format": "v3_video_reel",
+    "planned": "2026-12-17T20:00",
+    "variant": "rerun_test",
+    "seconds": 9.2,
+    "theme": "work",
+    "plays": 7,
+    "reach": 10,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 2.46,
+    "error": null,
+    "plays_raw": 7,
+    "plays_max": 7
+   },
+   {
+    "ig_id": "18275982166305916",
+    "permalink": "https://www.instagram.com/reel/DhCwznGpQAl/",
+    "timestamp": "2026-12-17T08:36:03+0000",
+    "type": "REELS",
+    "line": "One of them was playing music. Somewhere.",
+    "seq": 57,
+    "qid": "v3-cv05",
+    "format": "v3_conspiracy_voice",
+    "planned": "2026-12-17T14:00",
+    "variant": "other-v3_conspiracy_voice",
+    "seconds": 9.6,
+    "theme": "tech",
+    "plays": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 0.0,
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
+   },
+   {
+    "ig_id": "18138041107742719",
+    "permalink": "https://www.instagram.com/p/DhCOgRzmk7U/",
+    "timestamp": "2026-12-17T03:36:05+0000",
+    "type": "FEED",
+    "line": "Tomorrow has been very busy lately.",
+    "seq": 56,
+    "qid": "v3-p06",
+    "format": "v3_poster_carousel",
+    "planned": "2026-12-17T09:00",
+    "variant": "other-v3_poster_carousel",
+    "seconds": null,
+    "theme": "life",
+    "plays": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "avg_watch_s": null,
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
+   },
    {
     "ig_id": "18133037320920758",
     "permalink": "https://www.instagram.com/reel/DhA1M8sh2nO/",
@@ -27,18 +105,18 @@
     "variant": "other-v3_corporate_translator",
     "seconds": 15.7,
     "theme": "work",
-    "plays": 47,
-    "reach": 38,
+    "plays": 73,
+    "reach": 60,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 8.04,
+    "avg_watch_s": 7.5,
     "error": null,
-    "plays_raw": 47,
-    "plays_max": 47
+    "plays_raw": 73,
+    "plays_max": 73
    },
    {
     "ig_id": "18351211576262119",
@@ -1664,15 +1742,54 @@
  },
  "youtube": {
   "subscribers": 2,
-  "channel_views": 3847,
-  "videos": 47,
+  "channel_views": 3920,
+  "videos": 50,
   "shorts": [
+   {
+    "id": "KJYzQX1gx74",
+    "url": "https://youtube.com/shorts/KJYzQX1gx74",
+    "title": "'Got a sec?' = Cancel your plans. #Shorts",
+    "published": "2026-12-17T14:36:44Z",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-17T20:00",
+    "qid": "v3-ct02",
+    "format": "v3_corporate_translator"
+   },
+   {
+    "id": "N_f-Zl8tkqY",
+    "url": "https://youtube.com/shorts/N_f-Zl8tkqY",
+    "title": "Deadline (noun): The exact moment the work begins. #Shorts",
+    "published": "2026-12-17T08:36:21Z",
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-17T14:00",
+    "qid": "v3-d01",
+    "format": "v3_dictionary"
+   },
+   {
+    "id": "qrGD6PxNG2Y",
+    "url": "https://youtube.com/shorts/qrGD6PxNG2Y",
+    "title": "You picked up your phone to check the time. Now you know what a stranger had for lunch. #Shorts",
+    "published": "2026-12-17T03:37:01Z",
+    "views": 54,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-17T09:00",
+    "qid": "q201",
+    "format": "v3_video_reel"
+   },
    {
     "id": "_qgXqHaxWfg",
     "url": "https://youtube.com/shorts/_qgXqHaxWfg",
     "title": "Texts From Future You: Same you. Better excuses. #Shorts",
     "published": "2026-12-16T14:36:34Z",
-    "views": 18,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -1704,7 +1821,10 @@
     "privacy": "public",
     "slot": "2026-12-16T09:00",
     "qid": "v3-cv02",
-    "format": "v3_conspiracy_voice"
+    "format": "v3_conspiracy_voice",
+    "an_views": 9,
+    "avg_view_s": 13,
+    "avg_view_pct": 139.5
    },
    {
     "id": "mlO4ju4mefw",
@@ -1717,7 +1837,10 @@
     "privacy": "public",
     "slot": "2026-12-15T20:00",
     "qid": "v3-p02",
-    "format": "v3_poster_carousel"
+    "format": "v3_poster_carousel",
+    "an_views": 234,
+    "avg_view_s": 76,
+    "avg_view_pct": 849.47
    },
    {
     "id": "t3XEVJ7F3ck",
@@ -1730,7 +1853,10 @@
     "privacy": "public",
     "slot": "2026-12-15T14:00",
     "qid": "v3-ct01",
-    "format": "v3_corporate_translator"
+    "format": "v3_corporate_translator",
+    "an_views": 9,
+    "avg_view_s": 11,
+    "avg_view_pct": 79.46
    },
    {
     "id": "LfKRm3tPp4s",
@@ -1743,7 +1869,10 @@
     "privacy": "public",
     "slot": "2026-12-15T09:00",
     "qid": "v3-d03",
-    "format": "v3_dictionary"
+    "format": "v3_dictionary",
+    "an_views": 2,
+    "avg_view_s": 0,
+    "avg_view_pct": 0
    },
    {
     "id": "LUMtHeK4SDg",
@@ -1769,7 +1898,10 @@
     "privacy": "public",
     "slot": "2026-12-14T14:00",
     "qid": "q105",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 53,
+    "avg_view_s": 8,
+    "avg_view_pct": 92.04
    },
    {
     "id": "wGLYSfsZLvI",
@@ -1782,7 +1914,10 @@
     "privacy": "public",
     "slot": "2026-12-14T09:00",
     "qid": "q092",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 4,
+    "avg_view_s": 0,
+    "avg_view_pct": 0
    },
    {
     "id": "k_CR1-vWIqs",
@@ -1795,7 +1930,10 @@
     "privacy": "public",
     "slot": "2026-12-13T20:00",
     "qid": "q205",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 14,
+    "avg_view_s": 8,
+    "avg_view_pct": 96.14
    },
    {
     "id": "VWNE4FUklKk",
@@ -1808,7 +1946,10 @@
     "privacy": "public",
     "slot": "2026-12-13T14:00",
     "qid": "q131",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 37,
+    "avg_view_s": 7,
+    "avg_view_pct": 69.25
    },
    {
     "id": "uNCcWf0xAzo",
@@ -1821,7 +1962,10 @@
     "privacy": "public",
     "slot": "2026-12-13T09:00",
     "qid": "q123",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 49,
+    "avg_view_s": 5,
+    "avg_view_pct": 73.13
    },
    {
     "id": "H029CD-olhM",
@@ -1834,7 +1978,10 @@
     "privacy": "public",
     "slot": "2026-12-12T20:00",
     "qid": "q073",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 7,
+    "avg_view_s": 5,
+    "avg_view_pct": 53.21
    },
    {
     "id": "vlx6ZRwvZCM",
@@ -1847,7 +1994,10 @@
     "privacy": "public",
     "slot": "2026-12-12T14:00",
     "qid": "q111",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 76,
+    "avg_view_s": 6,
+    "avg_view_pct": 77.68
    },
    {
     "id": "EIHntJrpaXo",
@@ -1860,7 +2010,10 @@
     "privacy": "public",
     "slot": "2026-12-12T09:00",
     "qid": "q011",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 21,
+    "avg_view_s": 18,
+    "avg_view_pct": 172.44
    },
    {
     "id": "9zvW5ruDjRk",
@@ -1873,7 +2026,10 @@
     "privacy": "public",
     "slot": "2026-12-11T20:00",
     "qid": "q015",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 97,
+    "avg_view_s": 8,
+    "avg_view_pct": 102.49
    },
    {
     "id": "MlmHG5h8hWU",
@@ -1886,7 +2042,10 @@
     "privacy": "public",
     "slot": "2026-12-11T14:00",
     "qid": "q049",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 97,
+    "avg_view_s": 8,
+    "avg_view_pct": 91.03
    },
    {
     "id": "a01L910QCVQ",
@@ -1899,7 +2058,10 @@
     "privacy": "public",
     "slot": "2026-12-11T09:00",
     "qid": "q149",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 87,
+    "avg_view_s": 8,
+    "avg_view_pct": 80.52
    },
    {
     "id": "BtfPSd862Ac",
@@ -1912,7 +2074,10 @@
     "privacy": "public",
     "slot": "2026-12-10T20:00",
     "qid": "q082",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 13,
+    "avg_view_s": 6,
+    "avg_view_pct": 69.13
    },
    {
     "id": "Gfp0BfTyBbY",
@@ -1925,20 +2090,26 @@
     "privacy": "public",
     "slot": "2026-12-10T14:00",
     "qid": "q096",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 5,
+    "avg_view_s": 5,
+    "avg_view_pct": 54.1
    },
    {
     "id": "v4GkSf9nbdM",
     "url": "https://youtube.com/shorts/v4GkSf9nbdM",
     "title": "Mistakes are proof you are trying. Repeat mistakes are proof you're committed.",
     "published": "2026-12-10T03:36:15Z",
-    "views": 99,
+    "views": 100,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-10T09:00",
     "qid": "q061",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 98,
+    "avg_view_s": 6,
+    "avg_view_pct": 101.2
    },
    {
     "id": "2IYj7mqaG74",
@@ -1951,7 +2122,10 @@
     "privacy": "public",
     "slot": "2026-12-09T20:00",
     "qid": "q181",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 8,
+    "avg_view_s": 9,
+    "avg_view_pct": 90
    },
    {
     "id": "adUunLfhu5Q",
@@ -1964,7 +2138,10 @@
     "privacy": "public",
     "slot": "2026-12-09T14:00",
     "qid": "q024",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 21,
+    "avg_view_s": 6,
+    "avg_view_pct": 65.17
    },
    {
     "id": "RDo2zAm0Jug",
@@ -1977,7 +2154,10 @@
     "privacy": "public",
     "slot": "2026-12-09T09:00",
     "qid": "q085",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 3,
+    "avg_view_s": 0,
+    "avg_view_pct": 0
    },
    {
     "id": "6dvWw0KQty0",
@@ -1990,7 +2170,10 @@
     "privacy": "public",
     "slot": "2026-12-08T20:00",
     "qid": "q065",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 18,
+    "avg_view_s": 7,
+    "avg_view_pct": 95.92
    },
    {
     "id": "XO8KI8prExI",
@@ -2003,7 +2186,10 @@
     "privacy": "public",
     "slot": "2026-12-08T14:00",
     "qid": "q132",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 3,
+    "avg_view_s": 0,
+    "avg_view_pct": 0
    },
    {
     "id": "b1nN4ysltKA",
@@ -2016,7 +2202,10 @@
     "privacy": "public",
     "slot": "2026-12-08T09:00",
     "qid": "q173",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 15,
+    "avg_view_s": 8,
+    "avg_view_pct": 95.5
    },
    {
     "id": "y-lX5CJv4Vc",
@@ -2029,7 +2218,10 @@
     "privacy": "public",
     "slot": "2026-12-07T20:00",
     "qid": "q178",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 15,
+    "avg_view_s": 11,
+    "avg_view_pct": 128.99
    },
    {
     "id": "WpsyZQqqBak",
@@ -2042,7 +2234,10 @@
     "privacy": "public",
     "slot": "2026-12-07T14:00",
     "qid": "q159",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 2,
+    "avg_view_s": 0,
+    "avg_view_pct": 0
    },
    {
     "id": "FOS5MZGvrUA",
@@ -2055,7 +2250,10 @@
     "privacy": "public",
     "slot": "2026-12-07T09:00",
     "qid": "q187",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 82,
+    "avg_view_s": 7,
+    "avg_view_pct": 128.52
    },
    {
     "id": "jFsoz6h4hQQ",
@@ -2068,7 +2266,10 @@
     "privacy": "public",
     "slot": "2026-12-06T20:00",
     "qid": "q177",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 514,
+    "avg_view_s": 8,
+    "avg_view_pct": 98.89
    },
    {
     "id": "IDl6GY3a5gw",
@@ -2081,7 +2282,10 @@
     "privacy": "public",
     "slot": "2026-12-06T14:00",
     "qid": "q176",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 97,
+    "avg_view_s": 8,
+    "avg_view_pct": 85.49
    },
    {
     "id": "xIA83-SdlnI",
@@ -2094,7 +2298,10 @@
     "privacy": "public",
     "slot": "2026-12-06T09:00",
     "qid": "q170",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 230,
+    "avg_view_s": 9,
+    "avg_view_pct": 102.82
    },
    {
     "id": "-cKvlE4YxKY",
@@ -2107,7 +2314,10 @@
     "privacy": "public",
     "slot": "2026-12-05T20:00",
     "qid": "q184",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 155,
+    "avg_view_s": 6,
+    "avg_view_pct": 85.04
    },
    {
     "id": "ZgaJDj0uCls",
@@ -2120,7 +2330,10 @@
     "privacy": "public",
     "slot": "2026-12-05T14:00",
     "qid": "q185",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 207,
+    "avg_view_s": 7,
+    "avg_view_pct": 84.65
    },
    {
     "id": "DZMj-zZoK4M",
@@ -2133,7 +2346,10 @@
     "privacy": "public",
     "slot": "2026-12-05T09:00",
     "qid": "q129",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 52,
+    "avg_view_s": 10,
+    "avg_view_pct": 96.62
    },
    {
     "id": "ZH0kQa8_GZc",
@@ -2146,7 +2362,10 @@
     "privacy": "public",
     "slot": "2026-12-04T20:00",
     "qid": "q130",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 387,
+    "avg_view_s": 9,
+    "avg_view_pct": 86.08
    },
    {
     "id": "tRxHYKU9qzQ",
@@ -2159,7 +2378,10 @@
     "privacy": "public",
     "slot": "2026-12-04T14:00",
     "qid": "q128",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 66,
+    "avg_view_s": 10,
+    "avg_view_pct": 96.88
    },
    {
     "id": "wvDbE2bWnH8",
@@ -2172,7 +2394,10 @@
     "privacy": "public",
     "slot": "2026-12-04T09:00",
     "qid": "q125",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 383,
+    "avg_view_s": 7,
+    "avg_view_pct": 118.48999999999998
    },
    {
     "id": "xePlzeEUroY",
@@ -2185,7 +2410,10 @@
     "privacy": "public",
     "slot": "2026-12-03T14:00",
     "qid": "q008",
-    "format": "still_reel"
+    "format": "still_reel",
+    "an_views": 63,
+    "avg_view_s": 8,
+    "avg_view_pct": 87.8
    },
    {
     "id": "wOUA0r-cbWc",
@@ -2198,7 +2426,10 @@
     "privacy": "public",
     "slot": "2026-12-03T20:00",
     "qid": "q032",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 31,
+    "avg_view_s": 15,
+    "avg_view_pct": 177.35
    },
    {
     "id": "7w4KXgq7mZ0",
@@ -2211,7 +2442,10 @@
     "privacy": "public",
     "slot": "2026-12-03T09:00",
     "qid": "q083",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 399,
+    "avg_view_s": 12,
+    "avg_view_pct": 137.84
    },
    {
     "id": "tIQGfKmfg6A",
@@ -2224,7 +2458,10 @@
     "privacy": "public",
     "slot": "2026-12-02T14:00",
     "qid": "q047",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 58,
+    "avg_view_s": 25,
+    "avg_view_pct": 253.66
    },
    {
     "id": "U3CIL5mloC4",
@@ -2237,7 +2474,10 @@
     "privacy": "public",
     "slot": "2026-12-02T09:00",
     "qid": "q090",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 28,
+    "avg_view_s": 6,
+    "avg_view_pct": 70.04
    },
    {
     "id": "alS-Y1jI5l8",
@@ -2250,7 +2490,10 @@
     "privacy": "public",
     "slot": "2026-12-01T20:00",
     "qid": "q043",
-    "format": "music_reel"
+    "format": "music_reel",
+    "an_views": 19,
+    "avg_view_s": 5,
+    "avg_view_pct": 62.970000000000006
    },
    {
     "id": "H00arcLY5PQ",
@@ -2263,7 +2506,10 @@
     "privacy": "public",
     "slot": "2026-12-01T14:00",
     "qid": "q038",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 11,
+    "avg_view_s": 9,
+    "avg_view_pct": 103.49999999999999
    },
    {
     "id": "E_GqW6nMfLs",
@@ -2276,15 +2522,17 @@
     "privacy": "public",
     "slot": "2026-11-28T21:50",
     "qid": "q019",
-    "format": "voice_reel"
+    "format": "voice_reel",
+    "an_views": 69,
+    "avg_view_s": 7,
+    "avg_view_pct": 87.49
    }
   ]
  },
  "gaps": [
-  "Instagram /media returned 61 items; account media_count is 68 (0 open stories not included in /media)",
+  "Instagram /media returned 64 items; account media_count is 72 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
-  "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays",
-  "YouTube average view duration unavailable (token lacks the yt-analytics.readonly scope or the Analytics API is off): YouTube reports failed (403): { \"error\": { \"code\": 403, \"message\": \"YouTube Analytics API has not been used in project 513127741436 before or it is disabled. En"
+  "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
  "variants": [
   {

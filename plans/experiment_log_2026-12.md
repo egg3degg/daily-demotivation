@@ -42,15 +42,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 44 | 2026-12-13T09:00 | q165 | A0-7s | 7 | philosophy | 19 / 1.5s / 0 / — | 19 / 1.5s / 0 / — |
 | 45 | 2026-12-13T14:00 | q077 | A0-7s | 7 | work | 4 / 1.5s / 0 / — | 4 / 1.5s / 0 / — |
 | 46 | 2026-12-13T20:00 | q101 | A0-7s | 7 | life | 5 / 1.1s / 0 / — | 5 / 1.1s / 0 / — |
-| 47 | 2026-12-14T09:00 | q048 | A0-7s | 7 | work | 24 / 1.5s / 0 / — | — |
-| 48 | 2026-12-14T14:00 | q114 | A0-7s | 7 | work | 1 / 0.7s / 0 / — | — |
-| 49 | 2026-12-14T20:00 | v3-p01 | other-v3_poster_carousel | — | work | 0 / — / 0 / 0 | — |
+| 47 | 2026-12-14T09:00 | q048 | A0-7s | 7 | work | 24 / 1.5s / 0 / — | 24 / 1.5s / 0 / — |
+| 48 | 2026-12-14T14:00 | q114 | A0-7s | 7 | work | 1 / 0.7s / 0 / — | 1 / 0.7s / 0 / — |
+| 49 | 2026-12-14T20:00 | v3-p01 | other-v3_poster_carousel | — | work | 0 / — / 0 / 0 | 0 / — / 0 / 0 |
 | 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | 1 / 0.8s / 0 / — | — |
 | 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | 31 / 4.3s / 0 / — | — |
 | 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | 11 / 2.5s / 0 / — | — |
-| 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | — | — |
-| 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | — | — |
-| 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
+| 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | 14 / 4.7s / 0 / — | — |
+| 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | 2 / 1.3s / 0 / — | — |
+| 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | 73 / 7.5s / 0 / — | — |
 | 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | — | — |
 | 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | — | — |
 | 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | — | — |
