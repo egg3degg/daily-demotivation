@@ -2092,10 +2092,10 @@
       "kind": "reel",
       "folder": "058_q116",
       "planned": "2026-12-17T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhDaAVJPQ2z/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-17T20:06:11+05:30",
       "text": "A free pizza is how a company says thank you without saying 'raise'.",
       "caption_chars": 291,
       "files": [
@@ -2136,7 +2136,8 @@
         "qid": "v3-ca05",
         "format": "v3_coded_animation",
         "folder": "058_v3-ca05"
-      }
+      },
+      "ig_id": "18114130352194286"
     },
     {
       "seq": 59,
