@@ -2048,10 +2048,10 @@
       "kind": "reel",
       "folder": "057_v3-cv05",
       "planned": "2026-12-17T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhCwznGpQAl/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-17T14:06:11+05:30",
       "text": "They don't want you to know: You will reopen all forty by lunch.",
       "caption_chars": 272,
       "files": [
@@ -2082,7 +2082,8 @@
         "qid": "v3-cv03",
         "format": "v3_conspiracy_voice",
         "folder": "057_v3-cv03"
-      }
+      },
+      "ig_id": "18275982166305916"
     },
     {
       "seq": 58,
