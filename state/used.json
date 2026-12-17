@@ -99,7 +99,8 @@
   "v3-ct03",
   "v3-cm01",
   "v3-p06",
-  "q201"
+  "q201",
+  "v3-d01"
  ],
  "history": [
   {
@@ -810,6 +811,13 @@
    "slot": "2026-12-17T09:00",
    "format": "v3_video_reel",
    "v3_item": "vr03"
+  },
+  {
+   "id": "v3-d01",
+   "kind": "reel",
+   "slot": "2026-12-17T14:00",
+   "format": "v3_dictionary",
+   "v3_item": "d01"
   }
  ],
  "reel_audio": [
@@ -1482,6 +1490,12 @@
    "slot": "2026-12-17T09:00",
    "mode": "v3",
    "file": "music/sad_trio.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-17T14:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_3.mp3",
    "sfx": []
   }
  ]
