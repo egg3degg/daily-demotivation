@@ -98,7 +98,8 @@
   "v3-ca01",
   "v3-ct03",
   "v3-cm01",
-  "v3-p06"
+  "v3-p06",
+  "q201"
  ],
  "history": [
   {
@@ -802,6 +803,13 @@
    "slot": "manual-ig-fb:2026-12-17T09:00",
    "ig": "https://www.instagram.com/p/DhCOgRzmk7U/",
    "fb": null
+  },
+  {
+   "id": "q201",
+   "kind": "reel",
+   "slot": "2026-12-17T09:00",
+   "format": "v3_video_reel",
+   "v3_item": "vr03"
   }
  ],
  "reel_audio": [
@@ -1468,6 +1476,12 @@
    "slot": "2026-12-16T20:00",
    "mode": "v3",
    "file": "music/airport_lounge.mp3",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-17T09:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
    "sfx": []
   }
  ]
