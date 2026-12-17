@@ -97,7 +97,8 @@
   "v3-d02",
   "v3-ca01",
   "v3-ct03",
-  "v3-cm01"
+  "v3-cm01",
+  "v3-p06"
  ],
  "history": [
   {
@@ -793,6 +794,14 @@
    "slot": "2026-12-16T20:00",
    "format": "v3_chat_mockup",
    "v3_item": "cm01"
+  },
+  {
+   "id": "v3-p06",
+   "kind": "carousel",
+   "format": "v3_poster_carousel",
+   "slot": "manual-ig-fb:2026-12-17T09:00",
+   "ig": "https://www.instagram.com/p/DhCOgRzmk7U/",
+   "fb": null
   }
  ],
  "reel_audio": [

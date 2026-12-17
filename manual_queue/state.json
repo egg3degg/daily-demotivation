@@ -2008,10 +2008,10 @@
       "kind": "carousel",
       "folder": "056_v3-p06",
       "planned": "2026-12-17T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/p/DhCOgRzmk7U/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-17T09:06:10+05:30",
       "text": "Snooze: Courage, in nine-minute instalments.",
       "caption_chars": 165,
       "files": [
@@ -2038,7 +2038,8 @@
         "qid": "v3-p03",
         "format": "v3_poster_carousel",
         "folder": "056_v3-p03"
-      }
+      },
+      "ig_id": "18138041107742719"
     },
     {
       "seq": 57,
