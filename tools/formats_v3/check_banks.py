@@ -15,6 +15,7 @@ def lines_of(fmt, it):
     if fmt == "conspiracy_voice": return [it["voice"]]
     if fmt == "coded_animation": return [f"{it['title']}: {it['segs'][-1][0]} 0.5%"] if it["type"] == "pie" else [f"{it['title']}. {it['body']}"]
     if fmt == "chat_mockup": return [" ".join(t.lstrip('*') for _, t in it["thread"])]
+    if fmt == "advent_door": return [it["line"]]
     return []
 
 def all_text(it):

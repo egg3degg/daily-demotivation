@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "id": "adv21",
+      "door": 21,
+      "theme": "life",
+      "line": "The family board game is for fun. By nine it's a legal matter.",
+      "caption": "Door 21 of The Demotivational Advent Calendar. One door a day until Christmas. None of them will help.",
+      "manual_only": true
+    }
+  ]
+}

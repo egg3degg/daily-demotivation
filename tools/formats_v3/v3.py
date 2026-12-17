@@ -21,7 +21,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]
 FORMATS = ["video_reel", "dictionary", "corporate_translator", "poster_carousel", "conspiracy_voice", "coded_animation", "chat_mockup"]
 ASSET_FORMATS = {"video_reel", "poster_carousel", "conspiracy_voice"}
-FALLBACKS = ["coded_animation", "chat_mockup", "dictionary", "corporate_translator"]
+FALLBACKS = ["coded_animation", "corporate_translator", "chat_mockup"]
 MUSIC = {  # rotated by item index; all Kevin MacLeod, CC BY 4.0 (credited in every caption)
     "video_reel": ["gymnopedie_no_1.mp3", "gymnopedie_no_3.mp3", "sad_trio.mp3"],
     "dictionary": ["gymnopedie_no_3.mp3", "airport_lounge.mp3"],
@@ -30,9 +30,13 @@ MUSIC = {  # rotated by item index; all Kevin MacLeod, CC BY 4.0 (credited in ev
     "conspiracy_voice": ["epic_unease.mp3", "volatile_reaction.mp3"],
     "coded_animation": ["sad_trio.mp3", "lobby_time.mp3"],
     "chat_mockup": ["airport_lounge.mp3", "carefree.mp3"],
+    "music_reel": ["gymnopedie_no_1.mp3", "sad_trio.mp3", "lobby_time.mp3"],
+    "voice_reel": ["gymnopedie_no_3.mp3", "airport_lounge.mp3", "local_forecast_elevator.mp3"],
+    "advent_door": ["gymnopedie_no_1.mp3"],
 }
 TAG = {"video_reel": "deadpan", "dictionary": "wordoftheday", "corporate_translator": "corporatelife", "poster_carousel": "officehumor",
-       "conspiracy_voice": "deadpan", "coded_animation": "mondaymood", "chat_mockup": "relatable"}
+       "conspiracy_voice": "deadpan", "coded_animation": "mondaymood", "chat_mockup": "relatable",
+       "music_reel": "deadpan", "voice_reel": "deadpan", "advent_door": "christmas"}
 VISUAL_CREDIT = {
     "video_reel": "Footage: Wikimedia Commons (public domain / CC0).",
     "poster_carousel": "Photos: Unsplash and US public-domain images via Wikimedia Commons (CC0 / public domain).",
@@ -61,12 +65,40 @@ def slot_index(key: str) -> int:
     s = parse_key(start_key()); t = parse_key(key)
     return (t.date() - s.date()).days * 3 + SLOTS.index(key[11:16]) - SLOTS.index(start_key()[11:16])
 
+def _formats_for(platform: str) -> list[str]:
+    c = cfg()
+    return c.get(f"{platform}_formats") or c.get("formats") or FORMATS
+
 def format_for(platform: str, key: str) -> str:
-    fm = cfg().get("formats") or FORMATS
+    if platform == "yt":
+        pin = (cfg().get("yt_pinned_slots") or {}).get(key)
+        if pin and pin.get("format"):
+            return pin["format"]
+    fm = _formats_for(platform)
     off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
     return fm[(slot_index(key) + off) % len(fm)]
 
+def _punch_word_of(text: str) -> str:
+    import re as _re
+    words = [w.strip(".,!?;:'\"“”‘’") for w in text.split() if len(w.strip(".,!?;:'\"“”‘’")) >= 4]
+    return (words[-1] if words else "WAIT").upper() + "."
+
 def bank(fmt: str) -> list[dict]:
+    if fmt in ("music_reel", "voice_reel"):
+        import captions as _cap
+        qs = json.loads((ROOT / "bank.json").read_text()).get("quotes") or []
+        out = []
+        for q in qs:
+            if not q.get("reel_ok", True) or q.get("held"):
+                continue
+            setup, punch = _cap.split_setup_punch(q["text"])
+            out.append({
+                "id": q["id"], "qid": q["id"], "theme": _cap.theme_tag(q["id"], q["text"], q),
+                "setup": setup or q["text"], "punch": punch if setup else "",
+                "full_text": q["text"], "punch_word": _punch_word_of(punch or q["text"]),
+                "caption": _cap.footnote_for(q["id"], q["text"]) or q["text"],
+            })
+        return out
     return json.loads((HERE / "banks" / f"{fmt}.json").read_text())["items"]
 
 def item_by_id(fmt: str, iid: str) -> dict:
@@ -109,14 +141,14 @@ def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict
     other = "ig" if platform == "yt" else "yt"
     def near_other(iid):
         for u in uses:
-            if u["platform"] == other and u["format"] == fmt and u["item"] == iid:
+            if u["platform"] == other and (u["format"] == fmt or fmt in ("music_reel", "voice_reel", "video_reel")) and u["item"] == iid:
                 try:
                     if abs(parse_key(u["key"]) - t) < dt.timedelta(days=3): return True
                 except Exception: return True
         return False
     same = [u for u in uses if u["platform"] == platform and u["format"] == fmt and u.get("key") != key]
     used_here = {u["item"] for u in same}
-    posted_lines = lines_used(platform) if fmt == "video_reel" else set()
+    posted_lines = lines_used(platform) if fmt in ("video_reel", "music_reel", "voice_reel") else set()
     cand = [x for x in items if x["id"] not in used_here and not near_other(x["id"]) and x.get("qid") not in posted_lines]
     if not cand:   # bank exhausted on this platform: reuse the least-recently used item (still never near the other platform)
         last = {}
@@ -155,20 +187,25 @@ def main_line(fmt: str, it: dict) -> str:
     if fmt == "conspiracy_voice": return f"They don't want you to know: {it['voice']}"
     if fmt == "coded_animation": return it["title"] if it["type"] == "pie" else f"{it['label']}\u2026 {it['title']}."
     if fmt == "chat_mockup": return "Texts From Future You: " + next(t[1:] for _, t in it["thread"] if t.startswith("*"))
+    if fmt in ("music_reel", "voice_reel"): return it.get("full_text") or f"{it['setup']} {it['punch']}".strip()
+    if fmt == "advent_door": return f"Door {it['door']}: {it['line']}"
     return ""
 
 def yt_title(fmt: str, it: dict) -> str:
     s = main_line(fmt, it).replace("\u201c", "'").replace("\u201d", "'")
     return (s if len(s) <= 90 else s[:87].rsplit(" ", 1)[0] + "\u2026") + " #Shorts"
 
-def captions(fmt: str, it: dict, music_file: str | None) -> tuple[str, str]:
+def captions(fmt: str, it: dict, music_file: str | None, slot_key: str | None = None) -> tuple[str, str]:
     """(instagram, youtube). A second deadpan line, no CTA; <= 3 IG hashtags; music credit (CC BY) always; visual credit where used."""
     line = it["caption"].strip()
     assert not re.search(r"\b(follow (us|me|for)|tag (someone|a friend)|comment below|link in bio|share this|subscribe to)\b", line, re.I), line
     core = [t for t in (apc.get("captions", "ig_tag_core") or ["demotivation", "relatable"])][:2]
     tags = list(dict.fromkeys(core + [TAG[fmt]]))[: int(apc.get("captions", "ig_max_hashtags") or 3)]
     credits = ([f"Music: {credit_for(music_file)[1]}"] if music_file else []) + ([VISUAL_CREDIT[fmt]] if fmt in VISUAL_CREDIT else [])
-    ig = "\n\n".join([line, " ".join("#" + t for t in tags), "\n".join(credits)])
+    import captions as _cap
+    rp = _cap.reply_prompt_for(slot_key) if (slot_key and fmt != "advent_door") else ""
+    ig_parts = [line] + ([rp] if rp else []) + [" ".join("#" + t for t in tags), "\n".join(credits)]
+    ig = "\n\n".join(p for p in ig_parts if p)
     yt = "\n\n".join([main_line(fmt, it), line, "#Shorts #demotivation #" + TAG[fmt], "\n".join(credits)])
     return ig, yt
 
@@ -177,7 +214,15 @@ def _jpg(png: str, out: Path) -> str:
     from PIL import Image
     Image.open(png).convert("RGB").save(out, quality=92); return str(out)
 
-def _render(platform: str, fmt: str, it: dict, outdir: Path) -> dict:
+def _hook_style_for(key: str | None) -> tuple[str, str]:
+    ab = cfg().get("hook_ab") or {}
+    styles = ab.get("styles") or ["A", "B"]
+    names = ab.get("variant_names") or {"A": "hook-A-punch", "B": "hook-B-kinetic"}
+    idx = slot_index(key) if key else 0
+    st = styles[idx % len(styles)]
+    return st, names.get(st, f"hook-{st}")
+
+def _render(platform: str, fmt: str, it: dict, outdir: Path, key: str | None = None) -> dict:
     import common
     common.OUT = str(outdir); outdir.mkdir(parents=True, exist_ok=True)
     music = music_for(fmt, it); n = number(fmt, it); kind = "reel"; files = []
@@ -210,24 +255,37 @@ def _render(platform: str, fmt: str, it: dict, outdir: Path) -> dict:
     elif fmt == "chat_mockup":
         import chat_mockup as M
         p, tp, _ = M.reel(name, hook=it["hook"], series=f"{SERIES[fmt]} #{n:02d}", thread=it["thread"], music=music)
+    elif fmt in ("music_reel", "voice_reel"):
+        import hook_reel as M
+        st, vname = _hook_style_for(key)
+        p, tp = M.build(dict(it, music=music, voice_mode="music_only" if fmt == "music_reel" else "voice"), name, style=st)
+    elif fmt == "advent_door":
+        import advent_door as M
+        p, tp = M.build(dict(it, music=music), name)
     else:
         raise KeyError(fmt)
     if p:
         dst = outdir / "reel.mp4"; shutil.move(p, dst); files = [str(dst)]
         for d in outdir.iterdir():
             if d.is_dir(): shutil.rmtree(d, ignore_errors=True)
-    ig, yt = captions(fmt, it, None if kind == "carousel" else music)   # a silent carousel credits only its photos
+    ig, yt = captions(fmt, it, None if kind == "carousel" else music, slot_key=key)   # a silent carousel credits only its photos
     title, credit = credit_for(music)
     return {"format": fmt, "item": it["id"], "qid": it.get("qid") or f"v3-{it['id']}", "kind": kind, "files": files,
             "ig_caption": ig, "yt_caption": yt, "yt_title": yt_title(fmt, it), "text": main_line(fmt, it),
-            "music": {"file": f"music/{music}", "track": title, "credit": credit}, "punch_s": tp, "theme": it.get("theme")}
+            "music": {"file": f"music/{music}", "track": title, "credit": credit}, "punch_s": tp, "theme": it.get("theme"),
+            **({"hook_variant": _hook_style_for(key)[1]} if fmt in ("music_reel", "voice_reel") else {})}
 
 def render_slot(platform: str, key: str, outdir, fmt: str | None = None, item_id: str | None = None, extra=(), neighbours=()) -> dict:
     """Render the v3 post for a slot. Falls back to a code-drawn format if stock assets can't be fetched."""
-    outdir = Path(outdir); fmt = fmt or format_for(platform, key)
+    outdir = Path(outdir)
+    if platform == "yt" and not fmt and not item_id:
+        pin = (cfg().get("yt_pinned_slots") or {}).get(key)
+        if pin:
+            fmt, item_id = pin.get("format"), pin.get("item")
+    fmt = fmt or format_for(platform, key)
     it = item_by_id(fmt, item_id) if item_id else pick_item(platform, fmt, key, extra)
     try:
-        r = _render(platform, fmt, it, outdir)
+        r = _render(platform, fmt, it, outdir, key=key)
     except Exception as e:
         if fmt not in ASSET_FORMATS: raise
         print(f"WARN v3 {fmt} failed ({type(e).__name__}: {str(e)[:200]}); falling back to a coded format", file=sys.stderr)
@@ -235,7 +293,7 @@ def render_slot(platform: str, key: str, outdir, fmt: str | None = None, item_id
         fb = next(f for f in FALLBACKS if f not in neighbours and f != fmt)
         shutil.rmtree(outdir, ignore_errors=True)
         it = pick_item(platform, fb, key, extra)
-        r = _render(platform, fb, it, outdir); r["fallback_from"] = fmt
+        r = _render(platform, fb, it, outdir, key=key); r["fallback_from"] = fmt
     return r
 
 def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
@@ -249,12 +307,14 @@ def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
             key = f"{d.isoformat()}T{sl}"
             if key > until_key: return out
             if parse_key(key) < parse_key(start_key()) or key in done or parse_key(key) < now - dt.timedelta(hours=8): continue
-            f = format_for("yt", key); it = pick_item("yt", f, key, extra + out)
+            pin = (cfg().get("yt_pinned_slots") or {}).get(key)
+            f = (pin or {}).get("format") or format_for("yt", key)
+            it = item_by_id(f, pin["item"]) if (pin and pin.get("item")) else pick_item("yt", f, key, extra + out)
             out.append({"platform": "yt", "key": key, "format": f, "item": it["id"]})
         d += dt.timedelta(days=1)
 
 def neighbours(platform: str, key: str) -> list[str]:
-    i = slot_index(key); fm = cfg().get("formats") or FORMATS; off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
+    i = slot_index(key); fm = _formats_for(platform); off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
     return [fm[(i - 1 + off) % len(fm)], fm[(i + 1 + off) % len(fm)]]
 
 def plan(days: int = 7, start: str | None = None) -> list[tuple]:

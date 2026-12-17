@@ -156,11 +156,45 @@ def _hashtag_count(s: str) -> int:
     return len(re.findall(r"(?<!\w)#\w+", s or ""))
 
 
-def ig_caption(text: str, qid: str | None = None, credit: str | None = None, is_reel: bool = True) -> str:
+
+def reply_prompt_for(slot_key: str | int | None = None) -> str:
+    """Return a dry, classy reply prompt on ~1 in every_n IG posts when enabled in config."""
+    rp = apc.get("captions", "reply_prompts") or {}
+    if not rp.get("enabled"):
+        return ""
+    prompts = rp.get("prompts") or []
+    every_n = max(1, int(rp.get("every_n") or 3))
+    if not prompts or slot_key is None:
+        return ""
+    if isinstance(slot_key, int):
+        idx = slot_key
+    else:
+        # Deterministic slot index from YYYY-MM-DDTHH:MM
+        import datetime as _dt
+        try:
+            d_s, t_s = str(slot_key).split("T", 1)
+            d = _dt.date.fromisoformat(d_s)
+            sl = {"09:00": 0, "14:00": 1, "20:00": 2}.get(t_s[:5], 0)
+            idx = (d - _dt.date(2026, 12, 1)).days * 3 + sl
+        except Exception:
+            idx = sum(ord(c) for c in str(slot_key))
+    if idx % every_n != 0:
+        return ""
+    prompt = str(prompts[(idx // every_n) % len(prompts)]).strip()
+    if "?" in prompt or "follow @" in prompt.lower() or "follow for" in prompt.lower():
+        return ""
+    return prompt
+
+
+def ig_caption(text: str, qid: str | None = None, credit: str | None = None, is_reel: bool = True, slot_key: str | int | None = None) -> str:
     footnote = footnote_for(qid, text)
     tags = ig_hashtags(qid, text, is_reel=is_reel)
     fields = {"line": text.strip(), "footnote": footnote, "cta": CTA_LINK, "tags": tags}
     parts = [str(t).format(**fields) for t in _CAP["ig_template"]]
+    prompt = reply_prompt_for(slot_key)
+    if prompt:
+        parts.insert(max(1, len(parts) - 1), "")
+        parts.insert(max(1, len(parts) - 1), prompt)
     if credit:
         parts.extend(["", f"Music: {credit}"])
     cap = re.sub(r"\n{3,}", "\n\n", "\n".join(parts)).strip()

@@ -36,7 +36,19 @@
       "{cta}",
       "",
       "{tags}"
-    ]
+    ],
+    "reply_prompts": {
+      "_doc": "Dry, classy reply prompt appended to ~1 in every_n IG captions to invite comments without follow-begging. Set enabled=false to turn off.",
+      "enabled": true,
+      "every_n": 3,
+      "prompts": [
+        "Your 2027 resolution. I'll wait.",
+        "The worst corporate phrase you heard this week.",
+        "What you're putting off until Monday.",
+        "The last thing you bought to become a new person.",
+        "Your honest rating of this year, out of five."
+      ]
+    }
   },
   "watchdog": {
     "enabled": true,
@@ -76,13 +88,13 @@
     "window": "h24",
     "min_n": 6,
     "plays_ratio": 0.5,
-    "min_avg_watch_s": 3.0,
+    "min_avg_watch_s": 3,
     "killed": [
       {
         "variant": "A1-5s",
         "at": "2026-12-11T14:09+05:30",
         "n": 6,
-        "median_plays": 3.0,
+        "median_plays": 3,
         "still_median_plays": 6,
         "median_avg_watch_s": 2.14,
         "reasons": [
@@ -126,18 +138,54 @@
     "money": 0
   },
   "v3": {
-    "_doc": "Formats v3 (tools/formats_v3/v3.py): from 'start' every 09/14/20 IST slot rotates through 'formats' (YouTube offset 0, Instagram offset ig_offset so the platforms differ per slot). Items come from tools/formats_v3/banks/*.json. enabled=false returns YouTube to yt_format_rotation and the IG refill must then be set back to a non-v3 refill.format.",
+    "_doc": "Formats v3 (tools/formats_v3/v3.py): platform-specific rotations (ig_formats vs yt_formats). Dropped conspiracy_voice and dictionary from both platforms (18 Dec: 0-2 plays/views). Stopped poster_carousel on IG (0 plays) while keeping it on YT (233 views). Weighted IG toward corporate_translator, coded_animation, music_reel, voice_reel (+ light chat_mockup); cut plain still_reel and video_reel from IG auto-rotation after pizza rerun (7 plays vs 117 baseline).",
     "enabled": true,
     "start": "2026-12-14T20:00",
     "ig_offset": 3,
     "formats": [
-      "video_reel",
-      "dictionary",
       "corporate_translator",
+      "coded_animation",
+      "chat_mockup",
+      "video_reel"
+    ],
+    "ig_formats": [
+      "corporate_translator",
+      "music_reel",
+      "coded_animation",
+      "voice_reel",
+      "corporate_translator",
+      "coded_animation",
+      "music_reel",
+      "chat_mockup",
+      "voice_reel"
+    ],
+    "yt_formats": [
       "poster_carousel",
-      "conspiracy_voice",
+      "music_reel",
+      "video_reel",
+      "voice_reel",
+      "corporate_translator",
       "coded_animation",
       "chat_mockup"
-    ]
+    ],
+    "yt_pinned_slots": {
+      "2026-12-21T14:00": {
+        "format": "advent_door",
+        "item": "adv21"
+      }
+    },
+    "hook_ab": {
+      "_doc": "First-second A/B test (~7s): style A opens on punch word (hook-A-punch), style B opens on moving kinetic text hit (hook-B-kinetic).",
+      "enabled": true,
+      "styles": [
+        "A",
+        "B"
+      ],
+      "variant_names": {
+        "A": "hook-A-punch",
+        "B": "hook-B-kinetic"
+      },
+      "target_seconds": 7
+    }
   }
 }

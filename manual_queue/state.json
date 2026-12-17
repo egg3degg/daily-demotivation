@@ -2313,84 +2313,96 @@
     },
     {
       "seq": 63,
-      "qid": "v3-p02",
-      "format": "v3_poster_carousel",
-      "kind": "carousel",
-      "folder": "063_v3-p02",
+      "qid": "v3-p02-recut",
+      "format": "v3_voice_reel",
+      "kind": "reel",
+      "folder": "063_v3-p02-recut",
       "planned": "2026-12-19T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "January 3rd: Who you were meant to be is on the sofa.",
-      "caption_chars": 163,
+      "text": "January 3rd. Who you were meant to be is on the sofa.",
+      "caption_chars": 257,
       "files": [
-        "slide_1.jpg",
-        "slide_2.jpg",
-        "slide_3.jpg",
-        "slide_4.jpg"
+        "reel.mp4"
       ],
       "v3": {
-        "format": "poster_carousel",
-        "item": "p02"
+        "format": "voice_reel",
+        "item": "v3-p02-recut",
+        "hook_style": "A",
+        "yt_recut": true
       },
-      "audio": null,
+      "audio": {
+        "mode": "v3",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [
+          "hit",
+          "swish"
+        ],
+        "voice": "narrator",
+        "seconds": 6.8
+      },
       "experiment": {
-        "variant": "other-v3_poster_carousel",
-        "seconds": null,
+        "variant": "hook-A-punch",
+        "seconds": 6.8,
         "slot": "14:00",
-        "format": "v3_poster_carousel",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "life",
+        "hook_style": "A",
+        "yt_recut": true
       },
       "replaced": {
-        "qid": "v3-p01",
+        "qid": "v3-p02",
         "format": "v3_poster_carousel",
-        "folder": "063_v3-p01"
+        "folder": "063_v3-p02"
       }
     },
     {
       "seq": 64,
-      "qid": "v3-cv01",
-      "format": "v3_conspiracy_voice",
+      "qid": "q177",
+      "format": "v3_voice_reel",
       "kind": "reel",
-      "folder": "064_v3-cv01",
+      "folder": "064_q177",
       "planned": "2026-12-19T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "They don't want you to know: The quick sync was never quick.",
-      "caption_chars": 292,
+      "text": "Time flies. Mostly when you had plans for it.",
+      "caption_chars": 232,
       "files": [
         "reel.mp4"
       ],
+      "v3": {
+        "format": "voice_reel",
+        "item": "q177",
+        "hook_style": "B",
+        "yt_recut": true
+      },
       "audio": {
         "mode": "v3",
-        "file": "music/epic_unease.mp3",
-        "track": "Epic Unease",
-        "sfx": [],
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [
+          "hit",
+          "swish"
+        ],
         "voice": "narrator",
-        "seconds": 9.6
+        "seconds": 6.8
       },
       "experiment": {
-        "variant": "other-v3_conspiracy_voice",
-        "seconds": 9.6,
+        "variant": "hook-B-kinetic",
+        "seconds": 6.8,
         "slot": "20:00",
-        "format": "v3_conspiracy_voice",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "philosophy",
+        "hook_style": "B",
+        "yt_recut": true
       },
       "replaced": {
-        "qid": "q050",
-        "format": "still_reel",
-        "folder": "064_q050"
-      },
-      "v3": {
-        "format": "conspiracy_voice",
-        "item": "cv01"
+        "qid": "v3-cv01",
+        "format": "v3_conspiracy_voice",
+        "folder": "064_v3-cv01"
       }
     },
     {
@@ -2448,7 +2460,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Texts From Future You: Same you. Better excuses.",
-      "caption_chars": 213,
+      "caption_chars": 262,
       "files": [
         "reel.mp4"
       ],
@@ -2524,45 +2536,45 @@
     },
     {
       "seq": 68,
-      "qid": "v3-d05",
-      "format": "v3_dictionary",
+      "qid": "v3-adv21",
+      "format": "v3_advent_door",
       "kind": "reel",
-      "folder": "068_v3-d05",
+      "folder": "068_v3-adv21",
       "planned": "2026-12-21T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Charger (noun): The one thing you own that is always in another room.",
-      "caption_chars": 240,
+      "text": "Door 21: The family board game is for fun. By nine it's a legal matter.",
+      "caption_chars": 294,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "dictionary",
-        "item": "d05"
+        "format": "advent_door",
+        "item": "adv21"
       },
       "audio": {
         "mode": "v3",
-        "file": "music/gymnopedie_no_3.mp3",
-        "track": "Gymnopedie No 3",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 8.2
+        "seconds": 8.5
       },
       "experiment": {
-        "variant": "other-v3_dictionary",
-        "seconds": 8.2,
+        "variant": "other-v3_advent_door",
+        "seconds": 8.5,
         "slot": "09:00",
-        "format": "v3_dictionary",
+        "format": "v3_advent_door",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "tech"
+        "theme": "life"
       },
       "replaced": {
-        "qid": "v3-d02",
+        "qid": "v3-d05",
         "format": "v3_dictionary",
-        "folder": "068_v3-d02"
+        "folder": "068_v3-d05"
       }
     },
     {
@@ -2577,7 +2589,7 @@
       "fb": null,
       "posted_at": null,
       "text": "\u201cGot a sec?\u201d = Cancel your plans.",
-      "caption_chars": 235,
+      "caption_chars": 274,
       "files": [
         "reel.mp4"
       ],
@@ -2610,84 +2622,92 @@
     },
     {
       "seq": 70,
-      "qid": "v3-p04",
-      "format": "v3_poster_carousel",
-      "kind": "carousel",
-      "folder": "070_v3-p04",
+      "qid": "q083",
+      "format": "v3_voice_reel",
+      "kind": "reel",
+      "folder": "070_q083",
       "planned": "2026-12-21T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Monday: Moving forward at four kilometres an hour.",
-      "caption_chars": 162,
+      "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+      "caption_chars": 239,
       "files": [
-        "slide_1.jpg",
-        "slide_2.jpg",
-        "slide_3.jpg",
-        "slide_4.jpg"
+        "reel.mp4"
       ],
       "v3": {
-        "format": "poster_carousel",
-        "item": "p04"
+        "format": "voice_reel",
+        "item": "q083",
+        "hook_style": "A",
+        "yt_recut": true
       },
-      "audio": null,
+      "audio": {
+        "mode": "v3",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [
+          "hit",
+          "swish"
+        ],
+        "voice": "narrator",
+        "seconds": 6.8
+      },
       "experiment": {
-        "variant": "other-v3_poster_carousel",
-        "seconds": null,
+        "variant": "hook-A-punch",
+        "seconds": 6.8,
         "slot": "20:00",
-        "format": "v3_poster_carousel",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "work",
+        "hook_style": "A",
+        "yt_recut": true
       },
       "replaced": {
-        "qid": "v3-p05",
+        "qid": "v3-p04",
         "format": "v3_poster_carousel",
-        "folder": "070_v3-p05"
+        "folder": "070_v3-p04"
       }
     },
     {
       "seq": 71,
-      "qid": "v3-cv02",
-      "format": "v3_conspiracy_voice",
+      "qid": "v3-ct04",
+      "format": "v3_corporate_translator",
       "kind": "reel",
-      "folder": "071_v3-cv02",
+      "folder": "071_v3-ct04",
       "planned": "2026-12-22T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "They don't want you to know: You will never need the box. The box knows.",
-      "caption_chars": 284,
+      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "caption_chars": 279,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "conspiracy_voice",
-        "item": "cv02"
+        "format": "corporate_translator",
+        "item": "ct04"
       },
       "audio": {
         "mode": "v3",
-        "file": "music/volatile_reaction.mp3",
-        "track": "Volatile Reaction",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.6
+        "seconds": 15.6
       },
       "experiment": {
-        "variant": "other-v3_conspiracy_voice",
-        "seconds": 9.6,
+        "variant": "other-v3_corporate_translator",
+        "seconds": 15.6,
         "slot": "09:00",
-        "format": "v3_conspiracy_voice",
+        "format": "v3_corporate_translator",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "life"
+        "theme": "work"
       },
       "replaced": {
-        "qid": "v3-cv05",
+        "qid": "v3-cv02",
         "format": "v3_conspiracy_voice",
-        "folder": "071_v3-cv05"
+        "folder": "071_v3-cv02"
       }
     },
     {
@@ -2702,7 +2722,7 @@
       "fb": null,
       "posted_at": null,
       "text": "Where my lunch break went",
-      "caption_chars": 219,
+      "caption_chars": 270,
       "files": [
         "reel.mp4"
       ],
@@ -2821,45 +2841,49 @@
     },
     {
       "seq": 75,
-      "qid": "v3-d06",
-      "format": "v3_dictionary",
+      "qid": "q130",
+      "format": "v3_music_reel",
       "kind": "reel",
-      "folder": "075_v3-d06",
+      "folder": "075_q130",
       "planned": "2026-12-23T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Unsubscribe (verb): To receive three more emails confirming you left.",
-      "caption_chars": 219,
+      "text": "The brain can store anything. Mine chose song lyrics from 2009.",
+      "caption_chars": 275,
       "files": [
         "reel.mp4"
       ],
+      "v3": {
+        "format": "music_reel",
+        "item": "q130",
+        "hook_style": "B",
+        "yt_recut": true
+      },
       "audio": {
         "mode": "v3",
-        "file": "music/airport_lounge.mp3",
-        "track": "Airport Lounge",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 8.2
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [
+          "hit",
+          "swish"
+        ],
+        "voice": null,
+        "seconds": 7.0
       },
       "experiment": {
-        "variant": "other-v3_dictionary",
-        "seconds": 8.2,
+        "variant": "hook-B-kinetic",
+        "seconds": 7.0,
         "slot": "14:00",
-        "format": "v3_dictionary",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "tech"
+        "theme": "life",
+        "hook_style": "B",
+        "yt_recut": true
       },
       "replaced": {
-        "qid": "q109",
-        "format": "still_reel",
-        "folder": "075_q109"
-      },
-      "v3": {
-        "format": "dictionary",
-        "item": "d06"
+        "qid": "v3-d06",
+        "format": "v3_dictionary",
+        "folder": "075_v3-d06"
       }
     },
     {
@@ -2907,84 +2931,92 @@
     },
     {
       "seq": 77,
-      "qid": "v3-p08",
-      "format": "v3_poster_carousel",
-      "kind": "carousel",
-      "folder": "077_v3-p08",
+      "qid": "v3-ca05",
+      "format": "v3_coded_animation",
+      "kind": "reel",
+      "folder": "077_v3-ca05",
       "planned": "2026-12-24T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Screen Time: Six hours, eleven minutes. Daily average.",
-      "caption_chars": 175,
+      "text": "My early night",
+      "caption_chars": 267,
       "files": [
-        "slide_1.jpg",
-        "slide_2.jpg",
-        "slide_3.jpg",
-        "slide_4.jpg"
+        "reel.mp4"
       ],
       "v3": {
-        "format": "poster_carousel",
-        "item": "p08"
+        "format": "coded_animation",
+        "item": "ca05"
       },
-      "audio": null,
+      "audio": {
+        "mode": "v3",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 9.0
+      },
       "experiment": {
-        "variant": "other-v3_poster_carousel",
-        "seconds": null,
+        "variant": "other-v3_coded_animation",
+        "seconds": 9.0,
         "slot": "09:00",
-        "format": "v3_poster_carousel",
+        "format": "v3_coded_animation",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
-        "theme": "tech"
+        "theme": "life"
       },
       "replaced": {
-        "qid": "v3-p06",
+        "qid": "v3-p08",
         "format": "v3_poster_carousel",
-        "folder": "077_v3-p06"
+        "folder": "077_v3-p08"
       }
     },
     {
       "seq": 78,
-      "qid": "v3-cv04",
-      "format": "v3_conspiracy_voice",
+      "qid": "q125",
+      "format": "v3_voice_reel",
       "kind": "reel",
-      "folder": "078_v3-cv04",
+      "folder": "078_q125",
       "planned": "2026-12-24T14:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "They don't want you to know: Optional means attendance is taken.",
-      "caption_chars": 283,
+      "text": "Adulthood is realising the grown-ups were guessing too.",
+      "caption_chars": 308,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "conspiracy_voice",
-        "item": "cv04"
+        "format": "voice_reel",
+        "item": "q125",
+        "hook_style": "A",
+        "yt_recut": true
       },
       "audio": {
         "mode": "v3",
-        "file": "music/volatile_reaction.mp3",
-        "track": "Volatile Reaction",
-        "sfx": [],
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
+        "sfx": [
+          "hit",
+          "swish"
+        ],
         "voice": "narrator",
-        "seconds": 9.6
+        "seconds": 6.8
       },
       "experiment": {
-        "variant": "other-v3_conspiracy_voice",
-        "seconds": 9.6,
+        "variant": "hook-A-punch",
+        "seconds": 6.8,
         "slot": "14:00",
-        "format": "v3_conspiracy_voice",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "work"
+        "theme": "life",
+        "hook_style": "A",
+        "yt_recut": true
       },
       "replaced": {
-        "qid": "v3-cv06",
+        "qid": "v3-cv04",
         "format": "v3_conspiracy_voice",
-        "folder": "078_v3-cv06"
+        "folder": "078_v3-cv04"
       }
     },
     {
@@ -3085,7 +3117,7 @@
       "fb": null,
       "posted_at": null,
       "text": "You've misjudged how long things take every single time. This time you've made a plan.",
-      "caption_chars": 285,
+      "caption_chars": 332,
       "files": [
         "reel.mp4"
       ],
@@ -3118,45 +3150,48 @@
     },
     {
       "seq": 82,
-      "qid": "v3-d08",
-      "format": "v3_dictionary",
+      "qid": "q002",
+      "format": "v3_music_reel",
       "kind": "reel",
-      "folder": "082_v3-d08",
+      "folder": "082_q002",
       "planned": "2026-12-25T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Notification (noun): A small sound that ends whatever you were doing.",
-      "caption_chars": 252,
+      "text": "Every morning is a fresh start. The bills are from yesterday.",
+      "caption_chars": 238,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "dictionary",
-        "item": "d08"
+        "format": "music_reel",
+        "item": "q002",
+        "hook_style": "B"
       },
       "audio": {
         "mode": "v3",
-        "file": "music/airport_lounge.mp3",
-        "track": "Airport Lounge",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 8.2
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [
+          "swish",
+          "key",
+          "hit"
+        ],
+        "voice": null,
+        "seconds": 7.0
       },
       "experiment": {
-        "variant": "other-v3_dictionary",
-        "seconds": 8.2,
+        "variant": "hook-B-kinetic",
+        "seconds": 7.0,
         "slot": "20:00",
-        "format": "v3_dictionary",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "tech"
+        "theme": "money",
+        "hook_style": "B"
       },
       "replaced": {
-        "qid": "v3-d04",
+        "qid": "v3-d08",
         "format": "v3_dictionary",
-        "folder": "082_v3-d04"
+        "folder": "082_v3-d08"
       }
     }
   ]

@@ -215,6 +215,7 @@ def v3_record(seq: int, key: str, r: dict, folder: Path) -> dict:
     if r.get("fallback_from"): rec["v3"]["fallback_from"] = r["fallback_from"]
     rec["experiment"] = capmod.experiment_record(key, fmt, r["qid"], r["text"], seconds=secs)
     if r.get("theme"): rec["experiment"]["theme"] = r["theme"]
+    if r.get("hook_variant"): rec["experiment"]["variant"] = r["hook_variant"]
     (folder / "caption.txt").write_text(r["ig_caption"] + "\n")
     (folder / "meta.json").write_text(json.dumps({**rec, "credit": r["music"]["credit"] if r["kind"] == "reel" else None, "yt_title": r["yt_title"]}, indent=2) + "\n")
     return rec
