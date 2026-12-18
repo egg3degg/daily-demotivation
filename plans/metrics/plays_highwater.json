@@ -462,7 +462,7 @@
   "qid": "v3-d02"
  },
  "18114130352194286": {
-  "plays_max": 7,
+  "plays_max": 8,
   "line": "The raise is still being looked into. By the pizza.",
   "permalink": "https://www.instagram.com/reel/DhDaAVJPQ2z/",
   "timestamp": "2026-12-17T14:36:04+0000",
@@ -481,5 +481,26 @@
   "permalink": "https://www.instagram.com/p/DhCOgRzmk7U/",
   "timestamp": "2026-12-17T03:36:05+0000",
   "qid": "v3-p06"
+ },
+ "18111735293357951": {
+  "plays_max": 3,
+  "line": "It's very well travelled. Very unexercised.",
+  "permalink": "https://www.instagram.com/reel/DhF-zRUhv0V/",
+  "timestamp": "2026-12-18T14:36:04+0000",
+  "qid": "v3-d03"
+ },
+ "17882635167567062": {
+  "plays_max": 44,
+  "line": "Your traffic was very real. Theirs was a choice.",
+  "permalink": "https://www.instagram.com/reel/DhFVpTBKTSX/",
+  "timestamp": "2026-12-18T08:36:29+0000",
+  "qid": "q188"
+ },
+ "18016003556771524": {
+  "plays_max": 17,
+  "line": "7 a.m. you has left a voice note. It's just a sigh.",
+  "permalink": "https://www.instagram.com/reel/DhEzRtwMQve/",
+  "timestamp": "2026-12-18T03:35:59+0000",
+  "qid": "v3-cm03"
  }
 }

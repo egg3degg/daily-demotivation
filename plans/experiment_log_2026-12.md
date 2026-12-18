@@ -7,7 +7,7 @@ Seq 15 (3 Dec 20:00 IST) was left untouched so it would not race the live post.
 Measure at 24h and 72h: plays, average watch, shares, profile visits, follows, reach, likes.
 Kill rule: after ≥6 posts, a variant's median plays are below half the still-reel median, or median average watch is under 3.0s.
 
-**Token note:** Token available via local secrets/meta_page_token.txt. Values are never logged.
+**Token note:** Token available via env META_PAGE_TOKEN. Values are never logged.
 
 | seq | planned (IST) | id | variant | sec | theme | 24h plays / watch / shares / visits | 72h plays / watch / shares / visits |
 |---|---|---|---|---|---|---|---|
@@ -45,15 +45,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 47 | 2026-12-14T09:00 | q048 | A0-7s | 7 | work | 24 / 1.5s / 0 / — | 24 / 1.5s / 0 / — |
 | 48 | 2026-12-14T14:00 | q114 | A0-7s | 7 | work | 1 / 0.7s / 0 / — | 1 / 0.7s / 0 / — |
 | 49 | 2026-12-14T20:00 | v3-p01 | other-v3_poster_carousel | — | work | 0 / — / 0 / 0 | 0 / — / 0 / 0 |
-| 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | 1 / 0.8s / 0 / — | — |
-| 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | 31 / 4.3s / 0 / — | — |
-| 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | 11 / 2.5s / 0 / — | — |
+| 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | 1 / 0.8s / 0 / — | 1 / 0.8s / 0 / — |
+| 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | 31 / 4.3s / 0 / — | 31 / 4.3s / 0 / — |
+| 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | 11 / 2.5s / 0 / — | 11 / 2.5s / 0 / — |
 | 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | 14 / 4.7s / 0 / — | — |
 | 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | 2 / 1.3s / 0 / — | — |
 | 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | 73 / 7.5s / 0 / — | — |
-| 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | — | — |
-| 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | — | — |
-| 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | — | — |
+| 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | 0 / — / 0 / 0 | — |
+| 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | 0 / 0.0s / 0 / — | — |
+| 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | 8 / 2.8s / 0 / — | — |
 | 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | — | — |
 | 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | — | — |
 | 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | — | — |
@@ -78,12 +78,31 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
 | 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | — | — |
 | 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | — | — |
+| 83 | 2026-12-26T09:00 | q004 | hook-A-punch | 7.0 | money | — | — |
+| 84 | 2026-12-26T14:00 | v3-ca06 | other-v3_coded_animation | 9.2 | life | — | — |
+| 85 | 2026-12-26T20:00 | q002 | hook-A-punch | 6.8 | money | — | — |
+| 86 | 2026-12-27T09:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
+| 87 | 2026-12-27T14:00 | v3-ca08 | other-v3_coded_animation | 9.2 | work | — | — |
+| 88 | 2026-12-27T20:00 | q011 | hook-B-kinetic | 7.0 | life | — | — |
+| 89 | 2026-12-28T09:00 | v3-cm06 | other-v3_chat_mockup | 8.1 | work | — | — |
+| 90 | 2026-12-28T14:00 | q004 | hook-B-kinetic | 6.8 | money | — | — |
+| 91 | 2026-12-28T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
+| 92 | 2026-12-29T09:00 | q019 | hook-B-kinetic | 7.0 | life | — | — |
+| 93 | 2026-12-29T14:00 | v3-ca07 | other-v3_coded_animation | 9.0 | life | — | — |
+| 94 | 2026-12-29T20:00 | q011 | hook-B-kinetic | 6.9 | life | — | — |
+| 95 | 2026-12-30T09:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
+| 96 | 2026-12-30T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | — | — |
+| 97 | 2026-12-30T20:00 | q024 | hook-A-punch | 7.0 | life | — | — |
+| 98 | 2026-12-31T09:00 | v3-cm04 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 99 | 2026-12-31T14:00 | q008 | hook-A-punch | 7.3 | work | — | — |
+| 100 | 2026-12-31T20:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
+| 101 | 2027-01-01T09:00 | q027 | hook-A-punch | 7.0 | money | — | — |
+| 102 | 2027-01-01T14:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | — | — |
+| 103 | 2027-01-01T20:00 | q019 | hook-A-punch | 6.8 | life | — | — |
 
 ## Decisions (automatic kill rule, tools/stats.py)
 
 - 2026-12-11T14:09+05:30: Dropped A1-5s (5s) after n=6: median avg watch 2.14s < 3.0s. Slots 09:00 switched to control 7s for future queue items and YouTube.
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
-
-- 2026-12-18T04:05+05:30 (manual review #4 batch): Pizza rerun (seq 58, v3_video_reel, 20:00 IST) hit 7 plays / 10 reach at ~7h vs 117 plays / 102 reach baseline (still_reel, 14:00 IST). Stopped IG carousels/hot takes/quote images (kept v3_poster_carousel on YT only); dropped conspiracy_voice and dictionary on both platforms; reweighted IG mix toward corporate_translator, coded_animation, music_reel, voice_reel (+ light chat_mockup); replaced 9 IG slots >=24h out with 5 moving punch-first YT Short re-cuts, 1 Advent Door 21 reel (also pinned on YT for 2026-12-21T14:00 IST), 2 strong v3 slots (ct04, ca05), and 1 Hook-B balance reel; launched first-second A/B test (3 hook-A-punch vs 3 hook-B-kinetic, ~7s); enabled configurable dry reply prompts (~1 in 3 IG captions).
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
