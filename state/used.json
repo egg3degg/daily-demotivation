@@ -103,7 +103,8 @@
   "v3-d01",
   "v3-cv05",
   "v3-ct02",
-  "v3-cm03"
+  "v3-cm03",
+  "q002"
  ],
  "history": [
   {
@@ -852,6 +853,13 @@
    "slot": "manual-ig-fb:2026-12-18T09:00",
    "ig": "https://www.instagram.com/reel/DhEzRtwMQve/",
    "fb": null
+  },
+  {
+   "id": "q002",
+   "kind": "reel",
+   "slot": "2026-12-18T09:00",
+   "format": "v3_voice_reel",
+   "v3_item": "q002"
   }
  ],
  "reel_audio": [
@@ -1558,6 +1566,12 @@
    "file": "music/airport_lounge.mp3",
    "sfx": [],
    "format": "v3_chat_mockup"
+  },
+  {
+   "slot": "2026-12-18T09:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": []
   }
  ]
 }
