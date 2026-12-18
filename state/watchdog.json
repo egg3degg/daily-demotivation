@@ -7,12 +7,10 @@
     "fingerprint": ""
   },
   "last_run": {
-    "at": "2026-12-19T01:18+05:30",
+    "at": "2026-12-19T01:38+05:30",
     "problems": [],
-    "actions": [
-      "queue has 6.8 days left -> dispatch queue-refill.yml"
-    ],
-    "queue_days_left": 6.8,
-    "bank_free": 123
+    "actions": [],
+    "queue_days_left": 13.8,
+    "bank_free": 121
   }
 }
