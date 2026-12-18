@@ -2234,10 +2234,10 @@
       "kind": "reel",
       "folder": "061_v3-d03",
       "planned": "2026-12-18T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhF-zRUhv0V/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-18T20:06:11+05:30",
       "text": "Gym bag (noun): A bag that goes to work and back, untouched.",
       "caption_chars": 238,
       "files": [
@@ -2268,7 +2268,8 @@
         "qid": "v3-d01",
         "format": "v3_dictionary",
         "folder": "061_v3-d01"
-      }
+      },
+      "ig_id": "18111735293357951"
     },
     {
       "seq": 62,
