@@ -102,7 +102,8 @@
   "q201",
   "v3-d01",
   "v3-cv05",
-  "v3-ct02"
+  "v3-ct02",
+  "v3-cm03"
  ],
  "history": [
   {
@@ -843,6 +844,14 @@
    "slot": "2026-12-17T20:00",
    "format": "v3_corporate_translator",
    "v3_item": "ct02"
+  },
+  {
+   "id": "v3-cm03",
+   "kind": "reel",
+   "format": "v3_chat_mockup",
+   "slot": "manual-ig-fb:2026-12-18T09:00",
+   "ig": "https://www.instagram.com/reel/DhEzRtwMQve/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1542,6 +1551,13 @@
    "mode": "v3",
    "file": "music/lobby_time.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-18T09:00",
+   "mode": "v3",
+   "file": "music/airport_lounge.mp3",
+   "sfx": [],
+   "format": "v3_chat_mockup"
   }
  ]
 }

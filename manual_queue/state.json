@@ -2146,10 +2146,10 @@
       "kind": "reel",
       "folder": "059_v3-cm03",
       "planned": "2026-12-18T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhEzRtwMQve/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-18T09:06:03+05:30",
       "text": "Texts From Future You: I'm not angry. Just tired.",
       "caption_chars": 231,
       "files": [
@@ -2180,7 +2180,8 @@
       "v3": {
         "format": "chat_mockup",
         "item": "cm03"
-      }
+      },
+      "ig_id": "18016003556771524"
     },
     {
       "seq": 60,
