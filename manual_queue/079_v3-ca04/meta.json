@@ -1,0 +1,40 @@
+{
+  "seq": 79,
+  "qid": "v3-ca04",
+  "format": "v3_coded_animation",
+  "kind": "reel",
+  "folder": "079_v3-ca04",
+  "planned": "2026-12-24T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Preparing for Monday\u2026 Not enough space.",
+  "caption_chars": 218,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "coded_animation",
+    "item": "ca04"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_coded_animation",
+    "seconds": 9.2,
+    "slot": "20:00",
+    "format": "v3_coded_animation",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Preparing for Monday\u2026 Not enough space. #Shorts"
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 81,
+  "qid": "q208",
+  "format": "v3_video_reel",
+  "kind": "reel",
+  "folder": "081_q208",
+  "planned": "2026-12-25T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "You've misjudged how long things take every single time. This time you've made a plan.",
+  "caption_chars": 285,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "video_reel",
+    "item": "vr08"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_video_reel",
+    "seconds": 9.2,
+    "slot": "14:00",
+    "format": "v3_video_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "You've misjudged how long things take every single time. This time you've made a plan. #Shorts"
+}

@@ -1,0 +1,49 @@
+{
+  "seq": 63,
+  "qid": "v3-p02-recut",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "063_v3-p02-recut",
+  "planned": "2026-12-19T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "January 3rd. Who you were meant to be is on the sofa.",
+  "caption_chars": 257,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "v3-p02-recut",
+    "hook_style": "A",
+    "yt_recut": true
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [
+      "hit",
+      "swish"
+    ],
+    "voice": "narrator",
+    "seconds": 6.8
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 6.8,
+    "slot": "14:00",
+    "theme": "life",
+    "hook_style": "A",
+    "yt_recut": true
+  },
+  "replaced": {
+    "qid": "v3-p02",
+    "format": "v3_poster_carousel",
+    "folder": "063_v3-p02"
+  },
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "January 3rd. Who you were meant to be is on the sofa."
+}

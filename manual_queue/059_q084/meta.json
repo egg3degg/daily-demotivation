@@ -1,0 +1,42 @@
+{
+  "seq": 59,
+  "qid": "q084",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "059_q084",
+  "planned": "2026-12-18T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Self-made means the help didn't get a mention.",
+  "caption_chars": 310,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/volatile_reaction.mp3",
+    "track": "Volatile Reaction",
+    "sfx": [],
+    "voice": null,
+    "seconds": 5
+  },
+  "experiment": {
+    "variant": "A1-5s",
+    "seconds": 5,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Volatile Reaction",
+    "seconds": 5,
+    "file": "music/volatile_reaction.mp3"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 98,
+  "qid": "v3-cm04",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "folder": "098_v3-cm04",
+  "planned": "2026-12-31T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: Sunday you feel bad about Saturday.",
+  "caption_chars": 251,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm04"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.1
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 8.1,
+    "slot": "09:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: Sunday you feel bad about Saturday. #Shorts"
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 102,
+  "qid": "v3-ca01",
+  "format": "v3_coded_animation",
+  "kind": "reel",
+  "folder": "102_v3-ca01",
+  "planned": "2027-01-01T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Where my weekend went",
+  "caption_chars": 228,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "coded_animation",
+    "item": "ca01"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.0
+  },
+  "experiment": {
+    "variant": "other-v3_coded_animation",
+    "seconds": 9.0,
+    "slot": "14:00",
+    "format": "v3_coded_animation",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Where my weekend went #Shorts"
+}

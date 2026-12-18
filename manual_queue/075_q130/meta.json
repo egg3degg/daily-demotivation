@@ -1,0 +1,49 @@
+{
+  "seq": 75,
+  "qid": "q130",
+  "format": "v3_music_reel",
+  "kind": "reel",
+  "folder": "075_q130",
+  "planned": "2026-12-23T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The brain can store anything. Mine chose song lyrics from 2009.",
+  "caption_chars": 275,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "music_reel",
+    "item": "q130",
+    "hook_style": "B",
+    "yt_recut": true
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [
+      "hit",
+      "swish"
+    ],
+    "voice": null,
+    "seconds": 7.0
+  },
+  "experiment": {
+    "variant": "hook-B-kinetic",
+    "seconds": 7.0,
+    "slot": "14:00",
+    "theme": "life",
+    "hook_style": "B",
+    "yt_recut": true
+  },
+  "replaced": {
+    "qid": "v3-d06",
+    "format": "v3_dictionary",
+    "folder": "075_v3-d06"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "The brain can store anything. Mine chose song lyrics from 2009."
+}

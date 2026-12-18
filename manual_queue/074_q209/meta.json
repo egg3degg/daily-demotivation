@@ -1,0 +1,40 @@
+{
+  "seq": 74,
+  "qid": "q209",
+  "format": "v3_video_reel",
+  "kind": "reel",
+  "folder": "074_q209",
+  "planned": "2026-12-23T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
+  "caption_chars": 277,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "video_reel",
+    "item": "vr07"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_video_reel",
+    "seconds": 9.2,
+    "slot": "09:00",
+    "format": "v3_video_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Nobody remembers your bad haircut. Nobody remembers your good one either. #Shorts"
+}

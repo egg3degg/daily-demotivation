@@ -1,0 +1,49 @@
+{
+  "seq": 70,
+  "qid": "q083",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "070_q083",
+  "planned": "2026-12-21T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+  "caption_chars": 239,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q083",
+    "hook_style": "A",
+    "yt_recut": true
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [
+      "hit",
+      "swish"
+    ],
+    "voice": "narrator",
+    "seconds": 6.8
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 6.8,
+    "slot": "20:00",
+    "theme": "work",
+    "hook_style": "A",
+    "yt_recut": true
+  },
+  "replaced": {
+    "qid": "v3-p04",
+    "format": "v3_poster_carousel",
+    "folder": "070_v3-p04"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'Let's circle back' is corporate for 'let's never speak of this again'."
+}

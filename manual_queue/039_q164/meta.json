@@ -1,0 +1,42 @@
+{
+  "seq": 39,
+  "qid": "q164",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "039_q164",
+  "planned": "2026-12-11T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The universe is listening. It just never calls back.",
+  "caption_chars": 314,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9
+  },
+  "experiment": {
+    "variant": "A2-9s",
+    "seconds": 9,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "philosophy"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Local Forecast - Elevator",
+    "seconds": 9,
+    "file": "music/local_forecast_elevator.mp3"
+  }
+}

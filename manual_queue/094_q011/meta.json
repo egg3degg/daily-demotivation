@@ -1,0 +1,40 @@
+{
+  "seq": 94,
+  "qid": "q011",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "094_q011",
+  "planned": "2026-12-29T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Every expert was once a beginner. Then they bought the equipment and stopped.",
+  "caption_chars": 223,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q011"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 6.9
+  },
+  "experiment": {
+    "variant": "hook-B-kinetic",
+    "seconds": 6.9,
+    "slot": "20:00",
+    "format": "v3_voice_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Every expert was once a beginner. Then they bought the equipment and stopped. #Shorts"
+}
