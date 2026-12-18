@@ -2190,10 +2190,10 @@
       "kind": "reel",
       "folder": "060_q188",
       "planned": "2026-12-18T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhFVpTBKTSX/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-18T14:06:35+05:30",
       "text": "You're late because of traffic. They're late because that's the kind of person they are.",
       "caption_chars": 288,
       "files": [
@@ -2224,7 +2224,8 @@
         "qid": "q190",
         "format": "v3_video_reel",
         "folder": "060_q190"
-      }
+      },
+      "ig_id": "17882635167567062"
     },
     {
       "seq": 61,
