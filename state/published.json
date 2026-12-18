@@ -380,5 +380,16 @@
   },
   "yt": "8excERWfN8E",
   "done": true
+ },
+ "2026-12-18T20:00": {
+  "item": "v3-ca02",
+  "kind": "reel",
+  "format": "coded_animation",
+  "v3": {
+   "format": "coded_animation",
+   "item": "ca02"
+  },
+  "yt": "lYBjJNpBVcg",
+  "done": true
  }
 }
