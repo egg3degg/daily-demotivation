@@ -402,5 +402,16 @@
   },
   "yt": "KLmSzcBCkkI",
   "done": true
+ },
+ "2026-12-19T14:00": {
+  "item": "v3-p04",
+  "kind": "reel",
+  "format": "poster_carousel",
+  "v3": {
+   "format": "poster_carousel",
+   "item": "p04"
+  },
+  "yt": "8ztq9Q_TiwA",
+  "done": true
  }
 }
