@@ -483,14 +483,14 @@
   "qid": "v3-p06"
  },
  "18111735293357951": {
-  "plays_max": 3,
+  "plays_max": 4,
   "line": "It's very well travelled. Very unexercised.",
   "permalink": "https://www.instagram.com/reel/DhF-zRUhv0V/",
   "timestamp": "2026-12-18T14:36:04+0000",
   "qid": "v3-d03"
  },
  "17882635167567062": {
-  "plays_max": 44,
+  "plays_max": 45,
   "line": "Your traffic was very real. Theirs was a choice.",
   "permalink": "https://www.instagram.com/reel/DhFVpTBKTSX/",
   "timestamp": "2026-12-18T08:36:29+0000",
@@ -502,5 +502,26 @@
   "permalink": "https://www.instagram.com/reel/DhEzRtwMQve/",
   "timestamp": "2026-12-18T03:35:59+0000",
   "qid": "v3-cm03"
+ },
+ "18175496242474107": {
+  "plays_max": 2,
+  "line": "The calendar was very optimistic on Sunday night.",
+  "permalink": "https://www.instagram.com/reel/DhIjlx1s8kC/",
+  "timestamp": "2026-12-19T14:36:00+0000",
+  "qid": "q177"
+ },
+ "18133182241855791": {
+  "plays_max": 0,
+  "line": "Day three is the real resolution.",
+  "permalink": "https://www.instagram.com/reel/DhH6bI2KMeA/",
+  "timestamp": "2026-12-19T08:36:20+0000",
+  "qid": "v3-p02-recut"
+ },
+ "18151307149585183": {
+  "plays_max": 65,
+  "line": "Translation is free. Leaving at six is not.",
+  "permalink": "https://www.instagram.com/reel/DhHYDl5xfGl/",
+  "timestamp": "2026-12-19T03:35:59+0000",
+  "qid": "v3-ct01"
  }
 }

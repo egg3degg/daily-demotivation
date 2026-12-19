@@ -1331,7 +1331,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-18T02:58:18+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 14,
+        "reach": 12,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 4.697,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:50+05:30"
+      }
     },
     {
       "seq": 54,
@@ -1356,7 +1366,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-18T02:58:18+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.295,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:51+05:30"
+      }
     },
     {
       "seq": 55,
@@ -1381,7 +1401,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-18T02:58:19+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 73,
+        "reach": 61,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 7.388,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:52+05:30"
+      }
     },
     {
       "seq": 56,
@@ -1470,7 +1500,17 @@
       "seconds": 8.1,
       "theme": "life",
       "text": "Texts From Future You: I'm not angry. Just tired.",
-      "h24": null,
+      "h24": {
+        "plays": 17,
+        "reach": 14,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.016,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:53+05:30"
+      },
       "h72": null
     },
     {
@@ -1485,7 +1525,17 @@
       "seconds": 9.2,
       "theme": "life",
       "text": "You're late because of traffic. They're late because that's the kind of person they are.",
-      "h24": null,
+      "h24": {
+        "plays": 45,
+        "reach": 41,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.886,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:54+05:30"
+      },
       "h72": null
     },
     {
@@ -1500,7 +1550,17 @@
       "seconds": 8.2,
       "theme": "life",
       "text": "Gym bag (noun): A bag that goes to work and back, untouched.",
-      "h24": null,
+      "h24": {
+        "plays": 4,
+        "reach": 5,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.546,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-20T01:57:55+05:30"
+      },
       "h72": null
     },
     {
@@ -1508,9 +1568,9 @@
       "qid": "v3-ct01",
       "planned": "2026-12-19T09:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-19T09:06:07+05:30",
+      "ig_id": "18151307149585183",
       "variant": "other-v3_corporate_translator",
       "seconds": 13.5,
       "theme": "work",
@@ -1523,9 +1583,9 @@
       "qid": "v3-p02-recut",
       "planned": "2026-12-19T14:00",
       "format": "v3_voice_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-19T14:06:26+05:30",
+      "ig_id": "18133182241855791",
       "variant": "hook-A-punch",
       "seconds": 6.8,
       "theme": "life",
@@ -1538,9 +1598,9 @@
       "qid": "q177",
       "planned": "2026-12-19T20:00",
       "format": "v3_voice_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-19T20:06:06+05:30",
+      "ig_id": "18175496242474107",
       "variant": "hook-B-kinetic",
       "seconds": 6.8,
       "theme": "philosophy",

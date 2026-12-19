@@ -48,15 +48,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 50 | 2026-12-15T09:00 | v3-cv03 | other-v3_conspiracy_voice | 9.6 | tech | 1 / 0.8s / 0 / — | 1 / 0.8s / 0 / — |
 | 51 | 2026-12-15T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | 31 / 4.3s / 0 / — | 31 / 4.3s / 0 / — |
 | 52 | 2026-12-15T20:00 | v3-cm02 | other-v3_chat_mockup | 8.1 | life | 11 / 2.5s / 0 / — | 11 / 2.5s / 0 / — |
-| 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | 14 / 4.7s / 0 / — | — |
-| 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | 2 / 1.3s / 0 / — | — |
-| 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | 73 / 7.5s / 0 / — | — |
+| 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | 14 / 4.7s / 0 / — | 14 / 4.7s / 0 / — |
+| 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | 2 / 1.3s / 0 / — | 2 / 1.3s / 0 / — |
+| 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | 73 / 7.5s / 0 / — | 73 / 7.4s / 0 / — |
 | 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | 0 / — / 0 / 0 | — |
 | 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | 0 / 0.0s / 0 / — | — |
 | 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | 8 / 2.8s / 0 / — | — |
-| 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | — | — |
-| 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | — | — |
-| 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | — | — |
+| 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | 17 / 3.0s / 0 / — | — |
+| 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | 45 / 2.9s / 0 / — | — |
+| 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | 4 / 3.5s / 0 / — | — |
 | 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | — | — |
 | 63 | 2026-12-19T14:00 | v3-p02-recut | hook-A-punch | 6.8 | life | — | — |
 | 64 | 2026-12-19T20:00 | q177 | hook-B-kinetic | 6.8 | philosophy | — | — |

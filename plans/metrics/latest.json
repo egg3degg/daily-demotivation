@@ -1,19 +1,97 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T02:47+05:30",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T01:56+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 75,
-  "posts_fetched": 67,
+  "media_count": 78,
+  "posts_fetched": 70,
   "account_insights": {
    "profile_views": 0,
    "website_clicks": 0,
    "accounts_engaged": 0,
-   "reach": 90,
+   "reach": 107,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "18175496242474107",
+    "permalink": "https://www.instagram.com/reel/DhIjlx1s8kC/",
+    "timestamp": "2026-12-19T14:36:00+0000",
+    "type": "REELS",
+    "line": "The calendar was very optimistic on Sunday night.",
+    "seq": 64,
+    "qid": "q177",
+    "format": "v3_voice_reel",
+    "planned": "2026-12-19T20:00",
+    "variant": "hook-B-kinetic",
+    "seconds": 6.8,
+    "theme": "philosophy",
+    "plays": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 1.8,
+    "error": null,
+    "plays_raw": 2,
+    "plays_max": 2
+   },
+   {
+    "ig_id": "18133182241855791",
+    "permalink": "https://www.instagram.com/reel/DhH6bI2KMeA/",
+    "timestamp": "2026-12-19T08:36:20+0000",
+    "type": "REELS",
+    "line": "Day three is the real resolution.",
+    "seq": 63,
+    "qid": "v3-p02-recut",
+    "format": "v3_voice_reel",
+    "planned": "2026-12-19T14:00",
+    "variant": "hook-A-punch",
+    "seconds": 6.8,
+    "theme": "life",
+    "plays": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 0.0,
+    "error": null,
+    "plays_raw": 0,
+    "plays_max": 0
+   },
+   {
+    "ig_id": "18151307149585183",
+    "permalink": "https://www.instagram.com/reel/DhHYDl5xfGl/",
+    "timestamp": "2026-12-19T03:35:59+0000",
+    "type": "REELS",
+    "line": "Translation is free. Leaving at six is not.",
+    "seq": 62,
+    "qid": "v3-ct01",
+    "format": "v3_corporate_translator",
+    "planned": "2026-12-19T09:00",
+    "variant": "other-v3_corporate_translator",
+    "seconds": 13.5,
+    "theme": "work",
+    "plays": 65,
+    "reach": 57,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 5.53,
+    "error": null,
+    "plays_raw": 65,
+    "plays_max": 65
+   },
    {
     "ig_id": "18111735293357951",
     "permalink": "https://www.instagram.com/reel/DhF-zRUhv0V/",
@@ -27,18 +105,18 @@
     "variant": "other-v3_dictionary",
     "seconds": 8.2,
     "theme": "life",
-    "plays": 3,
-    "reach": 4,
+    "plays": 4,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 4.29,
+    "avg_watch_s": 3.55,
     "error": null,
-    "plays_raw": 3,
-    "plays_max": 3
+    "plays_raw": 4,
+    "plays_max": 4
    },
    {
     "ig_id": "17882635167567062",
@@ -53,18 +131,18 @@
     "variant": "other-v3_video_reel",
     "seconds": 9.2,
     "theme": "life",
-    "plays": 44,
-    "reach": 40,
+    "plays": 45,
+    "reach": 41,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 2.94,
+    "avg_watch_s": 2.89,
     "error": null,
-    "plays_raw": 44,
-    "plays_max": 44
+    "plays_raw": 45,
+    "plays_max": 45
    },
    {
     "ig_id": "18016003556771524",
@@ -1820,15 +1898,54 @@
  },
  "youtube": {
   "subscribers": 2,
-  "channel_views": 3955,
-  "videos": 53,
+  "channel_views": 4012,
+  "videos": 56,
   "shorts": [
+   {
+    "id": "NUqKbCMAeZo",
+    "url": "https://youtube.com/shorts/NUqKbCMAeZo",
+    "title": "Early to bed, early to rise. Same salary, though. #Shorts",
+    "published": "2026-12-19T14:36:44Z",
+    "views": 40,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-19T20:00",
+    "qid": "q004",
+    "format": "v3_music_reel"
+   },
+   {
+    "id": "8ztq9Q_TiwA",
+    "url": "https://youtube.com/shorts/8ztq9Q_TiwA",
+    "title": "Monday: Moving forward at four kilometres an hour. #Shorts",
+    "published": "2026-12-19T08:36:38Z",
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-19T14:00",
+    "qid": "v3-p04",
+    "format": "v3_poster_carousel"
+   },
+   {
+    "id": "KLmSzcBCkkI",
+    "url": "https://youtube.com/shorts/KLmSzcBCkkI",
+    "title": "Texts From Future You: You're on lesson 2. #Shorts",
+    "published": "2026-12-19T03:36:37Z",
+    "views": 35,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-19T09:00",
+    "qid": "v3-cm02",
+    "format": "v3_chat_mockup"
+   },
    {
     "id": "lYBjJNpBVcg",
     "url": "https://youtube.com/shorts/lYBjJNpBVcg",
     "title": "Loading motivation\u2026 Update required. #Shorts",
     "published": "2026-12-18T14:36:54Z",
-    "views": 3,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -1841,7 +1958,7 @@
     "url": "https://youtube.com/shorts/8excERWfN8E",
     "title": "'We're like a rocket ship!' = Nobody knows where we're landing. #Shorts",
     "published": "2026-12-18T08:36:59Z",
-    "views": 7,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -1860,20 +1977,26 @@
     "privacy": "public",
     "slot": "2026-12-18T09:00",
     "qid": "q002",
-    "format": "v3_voice_reel"
+    "format": "v3_voice_reel",
+    "an_views": 19,
+    "avg_view_s": 12,
+    "avg_view_pct": 181.61
    },
    {
     "id": "KJYzQX1gx74",
     "url": "https://youtube.com/shorts/KJYzQX1gx74",
     "title": "'Got a sec?' = Cancel your plans. #Shorts",
     "published": "2026-12-17T14:36:44Z",
-    "views": 8,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-17T20:00",
     "qid": "v3-ct02",
-    "format": "v3_corporate_translator"
+    "format": "v3_corporate_translator",
+    "an_views": 7,
+    "avg_view_s": 10,
+    "avg_view_pct": 76.92
    },
    {
     "id": "N_f-Zl8tkqY",
@@ -1886,7 +2009,10 @@
     "privacy": "public",
     "slot": "2026-12-17T14:00",
     "qid": "v3-d01",
-    "format": "v3_dictionary"
+    "format": "v3_dictionary",
+    "an_views": 11,
+    "avg_view_s": 16,
+    "avg_view_pct": 183.33
    },
    {
     "id": "qrGD6PxNG2Y",
@@ -1900,9 +2026,9 @@
     "slot": "2026-12-17T09:00",
     "qid": "q201",
     "format": "v3_video_reel",
-    "an_views": 41,
+    "an_views": 45,
     "avg_view_s": 6,
-    "avg_view_pct": 63.92
+    "avg_view_pct": 67.43
    },
    {
     "id": "_qgXqHaxWfg",
@@ -1916,9 +2042,9 @@
     "slot": "2026-12-16T20:00",
     "qid": "v3-cm01",
     "format": "v3_chat_mockup",
-    "an_views": 18,
-    "avg_view_s": 9,
-    "avg_view_pct": 99.4
+    "an_views": 20,
+    "avg_view_s": 10,
+    "avg_view_pct": 108.05
    },
    {
     "id": "8Aopyp1Ny-U",
@@ -1954,7 +2080,7 @@
     "url": "https://youtube.com/shorts/mlO4ju4mefw",
     "title": "January 3rd: Who you were meant to be is on the sofa. #Shorts",
     "published": "2026-12-15T14:36:48Z",
-    "views": 233,
+    "views": 232,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2022,7 +2148,7 @@
     "slot": "2026-12-14T14:00",
     "qid": "q105",
     "format": "music_reel",
-    "an_views": 53,
+    "an_views": 52,
     "avg_view_s": 8,
     "avg_view_pct": 92.04
    },
@@ -2038,9 +2164,9 @@
     "slot": "2026-12-14T09:00",
     "qid": "q092",
     "format": "voice_reel",
-    "an_views": 4,
-    "avg_view_s": 0,
-    "avg_view_pct": 0
+    "an_views": 5,
+    "avg_view_s": 1,
+    "avg_view_pct": 18.78
    },
    {
     "id": "k_CR1-vWIqs",
@@ -2198,7 +2324,7 @@
     "slot": "2026-12-10T20:00",
     "qid": "q082",
     "format": "music_reel",
-    "an_views": 13,
+    "an_views": 14,
     "avg_view_s": 6,
     "avg_view_pct": 69.13
    },
@@ -2230,7 +2356,7 @@
     "slot": "2026-12-10T09:00",
     "qid": "q061",
     "format": "still_reel",
-    "an_views": 99,
+    "an_views": 100,
     "avg_view_s": 6,
     "avg_view_pct": 101.2
    },
@@ -2246,7 +2372,7 @@
     "slot": "2026-12-09T20:00",
     "qid": "q181",
     "format": "voice_reel",
-    "an_views": 8,
+    "an_views": 9,
     "avg_view_s": 9,
     "avg_view_pct": 90
    },
@@ -2262,9 +2388,9 @@
     "slot": "2026-12-09T14:00",
     "qid": "q024",
     "format": "still_reel",
-    "an_views": 21,
+    "an_views": 22,
     "avg_view_s": 6,
-    "avg_view_pct": 65.17
+    "avg_view_pct": 66.77
    },
    {
     "id": "RDo2zAm0Jug",
@@ -2653,7 +2779,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 67 items; account media_count is 75 (0 open stories not included in /media)",
+  "Instagram /media returned 70 items; account media_count is 78 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
