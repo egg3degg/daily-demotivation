@@ -2370,10 +2370,10 @@
       "kind": "reel",
       "folder": "064_q177",
       "planned": "2026-12-19T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhIjlx1s8kC/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-19T20:06:06+05:30",
       "text": "Time flies. Mostly when you had plans for it.",
       "caption_chars": 232,
       "files": [
@@ -2408,7 +2408,8 @@
         "qid": "v3-cv01",
         "format": "v3_conspiracy_voice",
         "folder": "064_v3-cv01"
-      }
+      },
+      "ig_id": "18175496242474107"
     },
     {
       "seq": 65,

@@ -910,6 +910,14 @@
    "slot": "manual-ig-fb:2026-12-19T14:00",
    "ig": "https://www.instagram.com/reel/DhH6bI2KMeA/",
    "fb": null
+  },
+  {
+   "id": "q177",
+   "kind": "reel",
+   "format": "v3_voice_reel",
+   "slot": "manual-ig-fb:2026-12-19T20:00",
+   "ig": "https://www.instagram.com/reel/DhIjlx1s8kC/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1660,6 +1668,16 @@
    "slot": "manual-ig-fb:2026-12-19T14:00",
    "mode": "v3",
    "file": "music/gymnopedie_no_1.mp3",
+   "sfx": [
+    "hit",
+    "swish"
+   ],
+   "format": "v3_voice_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-19T20:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
    "sfx": [
     "hit",
     "swish"
