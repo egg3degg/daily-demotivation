@@ -107,7 +107,8 @@
   "q002",
   "q188",
   "v3-ct04",
-  "v3-p04"
+  "v3-p04",
+  "v3-p02-recut"
  ],
  "history": [
   {
@@ -901,6 +902,14 @@
    "slot": "2026-12-19T14:00",
    "format": "v3_poster_carousel",
    "v3_item": "p04"
+  },
+  {
+   "id": "v3-p02-recut",
+   "kind": "reel",
+   "format": "v3_voice_reel",
+   "slot": "manual-ig-fb:2026-12-19T14:00",
+   "ig": "https://www.instagram.com/reel/DhH6bI2KMeA/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1646,6 +1655,16 @@
    "mode": "v3",
    "file": "music/gymnopedie_no_1.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-19T14:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_1.mp3",
+   "sfx": [
+    "hit",
+    "swish"
+   ],
+   "format": "v3_voice_reel"
   }
  ]
 }

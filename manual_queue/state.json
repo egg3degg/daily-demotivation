@@ -2322,10 +2322,10 @@
       "kind": "reel",
       "folder": "063_v3-p02-recut",
       "planned": "2026-12-19T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhH6bI2KMeA/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-19T14:06:26+05:30",
       "text": "January 3rd. Who you were meant to be is on the sofa.",
       "caption_chars": 257,
       "files": [
@@ -2360,7 +2360,8 @@
         "qid": "v3-p02",
         "format": "v3_poster_carousel",
         "folder": "063_v3-p02"
-      }
+      },
+      "ig_id": "18133182241855791"
     },
     {
       "seq": 64,
