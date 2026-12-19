@@ -391,5 +391,16 @@
   },
   "yt": "lYBjJNpBVcg",
   "done": true
+ },
+ "2026-12-19T09:00": {
+  "item": "v3-cm02",
+  "kind": "reel",
+  "format": "chat_mockup",
+  "v3": {
+   "format": "chat_mockup",
+   "item": "cm02"
+  },
+  "yt": "KLmSzcBCkkI",
+  "done": true
  }
 }
