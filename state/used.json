@@ -885,6 +885,14 @@
    "slot": "manual-ig-fb:2026-12-18T20:00",
    "ig": "https://www.instagram.com/reel/DhF-zRUhv0V/",
    "fb": null
+  },
+  {
+   "id": "v3-ct01",
+   "kind": "reel",
+   "format": "v3_corporate_translator",
+   "slot": "manual-ig-fb:2026-12-19T09:00",
+   "ig": "https://www.instagram.com/reel/DhHYDl5xfGl/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1617,6 +1625,13 @@
    "file": "music/gymnopedie_no_3.mp3",
    "sfx": [],
    "format": "v3_dictionary"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-19T09:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [],
+   "format": "v3_corporate_translator"
   }
  ]
 }
