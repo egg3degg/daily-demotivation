@@ -926,6 +926,14 @@
    "slot": "2026-12-19T20:00",
    "format": "v3_music_reel",
    "v3_item": "q004"
+  },
+  {
+   "id": "v3-ca01",
+   "kind": "reel",
+   "format": "v3_coded_animation",
+   "slot": "manual-ig-fb:2026-12-20T09:00",
+   "ig": "https://www.instagram.com/reel/DhJ828LAANr/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1697,6 +1705,13 @@
    "mode": "v3",
    "file": "music/sad_trio.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-20T09:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
+   "sfx": [],
+   "format": "v3_coded_animation"
   }
  ]
 }
