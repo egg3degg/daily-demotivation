@@ -2506,10 +2506,10 @@
       "kind": "reel",
       "folder": "067_q201",
       "planned": "2026-12-20T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhLIaZnxotN/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-20T20:06:23+05:30",
       "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
       "caption_chars": 263,
       "files": [
@@ -2540,7 +2540,8 @@
       "v3": {
         "format": "video_reel",
         "item": "vr03"
-      }
+      },
+      "ig_id": "18018268391764882"
     },
     {
       "seq": 68,

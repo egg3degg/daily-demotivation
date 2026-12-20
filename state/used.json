@@ -942,6 +942,14 @@
    "slot": "manual-ig-fb:2026-12-20T14:00",
    "ig": "https://www.instagram.com/reel/DhKfMJ1AIVO/",
    "fb": null
+  },
+  {
+   "id": "q201",
+   "kind": "reel",
+   "format": "v3_video_reel",
+   "slot": "manual-ig-fb:2026-12-20T20:00",
+   "ig": "https://www.instagram.com/reel/DhLIaZnxotN/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1727,6 +1735,13 @@
    "file": "music/airport_lounge.mp3",
    "sfx": [],
    "format": "v3_chat_mockup"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-20T20:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
+   "sfx": [],
+   "format": "v3_video_reel"
   }
  ]
 }
