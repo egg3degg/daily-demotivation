@@ -2462,10 +2462,10 @@
       "kind": "reel",
       "folder": "066_v3-cm01",
       "planned": "2026-12-20T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhKfMJ1AIVO/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-20T14:06:08+05:30",
       "text": "Texts From Future You: Same you. Better excuses.",
       "caption_chars": 262,
       "files": [
@@ -2496,7 +2496,8 @@
       "v3": {
         "format": "chat_mockup",
         "item": "cm01"
-      }
+      },
+      "ig_id": "18143059178499070"
     },
     {
       "seq": 67,
