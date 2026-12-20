@@ -33,10 +33,11 @@ MUSIC = {  # rotated by item index; all Kevin MacLeod, CC BY 4.0 (credited in ev
     "music_reel": ["gymnopedie_no_1.mp3", "sad_trio.mp3", "lobby_time.mp3"],
     "voice_reel": ["gymnopedie_no_3.mp3", "airport_lounge.mp3", "local_forecast_elevator.mp3"],
     "advent_door": ["gymnopedie_no_1.mp3"],
+    "prebuilt": [""],
 }
 TAG = {"video_reel": "deadpan", "dictionary": "wordoftheday", "corporate_translator": "corporatelife", "poster_carousel": "officehumor",
        "conspiracy_voice": "deadpan", "coded_animation": "mondaymood", "chat_mockup": "relatable",
-       "music_reel": "deadpan", "voice_reel": "deadpan", "advent_door": "christmas"}
+       "music_reel": "deadpan", "voice_reel": "deadpan", "advent_door": "christmas", "prebuilt": "officehumor"}
 VISUAL_CREDIT = {
     "video_reel": "Footage: Wikimedia Commons (public domain / CC0).",
     "poster_carousel": "Photos: Unsplash and US public-domain images via Wikimedia Commons (CC0 / public domain).",
@@ -175,6 +176,8 @@ def music_for(fmt: str, item: dict) -> str:
     m = MUSIC[fmt]; return m[(number(fmt, item) - 1) % len(m)]
 
 def credit_for(music_file: str) -> tuple[str, str]:
+    if not music_file:
+        return "", ""
     lib = json.loads((ROOT / "music" / "library.json").read_text())
     t = next(x for x in lib if os.path.basename(x["file"]) == music_file)
     return t["title"], t["credit"]
@@ -189,6 +192,7 @@ def main_line(fmt: str, it: dict) -> str:
     if fmt == "chat_mockup": return "Texts From Future You: " + next(t[1:] for _, t in it["thread"] if t.startswith("*"))
     if fmt in ("music_reel", "voice_reel"): return it.get("full_text") or f"{it['setup']} {it['punch']}".strip()
     if fmt == "advent_door": return f"Door {it['door']}: {it['line']}"
+    if fmt == "prebuilt": return it["title"]
     return ""
 
 def yt_title(fmt: str, it: dict) -> str:
@@ -200,13 +204,14 @@ def captions(fmt: str, it: dict, music_file: str | None, slot_key: str | None = 
     line = it["caption"].strip()
     assert not re.search(r"\b(follow (us|me|for)|tag (someone|a friend)|comment below|link in bio|share this|subscribe to)\b", line, re.I), line
     core = [t for t in (apc.get("captions", "ig_tag_core") or ["demotivation", "relatable"])][:2]
-    tags = list(dict.fromkeys(core + [TAG[fmt]]))[: int(apc.get("captions", "ig_max_hashtags") or 3)]
+    tag_extra = it.get("tag") or TAG[fmt]
+    tags = list(dict.fromkeys(core + [tag_extra]))[: int(apc.get("captions", "ig_max_hashtags") or 3)]
     credits = ([f"Music: {credit_for(music_file)[1]}"] if music_file else []) + ([VISUAL_CREDIT[fmt]] if fmt in VISUAL_CREDIT else [])
     import captions as _cap
-    rp = _cap.reply_prompt_for(slot_key) if (slot_key and fmt != "advent_door") else ""
+    rp = it.get("reply_prompt") or (_cap.reply_prompt_for(slot_key) if (slot_key and fmt != "advent_door") else "")
     ig_parts = [line] + ([rp] if rp else []) + [" ".join("#" + t for t in tags), "\n".join(credits)]
     ig = "\n\n".join(p for p in ig_parts if p)
-    yt = "\n\n".join([main_line(fmt, it), line, "#Shorts #demotivation #" + TAG[fmt], "\n".join(credits)])
+    yt = "\n\n".join(p for p in [main_line(fmt, it), line, "#Shorts #demotivation #" + tag_extra, "\n".join(credits)] if p)
     return ig, yt
 
 # ---------- render ----------
@@ -262,6 +267,18 @@ def _render(platform: str, fmt: str, it: dict, outdir: Path, key: str | None = N
     elif fmt == "advent_door":
         import advent_door as M
         p, tp = M.build(dict(it, music=music), name)
+    elif fmt == "prebuilt":
+        import subprocess
+        qf = it["queue_folder"]
+        dst = outdir / "reel.mp4"
+        local = ROOT / "manual_queue" / qf / "reel.mp4"
+        if local.exists():
+            shutil.copy2(local, dst)
+        else:
+            subprocess.run(["git", "-C", str(ROOT), "fetch", "origin", "queue-media", "--depth=1"], check=True)
+            raw = subprocess.check_output(["git", "-C", str(ROOT), "show", f"origin/queue-media:manual_queue/{qf}/reel.mp4"])
+            dst.write_bytes(raw)
+        p = None; tp = None; files = [str(dst)]
     else:
         raise KeyError(fmt)
     if p:
@@ -272,7 +289,7 @@ def _render(platform: str, fmt: str, it: dict, outdir: Path, key: str | None = N
     title, credit = credit_for(music)
     return {"format": fmt, "item": it["id"], "qid": it.get("qid") or f"v3-{it['id']}", "kind": kind, "files": files,
             "ig_caption": ig, "yt_caption": yt, "yt_title": yt_title(fmt, it), "text": main_line(fmt, it),
-            "music": {"file": f"music/{music}", "track": title, "credit": credit}, "punch_s": tp, "theme": it.get("theme"),
+            "music": {"file": f"music/{music}" if music else "", "track": title, "credit": credit}, "punch_s": tp, "theme": it.get("theme"),
             **({"hook_variant": _hook_style_for(key)[1]} if fmt in ("music_reel", "voice_reel") else {})}
 
 def render_slot(platform: str, key: str, outdir, fmt: str | None = None, item_id: str | None = None, extra=(), neighbours=()) -> dict:

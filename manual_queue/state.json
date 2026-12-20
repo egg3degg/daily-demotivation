@@ -738,7 +738,7 @@
         "seconds": 7
       },
       "bonus": true,
-      "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
+      "note": "API live test, not part of the Sun 29 Nov–Sat 5 Dec experiment week",
       "ig_id": "18116609828622222",
       "fb_id": "29995445703478257",
       "insights": {
@@ -1792,7 +1792,7 @@
       "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
       "fb": null,
       "posted_at": "2026-12-15T14:06:15+05:30",
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -1968,7 +1968,7 @@
       "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
       "fb": null,
       "posted_at": "2026-12-16T20:06:12+05:30",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -2282,7 +2282,7 @@
       "ig": "https://www.instagram.com/reel/DhHYDl5xfGl/",
       "fb": null,
       "posted_at": "2026-12-19T09:06:07+05:30",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "caption_chars": 249,
       "files": [
         "reel.mp4"
@@ -2597,7 +2597,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 274,
       "files": [
         "reel.mp4"
@@ -2678,45 +2678,47 @@
     },
     {
       "seq": 71,
-      "qid": "v3-ct04",
-      "format": "v3_corporate_translator",
+      "qid": "v3-silly01",
+      "format": "v3_silly_animation",
       "kind": "reel",
-      "folder": "071_v3-ct04",
+      "folder": "071_v3-silly01",
       "planned": "2026-12-22T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
-      "caption_chars": 279,
+      "text": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
+      "caption_chars": 211,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "corporate_translator",
-        "item": "ct04"
+        "format": "prebuilt",
+        "item": "silly01"
       },
       "audio": {
-        "mode": "v3",
-        "file": "music/lobby_time.mp3",
-        "track": "Lobby Time",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 15.6
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.9
       },
       "experiment": {
-        "variant": "other-v3_corporate_translator",
-        "seconds": 15.6,
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 14.9,
         "slot": "09:00",
-        "format": "v3_corporate_translator",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
         "theme": "work"
       },
       "replaced": {
-        "qid": "v3-cv02",
-        "format": "v3_conspiracy_voice",
-        "folder": "071_v3-cv02"
+        "qid": "v3-ct04",
+        "format": "v3_corporate_translator",
+        "folder": "071_v3-ct04"
       }
     },
     {
@@ -2764,88 +2766,92 @@
     },
     {
       "seq": 73,
-      "qid": "v3-cm05",
-      "format": "v3_chat_mockup",
+      "qid": "v3-po01",
+      "format": "v3_planet_office",
       "kind": "reel",
-      "folder": "073_v3-cm05",
+      "folder": "073_v3-po01",
       "planned": "2026-12-22T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Texts From Future You: I've seen the reply.",
-      "caption_chars": 195,
+      "text": "Planet Office Ep. 1: The 5:58 PM Message",
+      "caption_chars": 211,
       "files": [
         "reel.mp4"
       ],
       "audio": {
-        "mode": "v3",
-        "file": "music/airport_lounge.mp3",
-        "track": "Airport Lounge",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 8.1
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 12.04
       },
       "experiment": {
-        "variant": "other-v3_chat_mockup",
-        "seconds": 8.1,
+        "variant": "pilot-v3_planet_office",
+        "seconds": 12.04,
         "slot": "20:00",
-        "format": "v3_chat_mockup",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "format": "v3_planet_office",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "work"
       },
       "replaced": {
-        "qid": "q202",
-        "format": "still_reel",
-        "folder": "073_q202"
+        "qid": "v3-cm05",
+        "format": "v3_chat_mockup",
+        "folder": "073_v3-cm05"
       },
       "v3": {
-        "format": "chat_mockup",
-        "item": "cm05"
+        "format": "prebuilt",
+        "item": "po01"
       }
     },
     {
       "seq": 74,
-      "qid": "q209",
-      "format": "v3_video_reel",
+      "qid": "v3-silly02",
+      "format": "v3_silly_animation",
       "kind": "reel",
-      "folder": "074_q209",
+      "folder": "074_v3-silly02",
       "planned": "2026-12-23T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
-      "caption_chars": 277,
+      "text": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting",
+      "caption_chars": 239,
       "files": [
         "reel.mp4"
       ],
       "audio": {
-        "mode": "v3",
-        "file": "music/gymnopedie_no_1.mp3",
-        "track": "Gymnopedie No 1",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 9.2
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.5
       },
       "experiment": {
-        "variant": "other-v3_video_reel",
-        "seconds": 9.2,
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 14.5,
         "slot": "09:00",
-        "format": "v3_video_reel",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "work"
       },
       "replaced": {
-        "qid": "q203",
-        "format": "still_reel",
-        "folder": "074_q203"
+        "qid": "q209",
+        "format": "v3_video_reel",
+        "folder": "074_q209"
       },
       "v3": {
-        "format": "video_reel",
-        "item": "vr07"
+        "format": "prebuilt",
+        "item": "silly02"
       }
     },
     {
@@ -2906,7 +2912,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 225,
       "files": [
         "reel.mp4"
@@ -2940,45 +2946,47 @@
     },
     {
       "seq": 77,
-      "qid": "v3-ca05",
-      "format": "v3_coded_animation",
+      "qid": "v3-silly03",
+      "format": "v3_silly_animation",
       "kind": "reel",
-      "folder": "077_v3-ca05",
+      "folder": "077_v3-silly03",
       "planned": "2026-12-24T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "My early night",
-      "caption_chars": 267,
+      "text": "Out of Office: Five days off, zero emails, one tiny urgent call",
+      "caption_chars": 224,
       "files": [
         "reel.mp4"
       ],
       "v3": {
-        "format": "coded_animation",
-        "item": "ca05"
+        "format": "prebuilt",
+        "item": "silly03"
       },
       "audio": {
-        "mode": "v3",
-        "file": "music/sad_trio.mp3",
-        "track": "Sad Trio",
-        "sfx": [],
-        "voice": "narrator",
-        "seconds": 9.0
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.4
       },
       "experiment": {
-        "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 14.4,
         "slot": "09:00",
-        "format": "v3_coded_animation",
-        "caption": "C1-footnote",
-        "hook": "full-line-frame1",
-        "theme": "life"
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "work"
       },
       "replaced": {
-        "qid": "v3-p08",
-        "format": "v3_poster_carousel",
-        "folder": "077_v3-p08"
+        "qid": "v3-ca05",
+        "format": "v3_coded_animation",
+        "folder": "077_v3-ca05"
       }
     },
     {
@@ -3039,7 +3047,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Preparing for Monday\u2026 Not enough space.",
+      "text": "Preparing for Monday… Not enough space.",
       "caption_chars": 218,
       "files": [
         "reel.mp4"
@@ -3252,7 +3260,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Going to sleep\u2026 Sleep postponed.",
+      "text": "Going to sleep… Sleep postponed.",
       "caption_chars": 243,
       "files": [
         "reel.mp4"
@@ -3328,7 +3336,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "caption_chars": 287,
       "files": [
         "reel.mp4"
@@ -3366,7 +3374,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Sending quick reply\u2026 Reply not sent.",
+      "text": "Sending quick reply… Reply not sent.",
       "caption_chars": 221,
       "files": [
         "reel.mp4"
@@ -3518,7 +3526,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -3670,7 +3678,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 295,
       "files": [
         "reel.mp4"
@@ -3708,7 +3716,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -3860,7 +3868,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"

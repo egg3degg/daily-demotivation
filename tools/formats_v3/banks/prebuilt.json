@@ -1,0 +1,57 @@
+{
+  "_doc": "Pre-rendered flagship video episodes (Silly-Character Coded Animation & Planet Office). Stored on queue-media under manual_queue/<queue_folder>/reel.mp4 and fetched at YT post time.",
+  "items": [
+    {
+      "id": "silly01",
+      "title": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
+      "caption": "Sixty hours a week all year, and the reward is one lukewarm slice of cheese pizza and a brand new title with zero extra pay.",
+      "reply_prompt": "What's the worst 'reward' a job ever gave you?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 1,
+      "seconds": 14.9,
+      "queue_folder": "071_v3-silly01",
+      "manual_only": true
+    },
+    {
+      "id": "po01",
+      "title": "Planet Office Ep. 1: The 5:58 PM Message",
+      "caption": "Planet Office, Episode 1. At 5:58 PM, the office worker reaches for their backpack. Then the Slack ping arrives.",
+      "reply_prompt": "What's the latest someone has sent you 'quick question'?",
+      "tag": "corporatelife",
+      "theme": "work",
+      "series": "Planet Office",
+      "episode": 1,
+      "seconds": 12.04,
+      "queue_folder": "073_v3-po01",
+      "manual_only": true
+    },
+    {
+      "id": "silly02",
+      "title": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting",
+      "caption": "A quick five-minute sync to align on synergy. Three and a half hours later, we're circling back tomorrow to schedule the actual meeting.",
+      "reply_prompt": "What's the longest '5-minute quick sync' you've ever survived?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 2,
+      "seconds": 14.5,
+      "queue_folder": "074_v3-silly02",
+      "manual_only": true
+    },
+    {
+      "id": "silly03",
+      "title": "Out of Office: Five days off, zero emails, one tiny urgent call",
+      "caption": "Five days off. Zero emails. Sunglasses on. Then the boss pops up from behind the Out of Office sign with one tiny urgent call.",
+      "reply_prompt": "What's the pettiest message you've received while on PTO?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 3,
+      "seconds": 14.4,
+      "queue_folder": "077_v3-silly03",
+      "manual_only": true
+    }
+  ]
+}
