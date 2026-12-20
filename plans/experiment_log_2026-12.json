@@ -1436,7 +1436,17 @@
         "profile_visits": 0,
         "fetched_at": "2026-12-19T02:48:39+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": null,
+        "follows": 0,
+        "profile_visits": 0,
+        "fetched_at": "2026-12-21T02:10:44+05:30"
+      }
     },
     {
       "seq": 57,
@@ -1461,7 +1471,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-19T02:48:40+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-21T02:10:44+05:30"
+      }
     },
     {
       "seq": 58,
@@ -1486,7 +1506,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-19T02:48:42+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 8,
+        "reach": 11,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.821,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-21T02:10:45+05:30"
+      }
     },
     {
       "seq": 59,
@@ -1575,7 +1605,17 @@
       "seconds": 13.5,
       "theme": "work",
       "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
-      "h24": null,
+      "h24": {
+        "plays": 65,
+        "reach": 57,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 5.53,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-21T02:10:46+05:30"
+      },
       "h72": null
     },
     {
@@ -1590,7 +1630,17 @@
       "seconds": 6.8,
       "theme": "life",
       "text": "January 3rd. Who you were meant to be is on the sofa.",
-      "h24": null,
+      "h24": {
+        "plays": 0,
+        "reach": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-21T02:10:47+05:30"
+      },
       "h72": null
     },
     {
@@ -1605,7 +1655,17 @@
       "seconds": 6.8,
       "theme": "philosophy",
       "text": "Time flies. Mostly when you had plans for it.",
-      "h24": null,
+      "h24": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.454,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-21T02:10:49+05:30"
+      },
       "h72": null
     },
     {
@@ -1613,9 +1673,9 @@
       "qid": "v3-ca01",
       "planned": "2026-12-20T09:00",
       "format": "v3_coded_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-20T09:06:11+05:30",
+      "ig_id": "18044520623896443",
       "variant": "other-v3_coded_animation",
       "seconds": 9.0,
       "theme": "life",
@@ -1628,9 +1688,9 @@
       "qid": "v3-cm01",
       "planned": "2026-12-20T14:00",
       "format": "v3_chat_mockup",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-20T14:06:08+05:30",
+      "ig_id": "18143059178499070",
       "variant": "other-v3_chat_mockup",
       "seconds": 9.3,
       "theme": "life",
@@ -1643,9 +1703,9 @@
       "qid": "q201",
       "planned": "2026-12-20T20:00",
       "format": "v3_video_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-20T20:06:23+05:30",
+      "ig_id": "18018268391764882",
       "variant": "other-v3_video_reel",
       "seconds": 9.2,
       "theme": "tech",
@@ -1700,16 +1760,16 @@
     },
     {
       "seq": 71,
-      "qid": "v3-ct04",
+      "qid": "v3-silly01",
       "planned": "2026-12-22T09:00",
-      "format": "v3_corporate_translator",
+      "format": "v3_silly_animation",
       "status": "queued",
       "posted_at": null,
       "ig_id": null,
-      "variant": "other-v3_corporate_translator",
-      "seconds": 15.6,
+      "variant": "pilot-v3_silly_animation",
+      "seconds": 14.9,
       "theme": "work",
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
       "h24": null,
       "h72": null
     },
@@ -1730,31 +1790,31 @@
     },
     {
       "seq": 73,
-      "qid": "v3-cm05",
+      "qid": "v3-po01",
       "planned": "2026-12-22T20:00",
-      "format": "v3_chat_mockup",
+      "format": "v3_planet_office",
       "status": "queued",
       "posted_at": null,
       "ig_id": null,
-      "variant": "other-v3_chat_mockup",
-      "seconds": 8.1,
-      "theme": "life",
-      "text": "Texts From Future You: I've seen the reply.",
+      "variant": "pilot-v3_planet_office",
+      "seconds": 12.04,
+      "theme": "work",
+      "text": "Planet Office Ep. 1: The 5:58 PM Message",
       "h24": null,
       "h72": null
     },
     {
       "seq": 74,
-      "qid": "q209",
+      "qid": "v3-silly02",
       "planned": "2026-12-23T09:00",
-      "format": "v3_video_reel",
+      "format": "v3_silly_animation",
       "status": "queued",
       "posted_at": null,
       "ig_id": null,
-      "variant": "other-v3_video_reel",
-      "seconds": 9.2,
-      "theme": "life",
-      "text": "Nobody remembers your bad haircut. Nobody remembers your good one either.",
+      "variant": "pilot-v3_silly_animation",
+      "seconds": 14.5,
+      "theme": "work",
+      "text": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting",
       "h24": null,
       "h72": null
     },
@@ -1790,16 +1850,16 @@
     },
     {
       "seq": 77,
-      "qid": "v3-ca05",
+      "qid": "v3-silly03",
       "planned": "2026-12-24T09:00",
-      "format": "v3_coded_animation",
+      "format": "v3_silly_animation",
       "status": "queued",
       "posted_at": null,
       "ig_id": null,
-      "variant": "other-v3_coded_animation",
-      "seconds": 9.0,
-      "theme": "life",
-      "text": "My early night",
+      "variant": "pilot-v3_silly_animation",
+      "seconds": 14.4,
+      "theme": "work",
+      "text": "Out of Office: Five days off, zero emails, one tiny urgent call",
       "h24": null,
       "h72": null
     },

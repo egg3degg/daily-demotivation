@@ -51,28 +51,28 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 53 | 2026-12-16T09:00 | q195 | other-v3_video_reel | 9.2 | life | 14 / 4.7s / 0 / — | 14 / 4.7s / 0 / — |
 | 54 | 2026-12-16T14:00 | v3-d02 | other-v3_dictionary | 8.2 | work | 2 / 1.3s / 0 / — | 2 / 1.3s / 0 / — |
 | 55 | 2026-12-16T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | 73 / 7.5s / 0 / — | 73 / 7.4s / 0 / — |
-| 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | 0 / — / 0 / 0 | — |
-| 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | 0 / 0.0s / 0 / — | — |
-| 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | 8 / 2.8s / 0 / — | — |
+| 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | 0 / — / 0 / 0 | 0 / — / 0 / 0 |
+| 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | 0 / 0.0s / 0 / — | 0 / 0.0s / 0 / — |
+| 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | 8 / 2.8s / 0 / — | 8 / 2.8s / 0 / — |
 | 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | 17 / 3.0s / 0 / — | — |
 | 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | 45 / 2.9s / 0 / — | — |
 | 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | 4 / 3.5s / 0 / — | — |
-| 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | — | — |
-| 63 | 2026-12-19T14:00 | v3-p02-recut | hook-A-punch | 6.8 | life | — | — |
-| 64 | 2026-12-19T20:00 | q177 | hook-B-kinetic | 6.8 | philosophy | — | — |
+| 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | 65 / 5.5s / 0 / — | — |
+| 63 | 2026-12-19T14:00 | v3-p02-recut | hook-A-punch | 6.8 | life | 0 / 0.0s / 0 / — | — |
+| 64 | 2026-12-19T20:00 | q177 | hook-B-kinetic | 6.8 | philosophy | 3 / 2.5s / 0 / — | — |
 | 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | — | — |
 | 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | — | — |
 | 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | — | — |
 | 68 | 2026-12-21T09:00 | v3-adv21 | other-v3_advent_door | 8.5 | life | — | — |
 | 69 | 2026-12-21T14:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
 | 70 | 2026-12-21T20:00 | q083 | hook-A-punch | 6.8 | work | — | — |
-| 71 | 2026-12-22T09:00 | v3-ct04 | other-v3_corporate_translator | 15.6 | work | — | — |
+| 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | — | — |
 | 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | — | — |
-| 73 | 2026-12-22T20:00 | v3-cm05 | other-v3_chat_mockup | 8.1 | life | — | — |
-| 74 | 2026-12-23T09:00 | q209 | other-v3_video_reel | 9.2 | life | — | — |
+| 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | — | — |
+| 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | — | — |
 | 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | — | — |
 | 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
-| 77 | 2026-12-24T09:00 | v3-ca05 | other-v3_coded_animation | 9.0 | life | — | — |
+| 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | — | — |
 | 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | — | — |
 | 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | — | — |
 | 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
@@ -106,12 +106,3 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 - 2026-12-11T14:09+05:30: Dropped A2-9s (9s) after n=7: median avg watch 1.76s < 3.0s. Slots 14:00 switched to control 7s for future queue items and YouTube.
 
 Source of truth: `plans/experiment_log_2026-12.json`. Refresh with `python3 tools/experiment_pull.py`.
-
-## Launch: Planet Office & Silly-Character Coded Animation Series (2026-12-20T22:35+05:30 IST)
-
-Aranya approved both pilots ("nice keep going"). Queued 4 flagship episodes across Instagram (`manual_queue/state.json` + `queue-media`) and YouTube Shorts (`config/autopilot.json` `v3.yt_pinned_slots` via new `prebuilt` format in `tools/formats_v3/v3.py`), all >= 24h out (respecting `swap_protect_hours=24`, `DRY_RUN=false`, `captions.cta=""`, max 3 IG hashtags, zero cost):
-
-- **Silly-Character Ep 1 ("The Raise", 14.90s, -14.17 LUFS / -1.57 dBTP):** IG `2026-12-22T09:00` IST (seq 71, `071_v3-silly01`) | YT `2026-12-22T14:00` IST (`prebuilt:silly01`)
-- **Planet Office Ep 1 ("The 5:58 PM Message", 12.04s, -13.94 LUFS / -1.28 dBTP):** IG `2026-12-22T20:00` IST (seq 73, `073_v3-po01`) | YT `2026-12-22T20:00` IST (`prebuilt:po01`)
-- **Silly-Character Ep 2 ("The Quick Sync", 14.50s, -13.94 LUFS / -1.41 dBTP):** IG `2026-12-23T09:00` IST (seq 74, `074_v3-silly02`) | YT `2026-12-23T14:00` IST (`prebuilt:silly02`)
-- **Silly-Character Ep 3 ("Out of Office", 14.40s, -14.78 LUFS / -1.35 dBTP):** IG `2026-12-24T09:00` IST (seq 77, `077_v3-silly03`) | YT `2026-12-24T14:00` IST (`prebuilt:silly03`)

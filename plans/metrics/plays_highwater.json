@@ -504,7 +504,7 @@
   "qid": "v3-cm03"
  },
  "18175496242474107": {
-  "plays_max": 2,
+  "plays_max": 3,
   "line": "The calendar was very optimistic on Sunday night.",
   "permalink": "https://www.instagram.com/reel/DhIjlx1s8kC/",
   "timestamp": "2026-12-19T14:36:00+0000",
@@ -523,5 +523,26 @@
   "permalink": "https://www.instagram.com/reel/DhHYDl5xfGl/",
   "timestamp": "2026-12-19T03:35:59+0000",
   "qid": "v3-ct01"
+ },
+ "18018268391764882": {
+  "plays_max": 0,
+  "line": "You still don't know the time.",
+  "permalink": "https://www.instagram.com/reel/DhLIaZnxotN/",
+  "timestamp": "2026-12-20T14:36:16+0000",
+  "qid": "q201"
+ },
+ "18143059178499070": {
+  "plays_max": 23,
+  "line": "Future You says hi. Then cancels.",
+  "permalink": "https://www.instagram.com/reel/DhKfMJ1AIVO/",
+  "timestamp": "2026-12-20T08:36:02+0000",
+  "qid": "v3-cm01"
+ },
+ "18044520623896443": {
+  "plays_max": 20,
+  "line": "The email said \u201cnoted, thanks.\u201d It counts.",
+  "permalink": "https://www.instagram.com/reel/DhJ828LAANr/",
+  "timestamp": "2026-12-20T03:36:03+0000",
+  "qid": "v3-ca01"
  }
 }
