@@ -110,7 +110,8 @@
   "v3-p04",
   "v3-p02-recut",
   "q004",
-  "v3-adv21"
+  "v3-adv21",
+  "v3-ca04"
  ],
  "history": [
   {
@@ -959,6 +960,13 @@
    "slot": "manual-ig-fb:2026-12-21T09:00",
    "ig": "https://www.instagram.com/reel/DhMhpqYBM_Y/",
    "fb": null
+  },
+  {
+   "id": "v3-ca04",
+   "kind": "reel",
+   "slot": "2026-12-21T09:00",
+   "format": "v3_coded_animation",
+   "v3_item": "ca04"
   }
  ],
  "reel_audio": [
@@ -1758,6 +1766,12 @@
    "file": "music/gymnopedie_no_1.mp3",
    "sfx": [],
    "format": "v3_advent_door"
+  },
+  {
+   "slot": "2026-12-21T09:00",
+   "mode": "v3",
+   "file": "music/lobby_time.mp3",
+   "sfx": []
   }
  ]
 }
