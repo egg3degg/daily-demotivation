@@ -1541,7 +1541,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-20T01:57:53+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 17,
+        "reach": 14,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.016,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:16:58+05:30"
+      }
     },
     {
       "seq": 60,
@@ -1566,7 +1576,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-20T01:57:54+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 45,
+        "reach": 41,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.886,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:17:00+05:30"
+      }
     },
     {
       "seq": 61,
@@ -1591,7 +1611,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-20T01:57:55+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 4,
+        "reach": 5,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.546,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:17:01+05:30"
+      }
     },
     {
       "seq": 62,
@@ -1680,7 +1710,17 @@
       "seconds": 9.0,
       "theme": "life",
       "text": "Where my weekend went",
-      "h24": null,
+      "h24": {
+        "plays": 20,
+        "reach": 18,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.709,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:17:03+05:30"
+      },
       "h72": null
     },
     {
@@ -1695,7 +1735,17 @@
       "seconds": 9.3,
       "theme": "life",
       "text": "Texts From Future You: Same you. Better excuses.",
-      "h24": null,
+      "h24": {
+        "plays": 23,
+        "reach": 23,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.122,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:17:04+05:30"
+      },
       "h72": null
     },
     {
@@ -1710,7 +1760,17 @@
       "seconds": 9.2,
       "theme": "tech",
       "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
-      "h24": null,
+      "h24": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.274,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-22T05:17:06+05:30"
+      },
       "h72": null
     },
     {
@@ -1718,9 +1778,9 @@
       "qid": "v3-adv21",
       "planned": "2026-12-21T09:00",
       "format": "v3_advent_door",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-21T09:06:02+05:30",
+      "ig_id": "18175021669467464",
       "variant": "other-v3_advent_door",
       "seconds": 8.5,
       "theme": "life",
@@ -1733,9 +1793,9 @@
       "qid": "v3-ct02",
       "planned": "2026-12-21T14:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-21T14:06:14+05:30",
+      "ig_id": "18123477238802448",
       "variant": "other-v3_corporate_translator",
       "seconds": 12.9,
       "theme": "work",
@@ -1748,9 +1808,9 @@
       "qid": "q083",
       "planned": "2026-12-21T20:00",
       "format": "v3_voice_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-21T20:06:20+05:30",
+      "ig_id": "18112146253981806",
       "variant": "hook-A-punch",
       "seconds": 6.8,
       "theme": "work",

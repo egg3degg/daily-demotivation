@@ -54,15 +54,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 56 | 2026-12-17T09:00 | v3-p06 | other-v3_poster_carousel | — | life | 0 / — / 0 / 0 | 0 / — / 0 / 0 |
 | 57 | 2026-12-17T14:00 | v3-cv05 | other-v3_conspiracy_voice | 9.6 | tech | 0 / 0.0s / 0 / — | 0 / 0.0s / 0 / — |
 | 58 | 2026-12-17T20:00 | q116 | rerun_test | 9.2 | work | 8 / 2.8s / 0 / — | 8 / 2.8s / 0 / — |
-| 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | 17 / 3.0s / 0 / — | — |
-| 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | 45 / 2.9s / 0 / — | — |
-| 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | 4 / 3.5s / 0 / — | — |
+| 59 | 2026-12-18T09:00 | v3-cm03 | other-v3_chat_mockup | 8.1 | life | 17 / 3.0s / 0 / — | 17 / 3.0s / 0 / — |
+| 60 | 2026-12-18T14:00 | q188 | other-v3_video_reel | 9.2 | life | 45 / 2.9s / 0 / — | 45 / 2.9s / 0 / — |
+| 61 | 2026-12-18T20:00 | v3-d03 | other-v3_dictionary | 8.2 | life | 4 / 3.5s / 0 / — | 4 / 3.5s / 0 / — |
 | 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | 65 / 5.5s / 0 / — | — |
 | 63 | 2026-12-19T14:00 | v3-p02-recut | hook-A-punch | 6.8 | life | 0 / 0.0s / 0 / — | — |
 | 64 | 2026-12-19T20:00 | q177 | hook-B-kinetic | 6.8 | philosophy | 3 / 2.5s / 0 / — | — |
-| 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | — | — |
-| 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | — | — |
-| 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | — | — |
+| 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | 20 / 2.7s / 0 / — | — |
+| 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | 23 / 2.1s / 0 / — | — |
+| 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | 3 / 2.3s / 0 / — | — |
 | 68 | 2026-12-21T09:00 | v3-adv21 | other-v3_advent_door | 8.5 | life | — | — |
 | 69 | 2026-12-21T14:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
 | 70 | 2026-12-21T20:00 | q083 | hook-A-punch | 6.8 | work | — | — |
