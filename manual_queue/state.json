@@ -2594,10 +2594,10 @@
       "kind": "reel",
       "folder": "069_v3-ct02",
       "planned": "2026-12-21T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhND_rqBfkd/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-21T14:06:14+05:30",
       "text": "\u201cGot a sec?\u201d = Cancel your plans.",
       "caption_chars": 274,
       "files": [
@@ -2628,7 +2628,8 @@
       "v3": {
         "format": "corporate_translator",
         "item": "ct02"
-      }
+      },
+      "ig_id": "18123477238802448"
     },
     {
       "seq": 70,
