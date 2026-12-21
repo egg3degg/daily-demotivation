@@ -738,7 +738,7 @@
         "seconds": 7
       },
       "bonus": true,
-      "note": "API live test, not part of the Sun 29 Nov–Sat 5 Dec experiment week",
+      "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
       "ig_id": "18116609828622222",
       "fb_id": "29995445703478257",
       "insights": {
@@ -1792,7 +1792,7 @@
       "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
       "fb": null,
       "posted_at": "2026-12-15T14:06:15+05:30",
-      "text": "Loading motivation… Update required.",
+      "text": "Loading motivation\u2026 Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -1968,7 +1968,7 @@
       "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
       "fb": null,
       "posted_at": "2026-12-16T20:06:12+05:30",
-      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
+      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -2282,7 +2282,7 @@
       "ig": "https://www.instagram.com/reel/DhHYDl5xfGl/",
       "fb": null,
       "posted_at": "2026-12-19T09:06:07+05:30",
-      "text": "“We're like a family here.” = Nobody leaves at six.",
+      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
       "caption_chars": 249,
       "files": [
         "reel.mp4"
@@ -2550,10 +2550,10 @@
       "kind": "reel",
       "folder": "068_v3-adv21",
       "planned": "2026-12-21T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhMhpqYBM_Y/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-21T09:06:02+05:30",
       "text": "Door 21: The family board game is for fun. By nine it's a legal matter.",
       "caption_chars": 294,
       "files": [
@@ -2584,7 +2584,8 @@
         "qid": "v3-d05",
         "format": "v3_dictionary",
         "folder": "068_v3-d05"
-      }
+      },
+      "ig_id": "18175021669467464"
     },
     {
       "seq": 69,
@@ -2597,7 +2598,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“Got a sec?” = Cancel your plans.",
+      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
       "caption_chars": 274,
       "files": [
         "reel.mp4"
@@ -2912,7 +2913,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“Let's align.” = Let's have a meeting about the meeting.",
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
       "caption_chars": 225,
       "files": [
         "reel.mp4"
@@ -3047,7 +3048,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Preparing for Monday… Not enough space.",
+      "text": "Preparing for Monday\u2026 Not enough space.",
       "caption_chars": 218,
       "files": [
         "reel.mp4"
@@ -3260,7 +3261,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Going to sleep… Sleep postponed.",
+      "text": "Going to sleep\u2026 Sleep postponed.",
       "caption_chars": 243,
       "files": [
         "reel.mp4"
@@ -3336,7 +3337,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“Of course! Just make sure everything's covered.” = So, no.",
+      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
       "caption_chars": 287,
       "files": [
         "reel.mp4"
@@ -3374,7 +3375,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Sending quick reply… Reply not sent.",
+      "text": "Sending quick reply\u2026 Reply not sent.",
       "caption_chars": 221,
       "files": [
         "reel.mp4"
@@ -3526,7 +3527,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
+      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -3678,7 +3679,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
+      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
       "caption_chars": 295,
       "files": [
         "reel.mp4"
@@ -3716,7 +3717,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Loading motivation… Update required.",
+      "text": "Loading motivation\u2026 Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -3868,7 +3869,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "“Got a sec?” = Cancel your plans.",
+      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"
