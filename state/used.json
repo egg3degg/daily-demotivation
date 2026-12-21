@@ -975,6 +975,14 @@
    "slot": "manual-ig-fb:2026-12-21T14:00",
    "ig": "https://www.instagram.com/reel/DhND_rqBfkd/",
    "fb": null
+  },
+  {
+   "id": "q083",
+   "kind": "reel",
+   "format": "v3_voice_reel",
+   "slot": "manual-ig-fb:2026-12-21T20:00",
+   "ig": "https://www.instagram.com/reel/DhNtMb5htcy/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1787,6 +1795,16 @@
    "file": "music/lobby_time.mp3",
    "sfx": [],
    "format": "v3_corporate_translator"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-21T20:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [
+    "hit",
+    "swish"
+   ],
+   "format": "v3_voice_reel"
   }
  ]
 }
