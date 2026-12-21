@@ -468,5 +468,16 @@
   },
   "yt": "BFL0JXWRMZ4",
   "done": true
+ },
+ "2026-12-21T14:00": {
+  "item": "v3-adv21",
+  "kind": "reel",
+  "format": "advent_door",
+  "v3": {
+   "format": "advent_door",
+   "item": "adv21"
+  },
+  "yt": "Nv0Dq9Vapkk",
+  "done": true
  }
 }
