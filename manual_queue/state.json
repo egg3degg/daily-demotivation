@@ -2686,10 +2686,10 @@
       "kind": "reel",
       "folder": "071_v3-silly01",
       "planned": "2026-12-22T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhPGdH8pcaH/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-22T09:06:15+05:30",
       "text": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
       "caption_chars": 211,
       "files": [
@@ -2722,7 +2722,8 @@
         "qid": "v3-ct04",
         "format": "v3_corporate_translator",
         "folder": "071_v3-ct04"
-      }
+      },
+      "ig_id": "18224532514348330"
     },
     {
       "seq": 72,

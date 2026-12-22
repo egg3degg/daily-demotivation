@@ -111,7 +111,8 @@
   "v3-p02-recut",
   "q004",
   "v3-adv21",
-  "v3-ca04"
+  "v3-ca04",
+  "v3-silly01"
  ],
  "history": [
   {
@@ -983,6 +984,14 @@
    "slot": "manual-ig-fb:2026-12-21T20:00",
    "ig": "https://www.instagram.com/reel/DhNtMb5htcy/",
    "fb": null
+  },
+  {
+   "id": "v3-silly01",
+   "kind": "reel",
+   "format": "v3_silly_animation",
+   "slot": "manual-ig-fb:2026-12-22T09:00",
+   "ig": "https://www.instagram.com/reel/DhPGdH8pcaH/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1805,6 +1814,15 @@
     "swish"
    ],
    "format": "v3_voice_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-22T09:00",
+   "mode": "prebuilt",
+   "file": "",
+   "sfx": [
+    "custom"
+   ],
+   "format": "v3_silly_animation"
   }
  ]
 }
