@@ -2776,10 +2776,10 @@
       "kind": "reel",
       "folder": "073_v3-po01",
       "planned": "2026-12-22T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhQR_Bshj_w/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-22T20:06:07+05:30",
       "text": "Planet Office Ep. 1: The 5:58 PM Message",
       "caption_chars": 211,
       "files": [
@@ -2812,7 +2812,8 @@
       "v3": {
         "format": "prebuilt",
         "item": "po01"
-      }
+      },
+      "ig_id": "18139848130760563"
     },
     {
       "seq": 74,
