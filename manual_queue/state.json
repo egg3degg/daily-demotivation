@@ -2732,10 +2732,10 @@
       "kind": "reel",
       "folder": "072_v3-ca03",
       "planned": "2026-12-22T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhPoyB7MlsF/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-22T14:06:09+05:30",
       "text": "Where my lunch break went",
       "caption_chars": 270,
       "files": [
@@ -2766,7 +2766,8 @@
         "qid": "v3-ca05",
         "format": "v3_coded_animation",
         "folder": "072_v3-ca05"
-      }
+      },
+      "ig_id": "18664417177057149"
     },
     {
       "seq": 73,
