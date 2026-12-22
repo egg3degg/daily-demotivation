@@ -1,19 +1,45 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T14:49+05:30",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T03:50+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 86,
-  "posts_fetched": 78,
+  "media_count": 87,
+  "posts_fetched": 79,
   "account_insights": {
    "profile_views": 1,
    "website_clicks": 0,
    "accounts_engaged": 2,
-   "reach": 512,
+   "reach": 612,
    "total_interactions": 2
   },
   "posts": [
+   {
+    "ig_id": "18139848130760563",
+    "permalink": "https://www.instagram.com/reel/DhQR_Bshj_w/",
+    "timestamp": "2026-12-22T14:36:01+0000",
+    "type": "REELS",
+    "line": "Planet Office, Episode 1. At 5:58 PM, the office worker reaches for their backpack. Then the Slack ping arrives.",
+    "seq": 73,
+    "qid": "v3-po01",
+    "format": "v3_planet_office",
+    "planned": "2026-12-22T20:00",
+    "variant": "pilot-v3_planet_office",
+    "seconds": 12.04,
+    "theme": "work",
+    "plays": 21,
+    "reach": 21,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 2.68,
+    "error": null,
+    "plays_raw": 21,
+    "plays_max": 21
+   },
    {
     "ig_id": "18664417177057149",
     "permalink": "https://www.instagram.com/reel/DhPoyB7MlsF/",
@@ -27,18 +53,18 @@
     "variant": "other-v3_coded_animation",
     "seconds": 9.0,
     "theme": "work",
-    "plays": 28,
-    "reach": 10,
+    "plays": 124,
+    "reach": 105,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 3.38,
+    "avg_watch_s": 3.69,
     "error": null,
-    "plays_raw": 28,
-    "plays_max": 28
+    "plays_raw": 124,
+    "plays_max": 124
    },
    {
     "ig_id": "18224532514348330",
@@ -53,18 +79,18 @@
     "variant": "pilot-v3_silly_animation",
     "seconds": 14.9,
     "theme": "work",
-    "plays": 633,
-    "reach": 476,
+    "plays": 638,
+    "reach": 481,
     "likes": 2,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 8.18,
+    "avg_watch_s": 8.17,
     "error": null,
-    "plays_raw": 633,
-    "plays_max": 633
+    "plays_raw": 638,
+    "plays_max": 638
    },
    {
     "ig_id": "18112146253981806",
@@ -2105,16 +2131,29 @@
   ]
  },
  "youtube": {
-  "subscribers": 2,
-  "channel_views": 4265,
-  "videos": 64,
+  "subscribers": 3,
+  "channel_views": 4266,
+  "videos": 65,
   "shorts": [
+   {
+    "id": "g6gjHpcEG_g",
+    "url": "https://youtube.com/shorts/g6gjHpcEG_g",
+    "title": "Planet Office Ep. 1: The 5:58 PM Message #Shorts",
+    "published": "2026-12-22T14:36:42Z",
+    "views": 76,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-22T20:00",
+    "qid": "v3-po01",
+    "format": "v3_prebuilt"
+   },
    {
     "id": "025JO9SZafg",
     "url": "https://youtube.com/shorts/025JO9SZafg",
     "title": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza #Shorts",
     "published": "2026-12-22T08:37:01Z",
-    "views": 0,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2140,7 +2179,7 @@
     "url": "https://youtube.com/shorts/dXTOpcf5OWk",
     "title": "Snooze: Courage, in nine-minute instalments. #Shorts",
     "published": "2026-12-21T14:36:53Z",
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2153,7 +2192,7 @@
     "url": "https://youtube.com/shorts/Nv0Dq9Vapkk",
     "title": "Door 21: The family board game is for fun. By nine it's a legal matter. #Shorts",
     "published": "2026-12-21T08:36:35Z",
-    "views": 3,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2172,20 +2211,26 @@
     "privacy": "public",
     "slot": "2026-12-21T09:00",
     "qid": "v3-ca04",
-    "format": "v3_coded_animation"
+    "format": "v3_coded_animation",
+    "an_views": 10,
+    "avg_view_s": 6,
+    "avg_view_pct": 67.2
    },
    {
     "id": "s0H-UvZnWAQ",
     "url": "https://youtube.com/shorts/s0H-UvZnWAQ",
     "title": "'We'll get you a laptop soon.' = Use your phone for now. #Shorts",
     "published": "2026-12-20T14:36:44Z",
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-20T20:00",
     "qid": "v3-ct03",
-    "format": "v3_corporate_translator"
+    "format": "v3_corporate_translator",
+    "an_views": 23,
+    "avg_view_s": 14,
+    "avg_view_pct": 87.68
    },
    {
     "id": "kNJ0CwOFBdg",
@@ -2198,7 +2243,10 @@
     "privacy": "public",
     "slot": "2026-12-20T14:00",
     "qid": "q006",
-    "format": "v3_voice_reel"
+    "format": "v3_voice_reel",
+    "an_views": 21,
+    "avg_view_s": 6,
+    "avg_view_pct": 87.29
    },
    {
     "id": "o1tYhwcOjOw",
@@ -2212,9 +2260,9 @@
     "slot": "2026-12-20T09:00",
     "qid": "q195",
     "format": "v3_video_reel",
-    "an_views": 166,
-    "avg_view_s": 19,
-    "avg_view_pct": 190.29
+    "an_views": 169,
+    "avg_view_s": 18,
+    "avg_view_pct": 184.78
    },
    {
     "id": "NUqKbCMAeZo",
@@ -2269,8 +2317,8 @@
     "url": "https://youtube.com/shorts/lYBjJNpBVcg",
     "title": "Loading motivation\u2026 Update required. #Shorts",
     "published": "2026-12-18T14:36:54Z",
-    "views": 5,
-    "likes": 1,
+    "views": 7,
+    "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-18T20:00",
@@ -2292,7 +2340,7 @@
     "slot": "2026-12-18T14:00",
     "qid": "v3-ct04",
     "format": "v3_corporate_translator",
-    "an_views": 17,
+    "an_views": 18,
     "avg_view_s": 6,
     "avg_view_pct": 38.44
    },
@@ -2356,7 +2404,7 @@
     "slot": "2026-12-17T09:00",
     "qid": "q201",
     "format": "v3_video_reel",
-    "an_views": 45,
+    "an_views": 46,
     "avg_view_s": 6,
     "avg_view_pct": 67.43
    },
@@ -2606,7 +2654,7 @@
     "slot": "2026-12-11T20:00",
     "qid": "q015",
     "format": "still_reel",
-    "an_views": 97,
+    "an_views": 98,
     "avg_view_s": 8,
     "avg_view_pct": 102.49
    },
@@ -3109,7 +3157,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 78 items; account media_count is 86 (0 open stories not included in /media)",
+  "Instagram /media returned 79 items; account media_count is 87 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
