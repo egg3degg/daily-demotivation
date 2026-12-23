@@ -114,7 +114,8 @@
   "v3-ca04",
   "v3-silly01",
   "v3-ca03",
-  "v3-po01"
+  "v3-po01",
+  "v3-ct05"
  ],
  "history": [
   {
@@ -1017,6 +1018,13 @@
    "slot": "2026-12-22T20:00",
    "format": "v3_prebuilt",
    "v3_item": "po01"
+  },
+  {
+   "id": "v3-ct05",
+   "kind": "reel",
+   "slot": "2026-12-23T09:00",
+   "format": "v3_corporate_translator",
+   "v3_item": "ct05"
   }
  ],
  "reel_audio": [
@@ -1869,6 +1877,12 @@
    "slot": "2026-12-22T20:00",
    "mode": "v3",
    "file": "",
+   "sfx": []
+  },
+  {
+   "slot": "2026-12-23T09:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
    "sfx": []
   }
  ]
