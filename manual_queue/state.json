@@ -2822,10 +2822,10 @@
       "kind": "reel",
       "folder": "074_v3-silly02",
       "planned": "2026-12-23T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhRrPvDOlQ7/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-23T09:06:16+05:30",
       "text": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting",
       "caption_chars": 239,
       "files": [
@@ -2858,7 +2858,8 @@
       "v3": {
         "format": "prebuilt",
         "item": "silly02"
-      }
+      },
+      "ig_id": "18122540326804951"
     },
     {
       "seq": 75,
