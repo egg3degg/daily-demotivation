@@ -1034,6 +1034,14 @@
    "slot": "manual-ig-fb:2026-12-23T09:00",
    "ig": "https://www.instagram.com/reel/DhRrPvDOlQ7/",
    "fb": null
+  },
+  {
+   "id": "q130",
+   "kind": "reel",
+   "format": "v3_music_reel",
+   "slot": "manual-ig-fb:2026-12-23T14:00",
+   "ig": "https://www.instagram.com/reel/DhSNk16xB3J/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1902,6 +1910,16 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-23T14:00",
+   "mode": "v3",
+   "file": "music/lobby_time.mp3",
+   "sfx": [
+    "hit",
+    "swish"
+   ],
+   "format": "v3_music_reel"
   }
  ]
 }

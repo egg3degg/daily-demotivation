@@ -2868,10 +2868,10 @@
       "kind": "reel",
       "folder": "075_q130",
       "planned": "2026-12-23T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhSNk16xB3J/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-23T14:06:09+05:30",
       "text": "The brain can store anything. Mine chose song lyrics from 2009.",
       "caption_chars": 275,
       "files": [
@@ -2906,7 +2906,8 @@
         "qid": "v3-d06",
         "format": "v3_dictionary",
         "folder": "075_v3-d06"
-      }
+      },
+      "ig_id": "18137417629759664"
     },
     {
       "seq": 76,
