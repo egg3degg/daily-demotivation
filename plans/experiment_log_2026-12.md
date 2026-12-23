@@ -60,15 +60,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 62 | 2026-12-19T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | 65 / 5.5s / 0 / — | 65 / 5.5s / 0 / — |
 | 63 | 2026-12-19T14:00 | v3-p02-recut | hook-A-punch | 6.8 | life | 0 / 0.0s / 0 / — | 0 / 0.0s / 0 / — |
 | 64 | 2026-12-19T20:00 | q177 | hook-B-kinetic | 6.8 | philosophy | 3 / 2.5s / 0 / — | 3 / 2.5s / 0 / — |
-| 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | 20 / 2.7s / 0 / — | — |
-| 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | 23 / 2.1s / 0 / — | — |
-| 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | 3 / 2.3s / 0 / — | — |
+| 65 | 2026-12-20T09:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | 20 / 2.7s / 0 / — | 20 / 2.7s / 0 / — |
+| 66 | 2026-12-20T14:00 | v3-cm01 | other-v3_chat_mockup | 9.3 | life | 23 / 2.1s / 0 / — | 23 / 2.1s / 0 / — |
+| 67 | 2026-12-20T20:00 | q201 | other-v3_video_reel | 9.2 | tech | 3 / 2.3s / 0 / — | 3 / 2.3s / 0 / — |
 | 68 | 2026-12-21T09:00 | v3-adv21 | other-v3_advent_door | 8.5 | life | 4 / 5.9s / 0 / — | — |
 | 69 | 2026-12-21T14:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | 28 / 17.8s / 0 / — | — |
 | 70 | 2026-12-21T20:00 | q083 | hook-A-punch | 6.8 | work | 8 / 14.2s / 0 / — | — |
-| 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | — | — |
-| 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | — | — |
-| 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | — | — |
+| 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | 639 / 8.2s / 0 / — | — |
+| 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | 124 / 3.7s / 0 / — | — |
+| 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | 128 / 6.4s / 0 / — | — |
 | 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | — | — |
 | 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | — | — |
 | 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |

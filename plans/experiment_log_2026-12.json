@@ -1751,7 +1751,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-22T05:17:03+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 20,
+        "reach": 18,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.709,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:34+05:30"
+      }
     },
     {
       "seq": 66,
@@ -1776,7 +1786,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-22T05:17:04+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 23,
+        "reach": 23,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.122,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:35+05:30"
+      }
     },
     {
       "seq": 67,
@@ -1801,7 +1821,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-22T05:17:06+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 3,
+        "reach": 3,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.274,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:36+05:30"
+      }
     },
     {
       "seq": 68,
@@ -1890,7 +1920,17 @@
       "seconds": 14.9,
       "theme": "work",
       "text": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
-      "h24": null,
+      "h24": {
+        "plays": 639,
+        "reach": 483,
+        "likes": 2,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 8.167,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:37+05:30"
+      },
       "h72": null
     },
     {
@@ -1905,7 +1945,17 @@
       "seconds": 9.0,
       "theme": "work",
       "text": "Where my lunch break went",
-      "h24": null,
+      "h24": {
+        "plays": 124,
+        "reach": 105,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.693,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:38+05:30"
+      },
       "h72": null
     },
     {
@@ -1920,7 +1970,17 @@
       "seconds": 12.04,
       "theme": "work",
       "text": "Planet Office Ep. 1: The 5:58 PM Message",
-      "h24": null,
+      "h24": {
+        "plays": 128,
+        "reach": 106,
+        "likes": 1,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.429,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-24T03:36:40+05:30"
+      },
       "h72": null
     },
     {
@@ -1928,9 +1988,9 @@
       "qid": "v3-silly02",
       "planned": "2026-12-23T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-23T09:06:16+05:30",
+      "ig_id": "18122540326804951",
       "variant": "pilot-v3_silly_animation",
       "seconds": 14.5,
       "theme": "work",
@@ -1943,9 +2003,9 @@
       "qid": "q130",
       "planned": "2026-12-23T14:00",
       "format": "v3_music_reel",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-23T14:06:09+05:30",
+      "ig_id": "18137417629759664",
       "variant": "hook-B-kinetic",
       "seconds": 7.0,
       "theme": "life",
@@ -1958,9 +2018,9 @@
       "qid": "v3-ct06",
       "planned": "2026-12-23T20:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-23T20:06:37+05:30",
+      "ig_id": "18139766428679456",
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
