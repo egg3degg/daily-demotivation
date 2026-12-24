@@ -1076,6 +1076,14 @@
    "slot": "manual-ig-fb:2026-12-24T14:00",
    "ig": "https://www.instagram.com/reel/DhUyXxBByDS/",
    "fb": null
+  },
+  {
+   "id": "v3-ca04",
+   "kind": "reel",
+   "format": "v3_coded_animation",
+   "slot": "manual-ig-fb:2026-12-24T20:00",
+   "ig": "https://www.instagram.com/reel/DhVbjpxJa8X/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1986,6 +1994,13 @@
     "swish"
    ],
    "format": "v3_voice_reel"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-24T20:00",
+   "mode": "v3",
+   "file": "music/lobby_time.mp3",
+   "sfx": [],
+   "format": "v3_coded_animation"
   }
  ]
 }

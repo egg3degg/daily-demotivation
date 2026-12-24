@@ -3054,10 +3054,10 @@
       "kind": "reel",
       "folder": "079_v3-ca04",
       "planned": "2026-12-24T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhVbjpxJa8X/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-24T20:06:04+05:30",
       "text": "Preparing for Monday\u2026 Not enough space.",
       "caption_chars": 218,
       "files": [
@@ -3088,7 +3088,8 @@
         "qid": "v3-ca06",
         "format": "v3_coded_animation",
         "folder": "079_v3-ca06"
-      }
+      },
+      "ig_id": "18083925824436124"
     },
     {
       "seq": 80,
