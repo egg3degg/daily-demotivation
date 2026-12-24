@@ -2960,10 +2960,10 @@
       "kind": "reel",
       "folder": "077_v3-silly03",
       "planned": "2026-12-24T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhUQCooJrKK/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-24T09:06:05+05:30",
       "text": "Out of Office: Five days off, zero emails, one tiny urgent call",
       "caption_chars": 224,
       "files": [
@@ -2996,7 +2996,8 @@
         "qid": "v3-ca05",
         "format": "v3_coded_animation",
         "folder": "077_v3-ca05"
-      }
+      },
+      "ig_id": "18362938780218336"
     },
     {
       "seq": 78,
