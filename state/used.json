@@ -118,7 +118,8 @@
   "v3-ct05",
   "v3-silly02",
   "v3-ct06",
-  "v3-silly03"
+  "v3-silly03",
+  "v3-p07"
  ],
  "history": [
   {
@@ -1060,6 +1061,13 @@
    "slot": "manual-ig-fb:2026-12-24T09:00",
    "ig": "https://www.instagram.com/reel/DhUQCooJrKK/",
    "fb": null
+  },
+  {
+   "id": "v3-p07",
+   "kind": "reel",
+   "slot": "2026-12-24T09:00",
+   "format": "v3_poster_carousel",
+   "v3_item": "p07"
   }
  ],
  "reel_audio": [
@@ -1954,6 +1962,12 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "2026-12-24T09:00",
+   "mode": "v3",
+   "file": "music/impact_prelude.mp3",
+   "sfx": []
   }
  ]
 }

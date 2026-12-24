@@ -556,5 +556,16 @@
   },
   "yt": "Jox2WCzvW-w",
   "done": true
+ },
+ "2026-12-24T09:00": {
+  "item": "v3-p07",
+  "kind": "reel",
+  "format": "poster_carousel",
+  "v3": {
+   "format": "poster_carousel",
+   "item": "p07"
+  },
+  "yt": "ma8_jJnuVQA",
+  "done": true
  }
 }
