@@ -150,23 +150,16 @@
     ],
     "ig_formats": [
       "corporate_translator",
-      "music_reel",
-      "coded_animation",
-      "voice_reel",
       "corporate_translator",
-      "coded_animation",
-      "music_reel",
-      "chat_mockup",
-      "voice_reel"
+      "chat_mockup"
     ],
     "yt_formats": [
-      "poster_carousel",
-      "music_reel",
-      "video_reel",
-      "voice_reel",
       "corporate_translator",
-      "coded_animation",
-      "chat_mockup"
+      "chat_mockup",
+      "video_reel",
+      "chat_mockup",
+      "corporate_translator",
+      "video_reel"
     ],
     "yt_pinned_slots": {
       "2026-12-21T14:00": {
@@ -188,6 +181,78 @@
       "2026-12-24T14:00": {
         "format": "prebuilt",
         "item": "silly03"
+      },
+      "2026-12-24T20:00": {
+        "format": "video_reel",
+        "item": "vr05"
+      },
+      "2026-12-25T09:00": {
+        "format": "voice_reel",
+        "item": "q016"
+      },
+      "2026-12-25T14:00": {
+        "format": "corporate_translator",
+        "item": "ct07"
+      },
+      "2026-12-25T20:00": {
+        "format": "coded_animation",
+        "item": "ca05"
+      },
+      "2026-12-26T09:00": {
+        "format": "corporate_translator",
+        "item": "ct06"
+      },
+      "2026-12-26T20:00": {
+        "format": "prebuilt",
+        "item": "silly04"
+      },
+      "2026-12-27T09:00": {
+        "format": "chat_mockup",
+        "item": "cm08"
+      },
+      "2026-12-27T20:00": {
+        "format": "prebuilt",
+        "item": "silly05"
+      },
+      "2026-12-28T09:00": {
+        "format": "video_reel",
+        "item": "vr06"
+      },
+      "2026-12-28T20:00": {
+        "format": "prebuilt",
+        "item": "silly06"
+      },
+      "2026-12-29T09:00": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "2026-12-29T20:00": {
+        "format": "chat_mockup",
+        "item": "cm04"
+      },
+      "2026-12-30T09:00": {
+        "format": "video_reel",
+        "item": "vr11"
+      },
+      "2026-12-30T20:00": {
+        "format": "chat_mockup",
+        "item": "cm06"
+      },
+      "2026-12-31T09:00": {
+        "format": "chat_mockup",
+        "item": "cm07"
+      },
+      "2026-12-31T20:00": {
+        "format": "video_reel",
+        "item": "vr08"
+      },
+      "2027-01-01T09:00": {
+        "format": "video_reel",
+        "item": "vr07"
+      },
+      "2027-01-01T20:00": {
+        "format": "chat_mockup",
+        "item": "cm05"
       }
     },
     "hook_ab": {
@@ -202,6 +267,7 @@
         "B": "hook-B-kinetic"
       },
       "target_seconds": 7
-    }
+    },
+    "_doc_slots": "24 Dec 2026: from 26 Dec 2026 posting is 2x/day at 09:00 and 20:00 IST (14:00 IST removed; see autopilot_config.slots_for_day). IG auto-rotation trimmed to corporate_translator + chat_mockup (dropped voice_reel, music_reel, loading-bar coded_animation). YT rotation trimmed to corporate_translator, chat_mockup, video_reel."
   }
 }

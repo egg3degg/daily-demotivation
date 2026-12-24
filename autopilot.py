@@ -18,6 +18,8 @@ import generate as g
 import captions as capmod
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]; EPOCH = dt.date(2026, 11, 29)
+# 24 Dec 2026: 2 slots/day (09:00, 20:00 IST) from 26 Dec 2026; 14:00 stays only through 25 Dec 2026.
+def slots_for_day(day): return apc.slots_for_day(day)
 PUB = os.path.join(ROOT, "state", "published.json")
 
 def kind_for(day, slot):
@@ -38,7 +40,7 @@ def due_slot(now, window_min=None):
     (20:00 until midnight). Receipts in state/published.json stop doubles; a
     slot that is overtaken by the next one is skipped, never posted twice."""
     due = None
-    for s in SLOTS:
+    for s in slots_for_day(now.date()):
         h, m = map(int, s.split(":"))
         t = dt.datetime.combine(now.date(), dt.time(h, m), IST)
         if t <= now and (window_min is None or now < t + dt.timedelta(minutes=window_min)): due = (now.date(), s)
@@ -190,7 +192,7 @@ def main():
         st = {"used": list(state["used"])}; today = max(EPOCH, dt.datetime.now(IST).date())
         for d in range(a.plan):
             day = today + dt.timedelta(days=d); row = []
-            for s in SLOTS:
+            for s in slots_for_day(day):
                 if v3.enabled_for(f"{day}T{s}"):
                     f = v3.format_for("yt", f"{day}T{s}"); row.append(f"{s} v3:{f:20}"); continue
                 k = kind_for(day, s); fmt = yt_format(day, s); it = pick(k, f"{day}T{s}", bank, st); st["used"].append(it["id"])
@@ -199,7 +201,7 @@ def main():
         return
     if a.slot:
         d, s = a.slot.split("T"); day = dt.date.fromisoformat(d); slot = s
-        if s not in SLOTS and not a.kind: sys.exit("custom slot times need --kind")
+        if s not in slots_for_day(day) and not a.kind: sys.exit("custom slot times need --kind")
     else:
         ds = due_slot(dt.datetime.now(IST))
         if not ds: print("no slot due now"); return
@@ -208,7 +210,7 @@ def main():
     rec = pubs.get(key, {})
     kind = a.kind or kind_for(day, slot)
     if rec.get("done"): print(f"[{key}] already done"); return
-    if not (a.kind or a.item or a.audio or a.silent) and ("v3" in rec or ("item" not in rec and slot in SLOTS and _v3_on(key))):
+    if not (a.kind or a.item or a.audio or a.silent) and ("v3" in rec or ("item" not in rec and slot in slots_for_day(day) and _v3_on(key))):
         if a.live and not platforms("reel"):
             print(f"[{key}] v3: no YouTube platform configured (secrets missing) - skipped"); return
         return run_v3(a, key, pubs, rec, state)

@@ -18,7 +18,11 @@ sys.path.insert(0, str(HERE)); sys.path.insert(0, str(ROOT))
 import autopilot_config as apc
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-SLOTS = ["09:00", "14:00", "20:00"]
+SLOTS = ["09:00", "14:00", "20:00"]   # legacy index order (slot_index); scheduled slots per day: slots_on()
+
+def slots_on(day) -> list[str]:
+    """Scheduled slots on a day: 09/14/20 IST through 25 Dec 2026, 09/20 IST from 26 Dec 2026."""
+    return apc.slots_for_day(day)
 FORMATS = ["video_reel", "dictionary", "corporate_translator", "poster_carousel", "conspiracy_voice", "coded_animation", "chat_mockup"]
 ASSET_FORMATS = {"video_reel", "poster_carousel", "conspiracy_voice"}
 FALLBACKS = ["coded_animation", "corporate_translator", "chat_mockup"]
@@ -58,7 +62,7 @@ def start_key() -> str:
 
 def enabled_for(key: str) -> bool:
     c = cfg()
-    if not c.get("enabled") or key[11:16] not in SLOTS: return False
+    if not c.get("enabled") or key[11:16] not in slots_on(key[:10]): return False
     try: return parse_key(key) >= parse_key(start_key())
     except ValueError: return False
 
@@ -320,7 +324,7 @@ def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
     now = dt.datetime.now(IST); s = max(parse_key(start_key()), now - dt.timedelta(hours=8))
     d = s.date()
     while True:
-        for sl in SLOTS:
+        for sl in slots_on(d):
             key = f"{d.isoformat()}T{sl}"
             if key > until_key: return out
             if parse_key(key) < parse_key(start_key()) or key in done or parse_key(key) < now - dt.timedelta(hours=8): continue
@@ -337,7 +341,7 @@ def neighbours(platform: str, key: str) -> list[str]:
 def plan(days: int = 7, start: str | None = None) -> list[tuple]:
     s = parse_key(start or start_key()); rows = []; extra = []
     for d in range(days):
-        for sl in SLOTS:
+        for sl in slots_on(s.date() + dt.timedelta(days=d)):
             key = f"{(s.date() + dt.timedelta(days=d)).isoformat()}T{sl}"
             if parse_key(key) < s: continue
             for plat in ("yt", "ig"):

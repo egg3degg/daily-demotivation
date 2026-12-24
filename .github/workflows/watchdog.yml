@@ -7,9 +7,11 @@
 name: watchdog
 on:
   schedule:
-    - cron: "20 4,9,15 * * *"
+    - cron: "20 4,15 * * *"        # 09:50, 20:50 IST
+    - cron: "20 9 25 12 *"         # 14:50 IST on 25 Dec 2026 only
     - cron: "0,20 18 * * *"   # 23:30 + 23:50 IST
-    - cron: "50 4,9,15 * * *"
+    - cron: "50 4,15 * * *"        # 10:20, 21:20 IST
+    - cron: "50 9 25 12 *"         # 15:20 IST on 25 Dec 2026 only
   workflow_dispatch:
     inputs:
       dry_run:

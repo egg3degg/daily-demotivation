@@ -52,6 +52,44 @@
       "seconds": 14.4,
       "queue_folder": "077_v3-silly03",
       "manual_only": true
+    },
+    {
+      "id": "silly04",
+      "title": "Mandatory Fun: Attendance is optional, but noted",
+      "caption": "Mandatory fun. Team-building starts in five minutes, and attendance is optional. But noted.",
+      "reply_prompt": "What's the most mandatory 'optional' event you've attended?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 4,
+      "seconds": 13.6,
+      "queue_folder": "104_v3-silly04",
+      "manual_only": true
+    },
+    {
+      "id": "silly05",
+      "title": "One Quick Scroll: Just one quick scroll before bed",
+      "caption": "Just one quick scroll before bed. The video was forty seconds. Somehow it's seven a.m. now.",
+      "reply_prompt": "What's the last thing you watched 'for one minute' before losing an hour?",
+      "tag": "deadpan",
+      "theme": "life",
+      "series": "Silly-Character Animated Series",
+      "episode": 5,
+      "seconds": 13.8,
+      "queue_folder": "106_v3-silly05",
+      "manual_only": true
+    },
+    {
+      "id": "silly06",
+      "title": "Extra Help: We asked for help and got a chatbot",
+      "caption": "We finally got the extra help we asked for. It's a chatbot, and it answers every question with: have you tried the help page?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 6,
+      "seconds": 14.6,
+      "queue_folder": "107_v3-silly06",
+      "manual_only": true
     }
   ]
 }

@@ -130,23 +130,36 @@ def scheduled_items(qst: dict) -> list:
     return [it for it in qst["items"] if not it.get("bonus")]
 
 
+def slots_for_day(day) -> list:
+    """Scheduled clock slots for a day: 09/14/20 IST through 25 Dec 2026, 09/20 IST from 26 Dec 2026."""
+    import autopilot_config as apc
+    return apc.slots_for_day(day)
+
+
 def next_slots(qst: dict, n: int, start: dt.date):
-    """Yield the next n (day, slot, format) after the last planned item, or from start."""
+    """Yield the next n (day, slot, format) after the last planned item, or from start.
+    Follows the slot calendar (2 slots/day from 26 Dec 2026)."""
     sched = scheduled_items(qst)
     if sched:
-        last = dt.datetime.fromisoformat(sched[-1]["planned"])
+        last = max(dt.datetime.fromisoformat(it["planned"]) for it in sched)
         day, slot = last.date(), last.strftime("%H:%M")
-        si = SLOTS.index(slot) + 1
-        if si >= len(SLOTS):
+        todays = slots_for_day(day)
+        later = [i for i, x in enumerate(todays) if x > slot]
+        if slot in todays and todays.index(slot) + 1 < len(todays):
+            si = todays.index(slot) + 1
+        elif later:
+            si = later[0]
+        else:
             day = day + dt.timedelta(days=1)
             si = 0
     else:
         day, si = start, 0
     for _ in range(n):
-        slot = SLOTS[si]
+        todays = slots_for_day(day)
+        slot = todays[si]
         yield day, slot, format_for(day, slot, start)
         si += 1
-        if si >= len(SLOTS):
+        if si >= len(todays):
             day = day + dt.timedelta(days=1)
             si = 0
 

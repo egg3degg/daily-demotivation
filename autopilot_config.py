@@ -6,7 +6,7 @@ reproduce the behaviour from before the config existed, so a missing or
 partial file never changes live output."""
 from __future__ import annotations
 
-import copy, json, os
+import copy, datetime as dt, json, os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -78,3 +78,19 @@ def save_raw(raw: dict) -> None:
 
 def load_raw() -> dict:
     return json.loads(CONFIG_PATH.read_text()) if CONFIG_PATH.exists() else {}
+
+
+# ---- Posting slot calendar (24 Dec 2026 decision) ----
+# Three slots a day (09:00 / 14:00 / 20:00 IST) until 25 Dec 2026 inclusive; from 26 Dec 2026 only
+# 09:00 and 20:00 IST. Slots up to and including 25 Dec 20:00 IST are unchanged.
+SLOTS_LEGACY = ["09:00", "14:00", "20:00"]
+SLOTS_TWO = ["09:00", "20:00"]
+TWO_SLOT_FROM = dt.date(2026, 12, 26)
+
+def slots_for_day(day) -> list[str]:
+    """Clock slots (IST) that are scheduled on a given day."""
+    if isinstance(day, dt.datetime):
+        day = day.date()
+    elif isinstance(day, str):
+        day = dt.date.fromisoformat(day[:10])
+    return list(SLOTS_TWO if day >= TWO_SLOT_FROM else SLOTS_LEGACY)

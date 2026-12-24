@@ -108,6 +108,11 @@ def render_md(log: dict) -> str:
             f"{p.get('seconds') if p.get('seconds') is not None else '—'} | {p.get('theme')} | "
             f"{cell(p.get('h24'))} | {cell(p.get('h72'))} |"
         )
+    notes = log.get("notes") or []
+    if notes:
+        lines += ["", "## Notes", ""]
+        for n in notes:
+            lines.append(f"- {n.get('at')}: {n.get('text')}")
     decisions = log.get("decisions") or []
     if decisions:
         lines += ["", "## Decisions (automatic kill rule, tools/stats.py)", ""]

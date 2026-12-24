@@ -78,27 +78,24 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
 | 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | — | — |
 | 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | — | — |
-| 83 | 2026-12-26T09:00 | q004 | hook-A-punch | 7.0 | money | — | — |
-| 84 | 2026-12-26T14:00 | v3-ca06 | other-v3_coded_animation | 9.2 | life | — | — |
-| 85 | 2026-12-26T20:00 | q002 | hook-A-punch | 6.8 | money | — | — |
-| 86 | 2026-12-27T09:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
-| 87 | 2026-12-27T14:00 | v3-ca08 | other-v3_coded_animation | 9.2 | work | — | — |
-| 88 | 2026-12-27T20:00 | q011 | hook-B-kinetic | 7.0 | life | — | — |
-| 89 | 2026-12-28T09:00 | v3-cm06 | other-v3_chat_mockup | 8.1 | work | — | — |
-| 90 | 2026-12-28T14:00 | q004 | hook-B-kinetic | 6.8 | money | — | — |
-| 91 | 2026-12-28T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
-| 92 | 2026-12-29T09:00 | q019 | hook-B-kinetic | 7.0 | life | — | — |
-| 93 | 2026-12-29T14:00 | v3-ca07 | other-v3_coded_animation | 9.0 | life | — | — |
-| 94 | 2026-12-29T20:00 | q011 | hook-B-kinetic | 6.9 | life | — | — |
-| 95 | 2026-12-30T09:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
-| 96 | 2026-12-30T14:00 | v3-ca02 | other-v3_coded_animation | 9.2 | life | — | — |
-| 97 | 2026-12-30T20:00 | q024 | hook-A-punch | 7.0 | life | — | — |
-| 98 | 2026-12-31T09:00 | v3-cm04 | other-v3_chat_mockup | 8.1 | life | — | — |
-| 99 | 2026-12-31T14:00 | q008 | hook-A-punch | 7.3 | work | — | — |
-| 100 | 2026-12-31T20:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
-| 101 | 2027-01-01T09:00 | q027 | hook-A-punch | 7.0 | money | — | — |
-| 102 | 2027-01-01T14:00 | v3-ca01 | other-v3_coded_animation | 9.0 | life | — | — |
-| 103 | 2027-01-01T20:00 | q019 | hook-A-punch | 6.8 | life | — | — |
+| 86 | 2026-12-28T20:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
+| 89 | 2026-12-27T20:00 | v3-cm06 | other-v3_chat_mockup | 8.1 | work | — | — |
+| 91 | 2026-12-29T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
+| 98 | 2026-12-30T09:00 | v3-cm04 | other-v3_chat_mockup | 8.1 | life | — | — |
+| 104 | 2026-12-26T09:00 | v3-silly04 | pilot-v3_silly_animation | 13.6 | work | — | — |
+| 105 | 2026-12-26T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 106 | 2026-12-27T09:00 | v3-silly05 | pilot-v3_silly_animation | 13.8 | life | — | — |
+| 107 | 2026-12-28T09:00 | v3-silly06 | pilot-v3_silly_animation | 14.6 | work | — | — |
+| 108 | 2026-12-29T09:00 | v3-ct04 | other-v3_corporate_translator | 15.6 | work | — | — |
+| 109 | 2026-12-30T20:00 | v3-cm08 | other-v3_chat_mockup | 8.05 | work | — | — |
+| 110 | 2026-12-31T09:00 | v3-cm05 | other-v3_chat_mockup | 8.05 | life | — | — |
+| 111 | 2026-12-31T20:00 | q190 | other-v3_video_reel | 9.2 | work | — | — |
+| 112 | 2027-01-01T09:00 | q206 | other-v3_video_reel | 9.2 | life | — | — |
+| 113 | 2027-01-01T20:00 | q177 | other-v3_video_reel | 9.2 | life | — | — |
+
+## Notes
+
+- 2026-12-24T17:10+05:30: 2 posts/day from 26 Dec 2026: 09:00 and 20:00 IST on IG and YouTube; 14:00 IST removed (kept only on 25 Dec). Silly-Character Ep 4-6 at IG 09:00 on 26, 27, 28 Dec, with the YouTube copies at 20:00 the same day (the other slot, staggered from IG). 29 Dec-1 Jan filled with corporate_translator, chat_mockup and video_reel. Ep 7-10 rendered and held as unqueued backups, to decide after the Monday review using Ep 3 and Ep 4 24h numbers. Displaced 14:00 and weaker items kept as bonus backups (not deleted). Planet Office Ep 1 rerun (IG 29 Dec 20:00) skipped: same caption as the 22 Dec post, which the watchdog duplicate check would flag. 30 Dec timing test dropped.
 
 ## Decisions (automatic kill rule, tools/stats.py)
 

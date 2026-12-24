@@ -2,7 +2,7 @@
 
 Cloudflare Worker cron that triggers the Instagram/Facebook (`meta-post.yml`) and YouTube (`post.yml`) GitHub Actions workflows. GitHub's own `schedule` trigger is kept as a backup; it has been dropping runs on this public repo.
 
-Crons (UTC): `35 3,8,14 * * *` and `5 4,9,15 * * *` — 09:05/09:35, 14:05/14:35, 20:05/20:35 IST. The workflows post for real (`dry_run=false` / `live=true`). Duplicate triggers are harmless: each job is idempotent.
+Crons (UTC): `35 3,14 * * *` and `5 4,15 * * *` — 09:05/09:35 and 20:05/20:35 IST. From 26 Dec 2026 there are 2 slots/day (09:00 and 20:00 IST); `35 8 25 12 *` and `5 9 25 12 *` fire 14:05/14:35 IST on 25 Dec 2026 only, the last 14:00 day. The workflows post for real (`dry_run=false` / `live=true`). Duplicate triggers are harmless: each job is idempotent.
 
 ## Secret the user must add
 

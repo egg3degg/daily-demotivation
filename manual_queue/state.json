@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 104,
+  "next_seq": 114,
   "items": [
     {
       "seq": 1,
@@ -3229,7 +3229,7 @@
       "kind": "reel",
       "folder": "083_q004",
       "planned": "2026-12-26T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3258,7 +3258,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "money"
-      }
+      },
+      "backup_of_slot": "2026-12-26T09:00",
+      "bonus": true
     },
     {
       "seq": 84,
@@ -3267,7 +3269,7 @@
       "kind": "reel",
       "folder": "084_v3-ca06",
       "planned": "2026-12-26T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3296,7 +3298,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-26T14:00",
+      "bonus": true
     },
     {
       "seq": 85,
@@ -3305,7 +3309,7 @@
       "kind": "reel",
       "folder": "085_q002",
       "planned": "2026-12-26T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3334,7 +3338,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "money"
-      }
+      },
+      "backup_of_slot": "2026-12-26T20:00",
+      "bonus": true
     },
     {
       "seq": 86,
@@ -3342,7 +3348,7 @@
       "format": "v3_corporate_translator",
       "kind": "reel",
       "folder": "086_v3-ct05",
-      "planned": "2026-12-27T09:00",
+      "planned": "2026-12-28T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
@@ -3367,12 +3373,13 @@
       "experiment": {
         "variant": "other-v3_corporate_translator",
         "seconds": 14.2,
-        "slot": "09:00",
+        "slot": "20:00",
         "format": "v3_corporate_translator",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "rescheduled_from": "2026-12-27T09:00"
     },
     {
       "seq": 87,
@@ -3381,7 +3388,7 @@
       "kind": "reel",
       "folder": "087_v3-ca08",
       "planned": "2026-12-27T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3410,7 +3417,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "backup_of_slot": "2026-12-27T14:00",
+      "bonus": true
     },
     {
       "seq": 88,
@@ -3419,7 +3428,7 @@
       "kind": "reel",
       "folder": "088_q011",
       "planned": "2026-12-27T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3448,7 +3457,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-27T20:00",
+      "bonus": true
     },
     {
       "seq": 89,
@@ -3456,7 +3467,7 @@
       "format": "v3_chat_mockup",
       "kind": "reel",
       "folder": "089_v3-cm06",
-      "planned": "2026-12-28T09:00",
+      "planned": "2026-12-27T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
@@ -3481,12 +3492,13 @@
       "experiment": {
         "variant": "other-v3_chat_mockup",
         "seconds": 8.1,
-        "slot": "09:00",
+        "slot": "20:00",
         "format": "v3_chat_mockup",
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "rescheduled_from": "2026-12-28T09:00"
     },
     {
       "seq": 90,
@@ -3495,7 +3507,7 @@
       "kind": "reel",
       "folder": "090_q004",
       "planned": "2026-12-28T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3524,7 +3536,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "money"
-      }
+      },
+      "backup_of_slot": "2026-12-28T14:00",
+      "bonus": true
     },
     {
       "seq": 91,
@@ -3532,7 +3546,7 @@
       "format": "v3_corporate_translator",
       "kind": "reel",
       "folder": "091_v3-ct07",
-      "planned": "2026-12-28T20:00",
+      "planned": "2026-12-29T20:00",
       "status": "queued",
       "ig": null,
       "fb": null,
@@ -3562,7 +3576,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "rescheduled_from": "2026-12-28T20:00"
     },
     {
       "seq": 92,
@@ -3571,7 +3586,7 @@
       "kind": "reel",
       "folder": "092_q019",
       "planned": "2026-12-29T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3600,7 +3615,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-29T09:00",
+      "bonus": true
     },
     {
       "seq": 93,
@@ -3609,7 +3626,7 @@
       "kind": "reel",
       "folder": "093_v3-ca07",
       "planned": "2026-12-29T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3638,7 +3655,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-29T14:00",
+      "bonus": true
     },
     {
       "seq": 94,
@@ -3647,7 +3666,7 @@
       "kind": "reel",
       "folder": "094_q011",
       "planned": "2026-12-29T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3676,7 +3695,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-29T20:00",
+      "bonus": true
     },
     {
       "seq": 95,
@@ -3685,7 +3706,7 @@
       "kind": "reel",
       "folder": "095_v3-ct03",
       "planned": "2026-12-30T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3714,7 +3735,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "backup_of_slot": "2026-12-30T09:00",
+      "bonus": true
     },
     {
       "seq": 96,
@@ -3723,7 +3746,7 @@
       "kind": "reel",
       "folder": "096_v3-ca02",
       "planned": "2026-12-30T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3752,7 +3775,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-30T14:00",
+      "bonus": true
     },
     {
       "seq": 97,
@@ -3761,7 +3786,7 @@
       "kind": "reel",
       "folder": "097_q024",
       "planned": "2026-12-30T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3790,7 +3815,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2026-12-30T20:00",
+      "bonus": true
     },
     {
       "seq": 98,
@@ -3798,7 +3825,7 @@
       "format": "v3_chat_mockup",
       "kind": "reel",
       "folder": "098_v3-cm04",
-      "planned": "2026-12-31T09:00",
+      "planned": "2026-12-30T09:00",
       "status": "queued",
       "ig": null,
       "fb": null,
@@ -3828,7 +3855,8 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "rescheduled_from": "2026-12-31T09:00"
     },
     {
       "seq": 99,
@@ -3837,7 +3865,7 @@
       "kind": "reel",
       "folder": "099_q008",
       "planned": "2026-12-31T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3866,7 +3894,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "backup_of_slot": "2026-12-31T14:00",
+      "bonus": true
     },
     {
       "seq": 100,
@@ -3875,7 +3905,7 @@
       "kind": "reel",
       "folder": "100_v3-ct02",
       "planned": "2026-12-31T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3904,7 +3934,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "backup_of_slot": "2026-12-31T20:00",
+      "bonus": true
     },
     {
       "seq": 101,
@@ -3913,7 +3945,7 @@
       "kind": "reel",
       "folder": "101_q027",
       "planned": "2027-01-01T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3942,7 +3974,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "money"
-      }
+      },
+      "backup_of_slot": "2027-01-01T09:00",
+      "bonus": true
     },
     {
       "seq": 102,
@@ -3951,7 +3985,7 @@
       "kind": "reel",
       "folder": "102_v3-ca01",
       "planned": "2027-01-01T14:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3980,7 +4014,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2027-01-01T14:00",
+      "bonus": true
     },
     {
       "seq": 103,
@@ -3989,7 +4025,7 @@
       "kind": "reel",
       "folder": "103_q019",
       "planned": "2027-01-01T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4018,7 +4054,413 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "life"
-      }
+      },
+      "backup_of_slot": "2027-01-01T20:00",
+      "bonus": true
+    },
+    {
+      "seq": 104,
+      "qid": "v3-silly04",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-26T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Mandatory Fun: Attendance is optional, but noted",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly04"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 13.6
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 13.6,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Mandatory Fun: Attendance is optional, but noted #Shorts",
+      "folder": "104_v3-silly04",
+      "caption_chars": 191
+    },
+    {
+      "seq": 105,
+      "qid": "v3-ct08",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "planned": "2026-12-26T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.8,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      },
+      "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "'You're a great culture fit.' = You don't ask for raises. #Shorts",
+      "folder": "105_v3-ct08",
+      "caption_chars": 242
+    },
+    {
+      "seq": 106,
+      "qid": "v3-silly05",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-27T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "One Quick Scroll: Just one quick scroll before bed",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly05"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 13.8,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "life"
+      },
+      "yt_title": "One Quick Scroll: Just one quick scroll before bed #Shorts",
+      "folder": "106_v3-silly05",
+      "caption_chars": 203
+    },
+    {
+      "seq": 107,
+      "qid": "v3-silly06",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-28T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Extra Help: We asked for help and got a chatbot",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly06"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.6
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation",
+        "seconds": 14.6,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-action-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Extra Help: We asked for help and got a chatbot #Shorts",
+      "folder": "107_v3-silly06",
+      "caption_chars": 164
+    },
+    {
+      "seq": 108,
+      "qid": "v3-ct04",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "planned": "2026-12-29T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct04"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": null,
+        "seconds": 15.6
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 15.6,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      },
+      "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "'We're like a rocket ship!' = Nobody knows where we're landing. #Shorts",
+      "folder": "108_v3-ct04",
+      "caption_chars": 281
+    },
+    {
+      "seq": 109,
+      "qid": "v3-cm08",
+      "format": "v3_chat_mockup",
+      "kind": "reel",
+      "planned": "2026-12-30T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Texts From Future You: Same you. Less sleep.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "chat_mockup",
+        "item": "cm08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/carefree.mp3",
+        "track": "Carefree",
+        "sfx": [],
+        "voice": null,
+        "seconds": 8.05
+      },
+      "experiment": {
+        "variant": "other-v3_chat_mockup",
+        "seconds": 8.05,
+        "slot": "20:00",
+        "format": "v3_chat_mockup",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      },
+      "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "Texts From Future You: Same you. Less sleep. #Shorts",
+      "folder": "109_v3-cm08",
+      "caption_chars": 211
+    },
+    {
+      "seq": 110,
+      "qid": "v3-cm05",
+      "format": "v3_chat_mockup",
+      "kind": "reel",
+      "planned": "2026-12-31T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Texts From Future You: I've seen the reply.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "chat_mockup",
+        "item": "cm05"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/airport_lounge.mp3",
+        "track": "Airport Lounge",
+        "sfx": [],
+        "voice": null,
+        "seconds": 8.05
+      },
+      "experiment": {
+        "variant": "other-v3_chat_mockup",
+        "seconds": 8.05,
+        "slot": "09:00",
+        "format": "v3_chat_mockup",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      },
+      "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "Texts From Future You: I've seen the reply. #Shorts",
+      "folder": "110_v3-cm05",
+      "caption_chars": 229
+    },
+    {
+      "seq": 111,
+      "qid": "q190",
+      "format": "v3_video_reel",
+      "kind": "reel",
+      "planned": "2026-12-31T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "video_reel",
+        "item": "vr02"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/gymnopedie_no_3.mp3",
+        "track": "Gymnopedie No 3",
+        "sfx": [],
+        "voice": null,
+        "seconds": 9.2
+      },
+      "experiment": {
+        "variant": "other-v3_video_reel",
+        "seconds": 9.2,
+        "slot": "20:00",
+        "format": "v3_video_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      },
+      "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic. #Shorts",
+      "folder": "111_q190",
+      "caption_chars": 278
+    },
+    {
+      "seq": 112,
+      "qid": "q206",
+      "format": "v3_video_reel",
+      "kind": "reel",
+      "planned": "2027-01-01T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "'We should catch up soon' is how adults say goodbye for a year.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "video_reel",
+        "item": "vr06"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/sad_trio.mp3",
+        "track": "Sad Trio",
+        "sfx": [],
+        "voice": null,
+        "seconds": 9.2
+      },
+      "experiment": {
+        "variant": "other-v3_video_reel",
+        "seconds": 9.2,
+        "slot": "09:00",
+        "format": "v3_video_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      },
+      "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
+      "folder": "112_q206",
+      "caption_chars": 314
+    },
+    {
+      "seq": 113,
+      "qid": "q177",
+      "format": "v3_video_reel",
+      "kind": "reel",
+      "planned": "2027-01-01T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Time flies. Mostly when you had plans for it.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "video_reel",
+        "item": "vr01"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/gymnopedie_no_1.mp3",
+        "track": "Gymnopedie No 1",
+        "sfx": [],
+        "voice": null,
+        "seconds": 9.2
+      },
+      "experiment": {
+        "variant": "other-v3_video_reel",
+        "seconds": 9.2,
+        "slot": "20:00",
+        "format": "v3_video_reel",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "life"
+      },
+      "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "yt_title": "Time flies. Mostly when you had plans for it. #Shorts",
+      "folder": "113_q177",
+      "caption_chars": 295
     }
-  ]
+  ],
+  "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."
 }

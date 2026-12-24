@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "tools"))
 
 import autopilot_config as apc
-from manual_queue import load_qstate, load_used, reserved_ids, scheduled_items, IST, SLOTS
+from manual_queue import load_qstate, load_used, reserved_ids, scheduled_items, slots_for_day, IST, SLOTS
 
 PUB = ROOT / "state" / "published.json"
 WD = ROOT / "state" / "watchdog.json"
@@ -166,7 +166,7 @@ def main() -> int:
             notes.append(f"could not list {wf} runs: {e}"); return None
 
     print(f"watchdog {now.isoformat(timespec='minutes')} IST ({'DRY-RUN' if dry else 'live'})")
-    for s in SLOTS:
+    for s in slots_for_day(now.date()):
         key = f"{now.date().isoformat()}T{s}"
         if parse_local(key) + grace > now:
             continue
