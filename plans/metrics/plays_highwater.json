@@ -588,7 +588,7 @@
   "qid": "v3-po01"
  },
  "18139766428679456": {
-  "plays_max": 5,
+  "plays_max": 7,
   "line": "Action item: schedule a follow-up.",
   "permalink": "https://www.instagram.com/reel/DhS20-QRKB0/",
   "timestamp": "2026-12-23T14:36:31+0000",
@@ -602,10 +602,31 @@
   "qid": "q130"
  },
  "18122540326804951": {
-  "plays_max": 270,
+  "plays_max": 271,
   "line": "A quick five-minute sync to align on synergy. Three and a half hours later, we're circling back tomorrow to schedule the",
   "permalink": "https://www.instagram.com/reel/DhRrPvDOlQ7/",
   "timestamp": "2026-12-23T03:36:11+0000",
   "qid": "v3-silly02"
+ },
+ "18083925824436124": {
+  "plays_max": 1,
+  "line": "Both buttons were a formality.",
+  "permalink": "https://www.instagram.com/reel/DhVbjpxJa8X/",
+  "timestamp": "2026-12-24T14:35:57+0000",
+  "qid": "v3-ca04"
+ },
+ "18013128554886187": {
+  "plays_max": 8,
+  "line": "Nobody has the manual. Some people just bought a binder.",
+  "permalink": "https://www.instagram.com/reel/DhUyXxBByDS/",
+  "timestamp": "2026-12-24T08:36:03+0000",
+  "qid": "q125"
+ },
+ "18362938780218336": {
+  "plays_max": 158,
+  "line": "Five days off. Zero emails. Sunglasses on. Then the boss pops up from behind the Out of Office sign with one tiny urgent",
+  "permalink": "https://www.instagram.com/reel/DhUQCooJrKK/",
+  "timestamp": "2026-12-24T03:35:57+0000",
+  "qid": "v3-silly03"
  }
 }
