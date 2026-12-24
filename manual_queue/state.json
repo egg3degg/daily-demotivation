@@ -3006,10 +3006,10 @@
       "kind": "reel",
       "folder": "078_q125",
       "planned": "2026-12-24T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhUyXxBByDS/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-24T14:06:09+05:30",
       "text": "Adulthood is realising the grown-ups were guessing too.",
       "caption_chars": 308,
       "files": [
@@ -3044,7 +3044,8 @@
         "qid": "v3-cv04",
         "format": "v3_conspiracy_voice",
         "folder": "078_v3-cv04"
-      }
+      },
+      "ig_id": "18013128554886187"
     },
     {
       "seq": 79,

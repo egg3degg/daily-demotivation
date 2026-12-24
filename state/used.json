@@ -1068,6 +1068,14 @@
    "slot": "2026-12-24T09:00",
    "format": "v3_poster_carousel",
    "v3_item": "p07"
+  },
+  {
+   "id": "q125",
+   "kind": "reel",
+   "format": "v3_voice_reel",
+   "slot": "manual-ig-fb:2026-12-24T14:00",
+   "ig": "https://www.instagram.com/reel/DhUyXxBByDS/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -1968,6 +1976,16 @@
    "mode": "v3",
    "file": "music/impact_prelude.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-24T14:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_3.mp3",
+   "sfx": [
+    "hit",
+    "swish"
+   ],
+   "format": "v3_voice_reel"
   }
  ]
 }
