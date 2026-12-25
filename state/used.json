@@ -1110,6 +1110,14 @@
    "slot": "2026-12-25T14:00",
    "format": "v3_corporate_translator",
    "v3_item": "ct07"
+  },
+  {
+   "id": "q002",
+   "kind": "reel",
+   "format": "v3_music_reel",
+   "slot": "manual-ig-fb:2026-12-25T20:00",
+   "ig": "https://www.instagram.com/reel/DhYAXkZIFon/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -2047,6 +2055,17 @@
    "mode": "v3",
    "file": "music/local_forecast_elevator.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-25T20:00",
+   "mode": "v3",
+   "file": "music/gymnopedie_no_1.mp3",
+   "sfx": [
+    "swish",
+    "key",
+    "hit"
+   ],
+   "format": "v3_music_reel"
   }
  ]
 }

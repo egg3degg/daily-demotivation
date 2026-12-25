@@ -3186,10 +3186,10 @@
       "kind": "reel",
       "folder": "082_q002",
       "planned": "2026-12-25T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhYAXkZIFon/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-25T20:06:08+05:30",
       "text": "Every morning is a fresh start. The bills are from yesterday.",
       "caption_chars": 238,
       "files": [
@@ -3223,7 +3223,8 @@
         "qid": "v3-d08",
         "format": "v3_dictionary",
         "folder": "082_v3-d08"
-      }
+      },
+      "ig_id": "18114598061633493"
     },
     {
       "seq": 83,
