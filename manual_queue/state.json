@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 114,
+  "next_seq": 128,
   "items": [
     {
       "seq": 1,
@@ -4464,6 +4464,538 @@
       "yt_title": "Time flies. Mostly when you had plans for it. #Shorts",
       "folder": "113_q177",
       "caption_chars": 295
+    },
+    {
+      "seq": 114,
+      "qid": "v3-ct06",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "114_v3-ct06",
+      "planned": "2027-01-02T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "caption_chars": 264,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct06"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 12.3
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 12.3,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 115,
+      "qid": "v3-ct08",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "115_v3-ct08",
+      "planned": "2027-01-02T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "caption_chars": 242,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.8,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 116,
+      "qid": "v3-ct05",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "116_v3-ct05",
+      "planned": "2027-01-03T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "caption_chars": 289,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct05"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 14.2
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 14.2,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 117,
+      "qid": "v3-ct07",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "117_v3-ct07",
+      "planned": "2027-01-03T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "caption_chars": 236,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct07"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 15.3
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 15.3,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 118,
+      "qid": "v3-ct06",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "118_v3-ct06",
+      "planned": "2027-01-04T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "caption_chars": 272,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct06"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 12.3
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 12.3,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 119,
+      "qid": "v3-ct08",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "119_v3-ct08",
+      "planned": "2027-01-04T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "caption_chars": 242,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.8,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 120,
+      "qid": "v3-ct06",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "120_v3-ct06",
+      "planned": "2027-01-05T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "caption_chars": 259,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct06"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 12.3
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 12.3,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 121,
+      "qid": "v3-ct08",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "121_v3-ct08",
+      "planned": "2027-01-05T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "caption_chars": 242,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.8,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 122,
+      "qid": "v3-ct01",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "122_v3-ct01",
+      "planned": "2027-01-06T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "caption_chars": 298,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct01"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 13.5
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.5,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 123,
+      "qid": "v3-ct02",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "123_v3-ct02",
+      "planned": "2027-01-06T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "caption_chars": 235,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct02"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 12.9
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 12.9,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 124,
+      "qid": "v3-ct06",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "124_v3-ct06",
+      "planned": "2027-01-07T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "caption_chars": 264,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct06"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 12.3
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 12.3,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 125,
+      "qid": "v3-ct08",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "125_v3-ct08",
+      "planned": "2027-01-07T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "caption_chars": 242,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct08"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 13.8
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 13.8,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 126,
+      "qid": "v3-ct04",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "126_v3-ct04",
+      "planned": "2027-01-08T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "caption_chars": 281,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct04"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/lobby_time.mp3",
+        "track": "Lobby Time",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 15.6
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 15.6,
+        "slot": "09:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
+    },
+    {
+      "seq": 127,
+      "qid": "v3-ct03",
+      "format": "v3_corporate_translator",
+      "kind": "reel",
+      "folder": "127_v3-ct03",
+      "planned": "2027-01-08T20:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "caption_chars": 248,
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "corporate_translator",
+        "item": "ct03"
+      },
+      "audio": {
+        "mode": "v3",
+        "file": "music/local_forecast_elevator.mp3",
+        "track": "Local Forecast - Elevator",
+        "sfx": [],
+        "voice": "narrator",
+        "seconds": 15.7
+      },
+      "experiment": {
+        "variant": "other-v3_corporate_translator",
+        "seconds": 15.7,
+        "slot": "20:00",
+        "format": "v3_corporate_translator",
+        "caption": "C1-footnote",
+        "hook": "full-line-frame1",
+        "theme": "work"
+      }
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."
