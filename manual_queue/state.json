@@ -3142,10 +3142,10 @@
       "kind": "reel",
       "folder": "081_q208",
       "planned": "2026-12-25T14:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhXXLqmvyyQ/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-25T14:06:06+05:30",
       "text": "You've misjudged how long things take every single time. This time you've made a plan.",
       "caption_chars": 332,
       "files": [
@@ -3176,7 +3176,8 @@
         "qid": "q188",
         "format": "v3_video_reel",
         "folder": "081_q188"
-      }
+      },
+      "ig_id": "18122134145612738"
     },
     {
       "seq": 82,
