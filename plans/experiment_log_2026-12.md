@@ -66,15 +66,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 68 | 2026-12-21T09:00 | v3-adv21 | other-v3_advent_door | 8.5 | life | 4 / 5.9s / 0 / — | 4 / 5.9s / 0 / — |
 | 69 | 2026-12-21T14:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | 28 / 17.8s / 0 / — | 28 / 17.8s / 0 / — |
 | 70 | 2026-12-21T20:00 | q083 | hook-A-punch | 6.8 | work | 8 / 14.2s / 0 / — | 8 / 14.2s / 0 / — |
-| 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | 639 / 8.2s / 0 / — | — |
-| 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | 124 / 3.7s / 0 / — | — |
-| 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | 128 / 6.4s / 0 / — | — |
+| 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | 639 / 8.2s / 0 / — | 639 / 8.2s / 0 / — |
+| 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | 124 / 3.7s / 0 / — | 124 / 3.7s / 0 / — |
+| 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | 128 / 6.4s / 0 / — | 128 / 6.4s / 0 / — |
 | 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | 271 / 7.8s / 0 / — | — |
 | 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | 2 / 1.7s / 0 / — | — |
 | 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | 7 / 1.7s / 0 / — | — |
-| 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | — | — |
-| 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | — | — |
-| 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | — | — |
+| 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | 158 / 7.9s / 0 / — | — |
+| 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | 8 / 5.5s / 0 / — | — |
+| 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | 1 / 0.9s / 0 / — | — |
 | 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
 | 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | — | — |
 | 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | — | — |
@@ -92,6 +92,20 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 111 | 2026-12-31T20:00 | q190 | other-v3_video_reel | 9.2 | work | — | — |
 | 112 | 2027-01-01T09:00 | q206 | other-v3_video_reel | 9.2 | life | — | — |
 | 113 | 2027-01-01T20:00 | q177 | other-v3_video_reel | 9.2 | life | — | — |
+| 114 | 2027-01-02T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
+| 115 | 2027-01-02T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 116 | 2027-01-03T09:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
+| 117 | 2027-01-03T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
+| 118 | 2027-01-04T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
+| 119 | 2027-01-04T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 120 | 2027-01-05T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
+| 121 | 2027-01-05T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 122 | 2027-01-06T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | — | — |
+| 123 | 2027-01-06T20:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
+| 124 | 2027-01-07T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
+| 125 | 2027-01-07T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 126 | 2027-01-08T09:00 | v3-ct04 | other-v3_corporate_translator | 15.6 | work | — | — |
+| 127 | 2027-01-08T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
 
 ## Notes
 
