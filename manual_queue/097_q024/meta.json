@@ -1,0 +1,40 @@
+{
+  "seq": 97,
+  "qid": "q024",
+  "format": "v3_music_reel",
+  "kind": "reel",
+  "folder": "097_q024",
+  "planned": "2026-12-30T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Hustle in silence. Panic in private. Post about it later.",
+  "caption_chars": 217,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "music_reel",
+    "item": "q024"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 7.0
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 7.0,
+    "slot": "20:00",
+    "format": "v3_music_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Hustle in silence. Panic in private. Post about it later. #Shorts"
+}

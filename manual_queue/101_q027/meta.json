@@ -1,0 +1,40 @@
+{
+  "seq": 101,
+  "qid": "q027",
+  "format": "v3_music_reel",
+  "kind": "reel",
+  "folder": "101_q027",
+  "planned": "2027-01-01T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Take the first step. The rest are behind a paywall.",
+  "caption_chars": 269,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "music_reel",
+    "item": "q027"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 7.0
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 7.0,
+    "slot": "09:00",
+    "format": "v3_music_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "money"
+  },
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Take the first step. The rest are behind a paywall. #Shorts"
+}

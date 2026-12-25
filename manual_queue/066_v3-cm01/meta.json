@@ -1,0 +1,40 @@
+{
+  "seq": 66,
+  "qid": "v3-cm01",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "folder": "066_v3-cm01",
+  "planned": "2026-12-20T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: Same you. Better excuses.",
+  "caption_chars": 213,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm01"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.3
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 9.3,
+    "slot": "14:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: Same you. Better excuses. #Shorts"
+}

@@ -1,0 +1,46 @@
+{
+  "seq": 74,
+  "qid": "v3-silly02",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "folder": "074_v3-silly02",
+  "planned": "2026-12-23T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting",
+  "caption_chars": 239,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.5
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 14.5,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "replaced": {
+    "qid": "q209",
+    "format": "v3_video_reel",
+    "folder": "074_q209"
+  },
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly02"
+  },
+  "yt_title": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting #Shorts"
+}

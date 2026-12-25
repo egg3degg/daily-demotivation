@@ -1,0 +1,40 @@
+{
+  "seq": 99,
+  "qid": "q008",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "099_q008",
+  "planned": "2026-12-31T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Shoot your shot. Then wait 6-8 weeks for the automated rejection.",
+  "caption_chars": 226,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q008"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 7.3
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 7.3,
+    "slot": "14:00",
+    "format": "v3_voice_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Shoot your shot. Then wait 6-8 weeks for the automated rejection. #Shorts"
+}

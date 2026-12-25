@@ -1,0 +1,40 @@
+{
+  "seq": 116,
+  "qid": "v3-ct05",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "116_v3-ct05",
+  "planned": "2027-01-03T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+  "caption_chars": 289,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct05"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 14.2
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 14.2,
+    "slot": "09:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'Of course! Just make sure everything's covered.' = So, no. #Shorts"
+}

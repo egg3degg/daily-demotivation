@@ -1,0 +1,46 @@
+{
+  "seq": 71,
+  "qid": "v3-silly01",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "folder": "071_v3-silly01",
+  "planned": "2026-12-22T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza",
+  "caption_chars": 211,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly01"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.9
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 14.9,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "replaced": {
+    "qid": "v3-ct04",
+    "format": "v3_corporate_translator",
+    "folder": "071_v3-ct04"
+  },
+  "yt_title": "The Raise: 60 hours a week for one lukewarm slice of cheese pizza #Shorts"
+}

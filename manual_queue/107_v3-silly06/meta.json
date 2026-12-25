@@ -1,0 +1,41 @@
+{
+  "seq": 107,
+  "qid": "v3-silly06",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-28T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Extra Help: We asked for help and got a chatbot",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly06"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.6
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 14.6,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Extra Help: We asked for help and got a chatbot #Shorts",
+  "folder": "107_v3-silly06",
+  "caption_chars": 164
+}

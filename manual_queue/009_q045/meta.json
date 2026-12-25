@@ -1,0 +1,45 @@
+{
+  "seq": 9,
+  "qid": "q045",
+  "kind": "reel",
+  "folder": "009_q045",
+  "planned": "2026-12-01T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Trust the process. The process has not replied to your email.",
+  "caption_chars": 409,
+  "audio": {
+    "mode": "voice_music",
+    "file": "music/monkeys_spinning_monkeys.mp3",
+    "track": "Monkeys Spinning Monkeys",
+    "sfx": [
+      "typing",
+      "subdrop"
+    ],
+    "voice": "narrator",
+    "seconds": 10
+  },
+  "media": "reel.mp4",
+  "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "voice_music",
+    "voice": "narrator",
+    "track": "Monkeys Spinning Monkeys",
+    "seconds": 10,
+    "art": {
+      "theme": "work",
+      "source": "procedural"
+    },
+    "sfx": [
+      "typing",
+      "subdrop"
+    ],
+    "file": "music/monkeys_spinning_monkeys.mp3"
+  },
+  "format": "voice_reel",
+  "files": [
+    "reel.mp4"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 108,
+  "qid": "v3-ct04",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "planned": "2026-12-29T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct04"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": null,
+    "seconds": 15.6
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 15.6,
+    "slot": "09:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'We're like a rocket ship!' = Nobody knows where we're landing. #Shorts",
+  "folder": "108_v3-ct04",
+  "caption_chars": 281
+}

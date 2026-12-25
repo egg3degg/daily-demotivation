@@ -1,0 +1,40 @@
+{
+  "seq": 112,
+  "qid": "q206",
+  "format": "v3_video_reel",
+  "kind": "reel",
+  "planned": "2027-01-01T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'We should catch up soon' is how adults say goodbye for a year.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "video_reel",
+    "item": "vr06"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_video_reel",
+    "seconds": 9.2,
+    "slot": "09:00",
+    "format": "v3_video_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
+  "folder": "112_q206",
+  "caption_chars": 314
+}

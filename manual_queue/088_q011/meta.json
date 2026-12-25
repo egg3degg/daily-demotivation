@@ -1,0 +1,40 @@
+{
+  "seq": 88,
+  "qid": "q011",
+  "format": "v3_music_reel",
+  "kind": "reel",
+  "folder": "088_q011",
+  "planned": "2026-12-27T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Every expert was once a beginner. Then they bought the equipment and stopped.",
+  "caption_chars": 217,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "music_reel",
+    "item": "q011"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 7.0
+  },
+  "experiment": {
+    "variant": "hook-B-kinetic",
+    "seconds": 7.0,
+    "slot": "20:00",
+    "format": "v3_music_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Every expert was once a beginner. Then they bought the equipment and stopped. #Shorts"
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 110,
+  "qid": "v3-cm05",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "planned": "2026-12-31T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: I've seen the reply.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm05"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": null,
+    "seconds": 8.05
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 8.05,
+    "slot": "09:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: I've seen the reply. #Shorts",
+  "folder": "110_v3-cm05",
+  "caption_chars": 229
+}

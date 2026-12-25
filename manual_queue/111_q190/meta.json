@@ -1,0 +1,40 @@
+{
+  "seq": 111,
+  "qid": "q190",
+  "format": "v3_video_reel",
+  "kind": "reel",
+  "planned": "2026-12-31T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "video_reel",
+    "item": "vr02"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_video_reel",
+    "seconds": 9.2,
+    "slot": "20:00",
+    "format": "v3_video_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic. #Shorts",
+  "folder": "111_q190",
+  "caption_chars": 278
+}

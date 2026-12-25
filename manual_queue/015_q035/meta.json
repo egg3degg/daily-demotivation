@@ -1,0 +1,33 @@
+{
+  "seq": 15,
+  "qid": "q035",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "015_q035",
+  "planned": "2026-12-03T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Don't count the days. Just the ones until payday.",
+  "caption_chars": 383,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/epic_unease.mp3",
+    "track": "Epic Unease",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Epic Unease",
+    "seconds": 7,
+    "file": "music/epic_unease.mp3"
+  }
+}

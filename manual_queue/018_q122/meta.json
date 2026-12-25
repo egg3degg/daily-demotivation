@@ -1,0 +1,42 @@
+{
+  "seq": 18,
+  "qid": "q122",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "018_q122",
+  "planned": "2026-12-04T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Mute the family group chat. Then panic that you missed something.",
+  "caption_chars": 324,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Lobby Time",
+    "seconds": 7,
+    "file": "music/lobby_time.mp3"
+  }
+}

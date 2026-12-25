@@ -1,0 +1,40 @@
+{
+  "seq": 109,
+  "qid": "v3-cm08",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "planned": "2026-12-30T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: Same you. Less sleep.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm08"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": null,
+    "seconds": 8.05
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 8.05,
+    "slot": "20:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: Same you. Less sleep. #Shorts",
+  "folder": "109_v3-cm08",
+  "caption_chars": 211
+}

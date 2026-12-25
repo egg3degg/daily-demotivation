@@ -1,0 +1,40 @@
+{
+  "seq": 84,
+  "qid": "v3-ca06",
+  "format": "v3_coded_animation",
+  "kind": "reel",
+  "folder": "084_v3-ca06",
+  "planned": "2026-12-26T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Going to sleep\u2026 Sleep postponed.",
+  "caption_chars": 243,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "coded_animation",
+    "item": "ca06"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_coded_animation",
+    "seconds": 9.2,
+    "slot": "14:00",
+    "format": "v3_coded_animation",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Going to sleep\u2026 Sleep postponed. #Shorts"
+}

@@ -1,0 +1,41 @@
+{
+  "seq": 106,
+  "qid": "v3-silly05",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-27T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "One Quick Scroll: Just one quick scroll before bed",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly05"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 13.8
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 13.8,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "life"
+  },
+  "yt_title": "One Quick Scroll: Just one quick scroll before bed #Shorts",
+  "folder": "106_v3-silly05",
+  "caption_chars": 203
+}

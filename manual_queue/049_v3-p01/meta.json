@@ -1,0 +1,36 @@
+{
+  "seq": 49,
+  "qid": "v3-p01",
+  "format": "v3_poster_carousel",
+  "kind": "carousel",
+  "folder": "049_v3-p01",
+  "planned": "2026-12-14T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Promotion: Welcome to the top. There's a meeting at nine.",
+  "caption_chars": 174,
+  "files": [
+    "slide_1.jpg",
+    "slide_2.jpg",
+    "slide_3.jpg",
+    "slide_4.jpg"
+  ],
+  "v3": {
+    "format": "poster_carousel",
+    "item": "p01"
+  },
+  "audio": null,
+  "experiment": {
+    "variant": "other-v3_poster_carousel",
+    "seconds": null,
+    "slot": "20:00",
+    "format": "v3_poster_carousel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": null,
+  "yt_title": "Promotion: Welcome to the top. There's a meeting at nine. #Shorts"
+}
