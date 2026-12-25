@@ -3098,10 +3098,10 @@
       "kind": "reel",
       "folder": "080_v3-cm07",
       "planned": "2026-12-25T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhW02INx3gy/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-25T09:06:16+05:30",
       "text": "Texts From Future You: The bag is still in the car.",
       "caption_chars": 220,
       "files": [
@@ -3132,7 +3132,8 @@
         "qid": "v3-cm06",
         "format": "v3_chat_mockup",
         "folder": "080_v3-cm06"
-      }
+      },
+      "ig_id": "18137452724482554"
     },
     {
       "seq": 81,
