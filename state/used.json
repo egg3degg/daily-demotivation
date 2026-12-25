@@ -121,7 +121,8 @@
   "v3-silly03",
   "v3-p07",
   "v3-cm07",
-  "q208"
+  "q208",
+  "v3-ct07"
  ],
  "history": [
   {
@@ -1102,6 +1103,13 @@
    "slot": "manual-ig-fb:2026-12-25T14:00",
    "ig": "https://www.instagram.com/reel/DhXXLqmvyyQ/",
    "fb": null
+  },
+  {
+   "id": "v3-ct07",
+   "kind": "reel",
+   "slot": "2026-12-25T14:00",
+   "format": "v3_corporate_translator",
+   "v3_item": "ct07"
   }
  ],
  "reel_audio": [
@@ -2033,6 +2041,12 @@
    "file": "music/gymnopedie_no_3.mp3",
    "sfx": [],
    "format": "v3_video_reel"
+  },
+  {
+   "slot": "2026-12-25T14:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": []
   }
  ]
 }
