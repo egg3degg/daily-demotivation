@@ -1,16 +1,19 @@
 {
   "retries": {},
   "dispatched": {
-    "queue-refill:2026-12-19": "2026-12-19T01:18+05:30"
+    "queue-refill:2026-12-19": "2026-12-19T01:18+05:30",
+    "queue-refill:2026-12-25": "2026-12-25T22:07+05:30"
   },
   "alert": {
     "fingerprint": ""
   },
   "last_run": {
-    "at": "2026-12-25T17:20+05:30",
+    "at": "2026-12-25T22:07+05:30",
     "problems": [],
-    "actions": [],
-    "queue_days_left": 7.1,
+    "actions": [
+      "queue has 6.9 days left -> dispatch queue-refill.yml"
+    ],
+    "queue_days_left": 6.9,
     "bank_free": 121
   }
 }
