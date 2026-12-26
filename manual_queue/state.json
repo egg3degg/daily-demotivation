@@ -4110,10 +4110,10 @@
       "format": "v3_corporate_translator",
       "kind": "reel",
       "planned": "2026-12-26T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhalL-OM-3h/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-26T20:06:26+05:30",
       "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
       "files": [
         "reel.mp4"
@@ -4142,7 +4142,8 @@
       "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "'You're a great culture fit.' = You don't ask for raises. #Shorts",
       "folder": "105_v3-ct08",
-      "caption_chars": 242
+      "caption_chars": 242,
+      "ig_id": "17922523236507387"
     },
     {
       "seq": 106,
