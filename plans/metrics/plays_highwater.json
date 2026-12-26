@@ -630,7 +630,7 @@
   "qid": "v3-silly03"
  },
  "18114598061633493": {
-  "plays_max": 0,
+  "plays_max": 1,
   "line": "Yesterday has excellent follow-through, as ever.",
   "permalink": "https://www.instagram.com/reel/DhYAXkZIFon/",
   "timestamp": "2026-12-25T14:36:02+0000",
@@ -649,5 +649,19 @@
   "permalink": "https://www.instagram.com/reel/DhW02INx3gy/",
   "timestamp": "2026-12-25T03:36:09+0000",
   "qid": "v3-cm07"
+ },
+ "17922523236507387": {
+  "plays_max": 9,
+  "line": "Meets expectations. Exceeds them quietly, for free.",
+  "permalink": "https://www.instagram.com/reel/DhalL-OM-3h/",
+  "timestamp": "2026-12-26T14:36:18+0000",
+  "qid": "v3-ct08"
+ },
+ "18122609081600290": {
+  "plays_max": 147,
+  "line": "Mandatory fun. Team-building starts in five minutes, and attendance is optional. But noted.",
+  "permalink": "https://www.instagram.com/reel/DhZZndZIMxY/",
+  "timestamp": "2026-12-26T03:35:59+0000",
+  "qid": "v3-silly04"
  }
 }

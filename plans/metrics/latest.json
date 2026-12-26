@@ -1,19 +1,71 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T03:35+05:30",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T02:31+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 96,
-  "posts_fetched": 88,
+  "media_count": 98,
+  "posts_fetched": 90,
   "account_insights": {
-   "profile_views": 0,
+   "profile_views": 1,
    "website_clicks": 0,
    "accounts_engaged": 0,
-   "reach": 26,
+   "reach": 116,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "17922523236507387",
+    "permalink": "https://www.instagram.com/reel/DhalL-OM-3h/",
+    "timestamp": "2026-12-26T14:36:18+0000",
+    "type": "REELS",
+    "line": "Meets expectations. Exceeds them quietly, for free.",
+    "seq": 105,
+    "qid": "v3-ct08",
+    "format": "v3_corporate_translator",
+    "planned": "2026-12-26T20:00",
+    "variant": "other-v3_corporate_translator",
+    "seconds": 13.8,
+    "theme": "work",
+    "plays": 9,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 10.64,
+    "error": null,
+    "plays_raw": 9,
+    "plays_max": 9
+   },
+   {
+    "ig_id": "18122609081600290",
+    "permalink": "https://www.instagram.com/reel/DhZZndZIMxY/",
+    "timestamp": "2026-12-26T03:35:59+0000",
+    "type": "REELS",
+    "line": "Mandatory fun. Team-building starts in five minutes, and attendance is optional. But noted.",
+    "seq": 104,
+    "qid": "v3-silly04",
+    "format": "v3_silly_animation",
+    "planned": "2026-12-26T09:00",
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 13.6,
+    "theme": "work",
+    "plays": 147,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 6.72,
+    "error": null,
+    "plays_raw": 147,
+    "plays_max": 147
+   },
    {
     "ig_id": "18114598061633493",
     "permalink": "https://www.instagram.com/reel/DhYAXkZIFon/",
@@ -27,18 +79,18 @@
     "variant": "hook-B-kinetic",
     "seconds": 7.0,
     "theme": "money",
-    "plays": 0,
-    "reach": 0,
+    "plays": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 0.0,
+    "avg_watch_s": 1.92,
     "error": null,
-    "plays_raw": 0,
-    "plays_max": 0
+    "plays_raw": 1,
+    "plays_max": 1
    },
    {
     "ig_id": "18122134145612738",
@@ -2366,9 +2418,35 @@
  },
  "youtube": {
   "subscribers": 2,
-  "channel_views": 4671,
-  "videos": 74,
+  "channel_views": 4690,
+  "videos": 76,
   "shorts": [
+   {
+    "id": "21uGbuxVRg8",
+    "url": "https://youtube.com/shorts/21uGbuxVRg8",
+    "title": "Mandatory Fun: Attendance is optional, but noted #Shorts",
+    "published": "2026-12-26T14:36:23Z",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-26T20:00",
+    "qid": "v3-silly04",
+    "format": "v3_prebuilt"
+   },
+   {
+    "id": "OYnBeuSCiGU",
+    "url": "https://youtube.com/shorts/OYnBeuSCiGU",
+    "title": "'Let's align.' = Let's have a meeting about the meeting. #Shorts",
+    "published": "2026-12-26T03:36:14Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-26T09:00",
+    "qid": "v3-ct06",
+    "format": "v3_corporate_translator"
+   },
    {
     "id": "tNLHquBOzHQ",
     "url": "https://youtube.com/shorts/tNLHquBOzHQ",
@@ -2387,7 +2465,7 @@
     "url": "https://youtube.com/shorts/FCNLstAodm8",
     "title": "'Bumping this to the top of your inbox.' = I can see you're online. #Shorts",
     "published": "2026-12-25T08:36:57Z",
-    "views": 4,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2406,7 +2484,10 @@
     "privacy": "public",
     "slot": "2026-12-25T09:00",
     "qid": "q016",
-    "format": "v3_voice_reel"
+    "format": "v3_voice_reel",
+    "an_views": 13,
+    "avg_view_s": 6,
+    "avg_view_pct": 96.31
    },
    {
     "id": "D7lElolafP8",
@@ -2419,7 +2500,10 @@
     "privacy": "public",
     "slot": "2026-12-24T20:00",
     "qid": "q188",
-    "format": "v3_video_reel"
+    "format": "v3_video_reel",
+    "an_views": 24,
+    "avg_view_s": 8,
+    "avg_view_pct": 85.25
    },
    {
     "id": "MYQaCAgbR18",
@@ -2432,23 +2516,26 @@
     "privacy": "public",
     "slot": "2026-12-24T14:00",
     "qid": "v3-silly03",
-    "format": "v3_prebuilt"
+    "format": "v3_prebuilt",
+    "an_views": 24,
+    "avg_view_s": 13,
+    "avg_view_pct": 89.83
    },
    {
     "id": "ma8_jJnuVQA",
     "url": "https://youtube.com/shorts/ma8_jJnuVQA",
     "title": "Group Project: One person did it. Everyone presented it. #Shorts",
     "published": "2026-12-24T03:36:55Z",
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-24T09:00",
     "qid": "v3-p07",
     "format": "v3_poster_carousel",
-    "an_views": 19,
-    "avg_view_s": 6,
-    "avg_view_pct": 74.47
+    "an_views": 26,
+    "avg_view_s": 8,
+    "avg_view_pct": 95.66
    },
    {
     "id": "Jox2WCzvW-w",
@@ -2462,9 +2549,9 @@
     "slot": "2026-12-23T20:00",
     "qid": "v3-cm03",
     "format": "v3_chat_mockup",
-    "an_views": 159,
+    "an_views": 165,
     "avg_view_s": 9,
-    "avg_view_pct": 103.43
+    "avg_view_pct": 104.89
    },
    {
     "id": "Bih4cY5XpM0",
@@ -2478,7 +2565,7 @@
     "slot": "2026-12-23T14:00",
     "qid": "v3-silly02",
     "format": "v3_prebuilt",
-    "an_views": 14,
+    "an_views": 17,
     "avg_view_s": 6,
     "avg_view_pct": 42.66
    },
@@ -2570,10 +2657,7 @@
     "privacy": "public",
     "slot": "2026-12-21T14:00",
     "qid": "v3-adv21",
-    "format": "v3_advent_door",
-    "an_views": 0,
-    "avg_view_s": 0,
-    "avg_view_pct": 0
+    "format": "v3_advent_door"
    },
    {
     "id": "BFL0JXWRMZ4",
@@ -2676,7 +2760,7 @@
     "url": "https://youtube.com/shorts/KLmSzcBCkkI",
     "title": "Texts From Future You: You're on lesson 2. #Shorts",
     "published": "2026-12-19T03:36:37Z",
-    "views": 37,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2763,7 +2847,7 @@
     "slot": "2026-12-17T14:00",
     "qid": "v3-d01",
     "format": "v3_dictionary",
-    "an_views": 9,
+    "an_views": 10,
     "avg_view_s": 16,
     "avg_view_pct": 183.33
    },
@@ -3317,9 +3401,9 @@
     "slot": "2026-12-05T20:00",
     "qid": "q184",
     "format": "still_reel",
-    "an_views": 155,
-    "avg_view_s": 6,
-    "avg_view_pct": 85.04
+    "an_views": 158,
+    "avg_view_s": 7,
+    "avg_view_pct": 89
    },
    {
     "id": "ZgaJDj0uCls",
@@ -3349,9 +3433,9 @@
     "slot": "2026-12-05T09:00",
     "qid": "q129",
     "format": "voice_reel",
-    "an_views": 52,
+    "an_views": 53,
     "avg_view_s": 10,
-    "avg_view_pct": 96.62
+    "avg_view_pct": 94.15
    },
    {
     "id": "ZH0kQa8_GZc",
@@ -3397,9 +3481,9 @@
     "slot": "2026-12-04T09:00",
     "qid": "q125",
     "format": "still_reel",
-    "an_views": 383,
+    "an_views": 385,
     "avg_view_s": 7,
-    "avg_view_pct": 118.48999999999998
+    "avg_view_pct": 119.12
    },
    {
     "id": "xePlzeEUroY",
@@ -3532,7 +3616,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 88 items; account media_count is 96 (0 open stories not included in /media)",
+  "Instagram /media returned 90 items; account media_count is 98 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],

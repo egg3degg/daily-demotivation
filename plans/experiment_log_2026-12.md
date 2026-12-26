@@ -69,15 +69,15 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 71 | 2026-12-22T09:00 | v3-silly01 | pilot-v3_silly_animation | 14.9 | work | 639 / 8.2s / 0 / — | 639 / 8.2s / 0 / — |
 | 72 | 2026-12-22T14:00 | v3-ca03 | other-v3_coded_animation | 9.0 | work | 124 / 3.7s / 0 / — | 124 / 3.7s / 0 / — |
 | 73 | 2026-12-22T20:00 | v3-po01 | pilot-v3_planet_office | 12.04 | work | 128 / 6.4s / 0 / — | 128 / 6.4s / 0 / — |
-| 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | 271 / 7.8s / 0 / — | — |
-| 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | 2 / 1.7s / 0 / — | — |
-| 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | 7 / 1.7s / 0 / — | — |
+| 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | 271 / 7.8s / 0 / — | 271 / 7.8s / 0 / — |
+| 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | 2 / 1.7s / 0 / — | 2 / 1.7s / 0 / — |
+| 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | 7 / 1.7s / 0 / — | 7 / 1.7s / 0 / — |
 | 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | 158 / 7.9s / 0 / — | — |
 | 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | 8 / 5.5s / 0 / — | — |
 | 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | 1 / 0.9s / 0 / — | — |
-| 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | — | — |
-| 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | — | — |
-| 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | — | — |
+| 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | 14 / 1.9s / 0 / — | — |
+| 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | 2 / 0.8s / 0 / — | — |
+| 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | 1 / 1.9s / 0 / — | — |
 | 86 | 2026-12-28T20:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
 | 89 | 2026-12-27T20:00 | v3-cm06 | other-v3_chat_mockup | 8.1 | work | — | — |
 | 91 | 2026-12-29T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |

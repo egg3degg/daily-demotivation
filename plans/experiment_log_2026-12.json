@@ -2066,7 +2066,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-25T03:40:18+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 271,
+        "reach": 215,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 7.808,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:02+05:30"
+      }
     },
     {
       "seq": 75,
@@ -2091,7 +2101,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-25T03:40:19+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.678,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:04+05:30"
+      }
     },
     {
       "seq": 76,
@@ -2116,7 +2136,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-25T03:40:20+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 7,
+        "reach": 7,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.707,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:05+05:30"
+      }
     },
     {
       "seq": 77,
@@ -2205,7 +2235,17 @@
       "seconds": 8.1,
       "theme": "life",
       "text": "Texts From Future You: The bag is still in the car.",
-      "h24": null,
+      "h24": {
+        "plays": 14,
+        "reach": 15,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.922,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:06+05:30"
+      },
       "h72": null
     },
     {
@@ -2220,7 +2260,17 @@
       "seconds": 9.2,
       "theme": "life",
       "text": "You've misjudged how long things take every single time. This time you've made a plan.",
-      "h24": null,
+      "h24": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.812,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:08+05:30"
+      },
       "h72": null
     },
     {
@@ -2235,7 +2285,17 @@
       "seconds": 7.0,
       "theme": "money",
       "text": "Every morning is a fresh start. The bills are from yesterday.",
-      "h24": null,
+      "h24": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.916,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-27T02:34:09+05:30"
+      },
       "h72": null
     },
     {
@@ -2303,9 +2363,9 @@
       "qid": "v3-silly04",
       "planned": "2026-12-26T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-26T09:06:07+05:30",
+      "ig_id": "18122609081600290",
       "variant": "pilot-v3_silly_animation",
       "seconds": 13.6,
       "theme": "work",
@@ -2318,9 +2378,9 @@
       "qid": "v3-ct08",
       "planned": "2026-12-26T20:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-26T20:06:26+05:30",
+      "ig_id": "17922523236507387",
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
