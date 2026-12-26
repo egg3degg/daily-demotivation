@@ -622,5 +622,16 @@
   },
   "yt": "tNLHquBOzHQ",
   "done": true
+ },
+ "2026-12-26T09:00": {
+  "item": "v3-ct06",
+  "kind": "reel",
+  "format": "corporate_translator",
+  "v3": {
+   "format": "corporate_translator",
+   "item": "ct06"
+  },
+  "yt": "OYnBeuSCiGU",
+  "done": true
  }
 }
