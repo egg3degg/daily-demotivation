@@ -4068,10 +4068,10 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2026-12-26T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhZZndZIMxY/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-26T09:06:07+05:30",
       "text": "Mandatory Fun: Attendance is optional, but noted",
       "files": [
         "reel.mp4"
@@ -4101,7 +4101,8 @@
       },
       "yt_title": "Mandatory Fun: Attendance is optional, but noted #Shorts",
       "folder": "104_v3-silly04",
-      "caption_chars": 191
+      "caption_chars": 191,
+      "ig_id": "18122609081600290"
     },
     {
       "seq": 105,
