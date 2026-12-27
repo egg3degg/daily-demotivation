@@ -651,7 +651,7 @@
   "qid": "v3-cm07"
  },
  "17922523236507387": {
-  "plays_max": 9,
+  "plays_max": 11,
   "line": "Meets expectations. Exceeds them quietly, for free.",
   "permalink": "https://www.instagram.com/reel/DhalL-OM-3h/",
   "timestamp": "2026-12-26T14:36:18+0000",
@@ -663,5 +663,19 @@
   "permalink": "https://www.instagram.com/reel/DhZZndZIMxY/",
   "timestamp": "2026-12-26T03:35:59+0000",
   "qid": "v3-silly04"
+ },
+ "18021173564971498": {
+  "plays_max": 28,
+  "line": "Twelve replies. Nobody has said anything.",
+  "permalink": "https://www.instagram.com/reel/DhdJ8OCuRX3/",
+  "timestamp": "2026-12-27T14:35:56+0000",
+  "qid": "v3-cm06"
+ },
+ "17926538841531030": {
+  "plays_max": 150,
+  "line": "Just one quick scroll before bed. The video was forty seconds. Somehow it's seven a.m. now.",
+  "permalink": "https://www.instagram.com/reel/Dhb-Z89Oote/",
+  "timestamp": "2026-12-27T03:35:56+0000",
+  "qid": "v3-silly05"
  }
 }

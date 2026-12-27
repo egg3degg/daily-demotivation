@@ -72,40 +72,21 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 74 | 2026-12-23T09:00 | v3-silly02 | pilot-v3_silly_animation | 14.5 | work | 271 / 7.8s / 0 / — | 271 / 7.8s / 0 / — |
 | 75 | 2026-12-23T14:00 | q130 | hook-B-kinetic | 7.0 | life | 2 / 1.7s / 0 / — | 2 / 1.7s / 0 / — |
 | 76 | 2026-12-23T20:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | 7 / 1.7s / 0 / — | 7 / 1.7s / 0 / — |
-| 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | 158 / 7.9s / 0 / — | — |
-| 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | 8 / 5.5s / 0 / — | — |
-| 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | 1 / 0.9s / 0 / — | — |
+| 77 | 2026-12-24T09:00 | v3-silly03 | pilot-v3_silly_animation | 14.4 | work | 158 / 7.9s / 0 / — | 158 / 7.9s / 0 / — |
+| 78 | 2026-12-24T14:00 | q125 | hook-A-punch | 6.8 | life | 8 / 5.5s / 0 / — | 8 / 5.5s / 0 / — |
+| 79 | 2026-12-24T20:00 | v3-ca04 | other-v3_coded_animation | 9.2 | work | 1 / 0.9s / 0 / — | 1 / 0.9s / 0 / — |
 | 80 | 2026-12-25T09:00 | v3-cm07 | other-v3_chat_mockup | 8.1 | life | 14 / 1.9s / 0 / — | — |
 | 81 | 2026-12-25T14:00 | q208 | other-v3_video_reel | 9.2 | life | 2 / 0.8s / 0 / — | — |
 | 82 | 2026-12-25T20:00 | q002 | hook-B-kinetic | 7.0 | money | 1 / 1.9s / 0 / — | — |
 | 86 | 2026-12-28T20:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
 | 89 | 2026-12-27T20:00 | v3-cm06 | other-v3_chat_mockup | 8.1 | work | — | — |
-| 91 | 2026-12-29T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
-| 98 | 2026-12-30T09:00 | v3-cm04 | other-v3_chat_mockup | 8.1 | life | — | — |
-| 104 | 2026-12-26T09:00 | v3-silly04 | pilot-v3_silly_animation | 13.6 | work | — | — |
-| 105 | 2026-12-26T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
+| 104 | 2026-12-26T09:00 | v3-silly04 | pilot-v3_silly_animation | 13.6 | work | 147 / 6.7s / 0 / — | — |
+| 105 | 2026-12-26T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | 11 / 8.6s / 0 / — | — |
 | 106 | 2026-12-27T09:00 | v3-silly05 | pilot-v3_silly_animation | 13.8 | life | — | — |
 | 107 | 2026-12-28T09:00 | v3-silly06 | pilot-v3_silly_animation | 14.6 | work | — | — |
-| 108 | 2026-12-29T09:00 | v3-ct04 | other-v3_corporate_translator | 15.6 | work | — | — |
-| 109 | 2026-12-30T20:00 | v3-cm08 | other-v3_chat_mockup | 8.05 | work | — | — |
-| 110 | 2026-12-31T09:00 | v3-cm05 | other-v3_chat_mockup | 8.05 | life | — | — |
-| 111 | 2026-12-31T20:00 | q190 | other-v3_video_reel | 9.2 | work | — | — |
-| 112 | 2027-01-01T09:00 | q206 | other-v3_video_reel | 9.2 | life | — | — |
-| 113 | 2027-01-01T20:00 | q177 | other-v3_video_reel | 9.2 | life | — | — |
-| 114 | 2027-01-02T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
-| 115 | 2027-01-02T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
-| 116 | 2027-01-03T09:00 | v3-ct05 | other-v3_corporate_translator | 14.2 | work | — | — |
-| 117 | 2027-01-03T20:00 | v3-ct07 | other-v3_corporate_translator | 15.3 | work | — | — |
-| 118 | 2027-01-04T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
-| 119 | 2027-01-04T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
-| 120 | 2027-01-05T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
-| 121 | 2027-01-05T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
-| 122 | 2027-01-06T09:00 | v3-ct01 | other-v3_corporate_translator | 13.5 | work | — | — |
-| 123 | 2027-01-06T20:00 | v3-ct02 | other-v3_corporate_translator | 12.9 | work | — | — |
-| 124 | 2027-01-07T09:00 | v3-ct06 | other-v3_corporate_translator | 12.3 | work | — | — |
-| 125 | 2027-01-07T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | — | — |
-| 126 | 2027-01-08T09:00 | v3-ct04 | other-v3_corporate_translator | 15.6 | work | — | — |
-| 127 | 2027-01-08T20:00 | v3-ct03 | other-v3_corporate_translator | 15.7 | work | — | — |
+| 128 | 2026-12-29T09:00 | v3-silly07 | pilot-v3_silly_animation-v2 | 12.4 | work | — | — |
+| 130 | 2026-12-30T09:00 | v3-silly08 | pilot-v3_silly_animation-v2 | 13.2 | work | — | — |
+| 134 | 2026-12-31T09:00 | v3-godot01 | pilot-v3_silly_animation-v2 | 14.0 | life | — | — |
 
 ## Notes
 
