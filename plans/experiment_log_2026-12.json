@@ -2795,6 +2795,10 @@
     {
       "at": "2026-12-27T07:33+05:30",
       "text": "Refill repeat bug (Jan 2-8 2027 all corporate_translator, ct06/ct08 repeated): v3.slot_index still counted the removed 14:00 slot, so every 09:00/20:00 slot landed on the two corporate_translator entries of ig_formats [corporate_translator, corporate_translator, chat_mockup]; and when the bank was exhausted, pick_item reused the item with the smallest latest-use key, which treated future planned uses as recent and kept returning ct06/ct08. Fixed: slot_index counts only scheduled slots from 26 Dec 2026, and exhausted-bank reuse picks the item whose nearest same-platform use is farthest away in time, never the immediately previous item when another exists. tools/blind_qa.py added: blind Gemini viewer QA (no script/brief) scoring the joke, mute readability, defects, open-mid-pain, silent-escalation ending and the coworker-DM test."
+    },
+    {
+      "at": "2026-12-27T07:40+05:30",
+      "text": "Finish pass 27 Dec 2026: Ep 8 and Ep 9 IG/YT renders completed (Ep 8 13.2s, Ep 9 9.6s; stale dive removed). Blind QA: Ep 7 IG PASS, Ep 7 YT PASS; Ep 8 IG FAIL and Ep 8 YT FAIL (opens mid-pain false: boss line reads as setup); Ep 9 IG FAIL and Ep 9 YT FAIL (funny/surprising false, coworker-DM false; common morning trope). No visual or audio defects, so no further rewrite. Found and fixed a remaining refill hole: v3._formats_for treated an explicit empty ig_formats/yt_formats as missing and fell back to v3.formats, so queue_refill --plan would have added coded_animation and video_reel from 1 Jan. Empty list now means rotation discontinued; plan now says it would not fill. autopilot YT skip of non-prebuilt slots from 29 Dec now also applies when --slot is passed (scheduled cron never passes --slot). 3-post kill rule remains: every new format gets 3 posts; if it can't beat 200 IG plays or trigger real likes/shares, cut it and test the next format."
     }
   ]
 }

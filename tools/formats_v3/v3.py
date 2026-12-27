@@ -87,7 +87,10 @@ def slot_index(key: str) -> int:
 
 def _formats_for(platform: str) -> list[str]:
     c = cfg()
-    return c.get(f"{platform}_formats") or c.get("formats") or FORMATS
+    key = f"{platform}_formats"
+    if key in c and c[key] is not None:
+        return list(c[key])   # an explicit empty list means auto-rotation is discontinued
+    return c.get("formats") or FORMATS
 
 def format_for(platform: str, key: str) -> str:
     if platform == "yt":
@@ -372,6 +375,8 @@ def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
 
 def neighbours(platform: str, key: str) -> list[str]:
     i = slot_index(key); fm = _formats_for(platform); off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
+    if not fm:
+        return ["", ""]
     return [fm[(i - 1 + off) % len(fm)], fm[(i + 1 + off) % len(fm)]]
 
 def plan(days: int = 7, start: str | None = None) -> list[tuple]:

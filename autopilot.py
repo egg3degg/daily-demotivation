@@ -210,7 +210,7 @@ def main():
     rec = pubs.get(key, {})
     # From 29 Dec 2026 YouTube posts only pinned prebuilt episodes (20:00 IST). An unpinned YT slot is an
     # intentional empty slot: never auto-generate a discontinued filler format there.
-    if day >= apc.ONE_SLOT_FROM and not a.slot:
+    if day >= apc.ONE_SLOT_FROM and not a.kind:
         _pin = ((apc.get("v3") or {}).get("yt_pinned_slots") or {}).get(key)
         if not (_pin and _pin.get("format") == "prebuilt"):
             print(f"[{key}] YouTube: no pinned episode for this slot (intentional empty slot) - nothing posted"); return
