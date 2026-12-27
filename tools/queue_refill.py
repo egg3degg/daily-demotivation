@@ -527,8 +527,11 @@ def main() -> int:
         start = dt.date.fromisoformat(qst.get("start") or MQ.START_DEFAULT.isoformat())
         if fmt == "v3":
             v3_swap(qst, now, cfg, True)
-            for seq, key, f3, iid, _, line in v3_plan_slots(qst, [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, need, start)]):
-                print(f"  would add {key} v3 {f3} {iid}: {line[:70]}")
+            if not _v3()._formats_for("ig"):
+                print(f"  v3 IG rotation is empty (auto formats discontinued): would not fill {need} slot(s)")
+            else:
+                for seq, key, f3, iid, _, line in v3_plan_slots(qst, [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, need, start)]):
+                    print(f"  would add {key} v3 {f3} {iid}: {line[:70]}")
         for day, slot, _f in ([] if fmt == "v3" else MQ.next_slots(qst, need, start)):
             key = f"{day.isoformat()}T{slot}"
             item = pick_next(fmt, bank, res, key, future, set(reserved)|set(blocked)); res.add(item["id"])
@@ -605,6 +608,9 @@ def main() -> int:
     if fmt == "v3":
         if v3_swap(qst, now, cfg, False, a.jobs):
             changed = True
+        if need and not _v3()._formats_for("ig"):
+            print(f"v3 IG rotation is empty (auto formats discontinued): not filling {need} slot(s); empty slots stay empty")
+            need = 0
         if need:
             start = dt.date.fromisoformat(qst.get("start") or MQ.START_DEFAULT.isoformat())
             slots = [(None, f"{d.isoformat()}T{s}") for d, s, _f in MQ.next_slots(qst, need, start)]

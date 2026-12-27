@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 128,
+  "next_seq": 134,
   "items": [
     {
       "seq": 1,
@@ -738,7 +738,7 @@
         "seconds": 7
       },
       "bonus": true,
-      "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
+      "note": "API live test, not part of the Sun 29 Nov–Sat 5 Dec experiment week",
       "ig_id": "18116609828622222",
       "fb_id": "29995445703478257",
       "insights": {
@@ -1792,7 +1792,7 @@
       "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
       "fb": null,
       "posted_at": "2026-12-15T14:06:15+05:30",
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -1968,7 +1968,7 @@
       "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
       "fb": null,
       "posted_at": "2026-12-16T20:06:12+05:30",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -2282,7 +2282,7 @@
       "ig": "https://www.instagram.com/reel/DhHYDl5xfGl/",
       "fb": null,
       "posted_at": "2026-12-19T09:06:07+05:30",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "caption_chars": 249,
       "files": [
         "reel.mp4"
@@ -2598,7 +2598,7 @@
       "ig": "https://www.instagram.com/reel/DhND_rqBfkd/",
       "fb": null,
       "posted_at": "2026-12-21T14:06:14+05:30",
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 274,
       "files": [
         "reel.mp4"
@@ -2920,7 +2920,7 @@
       "ig": "https://www.instagram.com/reel/DhS20-QRKB0/",
       "fb": null,
       "posted_at": "2026-12-23T20:06:37+05:30",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 225,
       "files": [
         "reel.mp4"
@@ -3058,7 +3058,7 @@
       "ig": "https://www.instagram.com/reel/DhVbjpxJa8X/",
       "fb": null,
       "posted_at": "2026-12-24T20:06:04+05:30",
-      "text": "Preparing for Monday\u2026 Not enough space.",
+      "text": "Preparing for Monday… Not enough space.",
       "caption_chars": 218,
       "files": [
         "reel.mp4"
@@ -3277,7 +3277,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Going to sleep\u2026 Sleep postponed.",
+      "text": "Going to sleep… Sleep postponed.",
       "caption_chars": 243,
       "files": [
         "reel.mp4"
@@ -3357,7 +3357,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "caption_chars": 287,
       "files": [
         "reel.mp4"
@@ -3396,7 +3396,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Sending quick reply\u2026 Reply not sent.",
+      "text": "Sending quick reply… Reply not sent.",
       "caption_chars": 221,
       "files": [
         "reel.mp4"
@@ -3551,11 +3551,11 @@
       "kind": "reel",
       "folder": "091_v3-ct07",
       "planned": "2026-12-29T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -3581,7 +3581,9 @@
         "hook": "full-line-frame1",
         "theme": "work"
       },
-      "rescheduled_from": "2026-12-28T20:00"
+      "rescheduled_from": "2026-12-28T20:00",
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-29T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 92,
@@ -3714,7 +3716,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 295,
       "files": [
         "reel.mp4"
@@ -3754,7 +3756,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -3830,7 +3832,7 @@
       "kind": "reel",
       "folder": "098_v3-cm04",
       "planned": "2026-12-30T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -3860,7 +3862,9 @@
         "hook": "full-line-frame1",
         "theme": "life"
       },
-      "rescheduled_from": "2026-12-31T09:00"
+      "rescheduled_from": "2026-12-31T09:00",
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-30T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 99,
@@ -3913,7 +3917,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"
@@ -4114,7 +4118,7 @@
       "ig": "https://www.instagram.com/reel/DhalL-OM-3h/",
       "fb": null,
       "posted_at": "2026-12-26T20:06:26+05:30",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "files": [
         "reel.mp4"
       ],
@@ -4233,11 +4237,11 @@
       "format": "v3_corporate_translator",
       "kind": "reel",
       "planned": "2026-12-29T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "files": [
         "reel.mp4"
       ],
@@ -4265,7 +4269,9 @@
       "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "'We're like a rocket ship!' = Nobody knows where we're landing. #Shorts",
       "folder": "108_v3-ct04",
-      "caption_chars": 281
+      "caption_chars": 281,
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-29T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 109,
@@ -4273,7 +4279,7 @@
       "format": "v3_chat_mockup",
       "kind": "reel",
       "planned": "2026-12-30T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4305,7 +4311,9 @@
       "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "Texts From Future You: Same you. Less sleep. #Shorts",
       "folder": "109_v3-cm08",
-      "caption_chars": 211
+      "caption_chars": 211,
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-30T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 110,
@@ -4313,7 +4321,7 @@
       "format": "v3_chat_mockup",
       "kind": "reel",
       "planned": "2026-12-31T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4345,7 +4353,9 @@
       "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "Texts From Future You: I've seen the reply. #Shorts",
       "folder": "110_v3-cm05",
-      "caption_chars": 229
+      "caption_chars": 229,
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-31T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 111,
@@ -4353,7 +4363,7 @@
       "format": "v3_video_reel",
       "kind": "reel",
       "planned": "2026-12-31T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4385,7 +4395,9 @@
       "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "Give a task a week and it takes a week. Give it a day and it takes a day and a panic. #Shorts",
       "folder": "111_q190",
-      "caption_chars": 278
+      "caption_chars": 278,
+      "bonus": true,
+      "backup_reason": "displaced 2026-12-31T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 112,
@@ -4393,7 +4405,7 @@
       "format": "v3_video_reel",
       "kind": "reel",
       "planned": "2027-01-01T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4425,7 +4437,9 @@
       "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
       "folder": "112_q206",
-      "caption_chars": 314
+      "caption_chars": 314,
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-01T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 113,
@@ -4433,7 +4447,7 @@
       "format": "v3_video_reel",
       "kind": "reel",
       "planned": "2027-01-01T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -4465,7 +4479,9 @@
       "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
       "yt_title": "Time flies. Mostly when you had plans for it. #Shorts",
       "folder": "113_q177",
-      "caption_chars": 295
+      "caption_chars": 295,
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-01T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 114,
@@ -4474,11 +4490,11 @@
       "kind": "reel",
       "folder": "114_v3-ct06",
       "planned": "2027-01-02T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 264,
       "files": [
         "reel.mp4"
@@ -4503,7 +4519,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-02T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 115,
@@ -4512,11 +4530,11 @@
       "kind": "reel",
       "folder": "115_v3-ct08",
       "planned": "2027-01-02T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4541,7 +4559,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-02T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 116,
@@ -4550,11 +4570,11 @@
       "kind": "reel",
       "folder": "116_v3-ct05",
       "planned": "2027-01-03T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "caption_chars": 289,
       "files": [
         "reel.mp4"
@@ -4579,7 +4599,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-03T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 117,
@@ -4588,11 +4610,11 @@
       "kind": "reel",
       "folder": "117_v3-ct07",
       "planned": "2027-01-03T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -4617,7 +4639,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-03T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 118,
@@ -4626,11 +4650,11 @@
       "kind": "reel",
       "folder": "118_v3-ct06",
       "planned": "2027-01-04T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 272,
       "files": [
         "reel.mp4"
@@ -4655,7 +4679,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-04T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 119,
@@ -4664,11 +4690,11 @@
       "kind": "reel",
       "folder": "119_v3-ct08",
       "planned": "2027-01-04T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4693,7 +4719,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-04T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 120,
@@ -4702,11 +4730,11 @@
       "kind": "reel",
       "folder": "120_v3-ct06",
       "planned": "2027-01-05T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 259,
       "files": [
         "reel.mp4"
@@ -4731,7 +4759,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-05T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 121,
@@ -4740,11 +4770,11 @@
       "kind": "reel",
       "folder": "121_v3-ct08",
       "planned": "2027-01-05T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4769,7 +4799,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-05T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 122,
@@ -4778,11 +4810,11 @@
       "kind": "reel",
       "folder": "122_v3-ct01",
       "planned": "2027-01-06T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "caption_chars": 298,
       "files": [
         "reel.mp4"
@@ -4807,7 +4839,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-06T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 123,
@@ -4816,11 +4850,11 @@
       "kind": "reel",
       "folder": "123_v3-ct02",
       "planned": "2027-01-06T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"
@@ -4845,7 +4879,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-06T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 124,
@@ -4854,11 +4890,11 @@
       "kind": "reel",
       "folder": "124_v3-ct06",
       "planned": "2027-01-07T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 264,
       "files": [
         "reel.mp4"
@@ -4883,7 +4919,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-07T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 125,
@@ -4892,11 +4930,11 @@
       "kind": "reel",
       "folder": "125_v3-ct08",
       "planned": "2027-01-07T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4921,7 +4959,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-07T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 126,
@@ -4930,11 +4970,11 @@
       "kind": "reel",
       "folder": "126_v3-ct04",
       "planned": "2027-01-08T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "caption_chars": 281,
       "files": [
         "reel.mp4"
@@ -4959,7 +4999,9 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-08T09:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
     },
     {
       "seq": 127,
@@ -4968,11 +5010,11 @@
       "kind": "reel",
       "folder": "127_v3-ct03",
       "planned": "2027-01-08T20:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -4997,7 +5039,261 @@
         "caption": "C1-footnote",
         "hook": "full-line-frame1",
         "theme": "work"
-      }
+      },
+      "bonus": true,
+      "backup_reason": "displaced 2027-01-08T20:00: failed format discontinued from 29 Dec 2026 (kept, not deleted)"
+    },
+    {
+      "seq": 128,
+      "qid": "v3-silly07",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-29T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Make It Pop: Make it pop. But, you know, subtle.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly07"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 12.4
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 12.4,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
+      "folder": "128_v3-silly07",
+      "caption_chars": 199
+    },
+    {
+      "seq": 129,
+      "qid": "v3-silly07yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-29T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Make It Pop: Make it pop. But, you know, subtle.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly07yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 12.4
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 12.4,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
+      "folder": "129_v3-silly07yt",
+      "caption_chars": 199,
+      "bonus": true,
+      "note": "YouTube copy of Silly Ep 7 with kinetic ASS captions, pinned for YT 2026-12-29T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 130,
+      "qid": "v3-silly08",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-30T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly08"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 13.2
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 13.2,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
+      "folder": "130_v3-silly08",
+      "caption_chars": 178
+    },
+    {
+      "seq": 131,
+      "qid": "v3-silly08yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-30T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly08yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 13.2
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 13.2,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
+      "folder": "131_v3-silly08yt",
+      "caption_chars": 178,
+      "bonus": true,
+      "note": "YouTube copy of Silly Ep 8 with kinetic ASS captions, pinned for YT 2026-12-30T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 132,
+      "qid": "v3-silly09",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-31T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Morning Person: Starting tomorrow, apparently.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly09"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 9.6
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 9.6,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Morning Person: Starting tomorrow, apparently. #Shorts",
+      "folder": "132_v3-silly09",
+      "caption_chars": 168
+    },
+    {
+      "seq": 133,
+      "qid": "v3-silly09yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-31T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Morning Person: Starting tomorrow, apparently.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "silly09yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 9.6
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 9.6,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Morning Person: Starting tomorrow, apparently. #Shorts",
+      "folder": "133_v3-silly09yt",
+      "caption_chars": 168,
+      "bonus": true,
+      "note": "YouTube copy of Silly Ep 9 with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot)"
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."

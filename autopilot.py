@@ -19,7 +19,7 @@ import captions as capmod
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]; EPOCH = dt.date(2026, 11, 29)
 # 24 Dec 2026: 2 slots/day (09:00, 20:00 IST) from 26 Dec 2026; 14:00 stays only through 25 Dec 2026.
-def slots_for_day(day): return apc.slots_for_day(day)
+def slots_for_day(day): return apc.slots_for_day(day, "yt")
 PUB = os.path.join(ROOT, "state", "published.json")
 
 def kind_for(day, slot):
@@ -208,6 +208,12 @@ def main():
         day, slot = ds
     key = f"{day}T{slot}"; pubs = json.load(open(PUB)) if os.path.exists(PUB) else {}
     rec = pubs.get(key, {})
+    # From 29 Dec 2026 YouTube posts only pinned prebuilt episodes (20:00 IST). An unpinned YT slot is an
+    # intentional empty slot: never auto-generate a discontinued filler format there.
+    if day >= apc.ONE_SLOT_FROM and not a.slot:
+        _pin = ((apc.get("v3") or {}).get("yt_pinned_slots") or {}).get(key)
+        if not (_pin and _pin.get("format") == "prebuilt"):
+            print(f"[{key}] YouTube: no pinned episode for this slot (intentional empty slot) - nothing posted"); return
     kind = a.kind or kind_for(day, slot)
     if rec.get("done"): print(f"[{key}] already done"); return
     if not (a.kind or a.item or a.audio or a.silent) and ("v3" in rec or ("item" not in rec and slot in slots_for_day(day) and _v3_on(key))):

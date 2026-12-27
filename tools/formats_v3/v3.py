@@ -20,9 +20,10 @@ import autopilot_config as apc
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = ["09:00", "14:00", "20:00"]   # legacy index order (slot_index); scheduled slots per day: slots_on()
 
-def slots_on(day) -> list[str]:
-    """Scheduled slots on a day: 09/14/20 IST through 25 Dec 2026, 09/20 IST from 26 Dec 2026."""
-    return apc.slots_for_day(day)
+def slots_on(day, platform=None) -> list[str]:
+    """Scheduled slots on a day: 09/14/20 IST through 25 Dec 2026, 09/20 IST from 26 Dec 2026;
+    from 29 Dec 2026 IG 09:00 and YT 20:00 only."""
+    return apc.slots_for_day(day, platform)
 FORMATS = ["video_reel", "dictionary", "corporate_translator", "poster_carousel", "conspiracy_voice", "coded_animation", "chat_mockup"]
 ASSET_FORMATS = {"video_reel", "poster_carousel", "conspiracy_voice"}
 FALLBACKS = ["coded_animation", "corporate_translator", "chat_mockup"]
@@ -66,9 +67,23 @@ def enabled_for(key: str) -> bool:
     try: return parse_key(key) >= parse_key(start_key())
     except ValueError: return False
 
+TWO_SLOT_FROM = dt.date(2026, 12, 26)
+
 def slot_index(key: str) -> int:
+    """Position of a slot in the rotation. Counts the legacy 09/14/20 grid until 25 Dec 2026 (unchanged history),
+    then counts only the slots actually scheduled, so dropping 14:00 no longer freezes the rotation on the
+    formats that sat on the 09:00/20:00 residues (the Jan 2-8 2027 all-corporate_translator refill bug)."""
     s = parse_key(start_key()); t = parse_key(key)
-    return (t.date() - s.date()).days * 3 + SLOTS.index(key[11:16]) - SLOTS.index(start_key()[11:16])
+    if t.date() < TWO_SLOT_FROM:
+        return (t.date() - s.date()).days * 3 + SLOTS.index(key[11:16]) - SLOTS.index(start_key()[11:16])
+    idx = (TWO_SLOT_FROM - s.date()).days * 3 - SLOTS.index(start_key()[11:16])
+    d = TWO_SLOT_FROM
+    while d < t.date():
+        idx += len(slots_on(d)); d += dt.timedelta(days=1)
+    todays = slots_on(d)
+    hhmm = key[11:16]
+    idx += todays.index(hhmm) if hhmm in todays else sum(1 for x in todays if x < hhmm)
+    return idx
 
 def _formats_for(platform: str) -> list[str]:
     c = cfg()
@@ -80,6 +95,8 @@ def format_for(platform: str, key: str) -> str:
         if pin and pin.get("format"):
             return pin["format"]
     fm = _formats_for(platform)
+    if not fm:
+        return ""   # no auto formats: rotation discontinued
     off = int(cfg().get("ig_offset", 3)) if platform == "ig" else 0
     return fm[(slot_index(key) + off) % len(fm)]
 
@@ -140,6 +157,10 @@ def lines_used(platform: str) -> set[str]:
         except Exception: pass
     return ids
 
+def _recent_same_platform(uses: list[dict], platform: str, key: str, n: int = 1) -> set[str]:
+    prev = sorted((u for u in uses if u["platform"] == platform and (u.get("key") or "") < key), key=lambda u: u.get("key") or "")
+    return {u["item"] for u in prev[-n:]}
+
 def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict:
     items = [x for x in bank(fmt) if not x.get("manual_only")]   # manual_only items (e.g. rerun tests) are placed by hand only
     uses = usage() + list(extra); t = parse_key(key)
@@ -155,11 +176,26 @@ def pick_item(platform: str, fmt: str, key: str, extra: list[dict] = ()) -> dict
     used_here = {u["item"] for u in same}
     posted_lines = lines_used(platform) if fmt in ("video_reel", "music_reel", "voice_reel") else set()
     cand = [x for x in items if x["id"] not in used_here and not near_other(x["id"]) and x.get("qid") not in posted_lines]
-    if not cand:   # bank exhausted on this platform: reuse the least-recently used item (still never near the other platform)
-        last = {}
-        for u in same: last[u["item"]] = max(last.get(u["item"], ""), u.get("key") or "")
-        cand = sorted([x for x in items if not near_other(x["id"]) and x.get("qid") not in posted_lines] or items, key=lambda x: last.get(x["id"], ""))
-        return cand[0]
+    if not cand:   # bank exhausted on this platform: reuse the item whose nearest use on this platform is farthest
+        # away in time from this slot (before or after), so a rerun never lands next to another airing of the same item.
+        # The old rule sorted by the latest use key, which counted FUTURE planned uses as recent and kept
+        # returning the same ct06/ct08 pair (Jan 2-8 2027 refill bug).
+        def nearest_days(iid):
+            ds = []
+            for u in same:
+                if u["item"] != iid: continue
+                try: ds.append(abs((parse_key(u["key"]) - t).total_seconds()) / 86400)
+                except Exception: pass
+            return min(ds) if ds else 1e9
+        pool = [x for x in items if not near_other(x["id"]) and x.get("qid") not in posted_lines]
+        if not pool:   # everything is near the other platform: still avoid the most recent same-platform items
+            pool = [x for x in items if x.get("qid") not in posted_lines] or items
+        order = {x["id"]: i for i, x in enumerate(items)}
+        pool = sorted(pool, key=lambda x: (-nearest_days(x["id"]), order[x["id"]]))
+        prev_ids = _recent_same_platform(uses, platform, key, n=1)
+        if len(pool) > 1 and pool[0]["id"] in prev_ids:
+            pool = [x for x in pool if x["id"] not in prev_ids] + [x for x in pool if x["id"] in prev_ids]
+        return pool[0]
     # theme mix: work humour ~ config theme_mix.work (25%). Over this platform's last 6 v3 posts, if work is already at or
     # above target, prefer a non-work item (corporate_translator is all work, so it always counts).
     target = float((apc.get("theme_mix") or {}).get("work", 0.25))
@@ -324,7 +360,7 @@ def simulate_yt(until_key: str, extra: list | None = None) -> list[dict]:
     now = dt.datetime.now(IST); s = max(parse_key(start_key()), now - dt.timedelta(hours=8))
     d = s.date()
     while True:
-        for sl in slots_on(d):
+        for sl in slots_on(d, "yt"):
             key = f"{d.isoformat()}T{sl}"
             if key > until_key: return out
             if parse_key(key) < parse_key(start_key()) or key in done or parse_key(key) < now - dt.timedelta(hours=8): continue

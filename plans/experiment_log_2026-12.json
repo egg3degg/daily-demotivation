@@ -1249,7 +1249,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "life",
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "h24": {
         "plays": 31,
         "reach": 24,
@@ -1389,7 +1389,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.7,
       "theme": "work",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "h24": {
         "plays": 73,
         "reach": 60,
@@ -1634,7 +1634,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.5,
       "theme": "work",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "h24": {
         "plays": 65,
         "reach": 57,
@@ -1879,7 +1879,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.9,
       "theme": "work",
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "h24": {
         "plays": 28,
         "reach": 20,
@@ -2124,7 +2124,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": {
         "plays": 7,
         "reach": 7,
@@ -2209,7 +2209,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "work",
-      "text": "Preparing for Monday\u2026 Not enough space.",
+      "text": "Preparing for Monday… Not enough space.",
       "h24": {
         "plays": 1,
         "reach": 1,
@@ -2309,7 +2309,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 14.2,
       "theme": "work",
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "h24": null,
       "h72": null
     },
@@ -2339,7 +2339,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.3,
       "theme": "work",
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "h24": null,
       "h72": null
     },
@@ -2384,7 +2384,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": null,
       "h72": null
     },
@@ -2429,7 +2429,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.6,
       "theme": "work",
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "h24": null,
       "h72": null
     },
@@ -2519,7 +2519,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": null,
       "h72": null
     },
@@ -2534,7 +2534,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": null,
       "h72": null
     },
@@ -2549,7 +2549,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 14.2,
       "theme": "work",
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "h24": null,
       "h72": null
     },
@@ -2564,7 +2564,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.3,
       "theme": "work",
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "h24": null,
       "h72": null
     },
@@ -2579,7 +2579,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": null,
       "h72": null
     },
@@ -2594,7 +2594,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": null,
       "h72": null
     },
@@ -2609,7 +2609,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": null,
       "h72": null
     },
@@ -2624,7 +2624,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": null,
       "h72": null
     },
@@ -2639,7 +2639,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.5,
       "theme": "work",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "h24": null,
       "h72": null
     },
@@ -2654,7 +2654,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.9,
       "theme": "work",
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "h24": null,
       "h72": null
     },
@@ -2669,7 +2669,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": null,
       "h72": null
     },
@@ -2684,7 +2684,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": null,
       "h72": null
     },
@@ -2699,7 +2699,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.6,
       "theme": "work",
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "h24": null,
       "h72": null
     },
@@ -2714,7 +2714,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.7,
       "theme": "work",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "h24": null,
       "h72": null
     }
@@ -2783,6 +2783,18 @@
     {
       "at": "2026-12-24T17:10+05:30",
       "text": "2 posts/day from 26 Dec 2026: 09:00 and 20:00 IST on IG and YouTube; 14:00 IST removed (kept only on 25 Dec). Silly-Character Ep 4-6 at IG 09:00 on 26, 27, 28 Dec, with the YouTube copies at 20:00 the same day (the other slot, staggered from IG). 29 Dec-1 Jan filled with corporate_translator, chat_mockup and video_reel. Ep 7-10 rendered and held as unqueued backups, to decide after the Monday review using Ep 3 and Ep 4 24h numbers. Displaced 14:00 and weaker items kept as bonus backups (not deleted). Planet Office Ep 1 rerun (IG 29 Dec 20:00) skipped: same caption as the 22 Dec post, which the watchdog duplicate check would flag. 30 Dec timing test dropped."
+    },
+    {
+      "at": "2026-12-27T07:33+05:30",
+      "text": "3-post kill rule: every new format gets 3 posts; if it can't beat 200 IG plays or trigger real likes/shares, cut it and test the next format."
+    },
+    {
+      "at": "2026-12-27T07:33+05:30",
+      "text": "Pipeline upgrade + schedule change from 29 Dec 2026 (approved 'go', then 'discontinue failed methods'): corporate_translator, chat_mockup and video_reel discontinued and removed from IG/YT auto-rotation (v3.ig_formats and v3.yt_formats emptied; queue-refill no longer fills when the IG rotation is empty). All queued items of those formats planned on/after 29 Dec 2026 (seq 91, 98, 108-127, through 8 Jan) marked bonus backups, media kept, never deleted. From 29 Dec: 1 strong post per platform per day, IG 09:00 IST and YouTube 20:00 IST; YouTube posts only pinned prebuilt episodes, unpinned YT slots and IG slots with no strong post stay intentionally empty and the watchdog does not flag them. Upgraded Silly Ep 7 (Make It Pop) IG 29 Dec 09:00 seq 128, Ep 8 (Reply-All Reminder) IG 30 Dec 09:00 seq 130, Ep 9 (Morning Person) IG 31 Dec 09:00 seq 132; kinetic-ASS YouTube copies pinned at 20:00 IST the same days (seq 129, 131, 133, bonus folders on queue-media). 27-28 Dec untouched."
+    },
+    {
+      "at": "2026-12-27T07:33+05:30",
+      "text": "Refill repeat bug (Jan 2-8 2027 all corporate_translator, ct06/ct08 repeated): v3.slot_index still counted the removed 14:00 slot, so every 09:00/20:00 slot landed on the two corporate_translator entries of ig_formats [corporate_translator, corporate_translator, chat_mockup]; and when the bank was exhausted, pick_item reused the item with the smallest latest-use key, which treated future planned uses as recent and kept returning ct06/ct08. Fixed: slot_index counts only scheduled slots from 26 Dec 2026, and exhausted-bank reuse picks the item whose nearest same-platform use is farthest away in time, never the immediately previous item when another exists. tools/blind_qa.py added: blind Gemini viewer QA (no script/brief) scoring the joke, mute readability, defects, open-mid-pain, silent-escalation ending and the coworker-DM test."
     }
   ]
 }

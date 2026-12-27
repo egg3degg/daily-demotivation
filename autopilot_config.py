@@ -87,10 +87,22 @@ SLOTS_LEGACY = ["09:00", "14:00", "20:00"]
 SLOTS_TWO = ["09:00", "20:00"]
 TWO_SLOT_FROM = dt.date(2026, 12, 26)
 
-def slots_for_day(day) -> list[str]:
-    """Clock slots (IST) that are scheduled on a given day."""
+# 27 Dec 2026 decision: from 29 Dec 2026, 1 strong post per platform per day, staggered:
+# Instagram at 09:00 IST, YouTube at 20:00 IST. Failed filler formats are discontinued.
+ONE_SLOT_FROM = dt.date(2026, 12, 29)
+SLOTS_IG_ONE = ["09:00"]
+SLOTS_YT_ONE = ["20:00"]
+
+def slots_for_day(day, platform=None) -> list[str]:
+    """Clock slots (IST) scheduled on a given day. platform: None (union of both), "ig" or "yt"."""
     if isinstance(day, dt.datetime):
         day = day.date()
     elif isinstance(day, str):
         day = dt.date.fromisoformat(day[:10])
+    if day >= ONE_SLOT_FROM:
+        if platform == "ig":
+            return list(SLOTS_IG_ONE)
+        if platform == "yt":
+            return list(SLOTS_YT_ONE)
+        return ["09:00", "20:00"]
     return list(SLOTS_TWO if day >= TWO_SLOT_FROM else SLOTS_LEGACY)

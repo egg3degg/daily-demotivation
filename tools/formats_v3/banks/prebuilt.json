@@ -90,6 +90,84 @@
       "seconds": 14.6,
       "queue_folder": "107_v3-silly06",
       "manual_only": true
+    },
+    {
+      "id": "silly07",
+      "title": "Make It Pop: Make it pop. But, you know, subtle.",
+      "caption": "Make it pop. But, you know, subtle. Then: love it, now make it exactly like before.",
+      "reply_prompt": "What is the most contradictory piece of feedback you have ever been given?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 7,
+      "seconds": 12.4,
+      "queue_folder": "128_v3-silly07",
+      "manual_only": true
+    },
+    {
+      "id": "silly07yt",
+      "title": "Make It Pop: Make it pop. But, you know, subtle.",
+      "caption": "Make it pop. But, you know, subtle. Then: love it, now make it exactly like before.",
+      "reply_prompt": "What is the most contradictory piece of feedback you have ever been given?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 7,
+      "seconds": 12.4,
+      "queue_folder": "129_v3-silly07yt",
+      "manual_only": true
+    },
+    {
+      "id": "silly08",
+      "title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
+      "caption": "Reply-all and remind everyone not to reply-all. The inbox had other plans.",
+      "reply_prompt": "What is the worst reply-all chain you have ever been stuck in?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 8,
+      "seconds": 13.2,
+      "queue_folder": "130_v3-silly08",
+      "manual_only": true
+    },
+    {
+      "id": "silly08yt",
+      "title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
+      "caption": "Reply-all and remind everyone not to reply-all. The inbox had other plans.",
+      "reply_prompt": "What is the worst reply-all chain you have ever been stuck in?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": 8,
+      "seconds": 13.2,
+      "queue_folder": "131_v3-silly08yt",
+      "manual_only": true
+    },
+    {
+      "id": "silly09",
+      "title": "Morning Person: Starting tomorrow, apparently.",
+      "caption": "It is tomorrow. Six a.m. Twelve alarms. The note still says tomorrow.",
+      "reply_prompt": "What did you promise to start tomorrow that is still waiting?",
+      "tag": "deadpan",
+      "theme": "life",
+      "series": "Silly-Character Animated Series",
+      "episode": 9,
+      "seconds": 9.6,
+      "queue_folder": "132_v3-silly09",
+      "manual_only": true
+    },
+    {
+      "id": "silly09yt",
+      "title": "Morning Person: Starting tomorrow, apparently.",
+      "caption": "It is tomorrow. Six a.m. Twelve alarms. The note still says tomorrow.",
+      "reply_prompt": "What did you promise to start tomorrow that is still waiting?",
+      "tag": "deadpan",
+      "theme": "life",
+      "series": "Silly-Character Animated Series",
+      "episode": 9,
+      "seconds": 9.6,
+      "queue_folder": "133_v3-silly09yt",
+      "manual_only": true
     }
   ]
 }

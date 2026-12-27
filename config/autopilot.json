@@ -148,19 +148,8 @@
       "chat_mockup",
       "video_reel"
     ],
-    "ig_formats": [
-      "corporate_translator",
-      "corporate_translator",
-      "chat_mockup"
-    ],
-    "yt_formats": [
-      "corporate_translator",
-      "chat_mockup",
-      "video_reel",
-      "chat_mockup",
-      "corporate_translator",
-      "video_reel"
-    ],
+    "ig_formats": [],
+    "yt_formats": [],
     "yt_pinned_slots": {
       "2026-12-21T14:00": {
         "format": "advent_door",
@@ -227,24 +216,24 @@
         "item": "ct08"
       },
       "2026-12-29T20:00": {
-        "format": "chat_mockup",
-        "item": "cm04"
+        "format": "prebuilt",
+        "item": "silly07yt"
       },
       "2026-12-30T09:00": {
         "format": "video_reel",
         "item": "vr11"
       },
       "2026-12-30T20:00": {
-        "format": "chat_mockup",
-        "item": "cm06"
+        "format": "prebuilt",
+        "item": "silly08yt"
       },
       "2026-12-31T09:00": {
         "format": "chat_mockup",
         "item": "cm07"
       },
       "2026-12-31T20:00": {
-        "format": "video_reel",
-        "item": "vr08"
+        "format": "prebuilt",
+        "item": "silly09yt"
       },
       "2027-01-01T09:00": {
         "format": "video_reel",
@@ -268,6 +257,28 @@
       },
       "target_seconds": 7
     },
-    "_doc_slots": "24 Dec 2026: from 26 Dec 2026 posting is 2x/day at 09:00 and 20:00 IST (14:00 IST removed; see autopilot_config.slots_for_day). IG auto-rotation trimmed to corporate_translator + chat_mockup (dropped voice_reel, music_reel, loading-bar coded_animation). YT rotation trimmed to corporate_translator, chat_mockup, video_reel."
+    "_doc_slots": "24 Dec 2026: from 26 Dec 2026 posting is 2x/day at 09:00 and 20:00 IST (14:00 IST removed; see autopilot_config.slots_for_day). IG auto-rotation trimmed to corporate_translator + chat_mockup (dropped voice_reel, music_reel, loading-bar coded_animation). YT rotation trimmed to corporate_translator, chat_mockup, video_reel.",
+    "discontinued_formats": {
+      "formats": [
+        "corporate_translator",
+        "chat_mockup",
+        "video_reel"
+      ],
+      "from": "2026-12-29",
+      "reason": "27 Dec 2026: stuck at 1-14 IG plays / 1-23 YT views. Removed from IG and YT auto-rotation; queued items from 29 Dec kept as bonus backups, never deleted."
+    },
+    "ig_formats_before_2026_12_27": [
+      "corporate_translator",
+      "corporate_translator",
+      "chat_mockup"
+    ],
+    "yt_formats_before_2026_12_27": [
+      "corporate_translator",
+      "chat_mockup",
+      "video_reel",
+      "chat_mockup",
+      "corporate_translator",
+      "video_reel"
+    ]
   }
 }

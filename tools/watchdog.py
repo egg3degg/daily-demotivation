@@ -172,6 +172,15 @@ def main() -> int:
             continue
         st = slot_status(key, qst, used, pubs)
         for plat, wf in (("yt", "post.yml"), ("ig", "meta-post.yml")):
+            if s not in apc.slots_for_day(now.date(), plat):
+                continue   # from 29 Dec 2026: IG only at 09:00, YT only at 20:00
+            if now.date() >= apc.ONE_SLOT_FROM:
+                if plat == "yt":
+                    _pin = ((apc.get("v3") or {}).get("yt_pinned_slots") or {}).get(key)
+                    if not (_pin and _pin.get("format") == "prebuilt") and not st["yt"].get("ok"):
+                        print(f"  {key} yt: intentional empty slot (no pinned episode)"); continue
+                if plat == "ig" and st["ig"].get("seq") is None and not st["ig"].get("ok"):
+                    print(f"  {key} ig: intentional empty slot (no strong post queued)"); continue
             info = st[plat]
             if info.get("ok"):
                 print(f"  {key} {plat}: ok {info.get('id') or info.get('url') or info.get('note') or ''}")

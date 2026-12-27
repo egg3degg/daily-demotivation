@@ -133,7 +133,7 @@ def scheduled_items(qst: dict) -> list:
 def slots_for_day(day) -> list:
     """Scheduled clock slots for a day: 09/14/20 IST through 25 Dec 2026, 09/20 IST from 26 Dec 2026."""
     import autopilot_config as apc
-    return apc.slots_for_day(day)
+    return apc.slots_for_day(day, "ig")
 
 
 def next_slots(qst: dict, n: int, start: dt.date):
