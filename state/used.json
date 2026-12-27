@@ -125,7 +125,8 @@
   "v3-ct07",
   "v3-ca05",
   "v3-silly04",
-  "v3-ct08"
+  "v3-ct08",
+  "v3-silly05"
  ],
  "history": [
   {
@@ -1144,6 +1145,14 @@
    "slot": "manual-ig-fb:2026-12-26T20:00",
    "ig": "https://www.instagram.com/reel/DhalL-OM-3h/",
    "fb": null
+  },
+  {
+   "id": "v3-silly05",
+   "kind": "reel",
+   "format": "v3_silly_animation",
+   "slot": "manual-ig-fb:2026-12-27T09:00",
+   "ig": "https://www.instagram.com/reel/Dhb-Z89Oote/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -2114,6 +2123,15 @@
    "file": "music/lobby_time.mp3",
    "sfx": [],
    "format": "v3_corporate_translator"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-27T09:00",
+   "mode": "prebuilt",
+   "file": "",
+   "sfx": [
+    "custom"
+   ],
+   "format": "v3_silly_animation"
   }
  ]
 }
