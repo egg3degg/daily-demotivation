@@ -3472,10 +3472,10 @@
       "kind": "reel",
       "folder": "089_v3-cm06",
       "planned": "2026-12-27T20:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhdJ8OCuRX3/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-27T20:06:01+05:30",
       "text": "Texts From Future You: They replied at 11:04.",
       "caption_chars": 254,
       "files": [
@@ -3502,7 +3502,8 @@
         "hook": "full-line-frame1",
         "theme": "work"
       },
-      "rescheduled_from": "2026-12-28T09:00"
+      "rescheduled_from": "2026-12-28T09:00",
+      "ig_id": "18021173564971498"
     },
     {
       "seq": 90,

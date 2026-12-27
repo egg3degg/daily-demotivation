@@ -127,7 +127,8 @@
   "v3-silly04",
   "v3-ct08",
   "v3-silly05",
-  "v3-cm08"
+  "v3-cm08",
+  "v3-cm06"
  ],
  "history": [
   {
@@ -1161,6 +1162,14 @@
    "slot": "2026-12-27T09:00",
    "format": "v3_chat_mockup",
    "v3_item": "cm08"
+  },
+  {
+   "id": "v3-cm06",
+   "kind": "reel",
+   "format": "v3_chat_mockup",
+   "slot": "manual-ig-fb:2026-12-27T20:00",
+   "ig": "https://www.instagram.com/reel/DhdJ8OCuRX3/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -2146,6 +2155,13 @@
    "mode": "v3",
    "file": "music/carefree.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-27T20:00",
+   "mode": "v3",
+   "file": "music/carefree.mp3",
+   "sfx": [],
+   "format": "v3_chat_mockup"
   }
  ]
 }
