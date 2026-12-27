@@ -9,11 +9,9 @@
     "fingerprint": ""
   },
   "last_run": {
-    "at": "2026-12-27T16:44+05:30",
+    "at": "2026-12-27T16:59+05:30",
     "problems": [],
-    "actions": [
-      "queue has 3.7 days left -> dispatch queue-refill.yml"
-    ],
+    "actions": [],
     "queue_days_left": 3.7,
     "bank_free": 121
   }
