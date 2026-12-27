@@ -168,6 +168,32 @@
       "seconds": 9.6,
       "queue_folder": "133_v3-silly09yt",
       "manual_only": true
+    },
+    {
+      "id": "godot01",
+      "title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+      "caption": "Thirty seconds. Super quick. Not even a meeting. Then a 47-slide proposal on why we have too many meetings.",
+      "reply_prompt": "What was the longest \"quick question\" that caught you on the way out?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": "godot-pilot",
+      "seconds": 14.0,
+      "queue_folder": "134_v3-godot01",
+      "manual_only": true
+    },
+    {
+      "id": "godot01yt",
+      "title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+      "caption": "Thirty seconds. Super quick. Not even a meeting. Then a 47-slide proposal on why we have too many meetings.",
+      "reply_prompt": "What was the longest \"quick question\" that caught you on the way out?",
+      "tag": "officehumor",
+      "theme": "work",
+      "series": "Silly-Character Animated Series",
+      "episode": "godot-pilot",
+      "seconds": 14.0,
+      "queue_folder": "135_v3-godot01yt",
+      "manual_only": true
     }
   ]
 }

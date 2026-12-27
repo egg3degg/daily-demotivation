@@ -2803,6 +2803,10 @@
     {
       "at": "2026-12-27T07:54+05:30",
       "text": "Ep 8 mid-storm opener: reply-all pings from 0.0s, badge climbs 14 to 31 in the first 1.5s, blob wide-eyed, boss line delayed to 0.75s and changed to 'Reply-all and tell them to stop replying-all!'. Silent ending kept (REPLY ALL + 42). Blind QA PASS on IG and YT (gemini-3-flash-preview) after one earlier YT FAIL. Queued copies seq 130 (30 Dec 09:00 IG) and seq 131 (30 Dec 20:00 YT) replaced. Ep 9 / 31 Dec left unchanged. Masters -14.8 LUFS, -3.8 dBTP."
+    },
+    {
+      "at": "2026-12-27T08:01+05:30",
+      "text": "31 Dec swap: Silly Ep 9 (seq 132 IG 09:00, seq 133 YT silly09yt) marked backup/bonus, media kept. Polished Godot 4.8 flagship pilot 'Why We Have Too Many Meetings' queued as seq 134 IG 2026-12-31T09:00 (godot01) and seq 135 YT copy 2026-12-31T20:00 (godot01yt, pinned prebuilt). Both pilot files had passed blind QA (gemini-3-flash-preview) with no defects. Audio bed is procedural room tone plus synth SFX (audio_build.py), so no Kevin MacLeod credit was added. Caption is deadpan, 3 hashtags, no CTA. 27-30 Dec records and reel hashes unchanged."
     }
   ]
 }

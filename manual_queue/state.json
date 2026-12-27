@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 134,
+  "next_seq": 136,
   "items": [
     {
       "seq": 1,
@@ -5218,7 +5218,7 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2026-12-31T09:00",
-      "status": "queued",
+      "status": "backup",
       "ig": null,
       "fb": null,
       "posted_at": null,
@@ -5251,7 +5251,9 @@
       },
       "yt_title": "Morning Person: Starting tomorrow, apparently. #Shorts",
       "folder": "132_v3-silly09",
-      "caption_chars": 168
+      "caption_chars": 168,
+      "bonus": true,
+      "note": "27 Dec 2026: moved to backup for the polished Godot pilot on 31 Dec; media kept"
     },
     {
       "seq": 133,
@@ -5294,7 +5296,92 @@
       "folder": "133_v3-silly09yt",
       "caption_chars": 168,
       "bonus": true,
-      "note": "YouTube copy of Silly Ep 9 with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot)"
+      "note": "YouTube copy of Silly Ep 9 with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot) | 27 Dec 2026: moved to backup for the polished Godot pilot on 31 Dec; media kept"
+    },
+    {
+      "seq": 134,
+      "qid": "v3-godot01",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-31T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot01"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.0
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 14.0,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
+      "folder": "134_v3-godot01",
+      "caption_chars": 218,
+      "note": "Polished Godot 4.8 flagship pilot, IG copy. Replaces Silly Ep 9 on 31 Dec 09:00 IST. Audio bed is procedural room tone, no CC BY music."
+    },
+    {
+      "seq": 135,
+      "qid": "v3-godot01yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2026-12-31T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot01yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": "kokoro",
+        "seconds": 14.0
+      },
+      "experiment": {
+        "variant": "pilot-v3_silly_animation-v2",
+        "seconds": 14.0,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "C2-reply-prompt",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
+      "folder": "135_v3-godot01yt",
+      "caption_chars": 218,
+      "bonus": true,
+      "note": "YouTube copy of the Godot pilot with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot)"
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."
