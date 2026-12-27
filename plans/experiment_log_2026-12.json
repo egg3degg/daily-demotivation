@@ -2799,6 +2799,10 @@
     {
       "at": "2026-12-27T07:40+05:30",
       "text": "Finish pass 27 Dec 2026: Ep 8 and Ep 9 IG/YT renders completed (Ep 8 13.2s, Ep 9 9.6s; stale dive removed). Blind QA: Ep 7 IG PASS, Ep 7 YT PASS; Ep 8 IG FAIL and Ep 8 YT FAIL (opens mid-pain false: boss line reads as setup); Ep 9 IG FAIL and Ep 9 YT FAIL (funny/surprising false, coworker-DM false; common morning trope). No visual or audio defects, so no further rewrite. Found and fixed a remaining refill hole: v3._formats_for treated an explicit empty ig_formats/yt_formats as missing and fell back to v3.formats, so queue_refill --plan would have added coded_animation and video_reel from 1 Jan. Empty list now means rotation discontinued; plan now says it would not fill. autopilot YT skip of non-prebuilt slots from 29 Dec now also applies when --slot is passed (scheduled cron never passes --slot). 3-post kill rule remains: every new format gets 3 posts; if it can't beat 200 IG plays or trigger real likes/shares, cut it and test the next format."
+    },
+    {
+      "at": "2026-12-27T07:54+05:30",
+      "text": "Ep 8 mid-storm opener: reply-all pings from 0.0s, badge climbs 14 to 31 in the first 1.5s, blob wide-eyed, boss line delayed to 0.75s and changed to 'Reply-all and tell them to stop replying-all!'. Silent ending kept (REPLY ALL + 42). Blind QA PASS on IG and YT (gemini-3-flash-preview) after one earlier YT FAIL. Queued copies seq 130 (30 Dec 09:00 IG) and seq 131 (30 Dec 20:00 YT) replaced. Ep 9 / 31 Dec left unchanged. Masters -14.8 LUFS, -3.8 dBTP."
     }
   ]
 }

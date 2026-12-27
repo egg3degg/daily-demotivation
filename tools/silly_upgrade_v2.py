@@ -172,22 +172,24 @@ class Ep7v2:
         return [(0.0, 1.0, 540, 960), (2.0, 1.32, 520, 860), (6.35, 1.0, 540, 960), (9.6, 1.28, 400, 900)]
 
 class Ep8v2:
-    """Reply-All Reminder. Boss asks blob to reply-all to remind everyone not to reply-all.
-    Replies pile up. Boss, furious, hits REPLY ALL himself; counter ticks to 42. Silence."""
+    """Reply-All Reminder. Opens mid-storm: pings, shaking laptop, badge already climbing 14 -> 31.
+    Boss, over the pings: 'Reply-all and tell them to stop replying-all!' Blob: 'On it.'
+    Replies pile up. Boss asks why. Silent ending: REPLY ALL bubble + counter ticks to 42."""
     name = "ep8_reply_all_reminder"; total = 13.2
-    times = [0.6, 2.1, 5.0, 7.4, 10.4, 12.6]
+    times = [0.2, 0.8, 1.5, 5.0, 7.4, 12.6]
     def __init__(self):
         m = Mix(self.total)
-        m.voice("boss1", "ep8v2_boss1b.wav", 0.10)
-        m.voice("emp1", "ep8v2_emp1.wav", 4.05)
+        m.voice("boss1", "ep8v3_boss1.wav", 0.75)
+        m.voice("emp1", "ep8v2_emp1.wav", 3.55)
         m.voice("boss2", "ep8v2_boss2.wav", 7.75)
-        self.C = dict(send=4.95, pings0=5.25, pings1=7.3, boss_mad=7.75, boss_reply=11.15, tick=11.55)
-        for k in range(3):   # open mid-pain: the inbox is already pinging in the first second
-            m.put(ping_sfx(), 0.02 + 0.38 * k, 0.22)
-        m.put(keys_clack(5), 4.15, 0.32)
+        self.C = dict(send=4.55, pings0=4.80, pings1=7.3, boss_mad=7.75, boss_reply=11.15, tick=11.55)
+        # storm already in progress at t=0
+        for k in range(9):
+            m.put(ping_sfx(), 0.0 + 0.19 * k, 0.30)
+        m.put(keys_clack(5), 3.65, 0.32)
         m.put(whoosh(0.25), self.C["send"], 0.42)
-        for k in range(6):
-            m.put(ping_sfx(), self.C["pings0"] + 0.32 * k, 0.26)
+        for k in range(8):
+            m.put(ping_sfx(), self.C["pings0"] + 0.34 * k, 0.26)
         m.put(boing(), 7.7, 0.22)
         m.put(keys_clack(3), 10.75, 0.28)
         m.put(whoosh(0.22), self.C["boss_reply"], 0.4)
@@ -197,49 +199,62 @@ class Ep8v2:
     def caps(self):
         m = self.m; T = m.T
         return [
-            ("boss", T["boss1"], m.end("boss1") + 0.2, "Reply-all and remind everyone\nnot to reply-all."),
+            ("boss", T["boss1"], m.end("boss1") + 0.2, "Reply-all and tell them\nto stop replying-all!"),
             ("blob", T["emp1"] - 0.05, m.end("emp1") + 0.2, "On it."),
             ("boss", T["boss2"] - 0.05, m.end("boss2") + 0.25, "Why is everyone replying all\nto say stop replying all?"),
         ]
+    def count(self, t):
+        C = self.C
+        if t < 1.5:
+            n = 14 + (31 - 14) * (t / 1.5)
+        elif t < C["pings0"]:
+            n = 31 + (34 - 31) * ((t - 1.5) / (C["pings0"] - 1.5))
+        elif t < C["pings1"]:
+            n = 34 + (41 - 34) * ((t - C["pings0"]) / (C["pings1"] - C["pings0"]))
+        else:
+            n = 41
+        if t >= C["tick"]:
+            n = 42
+        return int(n)
     def scene(self, t):
         m = self.m; C = self.C
         im = self.BG.copy(); cv = Cv(im)
         bt = m.speaking("boss1", t) + m.speaking("boss2", t)
         mad = t >= C["boss_mad"]
-        draw_boss(cv, t, talk=bt, eyes="wide" if mad else "normal", mouth="flat" if mad else "smile")
+        storm = t < 2.8 or C["pings0"] <= t < C["pings1"]
+        draw_boss(cv, t, talk=bt, eyes="wide" if (mad or t < 2.8) else "normal", mouth="flat" if mad else "smile")
         talk = m.speaking("emp1", t)
-        if t < C["send"]: eyes, mouth, look = "tired", "flat", (0, 6)
-        elif t < C["boss_mad"]: eyes, mouth, look = "tired", "flat", (-6, 8)
+        if t < C["send"]: eyes, mouth, look = "wide", "o", (6, 8)
+        elif t < C["boss_mad"]: eyes, mouth, look = "wide", "wavy", (-6, 8)
         elif t < C["boss_reply"]: eyes, mouth, look = "wide", "flat", (14, -2)
         else: eyes, mouth, look = "dead", "flat", (0, 0)
-        draw_blob(cv, t, eyes=eyes, mouth=mouth, talk=talk, look=look)
-        n = 0
-        if t >= C["pings0"]:
-            n = int(min(41, (t - C["pings0"]) / max(0.01, C["pings1"] - C["pings0"]) * 41))
-        if t >= C["tick"]:
-            n = 42
-        laptop_screen_back(cv, 345, 1090, 230, 120, [120, 150, 90] if t < C["send"] else [60, 80, 50], flash=0)
-        if n == 0 and t < C["send"]:
-            cv.ell(480, 985, 30, 30, fill=(220, 60, 60), outline=INK, w=5)
-            cv.text((480, 985), "3", F_SMALL, (255, 255, 255))
-        if n > 0:
-            u = back_out(seg(t, C["pings0"], C["pings0"] + 0.2))
-            bubble(cv, 400, 640, f"Re: please stop replying all ({n})", u, f=F_SMALL)
-        if n > 0:
-            cv.ell(480, 985, 30, 30, fill=(220, 60, 60), outline=INK, w=5)
-            cv.text((480, 985), str(n), F_SMALL, (255, 255, 255))
-        # boss's own reply-all: a small send flash from the boss side
+        draw_blob(cv, t + 0.4, eyes=eyes, mouth=mouth, talk=talk, look=look, sweat=(t < C["boss_reply"]))  # skip the t=0 blink so frame 1 is wide-eyed
+        n = self.count(t)
+        shake = 0.0
+        if storm:
+            shake = 7.0 * math.sin(t * 55.0)
+        flash = 0.8 if (storm and int(t * 6) % 2 == 0) else 0
+        laptop_screen_back(cv, 345 + shake, 1090, 230, 120, [120, 150, 90], flash=flash)
+        # notification bubbles popping from frame 1
+        u = 1.0 if t > 0.12 else back_out(seg(t, 0.0, 0.12))
+        pop = 1.0 + 0.06 * math.sin(t * 28.0)
+        bubble(cv, 430, 600, f"Re: please stop replying all ({n})", u * pop * 1.25, f=F_MED if "F_MED" in globals() else F_SMALL)
+        if t < 3.2:
+            for j, (bx, by, ph) in enumerate(((760, 560, 0.0), (820, 760, 0.35), (690, 470, 0.7))):
+                age = (t + ph) % 0.55
+                uu = back_out(min(1.0, age / 0.12)) * (1.0 if age < 0.42 else max(0.0, 1 - (age - 0.42) / 0.13))
+                bubble(cv, bx, by, "Re: stop!", uu * 0.72, f=F_SMALL)
+        cv.ell(500 + shake, 960, 46, 46, fill=(220, 60, 60), outline=INK, w=6)
+        cv.text((500 + shake, 960), str(n), F_MED if "F_MED" in globals() else F_SMALL, (255, 255, 255))
         if t >= C["boss_reply"]:
             u2 = back_out(seg(t, C["boss_reply"], C["boss_reply"] + 0.25), 1.8)
-            lab = "REPLY ALL"
             cv.rrect((770 - 105 * u2, 690 - 26 * u2, 770 + 105 * u2, 690 + 26 * u2), 12, fill=(255, 236, 170), outline=INK, w=4)
-            if u2 > 0.6: cv.text((770, 690), lab, F_SIGN, INK)
+            if u2 > 0.6: cv.text((770, 690), "REPLY ALL", F_SIGN, INK)
         im.paste(self.FG, (0, 0), self.FG)
         cv = Cv(im)
         signature_mug(cv, 600, 1090)
         return im
     def cuts(self):
-        # hook cut ~1.9s onto the laptop/blob; wide when boss reacts; payoff tight on laptop counter + blob from 11.0
         return [(0.0, 1.0, 540, 960), (1.9, 1.22, 500, 880), (7.6, 1.0, 540, 960), (11.0, 1.12, 540, 900)]
 
 class Ep9v2:
