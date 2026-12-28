@@ -458,6 +458,78 @@
       "seconds": 12.533,
       "queue_folder": "157_v3-godot11yt",
       "manual_only": true
+    },
+    {
+      "id": "godot12",
+      "title": "Do Not Get Up. Effort Is a Trap.",
+      "caption": "2% battery. Sparkling wall charger literally 0.6 meters away. Stretches one stubby arm halfway, decides it is too far, drops to 1%, keeps scrolling, powers off at 0%.",
+      "tag": "life",
+      "theme": "life",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "12",
+      "seconds": 10.033,
+      "queue_folder": "158_v3-godot12",
+      "manual_only": true
+    },
+    {
+      "id": "godot12yt",
+      "title": "Do Not Get Up. Effort Is a Trap.",
+      "caption": "2% battery. Sparkling wall charger literally 0.6 meters away. Stretches one stubby arm halfway, decides it is too far, drops to 1%, keeps scrolling, powers off at 0%.",
+      "tag": "life",
+      "theme": "life",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "12",
+      "seconds": 10.033,
+      "queue_folder": "159_v3-godot12yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot13",
+      "title": "Make It Perfect or Don't Start.",
+      "caption": "Stared at MASTERPIECE_FINAL (0 words) until overheating. Renamed it UGLY_DRAFT_v0, typed 412 words in two minutes, hit send. 47 days later, the masterpiece has cobwebs and the ugly draft got approved for $2,500.",
+      "tag": "work",
+      "theme": "work",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "13",
+      "seconds": 10.533,
+      "queue_folder": "160_v3-godot13",
+      "manual_only": true
+    },
+    {
+      "id": "godot13yt",
+      "title": "Make It Perfect or Don't Start.",
+      "caption": "Stared at MASTERPIECE_FINAL (0 words) until overheating. Renamed it UGLY_DRAFT_v0, typed 412 words in two minutes, hit send. 47 days later, the masterpiece has cobwebs and the ugly draft got approved for $2,500.",
+      "tag": "work",
+      "theme": "work",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "13",
+      "seconds": 10.533,
+      "queue_folder": "161_v3-godot13yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot14",
+      "title": "Stay Up. Tomorrow-You Can Handle It.",
+      "caption": "1:14 AM Present-You happily tapping Next Episode while cracked 7:00 AM Tomorrow-You bangs on the glass screaming no. Gives a cheerful thumbs-up, taps play anyway. Alarm in 18 minutes.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "14",
+      "seconds": 10.533,
+      "queue_folder": "162_v3-godot14",
+      "manual_only": true
+    },
+    {
+      "id": "godot14yt",
+      "title": "Stay Up. Tomorrow-You Can Handle It.",
+      "caption": "1:14 AM Present-You happily tapping Next Episode while cracked 7:00 AM Tomorrow-You bangs on the glass screaming no. Gives a cheerful thumbs-up, taps play anyway. Alarm in 18 minutes.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD Original Non-Human Cast",
+      "episode": "14",
+      "seconds": 10.533,
+      "queue_folder": "163_v3-godot14yt",
+      "manual_only": true
     }
   ]
 }

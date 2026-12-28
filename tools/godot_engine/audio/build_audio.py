@@ -494,6 +494,100 @@ def world_snooze_tax(TOTAL):
     t = np.arange(N) / SR
     return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
 
+
+def volt_charger(TOTAL):
+    """godot_12_volt_charger: low-battery beeps + tiny scroll ticks -> half-hearted reach effort -> 1% drop -> 6.6s power-down -> DEAD SILENT 7.4..10.0s escalation."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=True, seed=121, dark=True)
+    sfx = np.zeros(N, np.float32)
+    # 0.0-3.0s: soft low-battery warning pings + lazy phone scroll ticks + cozy fabric rustle
+    for bt in [0.25, 1.45, 2.65]:
+        place(sfx, tone(880.0, 620.0, 0.14, 0.008, 0.09), bt, 0.55)
+    for st in [0.65, 1.05, 1.85, 2.25]:
+        place(sfx, click(1550), st, 0.32)
+    place(sfx, fabric(0.45), 0.35, 0.28)
+    # 3.0-5.35s: strained reach effort -> "TOO FAR" pop -> arm drops heavily onto carpet -> 1% warning ping
+    place(sfx, effort(0.85), 3.15, 0.58)
+    place(sfx, pop(0.12, 340, 760), 4.20, 0.62)
+    place(sfx, thud(0.18), 5.30, 0.78)
+    place(sfx, fabric(0.32), 5.32, 0.38)
+    place(sfx, tone(780.0, 520.0, 0.18, 0.006, 0.12), 5.38, 0.68)
+    # 5.6-6.3s: stubbornly scrolls again
+    for st in [5.70, 6.02, 6.32]:
+        place(sfx, click(1600), st, 0.35)
+    # 6.60s: classic descending power-down sweep -> 6.95s dark phone drops onto carpet -> 7.4..10.0s DEAD SILENCE!
+    place(sfx, tone(620.0, 110.0, 0.52, 0.01, 0.42), 6.60, 0.88)
+    place(sfx, thud(0.16), 6.95, 0.68)
+    bed = duck_bed(bed, [(6.58, 7.20, 4, 0.08), (7.35, TOTAL, 1, 0.06)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+def pip_garbage_draft(TOTAL):
+    """godot_13_pip_garbage_draft: overthinking swell + 3 red warning pops -> 5.0s angry slap -> rapid typing -> DONE.pdf chime -> 7.9s cut -> DEAD SILENT comparison."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=True, seed=131, dark=True)
+    sfx = np.zeros(N, np.float32)
+    # 0.2-4.8s: rising tension hum + 3 crisp warning bubble pops
+    place(sfx, tone(140.0, 340.0, 4.4, 0.35, 0.25, harm=0.25), 0.35, 0.34)
+    for bt, f0 in [(1.10, 420), (2.25, 490), (3.40, 560)]:
+        place(sfx, pop(0.13, f0, f0 * 1.9), bt, 0.72)
+        place(sfx, buzz(0.16), bt + 0.03, 0.38)
+    # 5.00s: angry slap on monolith + comic deflation whoosh!
+    place(sfx, slap(0.12), 5.00, 0.92)
+    place(sfx, thud(0.16), 5.02, 0.70)
+    place(sfx, shrink_boing(820.0, 320.0, 0.24), 5.06, 0.65)
+    # 5.30-7.30s: furious happy typing clicks + ascending marimba momentum!
+    scale_hz = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5]
+    idx = 0
+    ct = 5.32
+    while ct < 7.26:
+        place(sfx, click(1900 + (idx % 5) * 140), ct, 0.52)
+        if idx % 3 == 0:
+            place(sfx, marimba_ping(scale_hz[(idx // 3) % len(scale_hz)], 0.11), ct, 0.36)
+        ct += 0.075
+        idx += 1
+    # 7.35s: DONE.pdf stamp + crisp sparkle
+    place(sfx, thud(0.14), 7.35, 0.72)
+    place(sfx, notif_ping(), 7.36, 0.78)
+    place(sfx, sparkle(0.40), 7.38, 0.42)
+    # 7.90s: hard cut whoosh -> 8.15..10.5s DEAD SILENT split-stage comparison!
+    place(sfx, whoosh(0.22), 7.88, 0.75)
+    bed = duck_bed(bed, [(5.00, 5.25, 5, 0.08), (8.12, TOTAL, 1, 0.06)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+def kip_tomorrow_you(TOTAL):
+    """godot_14_kip_tomorrow_you: remote clicks + muffled glass bangs -> cheerful thumbs-up ping -> betrayal PLAY + ceramic crack -> 7.5s hard cut -> DEAD SILENT 7:00 AM stare."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=False, seed=141, dark=True)
+    sfx = np.zeros(N, np.float32)
+    # 0.85s: Present-Kip cheerfully taps NEXT EPISODE remote
+    place(sfx, click(2100), 0.85, 0.78)
+    place(sfx, marimba_ping(659.25, 0.16), 0.88, 0.58)
+    # 1.25-3.85s: Tomorrow-Kip's muffled frantic bangs on the glass + NO bubble pop
+    place(sfx, pop(0.12, 360, 740), 1.25, 0.58)
+    for bt in [1.35, 1.72, 2.10, 2.48, 2.86, 3.24, 3.60]:
+        place(sfx, thud(0.10), bt, 0.55)
+        place(sfx, click(950), bt, 0.32)
+    # 4.10s: Present-Kip cheerful thumbs-up "YOU GOT THIS!" chime
+    place(sfx, marimba_ping(783.99, 0.18), 4.10, 0.65)
+    place(sfx, marimba_ping(1046.5, 0.22), 4.24, 0.65)
+    # 5.40s: Present-Kip taps PLAY again -> 5.55s sharp ceramic crack + slow slump slide
+    place(sfx, click(2150), 5.40, 0.82)
+    place(sfx, marimba_ping(587.33, 0.16), 5.44, 0.55)
+    place(sfx, slap(0.08), 5.55, 0.88)
+    place(sfx, click(3200), 5.56, 0.75)
+    place(sfx, tone(420.0, 150.0, 0.75, 0.02, 0.60), 5.65, 0.42)
+    # 7.50s: Hard cut whoosh to 7:00 AM -> 7.78..10.5s DEAD SILENT stare + silent flashing ALARM IN 19 MIN!
+    place(sfx, whoosh(0.22), 7.46, 0.82)
+    place(sfx, thud(0.16), 7.50, 0.68)
+    bed = duck_bed(bed, [(7.46, 7.75, 4, 0.08), (7.78, TOTAL, 1, 0.06)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
 EPISODES = {
     "godot_04_loading_life": (8.6, loading_life),
     "godot_05_five_min_snooze": (8.6, five_min_snooze),
@@ -503,6 +597,9 @@ EPISODES = {
     "godot_09_physics_todo": (9.5, physics_todo),
     "godot_10_physics_willpower": (10.0, physics_willpower),
     "godot_11_world_snooze_tax": (12.5, world_snooze_tax),
+    "godot_12_volt_charger": (10.0, volt_charger),
+    "godot_13_pip_garbage_draft": (10.5, pip_garbage_draft),
+    "godot_14_kip_tomorrow_you": (10.5, kip_tomorrow_you),
 }
 
 def build(episode, out, duration=None):

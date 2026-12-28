@@ -10,6 +10,9 @@ const EPISODES := {
 	"godot_09_physics_todo": "res://episodes/godot_09_physics_todo.gd",
 	"godot_10_physics_willpower": "res://episodes/godot_10_physics_willpower.gd",
 	"godot_11_world_snooze_tax": "res://episodes/godot_11_world_snooze_tax.gd",
+	"godot_12_volt_charger": "res://episodes/godot_12_volt_charger.gd",
+	"godot_13_pip_garbage_draft": "res://episodes/godot_13_pip_garbage_draft.gd",
+	"godot_14_kip_tomorrow_you": "res://episodes/godot_14_kip_tomorrow_you.gd",
 }
 
 func _ready() -> void:

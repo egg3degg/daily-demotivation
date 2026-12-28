@@ -282,6 +282,18 @@
       "2027-01-11T20:00": {
         "format": "prebuilt",
         "item": "godot11yt"
+      },
+      "2027-01-12T20:00": {
+        "format": "prebuilt",
+        "item": "godot12yt"
+      },
+      "2027-01-13T20:00": {
+        "format": "prebuilt",
+        "item": "godot13yt"
+      },
+      "2027-01-14T20:00": {
+        "format": "prebuilt",
+        "item": "godot14yt"
       }
     },
     "hook_ab": {
