@@ -1,0 +1,42 @@
+{
+  "seq": 152,
+  "qid": "v3-godot09",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-09T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Boss at 4:58 PM: Quick 2-Minute Favor",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot09"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 9.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 9.533,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Boss at 4:58 PM: Quick 2-Minute Favor #Shorts",
+  "folder": "152_v3-godot09",
+  "caption_chars": 196,
+  "note": "Godot 4.8 innovation episode 09 (godot_09_physics_todo — Demotivational Physics Simulation #1), IG copy. Procedural synced marimba/burst SFX + room tone, no music. Blind QA PASS."
+}

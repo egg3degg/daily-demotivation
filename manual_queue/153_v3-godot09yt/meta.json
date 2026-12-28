@@ -1,0 +1,43 @@
+{
+  "seq": 153,
+  "qid": "v3-godot09yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-09T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Boss at 4:58 PM: Quick 2-Minute Favor",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot09yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 9.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 9.533,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Boss at 4:58 PM: Quick 2-Minute Favor #Shorts",
+  "folder": "153_v3-godot09yt",
+  "caption_chars": 196,
+  "note": "YouTube copy of Godot 4.8 innovation episode 09 (godot_09_physics_todo — Demotivational Physics Simulation #1), pinned for YT 2027-01-09T20:00 IST (not an IG slot)",
+  "bonus": true
+}
