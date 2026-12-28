@@ -1187,6 +1187,14 @@
    "slot": "2026-12-28T09:00",
    "format": "v3_video_reel",
    "v3_item": "vr06"
+  },
+  {
+   "id": "v3-ct05",
+   "kind": "reel",
+   "format": "v3_corporate_translator",
+   "slot": "manual-ig-fb:2026-12-28T20:00",
+   "ig": "https://www.instagram.com/reel/DhfuvFxtVM3/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -2194,6 +2202,13 @@
    "mode": "v3",
    "file": "music/sad_trio.mp3",
    "sfx": []
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-28T20:00",
+   "mode": "v3",
+   "file": "music/local_forecast_elevator.mp3",
+   "sfx": [],
+   "format": "v3_corporate_translator"
   }
  ]
 }
