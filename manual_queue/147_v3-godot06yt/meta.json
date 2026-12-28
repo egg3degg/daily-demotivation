@@ -1,0 +1,43 @@
+{
+  "seq": 147,
+  "qid": "v3-godot06yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-06T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "3 AM Brain Presents: Slide 1 of 47",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot06yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "3 AM Brain Presents: Slide 1 of 47 #Shorts",
+  "folder": "147_v3-godot06yt",
+  "caption_chars": 136,
+  "bonus": true,
+  "note": "YouTube copy of upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), pinned for YT 2027-01-06T20:00 IST (not an IG slot)"
+}

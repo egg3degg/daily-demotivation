@@ -1,0 +1,43 @@
+{
+  "seq": 149,
+  "qid": "v3-godot07yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-07T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "I'll Start at 3:00. It Is 3:01.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot07yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "I'll Start at 3:00. It Is 3:01. #Shorts",
+  "folder": "149_v3-godot07yt",
+  "caption_chars": 133,
+  "bonus": true,
+  "note": "YouTube copy of upgraded Godot 4.8 story episode 07 (godot_07_top_of_hour), pinned for YT 2027-01-07T20:00 IST (not an IG slot)"
+}

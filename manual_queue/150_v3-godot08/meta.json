@@ -1,0 +1,42 @@
+{
+  "seq": 150,
+  "qid": "v3-godot08",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-08T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Monday 8:42 AM vs. Sunday 10:00 PM",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot08"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 9.833
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 9.833,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Monday 8:42 AM vs. Sunday 10:00 PM #Shorts",
+  "folder": "150_v3-godot08",
+  "caption_chars": 197,
+  "note": "Upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+}

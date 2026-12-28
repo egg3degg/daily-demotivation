@@ -1,0 +1,42 @@
+{
+  "seq": 148,
+  "qid": "v3-godot07",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-07T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "I'll Start at 3:00. It Is 3:01.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot07"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "I'll Start at 3:00. It Is 3:01. #Shorts",
+  "folder": "148_v3-godot07",
+  "caption_chars": 133,
+  "note": "Upgraded Godot 4.8 story episode 07 (godot_07_top_of_hour), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+}

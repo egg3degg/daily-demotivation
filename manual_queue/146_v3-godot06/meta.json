@@ -1,0 +1,42 @@
+{
+  "seq": 146,
+  "qid": "v3-godot06",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-06T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "3 AM Brain Presents: Slide 1 of 47",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot06"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "3 AM Brain Presents: Slide 1 of 47 #Shorts",
+  "folder": "146_v3-godot06",
+  "caption_chars": 136,
+  "note": "Upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+}
