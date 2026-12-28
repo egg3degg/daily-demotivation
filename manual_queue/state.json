@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 136,
+  "next_seq": 142,
   "items": [
     {
       "seq": 1,
@@ -5385,6 +5385,261 @@
       "caption_chars": 218,
       "bonus": true,
       "note": "YouTube copy of the Godot pilot with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 136,
+      "qid": "v3-newfmt01",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-01T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt01"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 7.6
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 7.6,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM. #Shorts",
+      "folder": "136_v3-newfmt01",
+      "caption_chars": 147,
+      "note": "Jan 2027 new-format test 01 (newfmt_01_scroll_loop), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 137,
+      "qid": "v3-newfmt01yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-01T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt01yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 7.6
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 7.6,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM. #Shorts",
+      "folder": "137_v3-newfmt01yt",
+      "caption_chars": 147,
+      "bonus": true,
+      "note": "YouTube copy of Jan 2027 new-format test 01 (same silent master, no dialogue), pinned for YT 2027-01-01T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 138,
+      "qid": "v3-newfmt02",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-02T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt02"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.4
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.4,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m. #Shorts",
+      "folder": "138_v3-newfmt02",
+      "caption_chars": 157,
+      "note": "Jan 2027 new-format test 02 (newfmt_02_phone_spiral), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 139,
+      "qid": "v3-newfmt02yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-02T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt02yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.4
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.4,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m. #Shorts",
+      "folder": "139_v3-newfmt02yt",
+      "caption_chars": 157,
+      "bonus": true,
+      "note": "YouTube copy of Jan 2027 new-format test 02 (same silent master, no dialogue), pinned for YT 2027-01-02T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 140,
+      "qid": "v3-newfmt03",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-03T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "New Year, New Me: Day 1.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt03"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 8.0
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 8.0,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "New Year, New Me: Day 1. #Shorts",
+      "folder": "140_v3-newfmt03",
+      "caption_chars": 130,
+      "note": "Jan 2027 new-format test 03 (newfmt_03_jan1_resolution), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 141,
+      "qid": "v3-newfmt03yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-03T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "New Year, New Me: Day 1.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "newfmt03yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 8.0
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 8.0,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "New Year, New Me: Day 1. #Shorts",
+      "folder": "141_v3-newfmt03yt",
+      "caption_chars": 130,
+      "bonus": true,
+      "note": "YouTube copy of Jan 2027 new-format test 03 (same silent master, no dialogue), pinned for YT 2027-01-03T20:00 IST (not an IG slot)"
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."

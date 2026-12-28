@@ -240,8 +240,16 @@
         "item": "vr07"
       },
       "2027-01-01T20:00": {
-        "format": "chat_mockup",
-        "item": "cm05"
+        "format": "prebuilt",
+        "item": "newfmt01yt"
+      },
+      "2027-01-02T20:00": {
+        "format": "prebuilt",
+        "item": "newfmt02yt"
+      },
+      "2027-01-03T20:00": {
+        "format": "prebuilt",
+        "item": "newfmt03yt"
       }
     },
     "hook_ab": {

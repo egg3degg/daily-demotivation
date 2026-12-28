@@ -194,6 +194,78 @@
       "seconds": 14.0,
       "queue_folder": "135_v3-godot01yt",
       "manual_only": true
+    },
+    {
+      "id": "newfmt01",
+      "title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+      "caption": "Put the phone down at 2:47 AM. Picked it back up at 2:48 AM. The alarm went off at 6:00. The feed was still going.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "01",
+      "seconds": 7.6,
+      "queue_folder": "136_v3-newfmt01",
+      "manual_only": true
+    },
+    {
+      "id": "newfmt01yt",
+      "title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+      "caption": "Put the phone down at 2:47 AM. Picked it back up at 2:48 AM. The alarm went off at 6:00. The feed was still going.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "01",
+      "seconds": 7.6,
+      "queue_folder": "137_v3-newfmt01yt",
+      "manual_only": true
+    },
+    {
+      "id": "newfmt02",
+      "title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+      "caption": "Set the alarm for 6:00 AM. Sleep: 6h 02m. Then 6:15, 6:20, 6:25, 6:27, 6:29, 6:30. Alarm set for 1 hour 47 minutes from now.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "02",
+      "seconds": 9.4,
+      "queue_folder": "138_v3-newfmt02",
+      "manual_only": true
+    },
+    {
+      "id": "newfmt02yt",
+      "title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+      "caption": "Set the alarm for 6:00 AM. Sleep: 6h 02m. Then 6:15, 6:20, 6:25, 6:27, 6:29, 6:30. Alarm set for 1 hour 47 minutes from now.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "02",
+      "seconds": 9.4,
+      "queue_folder": "139_v3-newfmt02yt",
+      "manual_only": true
+    },
+    {
+      "id": "newfmt03",
+      "title": "New Year, New Me: Day 1.",
+      "caption": "Day 1. One lift, two inches, set gently back down. The sticky note now says Day 1 (Tomorrow).",
+      "tag": "relatable",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "03",
+      "seconds": 8.0,
+      "queue_folder": "140_v3-newfmt03",
+      "manual_only": true
+    },
+    {
+      "id": "newfmt03yt",
+      "title": "New Year, New Me: Day 1.",
+      "caption": "Day 1. One lift, two inches, set gently back down. The sticky note now says Day 1 (Tomorrow).",
+      "tag": "relatable",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "03",
+      "seconds": 8.0,
+      "queue_folder": "141_v3-newfmt03yt",
+      "manual_only": true
     }
   ]
 }
