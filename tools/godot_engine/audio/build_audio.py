@@ -375,12 +375,134 @@ def sunday_monday(TOTAL):
     fade_out = np.clip((TOTAL - t) / 0.35, 0, 1)
     return (bed + sfx) * fade_in * fade_out
 
+
+def marimba_ping(freq=520.0, dur=0.14):
+    """Crisp pitched marimba/pop ping for elastic bounces & Pachinko plinks."""
+    N = int(dur * SR)
+    t = np.arange(N) / SR
+    body = np.sin(2 * np.pi * freq * t) + 0.35 * np.sin(2 * np.pi * freq * 2.0 * t) * np.exp(-t * 28.0)
+    click_atk = np.sin(2 * np.pi * (freq * 3.2) * t) * np.exp(-t * 110.0) * 0.45
+    env = np.minimum(1.0, t / 0.0025) * np.exp(-t / (dur * 0.32))
+    return ((body + click_atk) * env).astype(np.float32)
+
+def shrink_boing(f0=780.0, f1=240.0, dur=0.24):
+    """Comic downward slide-whistle / shrink boing."""
+    N = int(dur * SR)
+    t = np.arange(N) / SR
+    f = f0 * (f1 / f0) ** (t / dur) + 35.0 * np.sin(2 * np.pi * 24.0 * t) * np.exp(-t * 10.0)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.25 * np.sin(2 * ph)
+    env = np.minimum(1.0, t / 0.006) * np.exp(-t / (dur * 0.48))
+    return (x * env).astype(np.float32)
+
+def call_ring(dur=1.2):
+    """Crisp corporate video-call chime for JOIN CALL NOW."""
+    N = int(dur * SR)
+    out = np.zeros(N, np.float32)
+    notes = [(0.0, 587.33), (0.14, 739.99), (0.28, 880.0), (0.44, 1174.66)]
+    for t0, f in notes:
+        place(out, marimba_ping(f, 0.36), t0, 0.55)
+    return out
+
+def physics_todo(TOTAL):
+    """godot_09_physics_todo: hypnotic marimba bounces synced to exact wall hits -> 7.85s neon burst."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=True, seed=91, dark=True)
+    sfx = np.zeros(N, np.float32)
+    # Exact deterministic bounce times matching godot_09_physics_todo.gd
+    bounce_times = [0.483,1.283,1.5,1.825,2.033,2.317,2.408,2.525,2.617,2.708,2.75,2.867,2.95,3.042,3.133,3.15,3.242,3.333,3.342,3.433,3.517,3.608,3.692,3.783,3.858,3.95,4.017,4.108,4.167,4.258,4.317,4.408,4.467,4.558,4.6,4.692,4.742,4.833,4.875,4.967,5,5.092,5.133,5.225,5.258,5.35,5.375,5.467,5.492,5.583,5.608,5.7,5.725,5.817,5.842,5.933,5.95,6.042,6.058,6.15,6.167,6.258,6.275,6.367,6.375,6.467,6.483,6.575,6.583,6.675,6.683,6.775,6.783,6.875,6.967,6.975,7.067,7.158,7.25,7.258,7.35,7.433,7.525,7.617,7.708,7.8]
+    scale_hz = [330.0, 392.0, 440.0, 493.88, 587.33, 659.25, 783.99, 880.0, 987.77, 1174.66]
+    for idx, bt in enumerate(bounce_times):
+        if bt >= 7.84:
+            continue
+        prog = idx / max(1, len(bounce_times) - 1)
+        f = scale_hz[idx % len(scale_hz)] * (1.0 + 0.22 * prog)
+        g = 0.52 if idx < 12 else (0.34 if idx < 40 else 0.24)
+        place(sfx, marimba_ping(f, 0.13), bt, g)
+    # 7.85s: ring burst shatter + sub thud + scatter whoosh
+    place(sfx, thud(0.28), 7.85, 0.95)
+    place(sfx, whoosh(0.38), 7.85, 0.80)
+    place(sfx, sparkle(0.55), 7.86, 0.45)
+    # 8.05s..9.5s: silent visual escalation (no chime)
+    bed = duck_bed(bed, [(7.80, 8.35, 6, 0.08)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+def physics_willpower(TOTAL):
+    """godot_10_physics_willpower: crisp wooden/bell Plinko plinks synced to 12 marbles + GYM rim suspense."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=False, seed=101, dark=False)
+    sfx = np.zeros(N, np.float32)
+    drops = [0.0, 0.26, 0.62, 1.46, 1.94, 2.42, 2.90, 3.38, 3.86, 4.34, 4.82]
+    tease_flags = [False, True, False, True, False, True, False, True, False, True, False]
+    row_hz = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5]
+    for i, d0 in enumerate(drops):
+        cur = d0 + 0.24
+        for r in range(6):
+            place(sfx, marimba_ping(row_hz[r] * (0.98 + 0.01 * (i % 4)), 0.11), cur, 0.40)
+            cur += 0.25
+        if tease_flags[i]:
+            place(sfx, marimba_ping(1244.5, 0.09), cur + 0.16, 0.48) # brass deflector ping!
+            land_t = cur + 0.50
+        else:
+            land_t = cur + 0.34
+        place(sfx, pop(0.11, 300 + i * 22, 680 + i * 28), land_t, 0.52)
+    # Hero marble #12 (drop 5.95s, 6 peg hits @ 0.28s, lands on GYM rim 7.95s, teeters, drops into REELS 8.70s!)
+    cur = 5.95 + 0.24
+    for r in range(6):
+        place(sfx, marimba_ping(row_hz[r], 0.13), cur, 0.52)
+        cur += 0.28
+    # 7.95s: lands on GYM rim -> tiny suspenseful wobble ticks
+    place(sfx, click(1500), 7.95, 0.65)
+    place(sfx, clock_tick(0.04), 8.12, 0.42)
+    place(sfx, clock_tick(0.04), 8.28, 0.42)
+    # 8.40s: tips off rim -> comical descending slide -> 8.70s magenta bucket plop!
+    place(sfx, shrink_boing(680.0, 310.0, 0.26), 8.40, 0.55)
+    place(sfx, pop(0.16, 360, 880), 8.70, 0.85)
+    place(sfx, thud(0.14), 8.70, 0.55)
+    bed = duck_bed(bed, [(7.95, 8.65, 5, 0.08)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+def world_snooze_tax(TOTAL):
+    """godot_11_world_snooze_tax: alarm -> 5 rhythmic snooze slaps + downward shrink boings -> 8:15 AM desk cut + JOIN CALL chime + tiny sigh."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.012, hum=False, seed=111, dark=False)
+    sfx = np.zeros(N, np.float32)
+    # Beat 1: 7:00 AM alarm ringing -> slap at 1.45s -> shrink boing at 1.65s
+    place(sfx, bell_alarm(1.15, f=2350, rate=13.0), 0.25, 0.72)
+    place(sfx, slap(0.11), 1.45, 0.85)
+    place(sfx, shrink_boing(760.0, 260.0, 0.26), 1.65, 0.78)
+    # Beat 2: rapid montage snoozes #2..#5 (progressively higher tiny pitch!)
+    snoozes = [(2.85, 840, 300), (3.85, 940, 340), (4.80, 1080, 390), (5.75, 1240, 450)]
+    for st, f0, f1 in snoozes:
+        place(sfx, bell_alarm(0.36, f=2400, rate=15.0), st - 0.50, 0.65)
+        place(sfx, slap(0.10), st - 0.14, 0.82)
+        place(sfx, shrink_boing(f0, f1, 0.22), st, 0.78)
+    # Beat 3: 6.95s hard cut to 8:15 AM desk -> corporate video-call ring -> 9.1s tiny defeated sigh
+    place(sfx, whoosh(0.24), 6.90, 0.80)
+    place(sfx, thud(0.18), 6.95, 0.70)
+    place(sfx, call_ring(1.2), 7.25, 0.78)
+    place(sfx, call_ring(1.0), 8.20, 0.52)
+    # Tiny defeated sigh at 9.1s
+    place(sfx, tone(540.0, 310.0, 0.55, 0.06, 0.25), 9.10, 0.34)
+    place(sfx, fabric(0.35), 9.12, 0.28)
+    bed = duck_bed(bed, [(0.25, 1.5, 5, 0.08), (6.90, 7.25, 5, 0.08), (9.05, 9.8, 4, 0.1)])
+    mix = np.tanh((bed + sfx) * 1.25) / 1.25
+    t = np.arange(N) / SR
+    return mix * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
 EPISODES = {
     "godot_04_loading_life": (8.6, loading_life),
     "godot_05_five_min_snooze": (8.6, five_min_snooze),
     "godot_06_3am_brain": (10.0, three_am_brain),
     "godot_07_top_of_hour": (10.0, top_of_hour),
     "godot_08_sunday_monday": (9.8, sunday_monday),
+    "godot_09_physics_todo": (9.5, physics_todo),
+    "godot_10_physics_willpower": (10.0, physics_willpower),
+    "godot_11_world_snooze_tax": (12.5, world_snooze_tax),
 }
 
 def build(episode, out, duration=None):

@@ -7,6 +7,9 @@ const EPISODES := {
 	"godot_06_3am_brain": "res://episodes/godot_06_3am_brain.gd",
 	"godot_07_top_of_hour": "res://episodes/godot_07_top_of_hour.gd",
 	"godot_08_sunday_monday": "res://episodes/godot_08_sunday_monday.gd",
+	"godot_09_physics_todo": "res://episodes/godot_09_physics_todo.gd",
+	"godot_10_physics_willpower": "res://episodes/godot_10_physics_willpower.gd",
+	"godot_11_world_snooze_tax": "res://episodes/godot_11_world_snooze_tax.gd",
 }
 
 func _ready() -> void:

@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 152,
+  "next_seq": 158,
   "items": [
     {
       "seq": 1,
@@ -738,7 +738,7 @@
         "seconds": 7
       },
       "bonus": true,
-      "note": "API live test, not part of the Sun 29 Nov\u2013Sat 5 Dec experiment week",
+      "note": "API live test, not part of the Sun 29 Nov–Sat 5 Dec experiment week",
       "ig_id": "18116609828622222",
       "fb_id": "29995445703478257",
       "insights": {
@@ -1792,7 +1792,7 @@
       "ig": "https://www.instagram.com/reel/Dg9nOVDzE95/",
       "fb": null,
       "posted_at": "2026-12-15T14:06:15+05:30",
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -1968,7 +1968,7 @@
       "ig": "https://www.instagram.com/reel/DhA1M8sh2nO/",
       "fb": null,
       "posted_at": "2026-12-16T20:06:12+05:30",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -2282,7 +2282,7 @@
       "ig": "https://www.instagram.com/reel/DhHYDl5xfGl/",
       "fb": null,
       "posted_at": "2026-12-19T09:06:07+05:30",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "caption_chars": 249,
       "files": [
         "reel.mp4"
@@ -2433,11 +2433,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.0
+        "seconds": 9
       },
       "experiment": {
         "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "seconds": 9,
         "slot": "09:00",
         "format": "v3_coded_animation",
         "caption": "C1-footnote",
@@ -2598,7 +2598,7 @@
       "ig": "https://www.instagram.com/reel/DhND_rqBfkd/",
       "fb": null,
       "posted_at": "2026-12-21T14:06:14+05:30",
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 274,
       "files": [
         "reel.mp4"
@@ -2751,11 +2751,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.0
+        "seconds": 9
       },
       "experiment": {
         "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "seconds": 9,
         "slot": "14:00",
         "format": "v3_coded_animation",
         "caption": "C1-footnote",
@@ -2892,11 +2892,11 @@
           "swish"
         ],
         "voice": null,
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-B-kinetic",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "14:00",
         "theme": "life",
         "hook_style": "B",
@@ -2920,7 +2920,7 @@
       "ig": "https://www.instagram.com/reel/DhS20-QRKB0/",
       "fb": null,
       "posted_at": "2026-12-23T20:06:37+05:30",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 225,
       "files": [
         "reel.mp4"
@@ -3058,7 +3058,7 @@
       "ig": "https://www.instagram.com/reel/DhVbjpxJa8X/",
       "fb": null,
       "posted_at": "2026-12-24T20:06:04+05:30",
-      "text": "Preparing for Monday\u2026 Not enough space.",
+      "text": "Preparing for Monday… Not enough space.",
       "caption_chars": 218,
       "files": [
         "reel.mp4"
@@ -3210,11 +3210,11 @@
           "hit"
         ],
         "voice": null,
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-B-kinetic",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "20:00",
         "theme": "money",
         "hook_style": "B"
@@ -3252,11 +3252,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-A-punch",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "09:00",
         "format": "v3_music_reel",
         "caption": "C1-footnote",
@@ -3277,7 +3277,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Going to sleep\u2026 Sleep postponed.",
+      "text": "Going to sleep… Sleep postponed.",
       "caption_chars": 243,
       "files": [
         "reel.mp4"
@@ -3357,7 +3357,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "caption_chars": 287,
       "files": [
         "reel.mp4"
@@ -3396,7 +3396,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Sending quick reply\u2026 Reply not sent.",
+      "text": "Sending quick reply… Reply not sent.",
       "caption_chars": 221,
       "files": [
         "reel.mp4"
@@ -3451,11 +3451,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-B-kinetic",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "20:00",
         "format": "v3_music_reel",
         "caption": "C1-footnote",
@@ -3556,7 +3556,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -3612,11 +3612,11 @@
         "track": "Gymnopedie No 1",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-B-kinetic",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "09:00",
         "format": "v3_music_reel",
         "caption": "C1-footnote",
@@ -3652,11 +3652,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.0
+        "seconds": 9
       },
       "experiment": {
         "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "seconds": 9,
         "slot": "14:00",
         "format": "v3_coded_animation",
         "caption": "C1-footnote",
@@ -3717,7 +3717,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 295,
       "files": [
         "reel.mp4"
@@ -3757,7 +3757,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "caption_chars": 210,
       "files": [
         "reel.mp4"
@@ -3812,11 +3812,11 @@
         "track": "Lobby Time",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-A-punch",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "20:00",
         "format": "v3_music_reel",
         "caption": "C1-footnote",
@@ -3918,7 +3918,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"
@@ -3973,11 +3973,11 @@
         "track": "Gymnopedie No 1",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 7.0
+        "seconds": 7
       },
       "experiment": {
         "variant": "hook-A-punch",
-        "seconds": 7.0,
+        "seconds": 7,
         "slot": "09:00",
         "format": "v3_music_reel",
         "caption": "C1-footnote",
@@ -4013,11 +4013,11 @@
         "track": "Sad Trio",
         "sfx": [],
         "voice": "narrator",
-        "seconds": 9.0
+        "seconds": 9
       },
       "experiment": {
         "variant": "other-v3_coded_animation",
-        "seconds": 9.0,
+        "seconds": 9,
         "slot": "14:00",
         "format": "v3_coded_animation",
         "caption": "C1-footnote",
@@ -4119,7 +4119,7 @@
       "ig": "https://www.instagram.com/reel/DhalL-OM-3h/",
       "fb": null,
       "posted_at": "2026-12-26T20:06:26+05:30",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "files": [
         "reel.mp4"
       ],
@@ -4244,7 +4244,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "files": [
         "reel.mp4"
       ],
@@ -4497,7 +4497,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 264,
       "files": [
         "reel.mp4"
@@ -4537,7 +4537,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4577,7 +4577,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "caption_chars": 289,
       "files": [
         "reel.mp4"
@@ -4617,7 +4617,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+      "text": "“Bumping this to the top of your inbox.” = I can see you're online.",
       "caption_chars": 236,
       "files": [
         "reel.mp4"
@@ -4657,7 +4657,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 272,
       "files": [
         "reel.mp4"
@@ -4697,7 +4697,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4737,7 +4737,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 259,
       "files": [
         "reel.mp4"
@@ -4777,7 +4777,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4817,7 +4817,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "caption_chars": 298,
       "files": [
         "reel.mp4"
@@ -4857,7 +4857,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "caption_chars": 235,
       "files": [
         "reel.mp4"
@@ -4897,7 +4897,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "caption_chars": 264,
       "files": [
         "reel.mp4"
@@ -4937,7 +4937,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "caption_chars": 242,
       "files": [
         "reel.mp4"
@@ -4977,7 +4977,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe're like a rocket ship!\u201d = Nobody knows where we're landing.",
+      "text": "“We're like a rocket ship!” = Nobody knows where we're landing.",
       "caption_chars": 281,
       "files": [
         "reel.mp4"
@@ -5017,7 +5017,7 @@
       "ig": null,
       "fb": null,
       "posted_at": null,
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "caption_chars": 248,
       "files": [
         "reel.mp4"
@@ -5327,11 +5327,11 @@
           "custom"
         ],
         "voice": "kokoro",
-        "seconds": 14.0
+        "seconds": 14
       },
       "experiment": {
         "variant": "pilot-v3_silly_animation-v2",
-        "seconds": 14.0,
+        "seconds": 14,
         "slot": "09:00",
         "format": "v3_silly_animation",
         "caption": "C2-reply-prompt",
@@ -5369,11 +5369,11 @@
           "custom"
         ],
         "voice": "kokoro",
-        "seconds": 14.0
+        "seconds": 14
       },
       "experiment": {
         "variant": "pilot-v3_silly_animation-v2",
-        "seconds": 14.0,
+        "seconds": 14,
         "slot": "20:00",
         "format": "v3_silly_animation",
         "caption": "C2-reply-prompt",
@@ -5582,11 +5582,11 @@
           "custom"
         ],
         "voice": null,
-        "seconds": 8.0
+        "seconds": 8
       },
       "experiment": {
         "variant": "newfmt-jan2027",
-        "seconds": 8.0,
+        "seconds": 8,
         "slot": "09:00",
         "format": "v3_silly_animation",
         "caption": "deadpan-no-cta",
@@ -5624,11 +5624,11 @@
           "custom"
         ],
         "voice": null,
-        "seconds": 8.0
+        "seconds": 8
       },
       "experiment": {
         "variant": "newfmt-jan2027",
-        "seconds": 8.0,
+        "seconds": 8,
         "slot": "20:00",
         "format": "v3_silly_animation",
         "caption": "deadpan-no-cta",
@@ -6065,6 +6065,261 @@
       "caption_chars": 197,
       "bonus": true,
       "note": "YouTube copy of upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), pinned for YT 2027-01-08T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 152,
+      "qid": "v3-godot09",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-09T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Boss at 4:58 PM: Quick 2-Minute Favor",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot09"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.533
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.533,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Boss at 4:58 PM: Quick 2-Minute Favor #Shorts",
+      "folder": "152_v3-godot09",
+      "caption_chars": 196,
+      "note": "Godot 4.8 innovation episode 09 (godot_09_physics_todo — Demotivational Physics Simulation #1), IG copy. Procedural synced marimba/burst SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 153,
+      "qid": "v3-godot09yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-09T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Boss at 4:58 PM: Quick 2-Minute Favor",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot09yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.533
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.533,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Boss at 4:58 PM: Quick 2-Minute Favor #Shorts",
+      "folder": "153_v3-godot09yt",
+      "caption_chars": 196,
+      "note": "YouTube copy of Godot 4.8 innovation episode 09 (godot_09_physics_todo — Demotivational Physics Simulation #1), pinned for YT 2027-01-09T20:00 IST (not an IG slot)",
+      "bonus": true
+    },
+    {
+      "seq": 154,
+      "qid": "v3-godot10",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-10T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "My Motivation Tonight (Physics Simulation)",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot10"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "My Motivation Tonight (Physics Simulation) #Shorts",
+      "folder": "154_v3-godot10",
+      "caption_chars": 201,
+      "note": "Godot 4.8 innovation episode 10 (godot_10_physics_willpower — Demotivational Physics Simulation #2, Pachinko/Plinko willpower board), IG copy. Procedural synced wooden/bell Plinko SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 155,
+      "qid": "v3-godot10yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-10T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "My Motivation Tonight (Physics Simulation)",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot10yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "My Motivation Tonight (Physics Simulation) #Shorts",
+      "folder": "155_v3-godot10yt",
+      "caption_chars": 201,
+      "note": "YouTube copy of Godot 4.8 innovation episode 10 (godot_10_physics_willpower — Demotivational Physics Simulation #2), pinned for YT 2027-01-10T20:00 IST (not an IG slot)",
+      "bonus": true
+    },
+    {
+      "seq": 156,
+      "qid": "v3-godot11",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-11T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Every Snooze Costs 20% of Your Height",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot11"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 12.533
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 12.533,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Every Snooze Costs 20% of Your Height #Shorts",
+      "folder": "156_v3-godot11",
+      "caption_chars": 205,
+      "note": "Godot 4.8 innovation episode 11 (godot_11_world_snooze_tax — 'In This World...' 3D Rule-Story with Milo rig), IG copy. Procedural synced alarm/slap/boing/call-chime SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 157,
+      "qid": "v3-godot11yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-11T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Every Snooze Costs 20% of Your Height",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot11yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 12.533
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 12.533,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "work"
+      },
+      "yt_title": "Every Snooze Costs 20% of Your Height #Shorts",
+      "folder": "157_v3-godot11yt",
+      "caption_chars": 205,
+      "note": "YouTube copy of Godot 4.8 innovation episode 11 (godot_11_world_snooze_tax — 'In This World...' 3D Rule-Story), pinned for YT 2027-01-11T20:00 IST (not an IG slot)",
+      "bonus": true
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."

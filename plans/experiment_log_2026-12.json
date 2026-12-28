@@ -206,7 +206,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-07T05:04:04+05:30"
@@ -217,7 +217,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-09T08:23:52+05:30"
@@ -486,7 +486,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-10T12:35:56+05:30"
@@ -497,7 +497,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-11T14:10:26+05:30"
@@ -836,7 +836,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-12T14:27:06+05:30"
@@ -847,7 +847,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-15T18:58:08+05:30"
@@ -1249,7 +1249,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "life",
-      "text": "Loading motivation\u2026 Update required.",
+      "text": "Loading motivation… Update required.",
       "h24": {
         "plays": 31,
         "reach": 24,
@@ -1389,7 +1389,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.7,
       "theme": "work",
-      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
       "h24": {
         "plays": 73,
         "reach": 60,
@@ -1466,7 +1466,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-19T02:48:40+05:30"
@@ -1477,7 +1477,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-21T02:10:44+05:30"
@@ -1634,7 +1634,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.5,
       "theme": "work",
-      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+      "text": "“We're like a family here.” = Nobody leaves at six.",
       "h24": {
         "plays": 65,
         "reach": 57,
@@ -1676,7 +1676,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-21T02:10:47+05:30"
@@ -1687,7 +1687,7 @@
         "likes": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 0,
         "follows": null,
         "profile_visits": null,
         "fetched_at": "2026-12-22T14:51:33+05:30"
@@ -1737,7 +1737,7 @@
       "posted_at": "2026-12-20T09:06:11+05:30",
       "ig_id": "18044520623896443",
       "variant": "other-v3_coded_animation",
-      "seconds": 9.0,
+      "seconds": 9,
       "theme": "life",
       "text": "Where my weekend went",
       "h24": {
@@ -1879,7 +1879,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.9,
       "theme": "work",
-      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
+      "text": "“Got a sec?” = Cancel your plans.",
       "h24": {
         "plays": 28,
         "reach": 20,
@@ -1982,7 +1982,7 @@
       "posted_at": "2026-12-22T14:06:09+05:30",
       "ig_id": "18664417177057149",
       "variant": "other-v3_coded_animation",
-      "seconds": 9.0,
+      "seconds": 9,
       "theme": "work",
       "text": "Where my lunch break went",
       "h24": {
@@ -2087,7 +2087,7 @@
       "posted_at": "2026-12-23T14:06:09+05:30",
       "ig_id": "18137417629759664",
       "variant": "hook-B-kinetic",
-      "seconds": 7.0,
+      "seconds": 7,
       "theme": "life",
       "text": "The brain can store anything. Mine chose song lyrics from 2009.",
       "h24": {
@@ -2124,7 +2124,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+      "text": "“Let's align.” = Let's have a meeting about the meeting.",
       "h24": {
         "plays": 7,
         "reach": 7,
@@ -2229,7 +2229,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "work",
-      "text": "Preparing for Monday\u2026 Not enough space.",
+      "text": "Preparing for Monday… Not enough space.",
       "h24": {
         "plays": 1,
         "reach": 1,
@@ -2312,7 +2312,7 @@
       "posted_at": "2026-12-25T20:06:08+05:30",
       "ig_id": "18114598061633493",
       "variant": "hook-B-kinetic",
-      "seconds": 7.0,
+      "seconds": 7,
       "theme": "money",
       "text": "Every morning is a fresh start. The bills are from yesterday.",
       "h24": {
@@ -2339,7 +2339,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 14.2,
       "theme": "work",
-      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
+      "text": "“Of course! Just make sure everything's covered.” = So, no.",
       "h24": null,
       "h72": null
     },
@@ -2394,7 +2394,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+      "text": "“You're a great culture fit.” = You don't ask for raises.",
       "h24": {
         "plays": 11,
         "reach": 8,
@@ -2477,7 +2477,7 @@
       "posted_at": null,
       "ig_id": null,
       "variant": "pilot-v3_silly_animation-v2",
-      "seconds": 14.0,
+      "seconds": 14,
       "theme": "life",
       "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
       "h24": null,
@@ -2492,7 +2492,7 @@
         "variant": "A1-5s",
         "at": "2026-12-11T14:09+05:30",
         "n": 6,
-        "median_plays": 3.0,
+        "median_plays": 3,
         "still_median_plays": 6,
         "median_avg_watch_s": 2.14,
         "reasons": [
@@ -2584,6 +2584,10 @@
     {
       "at": "2026-12-28T18:25+05:30",
       "text": "Jan 6-8 2027 upgraded Godot 4.8 story episodes queued (new Milo 3D character kit + Brain Gremlin). Seq 146 IG 2027-01-06T09:00 + seq 147 YT 20:00 (pinned prebuilt godot06yt): 10.0s story episode with the new Milo rig + Brain Gremlin: 2:59 AM Milo asleep, 3:00 AM spotlight pop, '3 AM BRAIN PRESENTS' slide deck (Slide 1/47 'SAID YOU TOO TO THE WAITER', Slide 2/47 waved back at someone waving behind you, Slide 3/47 voice cracked in 7th grade, 'AUTOPLAY: ON, 44 SLIDES LEFT'), ends on Milo's silent thousand-yard stare. Seq 148 IG 2027-01-07T09:00 + seq 149 YT 20:00 (godot07yt): 10.0s story episode with the new Milo rig: Milo at his desk, 'STARTING AT 3:00 SHARP', clock hits 3:01 and he closes the laptop ('MISSED IT. 4:00 IT IS.'), jump cuts 4:01 / 6:01 / 11:01 PM, hard cut to bed, phone 'ALARM SET 6:00 AM, FRESH START'. Seq 150 IG 2027-01-08T09:00 + seq 151 YT 20:00 (godot08yt): 9.8s story episode with the new Milo rig: opens mid-pain on Monday 8:42 AM, Milo face-down on the floor, 'SNOOZED x9 / MEETING IN 3 MIN', warm flashback '10 HRS EARLIER, SUN 10 PM' with gym shoes, salad and 6:00 alarm ('NO EXCUSES'), smash cut back to 'SNOOZED x10 / MEETING STARTED 2 MIN AGO', 'DELIVERED TO FLOOR: 6 DONUTS + ICED COFFEE #2', shoes 'FOR SALE: NEVER WORN'. All three passed fresh blind Gemini QA (gemini-3.5-flash, no script context) with no visual or audio defects. Masters 1080x1920 30fps H.264, 10.03 / 10.03 / 9.83s, -14.7 / -14.4 / -14.0 LUFS, true peaks -1.8 / -1.7 / -1.6 dBTP. Audio is procedural SFX + room tone, no music, so no attribution. Captions deadpan, 3 hashtags, no CTA. render_episode.py now caps every Godot --write-movie run with --quit-after (episode frames + 2), a wall-clock timeout (--timeout, default 1500s) that kills the xvfb/Godot process group, and drops frames past the episode length, so a script that never quits cannot run away again. 28 Dec - 5 Jan records, reel hashes and YT pins unchanged."
+    },
+    {
+      "at": "2026-12-28T18:45+05:30",
+      "text": "Queued Jan 9-11 2027 Godot 4.8 innovation batch (seq 152-157, 1 video/day, IG 09:00 IST + YT pinned 20:00 IST), completing the test runway up to the Mon 11 Jan 2027 kill-date verdict. Three new formats: (1) Jan 9 godot_09_physics_todo (seq 152/153, Demotivational Physics Simulation #1 — neon 3D circular arena, 'BOSS (4:58 PM): quick 2-min favor?', deterministic elastic splits 1->47->ring burst->999+ open tabs + 'also one more quick thing...'), (2) Jan 10 godot_10_physics_willpower (seq 154/155, Demotivational Physics Simulation #2 — tactile clay/acrylic 3D Pachinko/Plinko board, 12 golden marbles deflecting off GYM 6AM/TAXES/SLEEP 10 into DOOMSCROLL IN BED, cheeky bumper flick off GYM 6AM rim -> 3:47 AM ALARM IN 2H 13M), (3) Jan 11 godot_11_world_snooze_tax (seq 156/157, 'In This World...' 3D Rule-Story with standing Milo rig — 'Every snooze costs 20% of your height', 5 rhythmic shrink pops -> 8:15 AM 4-inch Milo beside giant coffee mug facing towering JOIN CALL NOW laptop -> BOSS JOINED TURN CAMERA ON). All three passed blind Gemini QA (zero visual defects, zero audio defects, all 5 craft checks PASS). Masters 1080x1920 30fps H.264, 9.533 / 10.033 / 12.533s, -14.2 / -14.2 / -14.0 LUFS, true peaks -1.9 / -1.8 / -1.7 dBTP. Procedural synced SFX + room tone, no music. Dec 28 - Jan 8 (seq <= 151) untouched."
     }
   ],
   "new_format_tests_jan_2027": {
@@ -2666,6 +2670,36 @@
         "slot_yt": "2027-01-08T20:00",
         "id": "godot08",
         "format": "story-driven Godot 4.8 episode, new Milo 3D character kit",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 152,
+        "seq_yt": 153,
+        "slot_ig": "2027-01-09T09:00",
+        "slot_yt": "2027-01-09T20:00",
+        "id": "godot09",
+        "format": "Godot 4.8 3D Demotivational Physics Simulation #1 (neon circular todo-list arena)",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 154,
+        "seq_yt": 155,
+        "slot_ig": "2027-01-10T09:00",
+        "slot_yt": "2027-01-10T20:00",
+        "id": "godot10",
+        "format": "Godot 4.8 3D Demotivational Physics Simulation #2 (clay/acrylic Pachinko willpower board)",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 156,
+        "seq_yt": 157,
+        "slot_ig": "2027-01-11T09:00",
+        "slot_yt": "2027-01-11T20:00",
+        "id": "godot11",
+        "format": "Godot 4.8 'In This World...' 3D Rule-Story (Milo snooze-shrinks-height tax)",
         "blind_qa": "PASS",
         "score_48h": null
       }

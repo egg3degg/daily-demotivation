@@ -178,7 +178,7 @@
       "theme": "work",
       "series": "Silly-Character Animated Series",
       "episode": "godot-pilot",
-      "seconds": 14.0,
+      "seconds": 14,
       "queue_folder": "134_v3-godot01",
       "manual_only": true
     },
@@ -191,7 +191,7 @@
       "theme": "work",
       "series": "Silly-Character Animated Series",
       "episode": "godot-pilot",
-      "seconds": 14.0,
+      "seconds": 14,
       "queue_folder": "135_v3-godot01yt",
       "manual_only": true
     },
@@ -251,7 +251,7 @@
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "03",
-      "seconds": 8.0,
+      "seconds": 8,
       "queue_folder": "140_v3-newfmt03",
       "manual_only": true
     },
@@ -263,7 +263,7 @@
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "03",
-      "seconds": 8.0,
+      "seconds": 8,
       "queue_folder": "141_v3-newfmt03yt",
       "manual_only": true
     },
@@ -385,6 +385,78 @@
       "episode": "08",
       "seconds": 9.833,
       "queue_folder": "151_v3-godot08yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot09",
+      "title": "Boss at 4:58 PM: Quick 2-Minute Favor",
+      "caption": "4:58 PM: 'quick 2-minute favor.' Five minutes later: forgot password, 2FA sent to an old phone, quick 5-minute sync, 47 unread Slack messages, 999+ open tabs. 5:47 PM: 'also one more quick thing.'",
+      "tag": "corporate",
+      "theme": "work",
+      "series": "DDD New-Format Tests",
+      "episode": "09",
+      "seconds": 9.533,
+      "queue_folder": "152_v3-godot09",
+      "manual_only": true
+    },
+    {
+      "id": "godot09yt",
+      "title": "Boss at 4:58 PM: Quick 2-Minute Favor",
+      "caption": "4:58 PM: 'quick 2-minute favor.' Five minutes later: forgot password, 2FA sent to an old phone, quick 5-minute sync, 47 unread Slack messages, 999+ open tabs. 5:47 PM: 'also one more quick thing.'",
+      "tag": "corporate",
+      "theme": "work",
+      "series": "DDD New-Format Tests",
+      "episode": "09",
+      "seconds": 9.533,
+      "queue_folder": "153_v3-godot09yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot10",
+      "title": "My Motivation Tonight (Physics Simulation)",
+      "caption": "10:00 PM: gym at 6 AM, taxes, sleep by 10. Twelve golden drops of motivation later: zero in gym, zero in taxes, zero in sleep, twelve straight into doomscrolling in bed. It is 3:47 AM. Alarm in 2h 13m.",
+      "tag": "procrastination",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "10",
+      "seconds": 10.033,
+      "queue_folder": "154_v3-godot10",
+      "manual_only": true
+    },
+    {
+      "id": "godot10yt",
+      "title": "My Motivation Tonight (Physics Simulation)",
+      "caption": "10:00 PM: gym at 6 AM, taxes, sleep by 10. Twelve golden drops of motivation later: zero in gym, zero in taxes, zero in sleep, twelve straight into doomscrolling in bed. It is 3:47 AM. Alarm in 2h 13m.",
+      "tag": "procrastination",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "10",
+      "seconds": 10.033,
+      "queue_folder": "155_v3-godot10yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot11",
+      "title": "Every Snooze Costs 20% of Your Height",
+      "caption": "Rule: every snooze costs 20% of your height. Five snoozes later it is 8:15 AM, you are four inches tall next to a giant coffee mug, and your boss just joined the standup asking everyone to turn cameras on.",
+      "tag": "snooze",
+      "theme": "work",
+      "series": "DDD New-Format Tests",
+      "episode": "11",
+      "seconds": 12.533,
+      "queue_folder": "156_v3-godot11",
+      "manual_only": true
+    },
+    {
+      "id": "godot11yt",
+      "title": "Every Snooze Costs 20% of Your Height",
+      "caption": "Rule: every snooze costs 20% of your height. Five snoozes later it is 8:15 AM, you are four inches tall next to a giant coffee mug, and your boss just joined the standup asking everyone to turn cameras on.",
+      "tag": "snooze",
+      "theme": "work",
+      "series": "DDD New-Format Tests",
+      "episode": "11",
+      "seconds": 12.533,
+      "queue_folder": "157_v3-godot11yt",
       "manual_only": true
     }
   ]
