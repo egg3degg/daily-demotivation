@@ -1,0 +1,42 @@
+{
+  "seq": 158,
+  "qid": "v3-godot12",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-12T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Do Not Get Up. Effort Is a Trap.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot12"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Do Not Get Up. Effort Is a Trap. #Shorts",
+  "folder": "158_v3-godot12",
+  "caption_chars": 209,
+  "note": "Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger — Volt battery creature, stealth motivation via paradoxical reactance), IG copy. Procedural synced low-battery/reach/power-down SFX + room tone, no music. Blind QA PASS."
+}

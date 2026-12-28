@@ -1,0 +1,43 @@
+{
+  "seq": 159,
+  "qid": "v3-godot12yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-12T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Do Not Get Up. Effort Is a Trap.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot12yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.033
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.033,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Do Not Get Up. Effort Is a Trap. #Shorts",
+  "folder": "159_v3-godot12yt",
+  "caption_chars": 209,
+  "note": "YouTube copy of Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger — Volt), pinned for YT 2027-01-12T20:00 IST (not an IG slot)",
+  "bonus": true
+}

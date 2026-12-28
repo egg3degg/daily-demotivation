@@ -1,0 +1,43 @@
+{
+  "seq": 163,
+  "qid": "v3-godot14yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-14T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Stay Up. Tomorrow-You Can Handle It.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot14yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.533,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Stay Up. Tomorrow-You Can Handle It. #Shorts",
+  "folder": "163_v3-godot14yt",
+  "caption_chars": 216,
+  "note": "YouTube copy of Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you — Kip), pinned for YT 2027-01-14T20:00 IST (not an IG slot)",
+  "bonus": true
+}

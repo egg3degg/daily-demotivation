@@ -1,0 +1,42 @@
+{
+  "seq": 160,
+  "qid": "v3-godot13",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-13T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Make It Perfect or Don't Start.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot13"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.533,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Make It Perfect or Don't Start. #Shorts",
+  "folder": "160_v3-godot13",
+  "caption_chars": 252,
+  "note": "Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft — Pip geometric alien thinker, stealth motivation via shame-killing low bar), IG copy. Procedural synced tension/slap/typing/chime SFX + room tone, no music. Blind QA PASS."
+}

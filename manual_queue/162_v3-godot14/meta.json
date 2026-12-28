@@ -1,0 +1,42 @@
+{
+  "seq": 162,
+  "qid": "v3-godot14",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-14T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Stay Up. Tomorrow-You Can Handle It.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot14"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.533,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Stay Up. Tomorrow-You Can Handle It. #Shorts",
+  "folder": "162_v3-godot14",
+  "caption_chars": 216,
+  "note": "Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you — Kip nocturnal mug spirit, stealth motivation via paradoxical intention + future-self empathy), IG copy. Procedural synced remote/glass-bang/crack SFX + room tone, no music. Blind QA PASS."
+}

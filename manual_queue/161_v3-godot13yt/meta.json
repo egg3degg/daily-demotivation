@@ -1,0 +1,43 @@
+{
+  "seq": 161,
+  "qid": "v3-godot13yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-13T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Make It Perfect or Don't Start.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot13yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 10.533
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 10.533,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Make It Perfect or Don't Start. #Shorts",
+  "folder": "161_v3-godot13yt",
+  "caption_chars": 252,
+  "note": "YouTube copy of Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft — Pip), pinned for YT 2027-01-13T20:00 IST (not an IG slot)",
+  "bonus": true
+}
