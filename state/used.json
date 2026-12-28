@@ -129,7 +129,8 @@
   "v3-silly05",
   "v3-cm08",
   "v3-cm06",
-  "v3-silly06"
+  "v3-silly06",
+  "q206"
  ],
  "history": [
   {
@@ -1179,6 +1180,13 @@
    "slot": "manual-ig-fb:2026-12-28T09:00",
    "ig": "https://www.instagram.com/reel/DhejMoBBUFT/",
    "fb": null
+  },
+  {
+   "id": "q206",
+   "kind": "reel",
+   "slot": "2026-12-28T09:00",
+   "format": "v3_video_reel",
+   "v3_item": "vr06"
   }
  ],
  "reel_audio": [
@@ -2180,6 +2188,12 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "2026-12-28T09:00",
+   "mode": "v3",
+   "file": "music/sad_trio.mp3",
+   "sfx": []
   }
  ]
 }
