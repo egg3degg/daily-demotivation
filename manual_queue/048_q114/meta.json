@@ -1,0 +1,42 @@
+{
+  "seq": 48,
+  "qid": "q114",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "048_q114",
+  "planned": "2026-12-14T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Alarm set for 6 AM by a much more optimistic person.",
+  "caption_chars": 320,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/impact_prelude.mp3",
+    "track": "Impact Prelude",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9
+  },
+  "experiment": {
+    "variant": "A2-9s",
+    "seconds": 9,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Impact Prelude",
+    "seconds": 9,
+    "file": "music/impact_prelude.mp3"
+  }
+}

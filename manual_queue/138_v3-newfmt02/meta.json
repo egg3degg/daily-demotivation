@@ -1,0 +1,42 @@
+{
+  "seq": 138,
+  "qid": "v3-newfmt02",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-02T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "newfmt02"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 9.4
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 9.4,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m. #Shorts",
+  "folder": "138_v3-newfmt02",
+  "caption_chars": 157,
+  "note": "Jan 2027 new-format test 02 (newfmt_02_phone_spiral), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+}

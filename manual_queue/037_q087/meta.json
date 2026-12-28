@@ -1,0 +1,42 @@
+{
+  "seq": 37,
+  "qid": "q087",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "037_q087",
+  "planned": "2026-12-10T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'Competitive salary' means they checked. It's lower.",
+  "caption_chars": 308,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "20:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Carefree",
+    "seconds": 7,
+    "file": "music/carefree.mp3"
+  }
+}

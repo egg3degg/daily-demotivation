@@ -1,0 +1,42 @@
+{
+  "seq": 62,
+  "qid": "q193",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "062_q193",
+  "planned": "2026-12-19T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Overtime is dedication. Exhaustion is passion. Leaving on time is a conversation.",
+  "caption_chars": 276,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Gymnopedie No 1",
+    "seconds": 7,
+    "file": "music/gymnopedie_no_1.mp3"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 120,
+  "qid": "v3-ct06",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "120_v3-ct06",
+  "planned": "2027-01-05T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
+  "caption_chars": 259,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct06"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 12.3
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 12.3,
+    "slot": "09:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'Let's align.' = Let's have a meeting about the meeting. #Shorts"
+}

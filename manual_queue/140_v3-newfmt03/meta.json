@@ -1,0 +1,42 @@
+{
+  "seq": 140,
+  "qid": "v3-newfmt03",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-03T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "New Year, New Me: Day 1.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "newfmt03"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 8.0
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 8.0,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "New Year, New Me: Day 1. #Shorts",
+  "folder": "140_v3-newfmt03",
+  "caption_chars": 130,
+  "note": "Jan 2027 new-format test 03 (newfmt_03_jan1_resolution), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+}

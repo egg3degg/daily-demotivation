@@ -1,0 +1,40 @@
+{
+  "seq": 54,
+  "qid": "v3-d02",
+  "format": "v3_dictionary",
+  "kind": "reel",
+  "folder": "054_v3-d02",
+  "planned": "2026-12-16T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Inbox zero (noun): A place you visited once, on holiday, with the Wi-Fi off.",
+  "caption_chars": 221,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "dictionary",
+    "item": "d02"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.2
+  },
+  "experiment": {
+    "variant": "other-v3_dictionary",
+    "seconds": 8.2,
+    "slot": "14:00",
+    "format": "v3_dictionary",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Inbox zero (noun): A place you visited once, on holiday, with the Wi-Fi off. #Shorts"
+}

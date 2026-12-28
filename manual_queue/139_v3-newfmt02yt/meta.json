@@ -1,0 +1,43 @@
+{
+  "seq": 139,
+  "qid": "v3-newfmt02yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-02T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "newfmt02yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 9.4
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 9.4,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m. #Shorts",
+  "folder": "139_v3-newfmt02yt",
+  "caption_chars": 157,
+  "bonus": true,
+  "note": "YouTube copy of Jan 2027 new-format test 02 (same silent master, no dialogue), pinned for YT 2027-01-02T20:00 IST (not an IG slot)"
+}

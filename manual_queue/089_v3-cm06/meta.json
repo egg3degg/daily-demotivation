@@ -1,0 +1,41 @@
+{
+  "seq": 89,
+  "qid": "v3-cm06",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "folder": "089_v3-cm06",
+  "planned": "2026-12-27T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: They replied at 11:04.",
+  "caption_chars": 254,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm06"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.1
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 8.1,
+    "slot": "20:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: They replied at 11:04. #Shorts",
+  "rescheduled_from": "2026-12-28T09:00"
+}

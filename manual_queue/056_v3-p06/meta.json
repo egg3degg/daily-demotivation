@@ -1,0 +1,36 @@
+{
+  "seq": 56,
+  "qid": "v3-p06",
+  "format": "v3_poster_carousel",
+  "kind": "carousel",
+  "folder": "056_v3-p06",
+  "planned": "2026-12-17T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Snooze: Courage, in nine-minute instalments.",
+  "caption_chars": 165,
+  "files": [
+    "slide_1.jpg",
+    "slide_2.jpg",
+    "slide_3.jpg",
+    "slide_4.jpg"
+  ],
+  "v3": {
+    "format": "poster_carousel",
+    "item": "p06"
+  },
+  "audio": null,
+  "experiment": {
+    "variant": "other-v3_poster_carousel",
+    "seconds": null,
+    "slot": "09:00",
+    "format": "v3_poster_carousel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": null,
+  "yt_title": "Snooze: Courage, in nine-minute instalments. #Shorts"
+}

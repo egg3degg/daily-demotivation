@@ -1,0 +1,40 @@
+{
+  "seq": 117,
+  "qid": "v3-ct07",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "117_v3-ct07",
+  "planned": "2027-01-03T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cBumping this to the top of your inbox.\u201d = I can see you're online.",
+  "caption_chars": 236,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct07"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 15.3
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 15.3,
+    "slot": "20:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'Bumping this to the top of your inbox.' = I can see you're online. #Shorts"
+}

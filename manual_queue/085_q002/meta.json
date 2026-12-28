@@ -1,0 +1,40 @@
+{
+  "seq": 85,
+  "qid": "q002",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "085_q002",
+  "planned": "2026-12-26T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Every morning is a fresh start. The bills are from yesterday.",
+  "caption_chars": 238,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q002"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 6.8
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 6.8,
+    "slot": "20:00",
+    "format": "v3_voice_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "money"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Every morning is a fresh start. The bills are from yesterday. #Shorts"
+}

@@ -1,0 +1,42 @@
+{
+  "seq": 72,
+  "qid": "q201",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "072_q201",
+  "planned": "2026-12-22T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
+  "caption_chars": 270,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "experiment": {
+    "variant": "A0-7s",
+    "seconds": 7,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "tech"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Carefree",
+    "seconds": 7,
+    "file": "music/carefree.mp3"
+  }
+}

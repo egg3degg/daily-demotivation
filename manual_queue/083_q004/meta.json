@@ -1,0 +1,40 @@
+{
+  "seq": 83,
+  "qid": "q004",
+  "format": "v3_music_reel",
+  "kind": "reel",
+  "folder": "083_q004",
+  "planned": "2026-12-26T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Early to bed, early to rise. Same salary, though.",
+  "caption_chars": 254,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "music_reel",
+    "item": "q004"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 7.0
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 7.0,
+    "slot": "09:00",
+    "format": "v3_music_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "money"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Early to bed, early to rise. Same salary, though. #Shorts"
+}

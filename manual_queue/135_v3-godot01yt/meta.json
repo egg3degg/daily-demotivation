@@ -1,0 +1,43 @@
+{
+  "seq": 135,
+  "qid": "v3-godot01yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-31T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot01yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.0
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 14.0,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
+  "folder": "135_v3-godot01yt",
+  "caption_chars": 218,
+  "bonus": true,
+  "note": "YouTube copy of the Godot pilot with kinetic ASS captions, pinned for YT 2026-12-31T20:00 IST (not an IG slot)"
+}

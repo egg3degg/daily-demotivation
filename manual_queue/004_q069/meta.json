@@ -1,0 +1,35 @@
+{
+  "seq": 4,
+  "qid": "q069",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "004_q069",
+  "planned": "2026-11-30T09:00",
+  "status": "posted",
+  "ig": "https://www.instagram.com/reel/DgWbzqFAFyw/",
+  "fb": "https://www.facebook.com/reel/2097928224248227/",
+  "posted_at": "2026-11-30T08:56:11+05:30",
+  "text": "Behind every successful person is a lot of caffeine and one very unhelpful alarm.",
+  "caption_chars": 420,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Gymnopedie No 3",
+    "seconds": 7,
+    "file": "music/gymnopedie_no_3.mp3"
+  },
+  "ig_id": "18489654688118303",
+  "fb_id": "2097928224248227"
+}

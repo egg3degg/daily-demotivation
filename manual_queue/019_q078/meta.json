@@ -1,0 +1,43 @@
+{
+  "seq": 19,
+  "qid": "q078",
+  "format": "voice_reel",
+  "kind": "reel",
+  "folder": "019_q078",
+  "planned": "2026-12-05T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The algorithm doesn't hate you. It hasn't noticed you.",
+  "caption_chars": 301,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "voice_music",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "receptionist",
+    "seconds": 8
+  },
+  "experiment": {
+    "variant": "holdout-voice",
+    "seconds": 8,
+    "slot": "09:00",
+    "format": "voice_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "tech"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "voice_music",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "receptionist",
+    "seconds": 8
+  }
+}

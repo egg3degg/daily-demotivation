@@ -1,0 +1,41 @@
+{
+  "seq": 104,
+  "qid": "v3-silly04",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-26T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Mandatory Fun: Attendance is optional, but noted",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly04"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 13.6
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 13.6,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Mandatory Fun: Attendance is optional, but noted #Shorts",
+  "folder": "104_v3-silly04",
+  "caption_chars": 191
+}

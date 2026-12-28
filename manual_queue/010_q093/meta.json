@@ -1,0 +1,41 @@
+{
+  "seq": 10,
+  "qid": "q093",
+  "kind": "reel",
+  "folder": "010_q093",
+  "planned": "2026-12-02T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'We value your feedback' is printed on the bin it goes in.",
+  "caption_chars": 452,
+  "audio": {
+    "mode": "music_only",
+    "file": "music/volatile_reaction.mp3",
+    "track": "Volatile Reaction",
+    "sfx": [],
+    "voice": null,
+    "seconds": 8
+  },
+  "media": "reel.mp4",
+  "credit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Volatile Reaction",
+    "seconds": 8,
+    "art": {
+      "theme": "work",
+      "source": "procedural"
+    },
+    "sfx": [],
+    "file": "music/volatile_reaction.mp3"
+  },
+  "format": "music_reel",
+  "files": [
+    "reel.mp4"
+  ],
+  "comment_prompt": true,
+  "comment_prompt_text": "Where does feedback actually go, in your workplace?"
+}

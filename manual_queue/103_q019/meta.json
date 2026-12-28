@@ -1,0 +1,40 @@
+{
+  "seq": 103,
+  "qid": "q019",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "103_q019",
+  "planned": "2027-01-01T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Don't watch the clock. It already knows you're late.",
+  "caption_chars": 216,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q019"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 6.8
+  },
+  "experiment": {
+    "variant": "hook-A-punch",
+    "seconds": 6.8,
+    "slot": "20:00",
+    "format": "v3_voice_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Don't watch the clock. It already knows you're late. #Shorts"
+}

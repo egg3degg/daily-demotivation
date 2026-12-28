@@ -1,0 +1,42 @@
+{
+  "seq": 30,
+  "qid": "q121",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "030_q121",
+  "planned": "2026-12-08T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "The meeting went well. Nobody can say what it was about.",
+  "caption_chars": 317,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": null,
+    "seconds": 9
+  },
+  "experiment": {
+    "variant": "A2-9s",
+    "seconds": 9,
+    "slot": "14:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Lobby Time",
+    "seconds": 9,
+    "file": "music/lobby_time.mp3"
+  }
+}

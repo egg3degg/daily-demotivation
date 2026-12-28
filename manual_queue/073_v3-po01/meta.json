@@ -1,0 +1,46 @@
+{
+  "seq": 73,
+  "qid": "v3-po01",
+  "format": "v3_planet_office",
+  "kind": "reel",
+  "folder": "073_v3-po01",
+  "planned": "2026-12-22T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Planet Office Ep. 1: The 5:58 PM Message",
+  "caption_chars": 211,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 12.04
+  },
+  "experiment": {
+    "variant": "pilot-v3_planet_office",
+    "seconds": 12.04,
+    "slot": "20:00",
+    "format": "v3_planet_office",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "replaced": {
+    "qid": "v3-cm05",
+    "format": "v3_chat_mockup",
+    "folder": "073_v3-cm05"
+  },
+  "v3": {
+    "format": "prebuilt",
+    "item": "po01"
+  },
+  "yt_title": "Planet Office Ep. 1: The 5:58 PM Message #Shorts"
+}

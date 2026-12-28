@@ -1,0 +1,40 @@
+{
+  "seq": 68,
+  "qid": "v3-adv21",
+  "format": "v3_advent_door",
+  "kind": "reel",
+  "folder": "068_v3-adv21",
+  "planned": "2026-12-21T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Door 21: The family board game is for fun. By nine it's a legal matter.",
+  "caption_chars": 294,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "advent_door",
+    "item": "adv21"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.5
+  },
+  "experiment": {
+    "variant": "other-v3_advent_door",
+    "seconds": 8.5,
+    "slot": "09:00",
+    "format": "v3_advent_door",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Door 21: The family board game is for fun. By nine it's a legal matter. #Shorts"
+}

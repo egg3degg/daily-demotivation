@@ -1,0 +1,22 @@
+{
+  "seq": 2,
+  "qid": "q018",
+  "kind": "quote",
+  "folder": "002_q018",
+  "planned": "2026-11-29T14:00",
+  "status": "posted",
+  "ig": "https://www.instagram.com/p/DgUZNQUEnRt/",
+  "fb": "https://www.facebook.com/1499959049865082/videos/122093673807575224",
+  "posted_at": "2026-11-29T13:55:46+05:30",
+  "text": "You're one decision away from a completely different life. Sadly, it's the decision to get up.",
+  "caption_chars": 270,
+  "media": "quote.jpg",
+  "credit": null,
+  "audio_full": null,
+  "format": "quote",
+  "files": [
+    "quote.jpg"
+  ],
+  "ig_id": "18110277773205202",
+  "fb_id": "122093673807575224"
+}

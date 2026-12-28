@@ -1,0 +1,40 @@
+{
+  "seq": 87,
+  "qid": "v3-ca08",
+  "format": "v3_coded_animation",
+  "kind": "reel",
+  "folder": "087_v3-ca08",
+  "planned": "2026-12-27T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Sending quick reply\u2026 Reply not sent.",
+  "caption_chars": 221,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "coded_animation",
+    "item": "ca08"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_coded_animation",
+    "seconds": 9.2,
+    "slot": "14:00",
+    "format": "v3_coded_animation",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Sending quick reply\u2026 Reply not sent. #Shorts"
+}

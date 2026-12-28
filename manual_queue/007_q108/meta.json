@@ -1,0 +1,20 @@
+{
+  "seq": 7,
+  "qid": "q108",
+  "kind": "quote",
+  "folder": "007_q108",
+  "planned": "2026-12-01T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Your company has core values. They're on the wall, where they can't get involved in anything.",
+  "caption_chars": 269,
+  "media": "quote.jpg",
+  "credit": null,
+  "audio_full": null,
+  "format": "quote",
+  "files": [
+    "quote.jpg"
+  ]
+}

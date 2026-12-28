@@ -1,0 +1,41 @@
+{
+  "seq": 14,
+  "qid": "q083",
+  "kind": "reel",
+  "folder": "014_q083",
+  "planned": "2026-12-03T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "'Let's circle back' is corporate for 'let's never speak of this again'.",
+  "caption_chars": 477,
+  "audio": {
+    "mode": "voice_music",
+    "file": "music/gymnopedie_no_1.mp3",
+    "track": "Gymnopedie No 1",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8
+  },
+  "media": "reel.mp4",
+  "credit": "\"Gymnopedie No 1\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "voice_music",
+    "voice": "narrator",
+    "track": "Gymnopedie No 1",
+    "seconds": 8,
+    "art": {
+      "theme": "work",
+      "source": "procedural"
+    },
+    "sfx": [],
+    "file": "music/gymnopedie_no_1.mp3"
+  },
+  "format": "voice_reel",
+  "files": [
+    "reel.mp4"
+  ],
+  "comment_prompt": true,
+  "comment_prompt_text": "What was the last thing you agreed to circle back on, and didn't?"
+}

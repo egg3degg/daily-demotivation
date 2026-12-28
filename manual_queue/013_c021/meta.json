@@ -1,0 +1,32 @@
+{
+  "seq": 13,
+  "qid": "c021",
+  "format": "carousel",
+  "kind": "carousel",
+  "folder": "013_c021",
+  "planned": "2026-12-03T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Overthinking guide",
+  "caption_chars": 346,
+  "files": [
+    "slide1.jpg",
+    "slide2.jpg",
+    "slide3.jpg",
+    "slide4.jpg",
+    "slide5.jpg",
+    "slide6.jpg"
+  ],
+  "title": "Overthinking guide",
+  "slides": [
+    "Overthinking: a guide",
+    "Think about the thing",
+    "Think about thinking about the thing",
+    "Think about what they thought",
+    "Congratulations. It's 3 AM."
+  ],
+  "credit": null,
+  "audio_full": null
+}

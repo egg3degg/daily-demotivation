@@ -1,0 +1,49 @@
+{
+  "seq": 64,
+  "qid": "q177",
+  "format": "v3_voice_reel",
+  "kind": "reel",
+  "folder": "064_q177",
+  "planned": "2026-12-19T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Time flies. Mostly when you had plans for it.",
+  "caption_chars": 232,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "voice_reel",
+    "item": "q177",
+    "hook_style": "B",
+    "yt_recut": true
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [
+      "hit",
+      "swish"
+    ],
+    "voice": "narrator",
+    "seconds": 6.8
+  },
+  "experiment": {
+    "variant": "hook-B-kinetic",
+    "seconds": 6.8,
+    "slot": "20:00",
+    "theme": "philosophy",
+    "hook_style": "B",
+    "yt_recut": true
+  },
+  "replaced": {
+    "qid": "v3-cv01",
+    "format": "v3_conspiracy_voice",
+    "folder": "064_v3-cv01"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Time flies. Mostly when you had plans for it."
+}

@@ -1,0 +1,42 @@
+{
+  "seq": 26,
+  "qid": "q064",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "026_q064",
+  "planned": "2026-12-07T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Be so good they can't ignore you. They'll manage, though. They're professionals.",
+  "caption_chars": 335,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": null,
+    "seconds": 5
+  },
+  "experiment": {
+    "variant": "A1-5s",
+    "seconds": 5,
+    "slot": "09:00",
+    "format": "still_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Carefree",
+    "seconds": 5,
+    "file": "music/carefree.mp3"
+  }
+}

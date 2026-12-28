@@ -1,0 +1,40 @@
+{
+  "seq": 127,
+  "qid": "v3-ct03",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "127_v3-ct03",
+  "planned": "2027-01-08T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
+  "caption_chars": 248,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct03"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 15.7
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 15.7,
+    "slot": "20:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'We'll get you a laptop soon.' = Use your phone for now. #Shorts"
+}

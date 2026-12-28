@@ -1,0 +1,40 @@
+{
+  "seq": 121,
+  "qid": "v3-ct08",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "121_v3-ct08",
+  "planned": "2027-01-05T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
+  "caption_chars": 242,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct08"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/lobby_time.mp3",
+    "track": "Lobby Time",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 13.8
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 13.8,
+    "slot": "20:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'You're a great culture fit.' = You don't ask for raises. #Shorts"
+}

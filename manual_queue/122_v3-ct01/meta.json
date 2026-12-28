@@ -1,0 +1,40 @@
+{
+  "seq": 122,
+  "qid": "v3-ct01",
+  "format": "v3_corporate_translator",
+  "kind": "reel",
+  "folder": "122_v3-ct01",
+  "planned": "2027-01-06T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
+  "caption_chars": 298,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "corporate_translator",
+    "item": "ct01"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/local_forecast_elevator.mp3",
+    "track": "Local Forecast - Elevator",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 13.5
+  },
+  "experiment": {
+    "variant": "other-v3_corporate_translator",
+    "seconds": 13.5,
+    "slot": "09:00",
+    "format": "v3_corporate_translator",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "work"
+  },
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "'We're like a family here.' = Nobody leaves at six. #Shorts"
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 80,
+  "qid": "v3-cm07",
+  "format": "v3_chat_mockup",
+  "kind": "reel",
+  "folder": "080_v3-cm07",
+  "planned": "2026-12-25T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Texts From Future You: The bag is still in the car.",
+  "caption_chars": 220,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "chat_mockup",
+    "item": "cm07"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/airport_lounge.mp3",
+    "track": "Airport Lounge",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.1
+  },
+  "experiment": {
+    "variant": "other-v3_chat_mockup",
+    "seconds": 8.1,
+    "slot": "09:00",
+    "format": "v3_chat_mockup",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Texts From Future You: The bag is still in the car. #Shorts"
+}

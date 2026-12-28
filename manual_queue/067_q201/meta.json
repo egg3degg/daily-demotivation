@@ -1,0 +1,40 @@
+{
+  "seq": 67,
+  "qid": "q201",
+  "format": "v3_video_reel",
+  "kind": "reel",
+  "folder": "067_q201",
+  "planned": "2026-12-20T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "You picked up your phone to check the time. Now you know what a stranger had for lunch.",
+  "caption_chars": 263,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "video_reel",
+    "item": "vr03"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/sad_trio.mp3",
+    "track": "Sad Trio",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.2
+  },
+  "experiment": {
+    "variant": "other-v3_video_reel",
+    "seconds": 9.2,
+    "slot": "20:00",
+    "format": "v3_video_reel",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "tech"
+  },
+  "credit": "\"Sad Trio\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "You picked up your phone to check the time. Now you know what a stranger had for lunch. #Shorts"
+}

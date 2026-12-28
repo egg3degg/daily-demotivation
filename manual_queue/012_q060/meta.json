@@ -1,0 +1,35 @@
+{
+  "seq": 12,
+  "qid": "q060",
+  "format": "still_reel",
+  "kind": "reel",
+  "folder": "012_q060",
+  "planned": "2026-12-02T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Dress for the job you want. Then explain why you're overdressed for the job you have.",
+  "caption_chars": 476,
+  "files": [
+    "reel.mp4"
+  ],
+  "audio": {
+    "mode": "music_only",
+    "file": "music/carefree.mp3",
+    "track": "Carefree",
+    "sfx": [],
+    "voice": null,
+    "seconds": 7
+  },
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "music_only",
+    "voice": null,
+    "track": "Carefree",
+    "seconds": 7,
+    "file": "music/carefree.mp3"
+  },
+  "comment_prompt": true,
+  "comment_prompt_text": "Have you ever shown up dressed for a job you didn't have?"
+}

@@ -1,0 +1,42 @@
+{
+  "seq": 134,
+  "qid": "v3-godot01",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-31T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot01"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.0
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 14.0,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
+  "folder": "134_v3-godot01",
+  "caption_chars": 218,
+  "note": "Polished Godot 4.8 flagship pilot, IG copy. Replaces Silly Ep 9 on 31 Dec 09:00 IST. Audio bed is procedural room tone, no CC BY music."
+}

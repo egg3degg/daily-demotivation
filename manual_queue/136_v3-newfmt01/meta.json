@@ -1,0 +1,42 @@
+{
+  "seq": 136,
+  "qid": "v3-newfmt01",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-01T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "newfmt01"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 7.6
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 7.6,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM. #Shorts",
+  "folder": "136_v3-newfmt01",
+  "caption_chars": 147,
+  "note": "Jan 2027 new-format test 01 (newfmt_01_scroll_loop), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+}

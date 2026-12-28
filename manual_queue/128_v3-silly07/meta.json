@@ -1,0 +1,41 @@
+{
+  "seq": 128,
+  "qid": "v3-silly07",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-29T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Make It Pop: Make it pop. But, you know, subtle.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly07"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 12.4
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 12.4,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
+  "folder": "128_v3-silly07",
+  "caption_chars": 199
+}

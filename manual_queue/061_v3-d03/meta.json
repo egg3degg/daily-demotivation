@@ -1,0 +1,40 @@
+{
+  "seq": 61,
+  "qid": "v3-d03",
+  "format": "v3_dictionary",
+  "kind": "reel",
+  "folder": "061_v3-d03",
+  "planned": "2026-12-18T20:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Gym bag (noun): A bag that goes to work and back, untouched.",
+  "caption_chars": 238,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "dictionary",
+    "item": "d03"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/gymnopedie_no_3.mp3",
+    "track": "Gymnopedie No 3",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 8.2
+  },
+  "experiment": {
+    "variant": "other-v3_dictionary",
+    "seconds": 8.2,
+    "slot": "20:00",
+    "format": "v3_dictionary",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "life"
+  },
+  "credit": "\"Gymnopedie No 3\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "Gym bag (noun): A bag that goes to work and back, untouched. #Shorts"
+}

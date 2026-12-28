@@ -1,0 +1,43 @@
+{
+  "seq": 129,
+  "qid": "v3-silly07yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-29T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Make It Pop: Make it pop. But, you know, subtle.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly07yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 12.4
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 12.4,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
+  "folder": "129_v3-silly07yt",
+  "caption_chars": 199,
+  "bonus": true,
+  "note": "YouTube copy of Silly Ep 7 with kinetic ASS captions, pinned for YT 2026-12-29T20:00 IST (not an IG slot)"
+}

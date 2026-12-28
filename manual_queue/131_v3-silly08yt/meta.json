@@ -1,0 +1,43 @@
+{
+  "seq": 131,
+  "qid": "v3-silly08yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-30T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly08yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 13.2
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 13.2,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "work"
+  },
+  "yt_title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
+  "folder": "131_v3-silly08yt",
+  "caption_chars": 178,
+  "bonus": true,
+  "note": "YouTube copy of Silly Ep 8 with kinetic ASS captions, pinned for YT 2026-12-30T20:00 IST (not an IG slot)"
+}

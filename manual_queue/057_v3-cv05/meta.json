@@ -1,0 +1,40 @@
+{
+  "seq": 57,
+  "qid": "v3-cv05",
+  "format": "v3_conspiracy_voice",
+  "kind": "reel",
+  "folder": "057_v3-cv05",
+  "planned": "2026-12-17T14:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "They don't want you to know: You will reopen all forty by lunch.",
+  "caption_chars": 272,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "conspiracy_voice",
+    "item": "cv05"
+  },
+  "audio": {
+    "mode": "v3",
+    "file": "music/epic_unease.mp3",
+    "track": "Epic Unease",
+    "sfx": [],
+    "voice": "narrator",
+    "seconds": 9.6
+  },
+  "experiment": {
+    "variant": "other-v3_conspiracy_voice",
+    "seconds": 9.6,
+    "slot": "14:00",
+    "format": "v3_conspiracy_voice",
+    "caption": "C1-footnote",
+    "hook": "full-line-frame1",
+    "theme": "tech"
+  },
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "yt_title": "They don't want you to know: You will reopen all forty by lunch. #Shorts"
+}

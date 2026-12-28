@@ -1,0 +1,46 @@
+{
+  "seq": 77,
+  "qid": "v3-silly03",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "folder": "077_v3-silly03",
+  "planned": "2026-12-24T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Out of Office: Five days off, zero emails, one tiny urgent call",
+  "caption_chars": 224,
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly03"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 14.4
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation",
+    "seconds": 14.4,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-action-frame1",
+    "theme": "work"
+  },
+  "replaced": {
+    "qid": "v3-ca05",
+    "format": "v3_coded_animation",
+    "folder": "077_v3-ca05"
+  },
+  "yt_title": "Out of Office: Five days off, zero emails, one tiny urgent call #Shorts"
+}

@@ -1,0 +1,47 @@
+{
+  "seq": 3,
+  "qid": "q023",
+  "kind": "reel",
+  "folder": "003_q023",
+  "planned": "2026-11-29T20:00",
+  "status": "posted",
+  "ig": "https://www.instagram.com/reel/DgVDFToMF7i/",
+  "fb": "https://www.facebook.com/reel/2962956250898814/",
+  "posted_at": "2026-11-29T20:00:54+05:30",
+  "text": "Never give up. Except on the free trial. Cancel that today.",
+  "caption_chars": 394,
+  "audio": {
+    "mode": "voice_music",
+    "file": "music/epic_unease.mp3",
+    "track": "Epic Unease",
+    "sfx": [
+      "tick",
+      "sad_trombone"
+    ],
+    "voice": "narrator",
+    "seconds": 11
+  },
+  "media": "reel.mp4",
+  "credit": "\"Epic Unease\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "audio_full": {
+    "mode": "voice_music",
+    "voice": "narrator",
+    "track": "Epic Unease",
+    "seconds": 11,
+    "art": {
+      "theme": "time",
+      "source": "procedural"
+    },
+    "sfx": [
+      "tick",
+      "sad_trombone"
+    ],
+    "file": "music/epic_unease.mp3"
+  },
+  "format": "voice_reel",
+  "files": [
+    "reel.mp4"
+  ],
+  "ig_id": "18091685282298282",
+  "fb_id": "2962956250898814"
+}

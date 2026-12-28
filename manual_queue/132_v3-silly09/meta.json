@@ -1,0 +1,41 @@
+{
+  "seq": 132,
+  "qid": "v3-silly09",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2026-12-31T09:00",
+  "status": "queued",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Morning Person: Starting tomorrow, apparently.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "silly09"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": "kokoro",
+    "seconds": 9.6
+  },
+  "experiment": {
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 9.6,
+    "slot": "09:00",
+    "format": "v3_silly_animation",
+    "caption": "C2-reply-prompt",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Morning Person: Starting tomorrow, apparently. #Shorts",
+  "folder": "132_v3-silly09",
+  "caption_chars": 168
+}

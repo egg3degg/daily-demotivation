@@ -1,0 +1,43 @@
+{
+  "seq": 141,
+  "qid": "v3-newfmt03yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-03T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "New Year, New Me: Day 1.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "newfmt03yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 8.0
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 8.0,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "New Year, New Me: Day 1. #Shorts",
+  "folder": "141_v3-newfmt03yt",
+  "caption_chars": 130,
+  "bonus": true,
+  "note": "YouTube copy of Jan 2027 new-format test 03 (same silent master, no dialogue), pinned for YT 2027-01-03T20:00 IST (not an IG slot)"
+}
