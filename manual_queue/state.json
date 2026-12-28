@@ -6,7 +6,7 @@
     "20:00"
   ],
   "experiment": "2026-11-29-week-formats",
-  "next_seq": 146,
+  "next_seq": 152,
   "items": [
     {
       "seq": 1,
@@ -5810,6 +5810,261 @@
       "caption_chars": 104,
       "bonus": true,
       "note": "YouTube copy of upgraded Godot 4.8 test 05 (godot_05_five_min_snooze), pinned for YT 2027-01-05T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 146,
+      "qid": "v3-godot06",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-06T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "3 AM Brain Presents: Slide 1 of 47",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot06"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "3 AM Brain Presents: Slide 1 of 47 #Shorts",
+      "folder": "146_v3-godot06",
+      "caption_chars": 136,
+      "note": "Upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 147,
+      "qid": "v3-godot06yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-06T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "3 AM Brain Presents: Slide 1 of 47",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot06yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "3 AM Brain Presents: Slide 1 of 47 #Shorts",
+      "folder": "147_v3-godot06yt",
+      "caption_chars": 136,
+      "bonus": true,
+      "note": "YouTube copy of upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), pinned for YT 2027-01-06T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 148,
+      "qid": "v3-godot07",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-07T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "I'll Start at 3:00. It Is 3:01.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot07"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "I'll Start at 3:00. It Is 3:01. #Shorts",
+      "folder": "148_v3-godot07",
+      "caption_chars": 133,
+      "note": "Upgraded Godot 4.8 story episode 07 (godot_07_top_of_hour), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 149,
+      "qid": "v3-godot07yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-07T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "I'll Start at 3:00. It Is 3:01.",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot07yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 10.033
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 10.033,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "I'll Start at 3:00. It Is 3:01. #Shorts",
+      "folder": "149_v3-godot07yt",
+      "caption_chars": 133,
+      "bonus": true,
+      "note": "YouTube copy of upgraded Godot 4.8 story episode 07 (godot_07_top_of_hour), pinned for YT 2027-01-07T20:00 IST (not an IG slot)"
+    },
+    {
+      "seq": 150,
+      "qid": "v3-godot08",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-08T09:00",
+      "status": "queued",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Monday 8:42 AM vs. Sunday 10:00 PM",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot08"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.833
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.833,
+        "slot": "09:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Monday 8:42 AM vs. Sunday 10:00 PM #Shorts",
+      "folder": "150_v3-godot08",
+      "caption_chars": 197,
+      "note": "Upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+    },
+    {
+      "seq": 151,
+      "qid": "v3-godot08yt",
+      "format": "v3_silly_animation",
+      "kind": "reel",
+      "planned": "2027-01-08T20:00",
+      "status": "backup",
+      "ig": null,
+      "fb": null,
+      "posted_at": null,
+      "text": "Monday 8:42 AM vs. Sunday 10:00 PM",
+      "files": [
+        "reel.mp4"
+      ],
+      "v3": {
+        "format": "prebuilt",
+        "item": "godot08yt"
+      },
+      "audio": {
+        "mode": "prebuilt",
+        "file": "",
+        "track": "",
+        "sfx": [
+          "custom"
+        ],
+        "voice": null,
+        "seconds": 9.833
+      },
+      "experiment": {
+        "variant": "newfmt-jan2027",
+        "seconds": 9.833,
+        "slot": "20:00",
+        "format": "v3_silly_animation",
+        "caption": "deadpan-no-cta",
+        "hook": "mid-pain-frame1",
+        "theme": "life"
+      },
+      "yt_title": "Monday 8:42 AM vs. Sunday 10:00 PM #Shorts",
+      "folder": "151_v3-godot08yt",
+      "caption_chars": 197,
+      "bonus": true,
+      "note": "YouTube copy of upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), pinned for YT 2027-01-08T20:00 IST (not an IG slot)"
     }
   ],
   "slots_note": "2 slots/day (09:00, 20:00 IST) from 2026-12-26; items marked bonus+backup are rendered reserves, not scheduled."

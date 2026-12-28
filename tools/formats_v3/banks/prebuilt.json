@@ -314,6 +314,78 @@
       "seconds": 8.63,
       "queue_folder": "145_v3-godot05yt",
       "manual_only": true
+    },
+    {
+      "id": "godot06",
+      "title": "3 AM Brain Presents: Slide 1 of 47",
+      "caption": "2:59 AM: almost asleep. 3:00 AM: the brain opens a 47-slide presentation of every embarrassing thing you have ever done. Autoplay is on.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "06",
+      "seconds": 10.033,
+      "queue_folder": "146_v3-godot06",
+      "manual_only": true
+    },
+    {
+      "id": "godot06yt",
+      "title": "3 AM Brain Presents: Slide 1 of 47",
+      "caption": "2:59 AM: almost asleep. 3:00 AM: the brain opens a 47-slide presentation of every embarrassing thing you have ever done. Autoplay is on.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "06",
+      "seconds": 10.033,
+      "queue_folder": "147_v3-godot06yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot07",
+      "title": "I'll Start at 3:00. It Is 3:01.",
+      "caption": "Starting at 3:00 sharp. It is 3:01. Missed it. 4:00 it is. Then 5:00. Then 7:00. It is now 11:01. Alarm set for 6:00 AM. Fresh start.",
+      "tag": "procrastination",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "07",
+      "seconds": 10.033,
+      "queue_folder": "148_v3-godot07",
+      "manual_only": true
+    },
+    {
+      "id": "godot07yt",
+      "title": "I'll Start at 3:00. It Is 3:01.",
+      "caption": "Starting at 3:00 sharp. It is 3:01. Missed it. 4:00 it is. Then 5:00. Then 7:00. It is now 11:01. Alarm set for 6:00 AM. Fresh start.",
+      "tag": "procrastination",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "07",
+      "seconds": 10.033,
+      "queue_folder": "149_v3-godot07yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot08",
+      "title": "Monday 8:42 AM vs. Sunday 10:00 PM",
+      "caption": "Sunday, 10 PM: gym at 6, salad, water bottle, no excuses. Monday, 8:42 AM: snoozed ten times, meeting started two minutes ago, six donuts delivered to the floor. Running shoes for sale. Never worn.",
+      "tag": "monday",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "08",
+      "seconds": 9.833,
+      "queue_folder": "150_v3-godot08",
+      "manual_only": true
+    },
+    {
+      "id": "godot08yt",
+      "title": "Monday 8:42 AM vs. Sunday 10:00 PM",
+      "caption": "Sunday, 10 PM: gym at 6, salad, water bottle, no excuses. Monday, 8:42 AM: snoozed ten times, meeting started two minutes ago, six donuts delivered to the floor. Running shoes for sale. Never worn.",
+      "tag": "monday",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "08",
+      "seconds": 9.833,
+      "queue_folder": "151_v3-godot08yt",
+      "manual_only": true
     }
   ]
 }

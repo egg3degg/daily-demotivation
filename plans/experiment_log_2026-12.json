@@ -2580,6 +2580,10 @@
     {
       "at": "2026-12-28T15:30+05:30",
       "text": "Jan 4-5 2027 upgraded Godot 4.8 tests queued. Seq 142 IG 2027-01-04T09:00 + seq 143 YT 20:00 (pinned prebuilt godot04yt): 8.6s split-screen 'SUNDAY, 11 PM ME' motivation 100% vs 'MONDAY, 8 AM ME' alarm, motivation drains to 3%, blanket flattens Blob. Seq 144 IG 2027-01-05T09:00 + seq 145 YT 20:00 (godot05yt): 8.6s upgraded Godot 'The 5-Minute Snooze', alarm blaring at 0.0s, 6:00 -> 9:47 dawn light sweep, phone 'BOSS: 14 MISSED' / 'HR: QUICK CHAT?', blanket over head, final snooze slap from under the blanket to 9:52. Rendered headless on CPU with the new tools/godot_engine kit (multi-light rig, clay materials, expressive Blob rig, shot camera). Both passed blind Gemini QA (gemini-3.5-flash) with no visual or audio defects. Masters 1080x1920 30fps, -14.1 / -14.0 LUFS, peaks -2.0 / -1.8 dBTP. Hands-free cloud render workflow added at .github/workflows/godot_render.yml (manual dispatch; weekly schedule report-only unless GODOT_SCHEDULED_RENDER=true). 28 Dec - 3 Jan records, reel hashes and YT pins unchanged."
+    },
+    {
+      "at": "2026-12-28T18:25+05:30",
+      "text": "Jan 6-8 2027 upgraded Godot 4.8 story episodes queued (new Milo 3D character kit + Brain Gremlin). Seq 146 IG 2027-01-06T09:00 + seq 147 YT 20:00 (pinned prebuilt godot06yt): 10.0s story episode with the new Milo rig + Brain Gremlin: 2:59 AM Milo asleep, 3:00 AM spotlight pop, '3 AM BRAIN PRESENTS' slide deck (Slide 1/47 'SAID YOU TOO TO THE WAITER', Slide 2/47 waved back at someone waving behind you, Slide 3/47 voice cracked in 7th grade, 'AUTOPLAY: ON, 44 SLIDES LEFT'), ends on Milo's silent thousand-yard stare. Seq 148 IG 2027-01-07T09:00 + seq 149 YT 20:00 (godot07yt): 10.0s story episode with the new Milo rig: Milo at his desk, 'STARTING AT 3:00 SHARP', clock hits 3:01 and he closes the laptop ('MISSED IT. 4:00 IT IS.'), jump cuts 4:01 / 6:01 / 11:01 PM, hard cut to bed, phone 'ALARM SET 6:00 AM, FRESH START'. Seq 150 IG 2027-01-08T09:00 + seq 151 YT 20:00 (godot08yt): 9.8s story episode with the new Milo rig: opens mid-pain on Monday 8:42 AM, Milo face-down on the floor, 'SNOOZED x9 / MEETING IN 3 MIN', warm flashback '10 HRS EARLIER, SUN 10 PM' with gym shoes, salad and 6:00 alarm ('NO EXCUSES'), smash cut back to 'SNOOZED x10 / MEETING STARTED 2 MIN AGO', 'DELIVERED TO FLOOR: 6 DONUTS + ICED COFFEE #2', shoes 'FOR SALE: NEVER WORN'. All three passed fresh blind Gemini QA (gemini-3.5-flash, no script context) with no visual or audio defects. Masters 1080x1920 30fps H.264, 10.03 / 10.03 / 9.83s, -14.7 / -14.4 / -14.0 LUFS, true peaks -1.8 / -1.7 / -1.6 dBTP. Audio is procedural SFX + room tone, no music, so no attribution. Captions deadpan, 3 hashtags, no CTA. render_episode.py now caps every Godot --write-movie run with --quit-after (episode frames + 2), a wall-clock timeout (--timeout, default 1500s) that kills the xvfb/Godot process group, and drops frames past the episode length, so a script that never quits cannot run away again. 28 Dec - 5 Jan records, reel hashes and YT pins unchanged."
     }
   ],
   "new_format_tests_jan_2027": {
@@ -2632,6 +2636,36 @@
         "slot_yt": "2027-01-05T20:00",
         "id": "godot05",
         "format": "upgraded Godot 4.8 snooze escalation (clay-lit bedroom, light sweep)",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 146,
+        "seq_yt": 147,
+        "slot_ig": "2027-01-06T09:00",
+        "slot_yt": "2027-01-06T20:00",
+        "id": "godot06",
+        "format": "story-driven Godot 4.8 episode, new Milo 3D character kit",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 148,
+        "seq_yt": 149,
+        "slot_ig": "2027-01-07T09:00",
+        "slot_yt": "2027-01-07T20:00",
+        "id": "godot07",
+        "format": "story-driven Godot 4.8 episode, new Milo 3D character kit",
+        "blind_qa": "PASS",
+        "score_48h": null
+      },
+      {
+        "seq_ig": 150,
+        "seq_yt": 151,
+        "slot_ig": "2027-01-08T09:00",
+        "slot_yt": "2027-01-08T20:00",
+        "id": "godot08",
+        "format": "story-driven Godot 4.8 episode, new Milo 3D character kit",
         "blind_qa": "PASS",
         "score_48h": null
       }

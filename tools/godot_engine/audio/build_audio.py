@@ -281,9 +281,106 @@ def five_min_snooze(TOTAL):
     fade_out = np.clip((TOTAL - t) / 0.35, 0, 1)
     return (bed + sfx) * fade_in * fade_out
 
+
+def three_am_brain(TOTAL):
+    """godot_06_3am_brain: dark room tone, 3:00 AM pop + clicker slides, fabric rustle, silent stare."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.011, hum=True, seed=61, dark=True)
+    sfx = np.zeros(N, np.float32)
+    # 0.0-0.6s soft sleepy breath + clock tick to 3:00
+    place(sfx, snore(0.55), 0.05, 0.35)
+    place(sfx, clock_tick(0.05), 0.65, 0.85)
+    # 0.65s 3 AM Brain pops up with sparkle + whoosh
+    place(sfx, pop(0.18, 280, 960), 0.65, 0.95)
+    place(sfx, sparkle(0.55), 0.72, 0.55)
+    # Slide 1 click at 0.95s + Milo jolt/fabric grab at 1.25s
+    place(sfx, click(2100), 0.95, 0.95)
+    place(sfx, notif_ping(), 0.98, 0.50)
+    place(sfx, fabric(0.45), 1.25, 0.75)
+    place(sfx, thud(0.14), 1.28, 0.55)
+    # Slide 2 click at 3.75s + clock tick
+    place(sfx, click(2200), 3.75, 0.95)
+    place(sfx, whoosh(0.22), 3.77, 0.55)
+    place(sfx, clock_tick(0.05), 3.82, 0.75)
+    # Slide 3 click at 6.45s + clock tick -> silent escalation 7.2s-10.0s
+    place(sfx, click(2300), 6.45, 0.95)
+    place(sfx, notif_ping(), 6.48, 0.45)
+    place(sfx, clock_tick(0.05), 6.52, 0.75)
+    # Faint lonely clock ticks during silent stare
+    for tt in [7.5, 8.5, 9.5]:
+        place(sfx, clock_tick(0.04), tt, 0.25)
+    bed = duck_bed(bed, [(0.65, 1.5, 4, 0.1), (3.7, 4.1, 3, 0.1), (6.4, 6.8, 3, 0.1)])
+    t = np.arange(N) / SR
+    fade_in = np.minimum(1, t / 0.008)
+    fade_out = np.clip((TOTAL - t) / 0.35, 0, 1)
+    return (bed + sfx) * fade_in * fade_out
+
+
+def top_of_hour(TOTAL):
+    """godot_07_top_of_hour: 2:59 tick -> 3:01 laptop slam -> rapid hour cuts -> lamp click off in bed."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.028, hum=True, seed=71, dark=False)
+    sfx = np.zeros(N, np.float32)
+    for tt in [0.25, 0.85, 1.45]:
+        place(sfx, clock_tick(0.05), tt, 0.45)
+    place(sfx, clock_tick(0.06), 1.65, 0.70)
+    place(sfx, slap(0.11), 2.08, 0.55)
+    place(sfx, thud(0.16), 2.09, 0.55)
+    place(sfx, whoosh(0.22), 3.53, 0.65)
+    place(sfx, clock_tick(0.05), 3.56, 0.60)
+    place(sfx, haptic(), 3.95, 0.55)
+    place(sfx, whoosh(0.22), 4.83, 0.65)
+    place(sfx, clock_tick(0.05), 4.86, 0.60)
+    place(sfx, thud(0.18), 5.05, 0.50)
+    place(sfx, whoosh(0.22), 6.08, 0.65)
+    place(sfx, clock_tick(0.05), 6.11, 0.60)
+    place(sfx, click(1600), 7.10, 0.65)
+    place(sfx, fabric(0.45), 7.15, 0.65)
+    place(sfx, notif_ping(), 7.30, 0.55)
+    bed = duck_bed(bed, [(1.9, 2.3, 4, 0.08), (7.05, 7.5, 5, 0.1)])
+    mix = np.tanh((bed + sfx) * 1.4) / 1.4
+    t = np.arange(N) / SR
+    fade_in = np.minimum(1, t / 0.008)
+    fade_out = np.clip((TOTAL - t) / 0.35, 0, 1)
+    return mix * fade_in * fade_out
+
+
+def sunday_monday(TOTAL):
+    """godot_08_sunday_monday: 0.0s alarm blaring Monday pain -> 1.85s warm Sunday flashback -> 4.55s smash-cut back + silent coffee drag."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.015, hum=True, seed=81, dark=False)
+    sfx = np.zeros(N, np.float32)
+    # 0.0s-1.85s: open directly in Monday 8:42 AM pain (alarm + phone buzz)
+    place(sfx, alarm(1.15, f=2050, rate=9.0, gain_start=0.55, gain_end=0.75), 0.0, 0.70)
+    place(sfx, buzz(0.35), 0.25, 0.80)
+    place(sfx, notif_ping(), 0.28, 0.45)
+    # 1.85s-4.55s: warm flashback whoosh + proud Sunday ticks & sparkle
+    place(sfx, whoosh(0.24), 1.82, 0.75)
+    place(sfx, pop(0.14, 340, 820), 1.92, 0.65)
+    place(sfx, pen_tick(), 2.35, 0.70)
+    place(sfx, pen_tick(), 2.85, 0.70)
+    place(sfx, sparkle(0.55), 3.25, 0.55)
+    place(sfx, click(2000), 4.05, 0.80)
+    # 4.55s: HARD SMASH CUT back to cold Monday 8:42 AM
+    place(sfx, thud(0.24), 4.55, 0.95)
+    place(sfx, slap(0.12), 4.56, 0.65)
+    place(sfx, buzz(0.35), 4.75, 0.85)
+    place(sfx, notif_ping(), 4.78, 0.50)
+    # 6.80s: SNOOZED x10 buzz -> cold silence for limp iced coffee drag
+    place(sfx, buzz(0.35), 6.80, 0.85)
+    place(sfx, notif_ping(), 6.82, 0.50)
+    bed = duck_bed(bed, [(0.0, 1.3, 5, 0.08), (4.50, 5.2, 6, 0.08), (6.75, 7.3, 5, 0.1)])
+    t = np.arange(N) / SR
+    fade_in = np.minimum(1, t / 0.008)
+    fade_out = np.clip((TOTAL - t) / 0.35, 0, 1)
+    return (bed + sfx) * fade_in * fade_out
+
 EPISODES = {
     "godot_04_loading_life": (8.6, loading_life),
     "godot_05_five_min_snooze": (8.6, five_min_snooze),
+    "godot_06_3am_brain": (10.0, three_am_brain),
+    "godot_07_top_of_hour": (10.0, top_of_hour),
+    "godot_08_sunday_monday": (9.8, sunday_monday),
 }
 
 def build(episode, out, duration=None):

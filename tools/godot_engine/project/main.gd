@@ -4,6 +4,9 @@ extends Node3D
 const EPISODES := {
 	"godot_04_loading_life": "res://episodes/godot_04_loading_life.gd",
 	"godot_05_five_min_snooze": "res://episodes/godot_05_five_min_snooze.gd",
+	"godot_06_3am_brain": "res://episodes/godot_06_3am_brain.gd",
+	"godot_07_top_of_hour": "res://episodes/godot_07_top_of_hour.gd",
+	"godot_08_sunday_monday": "res://episodes/godot_08_sunday_monday.gd",
 }
 
 func _ready() -> void:
