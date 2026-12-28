@@ -1,0 +1,22 @@
+extends Node3D
+# Dispatcher: picks the episode scene script from `-- episode=<id>` user args (default: first bank entry).
+
+const EPISODES := {
+	"godot_04_loading_life": "res://episodes/godot_04_loading_life.gd",
+	"godot_05_five_min_snooze": "res://episodes/godot_05_five_min_snooze.gd",
+}
+
+func _ready() -> void:
+	var ep := "godot_04_loading_life"
+	for a in OS.get_cmdline_user_args():
+		var s := a.trim_prefix("--")
+		if s.begins_with("episode="):
+			ep = s.substr(8)
+	if not EPISODES.has(ep):
+		push_error("unknown episode: " + ep)
+		get_tree().quit(2)
+		return
+	var node := Node3D.new()
+	node.name = "Episode"
+	node.set_script(load(EPISODES[ep]))
+	add_child(node)

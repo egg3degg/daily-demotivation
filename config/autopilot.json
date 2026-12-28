@@ -250,6 +250,14 @@
       "2027-01-03T20:00": {
         "format": "prebuilt",
         "item": "newfmt03yt"
+      },
+      "2027-01-04T20:00": {
+        "format": "prebuilt",
+        "item": "godot04yt"
+      },
+      "2027-01-05T20:00": {
+        "format": "prebuilt",
+        "item": "godot05yt"
       }
     },
     "hook_ab": {

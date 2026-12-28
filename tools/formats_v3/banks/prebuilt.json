@@ -266,6 +266,54 @@
       "seconds": 8.0,
       "queue_folder": "141_v3-newfmt03yt",
       "manual_only": true
+    },
+    {
+      "id": "godot04",
+      "title": "Sunday, 11 PM Me vs. Monday, 8 AM Me.",
+      "caption": "Sunday, 11 PM: Monday checklist done, motivation at 100%. Monday, 8 AM: alarm ringing, motivation at 3%, blanket wins.",
+      "tag": "relatable",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "04",
+      "seconds": 8.63,
+      "queue_folder": "142_v3-godot04",
+      "manual_only": true
+    },
+    {
+      "id": "godot04yt",
+      "title": "Sunday, 11 PM Me vs. Monday, 8 AM Me.",
+      "caption": "Sunday, 11 PM: Monday checklist done, motivation at 100%. Monday, 8 AM: alarm ringing, motivation at 3%, blanket wins.",
+      "tag": "relatable",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "04",
+      "seconds": 8.63,
+      "queue_folder": "143_v3-godot04yt",
+      "manual_only": true
+    },
+    {
+      "id": "godot05",
+      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
+      "caption": "The alarm went off at 6:00 AM. It is now 9:47. Boss: 14 missed calls. HR: quick chat? Five more minutes.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "05",
+      "seconds": 8.63,
+      "queue_folder": "144_v3-godot05",
+      "manual_only": true
+    },
+    {
+      "id": "godot05yt",
+      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
+      "caption": "The alarm went off at 6:00 AM. It is now 9:47. Boss: 14 missed calls. HR: quick chat? Five more minutes.",
+      "tag": "sleep",
+      "theme": "life",
+      "series": "DDD New-Format Tests",
+      "episode": "05",
+      "seconds": 8.63,
+      "queue_folder": "145_v3-godot05yt",
+      "manual_only": true
     }
   ]
 }

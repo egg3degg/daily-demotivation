@@ -1,0 +1,153 @@
+name: godot-render
+
+# Hands-free Godot 4.8 render on GitHub's free Ubuntu runners (CPU + llvmpipe via xvfb). $0.
+# - workflow_dispatch: render one episode from tools/godot_engine (script bank = project/episodes/*.gd).
+# - weekly schedule: report-only refill check by default. It renders only if the repo variable
+#   GODOT_SCHEDULED_RENDER is set to "true". It never commits or touches manual_queue/state.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id (tools/godot_engine/project/episodes/<id>.gd)"
+        required: true
+        default: "godot_04_loading_life"
+        type: choice
+        options:
+          - godot_04_loading_life
+          - godot_05_five_min_snooze
+      run_qa:
+        description: "Run blind QA (needs GEMINI_API_KEY secret)"
+        required: false
+        default: true
+        type: boolean
+      queue:
+        description: "Also package the render as a queue-ready folder (reel.mp4 + meta) in the artifact. Does not commit."
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "0 4 * * 6"   # Saturday 04:00 UTC = 09:30 IST, clear of the posting crons
+
+permissions:
+  contents: read
+
+concurrency:
+  group: godot-render
+  cancel-in-progress: false
+
+env:
+  GODOT_VERSION: "4.8-stable"
+
+jobs:
+  refill-check:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    outputs:
+      render: ${{ steps.check.outputs.render }}
+      episode: ${{ steps.check.outputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        env:
+          SCHEDULED: ${{ vars.GODOT_SCHEDULED_RENDER }}
+        run: |
+          python3 - <<'PY'
+          import json, os, glob
+          state = json.load(open("manual_queue/state.json"))
+          items = state.get("queue") or state.get("items") or []
+          queued = sorted({q.get("planned", "")[:10] for q in items if q.get("status") == "queued"})
+          bank = sorted(os.path.basename(p)[:-3] for p in glob.glob("tools/godot_engine/project/episodes/*.gd"))
+          print("queued dates:", queued[-10:])
+          print("godot episode bank:", bank)
+          enabled = os.environ.get("SCHEDULED", "").lower() == "true"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"render={'true' if enabled and bank else 'false'}\n")
+              f.write(f"episode={bank[-1] if bank else ''}\n")
+          print("scheduled rendering enabled:" , enabled, "(set repo variable GODOT_SCHEDULED_RENDER=true to enable)")
+          PY
+
+  render:
+    needs: [refill-check]
+    if: always() && (github.event_name == 'workflow_dispatch' || needs.refill-check.outputs.render == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install xvfb, ffmpeg, Mesa
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb ffmpeg libgl1 libegl1 libglu1-mesa libgl1-mesa-dri unzip
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+
+      - name: Cache Godot 4.8
+        id: godot-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/godot
+          key: godot-${{ env.GODOT_VERSION }}-linux-x86_64
+
+      - name: Download Godot 4.8 if not cached
+        run: |
+          mkdir -p ~/.cache/godot
+          if [ ! -x ~/.cache/godot/godot ]; then
+            curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+            unzip -o -q /tmp/godot.zip -d ~/.cache/godot
+            mv ~/.cache/godot/Godot_v${GODOT_VERSION}_linux.x86_64 ~/.cache/godot/godot
+            chmod +x ~/.cache/godot/godot
+          fi
+          ~/.cache/godot/godot --version
+
+      - name: Pick episode
+        id: pick
+        run: |
+          EP="${{ inputs.episode }}"
+          if [ "${{ github.event_name }}" = "schedule" ]; then EP="${{ needs.refill-check.outputs.episode }}"; fi
+          if [ ! -f "tools/godot_engine/project/episodes/${EP}.gd" ]; then echo "unknown episode: $EP"; exit 1; fi
+          echo "episode=$EP" >> "$GITHUB_OUTPUT"
+
+      - name: Render (Godot frames + procedural audio + mux)
+        env:
+          GODOT_BIN: /home/runner/.cache/godot/godot
+        run: |
+          mkdir -p out
+          python3 tools/godot_engine/render_episode.py "${{ steps.pick.outputs.episode }}" --out "out/${{ steps.pick.outputs.episode }}.mp4" | tee out/render.json
+
+      - name: Check loudness (-14 LUFS, <= -1.4 dBTP)
+        run: |
+          python3 - <<'PY'
+          import json, glob
+          line = [l for l in open("out/render.json") if l.startswith("{")][-1]
+          d = json.loads(line)
+          assert abs(d["mp4_lufs"] + 14.0) <= 1.0, d
+          assert d["mp4_true_peak_dbtp"] <= -1.4, d
+          print("loudness ok", d)
+          PY
+
+      - name: Blind QA (optional)
+        if: github.event_name == 'schedule' || inputs.run_qa
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "GEMINI_API_KEY not set; skipping blind QA"; exit 0; fi
+          pip install -q requests || true
+          python3 tools/blind_qa.py "out/${{ steps.pick.outputs.episode }}.mp4" --out out/ || echo "blind QA errored (render artifact still uploaded)"
+
+      - name: Package queue-ready folder (queue=true, no commit)
+        if: github.event_name == 'workflow_dispatch' && inputs.queue
+        run: |
+          EP="${{ steps.pick.outputs.episode }}"
+          mkdir -p "out/queue_ready/$EP"
+          cp "out/$EP.mp4" "out/queue_ready/$EP/reel.mp4"
+          printf '{"episode": "%s", "status": "rendered-not-queued", "note": "Review, then queue by hand into manual_queue (IG 09:00 + YT 20:00 IST)."}' "$EP" > "out/queue_ready/$EP/meta.json"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: godot-${{ steps.pick.outputs.episode }}
+          path: out/
+          if-no-files-found: error
