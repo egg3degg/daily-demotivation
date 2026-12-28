@@ -1,0 +1,43 @@
+{
+  "seq": 143,
+  "qid": "v3-godot04yt",
+  "format": "v3_silly_animation",
+  "kind": "reel",
+  "planned": "2027-01-04T20:00",
+  "status": "backup",
+  "ig": null,
+  "fb": null,
+  "posted_at": null,
+  "text": "Sunday, 11 PM Me vs. Monday, 8 AM Me.",
+  "files": [
+    "reel.mp4"
+  ],
+  "v3": {
+    "format": "prebuilt",
+    "item": "godot04yt"
+  },
+  "audio": {
+    "mode": "prebuilt",
+    "file": "",
+    "track": "",
+    "sfx": [
+      "custom"
+    ],
+    "voice": null,
+    "seconds": 8.63
+  },
+  "experiment": {
+    "variant": "newfmt-jan2027",
+    "seconds": 8.63,
+    "slot": "20:00",
+    "format": "v3_silly_animation",
+    "caption": "deadpan-no-cta",
+    "hook": "mid-pain-frame1",
+    "theme": "life"
+  },
+  "yt_title": "Sunday, 11 PM Me vs. Monday, 8 AM Me. #Shorts",
+  "folder": "143_v3-godot04yt",
+  "caption_chars": 118,
+  "bonus": true,
+  "note": "YouTube copy of upgraded Godot 4.8 test 04 (godot_04_loading_life), pinned for YT 2027-01-04T20:00 IST (not an IG slot)"
+}
