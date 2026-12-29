@@ -130,7 +130,8 @@
   "v3-cm08",
   "v3-cm06",
   "v3-silly06",
-  "q206"
+  "q206",
+  "v3-silly07"
  ],
  "history": [
   {
@@ -1195,6 +1196,14 @@
    "slot": "manual-ig-fb:2026-12-28T20:00",
    "ig": "https://www.instagram.com/reel/DhfuvFxtVM3/",
    "fb": null
+  },
+  {
+   "id": "v3-silly07",
+   "kind": "reel",
+   "format": "v3_silly_animation",
+   "slot": "manual-ig-fb:2026-12-29T09:00",
+   "ig": "https://www.instagram.com/reel/DhhIAkFqENg/",
+   "fb": null
   }
  ],
  "reel_audio": [
@@ -2209,6 +2218,15 @@
    "file": "music/local_forecast_elevator.mp3",
    "sfx": [],
    "format": "v3_corporate_translator"
+  },
+  {
+   "slot": "manual-ig-fb:2026-12-29T09:00",
+   "mode": "prebuilt",
+   "file": "",
+   "sfx": [
+    "custom"
+   ],
+   "format": "v3_silly_animation"
   }
  ]
 }

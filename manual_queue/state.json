@@ -5053,10 +5053,10 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2026-12-29T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhhIAkFqENg/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-29T09:06:12+05:30",
       "text": "Make It Pop: Make it pop. But, you know, subtle.",
       "files": [
         "reel.mp4"
@@ -5086,7 +5086,8 @@
       },
       "yt_title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
       "folder": "128_v3-silly07",
-      "caption_chars": 199
+      "caption_chars": 199,
+      "ig_id": "18147663622620160"
     },
     {
       "seq": 129,
@@ -6362,7 +6363,7 @@
       "yt_title": "Do Not Get Up. Effort Is a Trap. #Shorts",
       "folder": "158_v3-godot12",
       "caption_chars": 209,
-      "note": "Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger — Volt battery creature, stealth motivation via paradoxical reactance), IG copy. Procedural synced low-battery/reach/power-down SFX + room tone, no music. Blind QA PASS."
+      "note": "Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger \u2014 Volt battery creature, stealth motivation via paradoxical reactance), IG copy. Procedural synced low-battery/reach/power-down SFX + room tone, no music. Blind QA PASS."
     },
     {
       "seq": 159,
@@ -6404,7 +6405,7 @@
       "yt_title": "Do Not Get Up. Effort Is a Trap. #Shorts",
       "folder": "159_v3-godot12yt",
       "caption_chars": 209,
-      "note": "YouTube copy of Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger — Volt), pinned for YT 2027-01-12T20:00 IST (not an IG slot)",
+      "note": "YouTube copy of Godot 4.8 original non-human cast episode 12 (godot_12_volt_charger \u2014 Volt), pinned for YT 2027-01-12T20:00 IST (not an IG slot)",
       "bonus": true
     },
     {
@@ -6447,7 +6448,7 @@
       "yt_title": "Make It Perfect or Don't Start. #Shorts",
       "folder": "160_v3-godot13",
       "caption_chars": 252,
-      "note": "Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft — Pip geometric alien thinker, stealth motivation via shame-killing low bar), IG copy. Procedural synced tension/slap/typing/chime SFX + room tone, no music. Blind QA PASS."
+      "note": "Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft \u2014 Pip geometric alien thinker, stealth motivation via shame-killing low bar), IG copy. Procedural synced tension/slap/typing/chime SFX + room tone, no music. Blind QA PASS."
     },
     {
       "seq": 161,
@@ -6489,7 +6490,7 @@
       "yt_title": "Make It Perfect or Don't Start. #Shorts",
       "folder": "161_v3-godot13yt",
       "caption_chars": 252,
-      "note": "YouTube copy of Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft — Pip), pinned for YT 2027-01-13T20:00 IST (not an IG slot)",
+      "note": "YouTube copy of Godot 4.8 original non-human cast episode 13 (godot_13_pip_garbage_draft \u2014 Pip), pinned for YT 2027-01-13T20:00 IST (not an IG slot)",
       "bonus": true
     },
     {
@@ -6532,7 +6533,7 @@
       "yt_title": "Stay Up. Tomorrow-You Can Handle It. #Shorts",
       "folder": "162_v3-godot14",
       "caption_chars": 216,
-      "note": "Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you — Kip nocturnal mug spirit, stealth motivation via paradoxical intention + future-self empathy), IG copy. Procedural synced remote/glass-bang/crack SFX + room tone, no music. Blind QA PASS."
+      "note": "Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you \u2014 Kip nocturnal mug spirit, stealth motivation via paradoxical intention + future-self empathy), IG copy. Procedural synced remote/glass-bang/crack SFX + room tone, no music. Blind QA PASS."
     },
     {
       "seq": 163,
@@ -6574,7 +6575,7 @@
       "yt_title": "Stay Up. Tomorrow-You Can Handle It. #Shorts",
       "folder": "163_v3-godot14yt",
       "caption_chars": 216,
-      "note": "YouTube copy of Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you — Kip), pinned for YT 2027-01-14T20:00 IST (not an IG slot)",
+      "note": "YouTube copy of Godot 4.8 original non-human cast episode 14 (godot_14_kip_tomorrow_you \u2014 Kip), pinned for YT 2027-01-14T20:00 IST (not an IG slot)",
       "bonus": true
     }
   ],
