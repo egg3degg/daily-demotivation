@@ -1,0 +1,103 @@
+name: bloodshot-cloud-test
+
+# Test only: renders the Bloodshot todo_ring clip on a standard GitHub runner.
+# Triggered only by pushes to the bloodshot-cloud-test branch. No secrets used.
+on:
+  push:
+    branches: [bloodshot-cloud-test]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bloodshot-cloud-test
+  cancel-in-progress: false
+
+env:
+  BLOODSHOT_COMMIT: 4c150a2084b316c524710b5153d3b8eea8181e55
+  WGPU_TAG: v29.0.1.1
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Runner specs
+        run: |
+          mkdir -p out
+          { echo "image: $ImageOS $ImageVersion"; nproc; lscpu | grep -E 'Model name|^CPU\(s\)|Thread|Core'; free -m; df -h . | tail -1; . /etc/os-release; echo "$PRETTY_NAME"; } | tee out/runner_specs.txt
+
+      - name: Setup dependencies
+        run: |
+          set -euo pipefail
+          t0=$(date +%s)
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
+            libglu1-mesa-dev mesa-vulkan-drivers libvulkan1 clang glslc pkg-config unzip xz-utils \
+            libwayland-dev libxkbcommon-dev libxkbcommon-x11-dev \
+            libxcb1-dev libxcb-render0-dev libxcb-shm0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-randr0-dev libxcb-keysyms1-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-xkb-dev libxcb-cursor-dev libxcb-util-dev \
+            libfontconfig-dev libharfbuzz-dev libfreetype-dev libfribidi-dev libicu-dev libcairo2-dev libpng-dev libexif-dev zlib1g-dev \
+            libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libavfilter-dev ffmpeg \
+            fonts-noto-core fonts-dejavu-core fonts-liberation vulkan-tools >/dev/null
+          mkdir -p deps
+          curl -fsSL -o deps/wgpu.zip "https://github.com/gfx-rs/wgpu-native/releases/download/${WGPU_TAG}/wgpu-linux-x86_64-release.zip"
+          unzip -q -o deps/wgpu.zip -d deps/wgpu
+          curl -fsSL -o deps/ff.tar.xz "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-lgpl-shared-8.1.tar.xz"
+          tar -xJf deps/ff.tar.xz -C deps
+          FF=$(ls -d "$PWD"/deps/ffmpeg-n8.1-latest-linux64-lgpl-shared-8.1)
+          echo "WGPU_HOME=$PWD/deps/wgpu" >> "$GITHUB_ENV"
+          echo "FFDIR=$FF" >> "$GITHUB_ENV"
+          echo "LD_LIBRARY_PATH=$FF/lib" >> "$GITHUB_ENV"
+          echo "PATH=$FF/bin:$PATH" >> "$GITHUB_ENV"
+          git clone -q https://github.com/anomalyco/bloodshot bloodshot
+          git -C bloodshot checkout -q "$BLOODSHOT_COMMIT"
+          git -C bloodshot log -1 --format='%H %s'
+          cp bloodshot_cloud/todo_ring.blood bloodshot/src/examples/flagship/todo_ring.blood
+          vulkaninfo --summary 2>&1 | grep -E 'deviceName|driverName|apiVersion' | head -5 || true
+          echo "setup_seconds=$(( $(date +%s) - t0 ))" | tee out/setup_time.txt
+
+      - name: Bloodshot setup and build
+        working-directory: bloodshot
+        run: |
+          set -uo pipefail
+          t0=$(date +%s)
+          ./scripts/bloodshot setup 2>&1 | tee ../out/setup.log
+          echo "bloodshot_setup_seconds=$(( $(date +%s) - t0 ))" | tee -a ../out/setup_time.txt
+          t1=$(date +%s)
+          ./scripts/bloodshot build todo_ring 2>&1 | tee ../out/build.log
+          echo "build_exit=${PIPESTATUS[0]}"
+          ls -la target/todo_ring
+          echo "build_seconds=$(( $(date +%s) - t1 ))" | tee ../out/build_time.txt
+
+      - name: Probe render (8 frames)
+        working-directory: bloodshot
+        run: |
+          set -uo pipefail
+          mkdir -p ../out
+          t0=$(date +%s)
+          ./target/todo_ring --render ../out/probe8.mp4 --from f0 --to f8 --no-verify --no-audio 2>&1 | tee ../out/probe8.log
+          echo "probe_exit=${PIPESTATUS[0]}"
+          echo "probe8_seconds=$(( $(date +%s) - t0 ))" | tee ../out/probe_time.txt
+
+      - name: Full render
+        working-directory: bloodshot
+        run: |
+          set -uo pipefail
+          t0=$(date +%s)
+          ./target/todo_ring --render ../out/todo_ring_cloud.mp4 --no-verify --no-audio 2>&1 | tee ../out/render_full.log
+          echo "full_exit=${PIPESTATUS[0]}"
+          echo "full_seconds=$(( $(date +%s) - t0 ))" | tee ../out/full_time.txt
+          ls -la ../out
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bloodshot-cloud-result
+          path: out/
+          retention-days: 3
+          if-no-files-found: warn

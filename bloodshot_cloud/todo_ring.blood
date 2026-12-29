@@ -1,0 +1,338 @@
+/// Todo Ring. Remake of DDD godot_09_physics_todo: one task bounces in a ring and multiplies.
+namespace bloodshot.todo_ring
+
+priv const R_ARENA: f32 = 1.68
+priv const R_BALL: f32 = 0.145
+priv const BURST_T: f32 = 7.85
+priv const TOTAL_S: f32 = 9.5
+priv const FPS: f32 = 30.0
+priv const SEGS: u64 = 24
+priv const MAX_BALLS: u64 = 47
+
+@derive(Copy)
+priv struct BallSnap {
+    x: f32
+    z: f32
+    born: f32
+}
+
+priv struct Take {
+    frames: Vec<Vec<BallSnap>>
+    hits: Vec<f32>
+    spawns: Vec<(f32, f32, f32)>
+}
+
+priv fn floor_i(x: f32) -> i64 { std.f32.floor(x).to_i64() }
+
+priv fn ring_world(with_ring: bool) -> bloodshot.RigidWorld {
+    let w = bloodshot.RigidWorld.new(bloodshot.RigidConfig {
+        gravity: bloodshot.v3(0.0, 0.0, 0.0)
+        substep_hz: 240
+        sleep_enabled: false
+        restitution_threshold: 0.05
+        min_event_impulse: 0.0
+        min_event_slip: 1.0e9
+    })
+    w.push_plane(bloodshot.StaticPlane { normal: bloodshot.v3(0.0, 1.0, 0.0), offset: -0.5, surface: .Rubber })
+    if with_ring {
+        let rr = R_ARENA + 0.12
+        let half_len = rr * std.f32.tan(std.f32.PI / SEGS.to_f32()) + 0.03
+        for i in 0..SEGS {
+            let ang = (i.to_f32() + 0.5) * 2.0 * std.f32.PI / SEGS.to_f32()
+            let _ = w.push_body(bloodshot.BodySpec {
+                position: bloodshot.v3(std.f32.cos(ang) * rr, 0.3, std.f32.sin(ang) * rr)
+                rotation: bloodshot.RigidQuat.from_axis_angle(bloodshot.v3(0.0, 1.0, 0.0), -ang)
+                is_static: true
+                colliders: [bloodshot.RigidCollider {
+                    shape: .Obb { half: bloodshot.v3(0.12, 0.4, half_len) }
+                    surface: .Rubber
+                    restitution_scale: 2.6
+                    friction_scale: 0.2
+                }]
+            })
+        }
+    }
+    move w
+}
+
+priv fn add_ball(mut w: bloodshot.RigidWorld, x: f32, z: f32, vx: f32, vz: f32) -> u32 {
+    w.push_body(bloodshot.BodySpec {
+        position: bloodshot.v3(x, R_BALL, z)
+        velocity: bloodshot.v3(vx, 0.0, vz)
+        mass: 1.0
+        linear_damping: 0.0
+        angular_damping: 0.2
+        can_sleep: false
+        colliders: [bloodshot.RigidCollider { shape: .Sphere { radius: R_BALL }, surface: .Rubber, restitution_scale: 2.4, friction_scale: 0.3 }]
+    })
+}
+
+priv fn simulate() -> Take {
+    let dt = 1.0f32 / FPS
+    let total_frames = std.f32.round(TOTAL_S * FPS).to_u64() + 1
+    let w = ring_world(true)
+    let born: Vec<f32> = [0.0]
+    let _ = add_ball(mut w, 0.85, 0.35, 4.4, 2.2)
+    let frames: Vec<Vec<BallSnap>> = []
+    let hits: Vec<f32> = []
+    let spawns: Vec<(f32, f32, f32)> = []
+    let seen = 0u64
+    let last_spawn = -1.0f32
+    let burst_done = false
+    for f in 0..total_frames {
+        let t = f.to_f32() / FPS
+        if t >= BURST_T && !burst_done {
+            let nw = ring_world(false)
+            for i in 0..born.len() {
+                let p = w.pose(i.to_u32() + SEGS.to_u32())
+                let d = std.f32.sqrt(p.position.x * p.position.x + p.position.z * p.position.z)
+                let dd = if d > 0.15f32 { d } else { 0.15f32 }
+                let _ = add_ball(mut nw, p.position.x, p.position.z, p.velocity.x + p.position.x / dd * 1.65, p.velocity.z + p.position.z / dd * 1.65)
+            }
+            w = nw
+            seen = 0
+            burst_done = true
+        }
+        let off = if burst_done { 0u32 } else { SEGS.to_u32() }
+        let snap = Vec.with_capacity<BallSnap>(born.len())
+        for i in 0..born.len() {
+            let p = w.pose(i.to_u32() + off)
+            snap.push(BallSnap { x: p.position.x, z: p.position.z, born: born[i] })
+        }
+        frames.push(move snap)
+        if f + 1 == total_frames { break }
+        w.step(dt)
+        let tn = (f + 1).to_f32() / FPS
+        let n = w.contacts.len()
+        let k = seen
+        while k < n {
+            let c = w.contacts[k]
+            k += 1
+            let .Some(b) = c.body_b else { continue }
+            if !burst_done {
+                let wall_hit = (c.body_a < SEGS.to_u32() && b >= SEGS.to_u32()) || (b < SEGS.to_u32() && c.body_a >= SEGS.to_u32())
+                if wall_hit {
+                    hits.push(tn)
+                    let ball = if c.body_a >= SEGS.to_u32() { c.body_a } else { b }
+                    let prog = std.f32.max(0.0, (tn - 0.25) / 7.45)
+                    let target_c = std.num.min<i64>(47, floor_i(1.0 + 46.0 * std.f32.pow(prog, 1.85)))
+                    let cnt = born.len()
+                    if cnt < MAX_BALLS && (cnt.to_i64() <= target_c || (cnt < 4 && tn - last_spawn > 0.32)) {
+                        let p = w.pose(ball)
+                        let d = std.f32.sqrt(p.position.x * p.position.x + p.position.z * p.position.z)
+                        let nx = p.position.x / d
+                        let nz = p.position.z / d
+                        let sp_ang = std.f32.atan2(p.velocity.z, p.velocity.x) + (if cnt % 2 == 0 { 0.55f32 } else { -0.55f32 })
+                        let spd = 2.6 + (cnt % 5).to_f32() * 0.22
+                        let sx = p.position.x - nx * 0.12
+                        let sz = p.position.z - nz * 0.12
+                        let _ = add_ball(mut w, sx, sz, std.f32.cos(sp_ang) * spd, std.f32.sin(sp_ang) * spd)
+                        born.push(tn)
+                        spawns.push((tn, sx, sz))
+                        last_spawn = tn
+                    }
+                } else if c.body_a >= SEGS.to_u32() && b >= SEGS.to_u32() {
+                    hits.push(tn + 100.0)
+                }
+            } else {
+                hits.push(tn + 100.0)
+            }
+        }
+        seen = n
+    }
+    Take { frames: move frames, hits: move hits, spawns: move spawns }
+}
+
+pub struct Ring {
+    take: Take
+    ball: bloodshot.MeshId
+    seg: bloodshot.MeshId
+    floor: bloodshot.MeshId
+    card: bloodshot.MeshId
+    head_w: f32
+    tabs_w: f32
+    tasks_w: Vec<f32>
+    e1_w: f32
+    e2_w: f32
+}
+
+priv fn palette(i: u64) -> bloodshot.V3 {
+    let cols: [bloodshot.V3; 6] = [
+        bloodshot.v3(0.18, 0.92, 1.00), bloodshot.v3(0.32, 0.98, 0.68), bloodshot.v3(0.98, 0.86, 0.24)
+        bloodshot.v3(1.00, 0.56, 0.18), bloodshot.v3(1.00, 0.26, 0.64), bloodshot.v3(1.00, 0.22, 0.26)
+    ]
+    let tc = i.to_f32() / 46.0 * 5.0
+    let idx = std.num.min<i64>(4, floor_i(tc)).to_u64()
+    let fr = tc - idx.to_f32()
+    bloodshot.V3.lerp(cols[idx], cols[idx + 1], fr)
+}
+
+priv fn heat_color(cnt: u64) -> bloodshot.V3 {
+    let heat = std.num.clamp<f32>((cnt.to_f32() - 1.0) / 46.0, 0.0, 1.0)
+    if heat < 0.45 {
+        bloodshot.V3.lerp(bloodshot.v3(0.16, 0.90, 1.0), bloodshot.v3(1.0, 0.70, 0.16), heat / 0.45)
+    } else {
+        bloodshot.V3.lerp(bloodshot.v3(1.0, 0.70, 0.16), bloodshot.v3(1.0, 0.18, 0.24), (heat - 0.45) / 0.55)
+    }
+}
+
+impl bloodshot.Painter for Ring {
+    fn draw(r: Ring, sample: bloodshot.Sample, mut stage: bloodshot.Stage, mut v: ui.View<bloodshot.PreviewMsg>) {
+        let t = bloodshot.secs(sample.t_ns)
+        let fi = std.num.clamp<i64>(std.f32.round(t * FPS).to_i64(), 0, r.take.frames.len().to_i64() - 1).to_u64()
+        let snap = r.take.frames[fi]
+        let cnt = snap.len()
+        v.stack("root", ui.Box { w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
+            let eye = bloodshot.v3(0.0, 6.25, 5.2)
+            let aim = bloodshot.v3(0.0, -0.1, 0.22)
+            let cam = bloodshot.Camera3D.photograph(eye, aim, eye.sub(aim).length(), 0.24, 0.30, 0.0)
+            stage.scene3d.begin(cam, bloodshot.Trace3D {
+                spp: 16u32, bounces: 4u32, sample_key: .Some(7u64)
+                denoise_passes: 3u32, coverage_filter: 0.62
+                environment: bloodshot.v3(0.05, 0.06, 0.09), exposure: 1.1
+            })
+            stage.scene3d.instance(r.floor, bloodshot.Transform3D {}, bloodshot.Material3D {
+                albedo: bloodshot.v3(0.03, 0.035, 0.06), roughness: 0.28, clearcoat: 0.5
+            })
+            let rc = heat_color(cnt)
+            let burst_u = std.f32.max(0.0, t - BURST_T)
+            let rr = R_ARENA + 0.06
+            let chord = 2.0 * rr * std.f32.sin(std.f32.PI / 16.0) + 0.04
+            for i in 0..16u64 {
+                let ang = (i.to_f32() + 0.5) * 2.0 * std.f32.PI / 16.0
+                let out_d = burst_u * (3.2 + (i % 3).to_f32() * 0.65)
+                let pos = bloodshot.v3(std.f32.cos(ang) * (rr + out_d), 0.15 + std.f32.max(-0.08, burst_u * 0.8 - burst_u * burst_u * 1.9), std.f32.sin(ang) * (rr + out_d))
+                let xf = bloodshot.Transform3D.at(pos).yaw(-ang + std.f32.PI * 0.5).rotated_about(bloodshot.v3(1.0, 0.0, 0.0), burst_u * 2.5)
+                let sc = std.f32.max(0.01, 1.0 - burst_u * 0.45)
+                let glow = if burst_u > 0.0 { 1.2f32 } else { 3.0f32 }
+                stage.scene3d.instance(r.seg, xf.scaled(chord, sc, sc), bloodshot.Material3D {
+                    albedo: rc, roughness: 0.3, emission: rc.mul(glow)
+                })
+            }
+            for i in 0..cnt {
+                let b = snap[i]
+                let age = std.f32.max(0.0, t - b.born)
+                let pop = if i == 0 || age >= 0.14f32 { 1.0f32 } else { std.f32.max(0.05, age / 0.14) }
+                let col = palette(i)
+                stage.scene3d.instance(r.ball, bloodshot.Transform3D.at(bloodshot.v3(b.x, R_BALL * pop, b.z)).scaled(pop, pop, pop), bloodshot.Material3D {
+                    albedo: col, roughness: 0.18, clearcoat: 1.0, coat_roughness: 0.05
+                    emission: col.mul(0.10)
+                })
+            }
+            let up = bloodshot.v3(0.0, 1.0, 0.0)
+            stage.scene3d.area_light(r.card, bloodshot.v3(-3.0, 5.0, 2.5), bloodshot.v3(0.0, 0.0, 0.0), up, 3.0, 3.0, bloodshot.v3(900.0, 880.0, 820.0))
+            stage.scene3d.area_light(r.card, bloodshot.v3(3.0, 4.0, -2.0), bloodshot.v3(0.0, 0.0, 0.0), up, 2.0, 2.0, rc.mul(300.0))
+
+            let paper = ui.Color.srgb(247u8, 250u8, 255u8, 1.0)
+            let border = ui.Color.srgb((rc.x * 255.0).to_u8(), (rc.y * 255.0).to_u8(), (rc.z * 255.0).to_u8(), 0.9)
+            let dark = ui.Color.srgb(13u8, 15u8, 28u8, 0.92)
+            let _ = bloodshot.draw_panel(mut v, "head", ui.Rect.new(34.0, 64.0, 430.0, 48.0), bloodshot.PanelSpec { radius: 12.0, fill: dark, border: ui.Color.srgb(51u8, 230u8, 255u8, 0.88), border_w: 2.0 })
+            let head = "BOSS (4:58 PM): quick 2-min favor?"
+            let hw = r.head_w
+            bloodshot.draw_text(mut v, mut stage, "headt", head, bloodshot.TextSpec { x: 249.0 - hw * 0.5, y: 77.0, size_pt: 21.0, face: ui.FACE_BOLD, ink: paper })
+            let _ = bloodshot.draw_panel(mut v, "count", ui.Rect.new(159.0, 122.0, 180.0, 38.0), bloodshot.PanelSpec { radius: 10.0, fill: dark, border, border_w: 2.0 })
+            let ct = if t >= BURST_T + 0.15 {
+                let ov = 47.0 + std.f32.pow((t - BURST_T - 0.15) * 28.0, 2.1)
+                if ov >= 999.0 { "OPEN TABS: 999+" } else { "OPEN TABS: ${floor_i(ov)}" }
+            } else { "TASKS: ${cnt}" }
+            let cw = if t >= BURST_T + 0.15 { r.tabs_w } else { r.tasks_w[std.num.min<u64>(cnt, 47)] }
+            bloodshot.draw_text(mut v, mut stage, "countt", ct, bloodshot.TextSpec { x: 249.0 - cw * 0.5, y: 130.0, size_pt: 22.0, face: ui.FACE_BOLD, ink: border })
+            let labels: [str; 9] = [
+                "forgot password", "2FA to old phone", "quick 5-min sync", "update required", "restart laptop"
+                "47 unread Slack", "wrong Figma link", "calendar invite", "existential dread"
+            ]
+            let miles: [u64; 9] = [2, 3, 4, 7, 11, 17, 25, 35, 45]
+            let shown = 0u64
+            for m in 0..9u64 {
+                if m >= r.take.spawns.len() { break }
+                let sp = r.take.spawns[m]
+                let born_count = m + 2
+                if born_count < miles[m] { continue }
+                let age = t - sp.0
+                if age >= 0.0 && age < 1.35 && t < BURST_T + 0.1 {
+                    let px = std.num.clamp<f32>(270.0 + sp.1 * 118.0 - 80.0, 20.0, 340.0)
+                    let py = std.num.clamp<f32>(470.0 + sp.2 * 118.0 - 20.0 - age * 40.0 - shown.to_f32() * 30.0, 175.0, 860.0)
+                    let alpha = std.f32.min(1.0, age / 0.12) * (if age > 0.9 { std.f32.max(0.0, 1.0 - (age - 0.9) / 0.45) } else { 1.0f32 })
+                    let txt = "+ ${labels[m]}"
+                    let _ = bloodshot.draw_panel(mut v, "pop${m}", ui.Rect.new(px, py, 160.0, 27.0), bloodshot.PanelSpec { radius: 7.0, fill: ui.Color.srgb(13u8, 15u8, 30u8, 0.92 * alpha), border: ui.Color.srgb(255u8, 166u8, 64u8, 0.92 * alpha), border_w: 1.5 })
+                    bloodshot.draw_text(mut v, mut stage, "popt${m}", txt, bloodshot.TextSpec { x: px + 10.0, y: py + 5.0, size_pt: 14.0, face: ui.FACE_BOLD, ink: ui.Color.srgb(250u8, 250u8, 255u8, alpha) })
+                    shown += 1
+                }
+            }
+            if t >= 8.05 {
+                let _ = bloodshot.draw_panel(mut v, "end", ui.Rect.new(40.0, 395.0, 420.0, 98.0), bloodshot.PanelSpec { radius: 14.0, fill: ui.Color.srgb(13u8, 10u8, 23u8, 0.96), border: ui.Color.srgb(255u8, 66u8, 87u8, 0.95), border_w: 2.5 })
+                let e1 = "BOSS (5:47 PM):"
+                let e2 = "\"also one more quick thing...\""
+                let w1 = r.e1_w
+                let w2 = r.e2_w
+                bloodshot.draw_text(mut v, mut stage, "e1", e1, bloodshot.TextSpec { x: 250.0 - w1 * 0.5, y: 414.0, size_pt: 19.0, face: ui.FACE_BOLD, ink: paper })
+                bloodshot.draw_text(mut v, mut stage, "e2", e2, bloodshot.TextSpec { x: 250.0 - w2 * 0.5, y: 452.0, size_pt: 20.0, face: ui.FACE_BOLD, ink: ui.Color.srgb(255u8, 112u8, 128u8, 1.0) })
+            }
+        }
+    }
+}
+
+priv fn task_widths() -> Vec<f32> needs { bloodshot.TextHost } {
+    let out = Vec.with_capacity<f32>(48)
+    for i in 0..48u64 { out.push(bloodshot.exact_advance("TASKS: ${i}", 22.0, ui.FACE_BOLD)) }
+    move out
+}
+
+priv fn build() -> bloodshot.Scene<Ring> needs { std.sys.Fs, bloodshot.TextHost } fails { bloodshot.Error } {
+    let take = simulate()
+    let log = ""
+    for h in take.hits { log = "${log}hit ${h}\n" }
+    for s in take.spawns { log = "${log}spawn ${s.0} ${s.1} ${s.2}\n" }
+    for f in 0..take.frames.len() {
+        log = "${log}count ${f} ${take.frames[f].len()}\n"
+    }
+    std.sys.Fs.write_atomic("target/todo_ring_events.txt", log) ?? ()
+    let g = bloodshot.Geometry3D {}
+    let floor = bloodshot.Mesh3D {}
+    floor.push_box(bloodshot.v3(-8.0, -0.16, -8.0), bloodshot.v3(8.0, 0.0, 8.0), 1.0)
+    let seg = bloodshot.Mesh3D {}
+    seg.push_box(bloodshot.v3(-0.5, -0.12, -0.065), bloodshot.v3(0.5, 0.12, 0.065), 1.0)
+    let ring = Ring {
+        take: move take
+        ball: g.add(bloodshot.Mesh3D.sphere(R_BALL, 3))
+        seg: g.add(move seg)
+        floor: g.add(move floor)
+        card: g.add(bloodshot.Mesh3D.panel())
+        head_w: bloodshot.exact_advance("BOSS (4:58 PM): quick 2-min favor?", 21.0, ui.FACE_BOLD)
+        tabs_w: bloodshot.exact_advance("OPEN TABS: 999+", 22.0, ui.FACE_BOLD)
+        tasks_w: task_widths()
+        e1_w: bloodshot.exact_advance("BOSS (5:47 PM):", 19.0, ui.FACE_BOLD)
+        e2_w: bloodshot.exact_advance("\"also one more quick thing...\"", 20.0, ui.FACE_BOLD)
+    }
+    let seq = bloodshot.Seq.new()
+    let _ = seq.beat("Start")
+    seq.seek(bloodshot.ms(9500))
+    bloodshot.Scene<Ring> {
+        title: "Todo Ring", duration_ns: bloodshot.ms(9500), rig: move ring, geometry: move g
+        spec: bloodshot.CanvasSpec {
+            width_px: bloodshot.EvenPx(1080u32), height_px: bloodshot.EvenPx(1920u32), fps: bloodshot.Fps(30u32)
+            ..bloodshot.CanvasSpec.hd1080p60()
+        }
+        tl: seq.compile_timeline()?, audio: []
+    }
+}
+
+priv fn run(args: Vec<str>) -> u8 needs {
+    std.sys.Fs, std.sys.Process, std.sys.Env, std.sys.Stdio, std.sys.Clock,
+    ui.WindowHost, bloodshot.Host, bloodshot.TextHost
+} {
+    let params = try { bloodshot.FilmParams.parse(args)? } catch { u => return cli.report(u) }
+    try {
+        params.apply_cli_overrides()?
+        let .Some(opts) = params.finish()? else { return 0u8 }
+        bloodshot.run_scene_cli(build()?, opts)
+    } catch {
+        e => { std.sys.Stdio.eprintln("todo_ring: ${e.detail}"); 1u8 }
+    }
+}
+
+pub fn main() -> u8 {
+    provide { bloodshot.FilmHost } {
+        run(std.os.args())
+    }
+}
