@@ -63,9 +63,9 @@ jobs:
           mkdir -p deps
           curl -fsSL -o deps/wgpu.zip "https://github.com/gfx-rs/wgpu-native/releases/download/${WGPU_TAG}/wgpu-linux-x86_64-release.zip"
           unzip -q -o deps/wgpu.zip -d deps/wgpu
-          curl -fsSL -o deps/ff.tar.xz "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-lgpl-shared-8.1.tar.xz"
+          curl -fsSL -o deps/ff.tar.xz "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-gpl-shared-8.1.tar.xz"
           tar -xJf deps/ff.tar.xz -C deps
-          FF=$(ls -d "$PWD"/deps/ffmpeg-n8.1-latest-linux64-lgpl-shared-8.1)
+          FF=$(ls -d "$PWD"/deps/ffmpeg-n8.1-latest-linux64-gpl-shared-8.1)
           echo "WGPU_HOME=$PWD/deps/wgpu" >> "$GITHUB_ENV"
           echo "FFDIR=$FF" >> "$GITHUB_ENV"
           echo "LD_LIBRARY_PATH=$FF/lib" >> "$GITHUB_ENV"
