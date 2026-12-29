@@ -131,7 +131,8 @@
   "v3-cm06",
   "v3-silly06",
   "q206",
-  "v3-silly07"
+  "v3-silly07",
+  "v3-silly07yt"
  ],
  "history": [
   {
@@ -1204,6 +1205,13 @@
    "slot": "manual-ig-fb:2026-12-29T09:00",
    "ig": "https://www.instagram.com/reel/DhhIAkFqENg/",
    "fb": null
+  },
+  {
+   "id": "v3-silly07yt",
+   "kind": "reel",
+   "slot": "2026-12-29T20:00",
+   "format": "v3_prebuilt",
+   "v3_item": "silly07yt"
   }
  ],
  "reel_audio": [
@@ -2227,6 +2235,12 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "2026-12-29T20:00",
+   "mode": "v3",
+   "file": "",
+   "sfx": []
   }
  ]
 }
