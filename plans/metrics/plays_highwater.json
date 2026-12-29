@@ -665,7 +665,7 @@
   "qid": "v3-silly04"
  },
  "18021173564971498": {
-  "plays_max": 28,
+  "plays_max": 49,
   "line": "Twelve replies. Nobody has said anything.",
   "permalink": "https://www.instagram.com/reel/DhdJ8OCuRX3/",
   "timestamp": "2026-12-27T14:35:56+0000",
@@ -677,5 +677,19 @@
   "permalink": "https://www.instagram.com/reel/Dhb-Z89Oote/",
   "timestamp": "2026-12-27T03:35:56+0000",
   "qid": "v3-silly05"
+ },
+ "17899539882653629": {
+  "plays_max": 120,
+  "line": "Out of office. Not out of reach.",
+  "permalink": "https://www.instagram.com/reel/DhfuvFxtVM3/",
+  "timestamp": "2026-12-28T14:35:57+0000",
+  "qid": "v3-ct05"
+ },
+ "17929123272220157": {
+  "plays_max": 170,
+  "line": "We finally got the extra help we asked for. It's a chatbot, and it answers every question with: have you tried the help ",
+  "permalink": "https://www.instagram.com/reel/DhejMoBBUFT/",
+  "timestamp": "2026-12-28T03:35:52+0000",
+  "qid": "v3-silly06"
  }
 }

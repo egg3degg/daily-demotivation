@@ -1249,7 +1249,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "life",
-      "text": "Loading motivation… Update required.",
+      "text": "Loading motivation\u2026 Update required.",
       "h24": {
         "plays": 31,
         "reach": 24,
@@ -1389,7 +1389,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 15.7,
       "theme": "work",
-      "text": "“We'll get you a laptop soon.” = Use your phone for now.",
+      "text": "\u201cWe'll get you a laptop soon.\u201d = Use your phone for now.",
       "h24": {
         "plays": 73,
         "reach": 60,
@@ -1634,7 +1634,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.5,
       "theme": "work",
-      "text": "“We're like a family here.” = Nobody leaves at six.",
+      "text": "\u201cWe're like a family here.\u201d = Nobody leaves at six.",
       "h24": {
         "plays": 65,
         "reach": 57,
@@ -1879,7 +1879,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.9,
       "theme": "work",
-      "text": "“Got a sec?” = Cancel your plans.",
+      "text": "\u201cGot a sec?\u201d = Cancel your plans.",
       "h24": {
         "plays": 28,
         "reach": 20,
@@ -2124,7 +2124,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 12.3,
       "theme": "work",
-      "text": "“Let's align.” = Let's have a meeting about the meeting.",
+      "text": "\u201cLet's align.\u201d = Let's have a meeting about the meeting.",
       "h24": {
         "plays": 7,
         "reach": 7,
@@ -2229,7 +2229,7 @@
       "variant": "other-v3_coded_animation",
       "seconds": 9.2,
       "theme": "work",
-      "text": "Preparing for Monday… Not enough space.",
+      "text": "Preparing for Monday\u2026 Not enough space.",
       "h24": {
         "plays": 1,
         "reach": 1,
@@ -2276,7 +2276,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-27T02:34:06+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 14,
+        "reach": 15,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.922,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-29T06:45:32+05:30"
+      }
     },
     {
       "seq": 81,
@@ -2301,7 +2311,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-27T02:34:08+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 2,
+        "reach": 2,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.812,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-29T06:45:33+05:30"
+      }
     },
     {
       "seq": 82,
@@ -2326,20 +2346,30 @@
         "profile_visits": null,
         "fetched_at": "2026-12-27T02:34:09+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 1,
+        "reach": 1,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 1.916,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-29T06:45:34+05:30"
+      }
     },
     {
       "seq": 86,
       "qid": "v3-ct05",
       "planned": "2026-12-28T20:00",
       "format": "v3_corporate_translator",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-28T20:06:03+05:30",
+      "ig_id": "17899539882653629",
       "variant": "other-v3_corporate_translator",
       "seconds": 14.2,
       "theme": "work",
-      "text": "“Of course! Just make sure everything's covered.” = So, no.",
+      "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
       "h24": null,
       "h72": null
     },
@@ -2355,7 +2385,17 @@
       "seconds": 8.1,
       "theme": "work",
       "text": "Texts From Future You: They replied at 11:04.",
-      "h24": null,
+      "h24": {
+        "plays": 49,
+        "reach": 40,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.333,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-29T06:45:35+05:30"
+      },
       "h72": null
     },
     {
@@ -2394,7 +2434,7 @@
       "variant": "other-v3_corporate_translator",
       "seconds": 13.8,
       "theme": "work",
-      "text": "“You're a great culture fit.” = You don't ask for raises.",
+      "text": "\u201cYou're a great culture fit.\u201d = You don't ask for raises.",
       "h24": {
         "plays": 11,
         "reach": 8,
@@ -2420,7 +2460,17 @@
       "seconds": 13.8,
       "theme": "life",
       "text": "One Quick Scroll: Just one quick scroll before bed",
-      "h24": null,
+      "h24": {
+        "plays": 150,
+        "reach": 109,
+        "likes": 3,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 7.238,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-29T06:45:36+05:30"
+      },
       "h72": null
     },
     {
@@ -2428,9 +2478,9 @@
       "qid": "v3-silly06",
       "planned": "2026-12-28T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-28T09:05:58+05:30",
+      "ig_id": "17929123272220157",
       "variant": "pilot-v3_silly_animation",
       "seconds": 14.6,
       "theme": "work",
@@ -2480,6 +2530,216 @@
       "seconds": 14,
       "theme": "life",
       "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 136,
+      "qid": "v3-newfmt01",
+      "planned": "2027-01-01T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 7.6,
+      "theme": "life",
+      "text": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 138,
+      "qid": "v3-newfmt02",
+      "planned": "2027-01-02T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 9.4,
+      "theme": "life",
+      "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 140,
+      "qid": "v3-newfmt03",
+      "planned": "2027-01-03T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 8,
+      "theme": "life",
+      "text": "New Year, New Me: Day 1.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 142,
+      "qid": "v3-godot04",
+      "planned": "2027-01-04T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 8.63,
+      "theme": "life",
+      "text": "Sunday, 11 PM Me vs. Monday, 8 AM Me.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 144,
+      "qid": "v3-godot05",
+      "planned": "2027-01-05T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 8.63,
+      "theme": "life",
+      "text": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 146,
+      "qid": "v3-godot06",
+      "planned": "2027-01-06T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.033,
+      "theme": "life",
+      "text": "3 AM Brain Presents: Slide 1 of 47",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 148,
+      "qid": "v3-godot07",
+      "planned": "2027-01-07T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.033,
+      "theme": "life",
+      "text": "I'll Start at 3:00. It Is 3:01.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 150,
+      "qid": "v3-godot08",
+      "planned": "2027-01-08T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 9.833,
+      "theme": "life",
+      "text": "Monday 8:42 AM vs. Sunday 10:00 PM",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 152,
+      "qid": "v3-godot09",
+      "planned": "2027-01-09T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 9.533,
+      "theme": "work",
+      "text": "Boss at 4:58 PM: Quick 2-Minute Favor",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 154,
+      "qid": "v3-godot10",
+      "planned": "2027-01-10T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.033,
+      "theme": "life",
+      "text": "My Motivation Tonight (Physics Simulation)",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 156,
+      "qid": "v3-godot11",
+      "planned": "2027-01-11T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 12.533,
+      "theme": "work",
+      "text": "Every Snooze Costs 20% of Your Height",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 158,
+      "qid": "v3-godot12",
+      "planned": "2027-01-12T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.033,
+      "theme": "life",
+      "text": "Do Not Get Up. Effort Is a Trap.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 160,
+      "qid": "v3-godot13",
+      "planned": "2027-01-13T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.533,
+      "theme": "work",
+      "text": "Make It Perfect or Don't Start.",
+      "h24": null,
+      "h72": null
+    },
+    {
+      "seq": 162,
+      "qid": "v3-godot14",
+      "planned": "2027-01-14T09:00",
+      "format": "v3_silly_animation",
+      "status": "queued",
+      "posted_at": null,
+      "ig_id": null,
+      "variant": "newfmt-jan2027",
+      "seconds": 10.533,
+      "theme": "life",
+      "text": "Stay Up. Tomorrow-You Can Handle It.",
       "h24": null,
       "h72": null
     }
@@ -2587,11 +2847,11 @@
     },
     {
       "at": "2026-12-28T18:45+05:30",
-      "text": "Queued Jan 9-11 2027 Godot 4.8 innovation batch (seq 152-157, 1 video/day, IG 09:00 IST + YT pinned 20:00 IST), completing the test runway up to the Mon 11 Jan 2027 kill-date verdict. Three new formats: (1) Jan 9 godot_09_physics_todo (seq 152/153, Demotivational Physics Simulation #1 — neon 3D circular arena, 'BOSS (4:58 PM): quick 2-min favor?', deterministic elastic splits 1->47->ring burst->999+ open tabs + 'also one more quick thing...'), (2) Jan 10 godot_10_physics_willpower (seq 154/155, Demotivational Physics Simulation #2 — tactile clay/acrylic 3D Pachinko/Plinko board, 12 golden marbles deflecting off GYM 6AM/TAXES/SLEEP 10 into DOOMSCROLL IN BED, cheeky bumper flick off GYM 6AM rim -> 3:47 AM ALARM IN 2H 13M), (3) Jan 11 godot_11_world_snooze_tax (seq 156/157, 'In This World...' 3D Rule-Story with standing Milo rig — 'Every snooze costs 20% of your height', 5 rhythmic shrink pops -> 8:15 AM 4-inch Milo beside giant coffee mug facing towering JOIN CALL NOW laptop -> BOSS JOINED TURN CAMERA ON). All three passed blind Gemini QA (zero visual defects, zero audio defects, all 5 craft checks PASS). Masters 1080x1920 30fps H.264, 9.533 / 10.033 / 12.533s, -14.2 / -14.2 / -14.0 LUFS, true peaks -1.9 / -1.8 / -1.7 dBTP. Procedural synced SFX + room tone, no music. Dec 28 - Jan 8 (seq <= 151) untouched."
+      "text": "Queued Jan 9-11 2027 Godot 4.8 innovation batch (seq 152-157, 1 video/day, IG 09:00 IST + YT pinned 20:00 IST), completing the test runway up to the Mon 11 Jan 2027 kill-date verdict. Three new formats: (1) Jan 9 godot_09_physics_todo (seq 152/153, Demotivational Physics Simulation #1 \u2014 neon 3D circular arena, 'BOSS (4:58 PM): quick 2-min favor?', deterministic elastic splits 1->47->ring burst->999+ open tabs + 'also one more quick thing...'), (2) Jan 10 godot_10_physics_willpower (seq 154/155, Demotivational Physics Simulation #2 \u2014 tactile clay/acrylic 3D Pachinko/Plinko board, 12 golden marbles deflecting off GYM 6AM/TAXES/SLEEP 10 into DOOMSCROLL IN BED, cheeky bumper flick off GYM 6AM rim -> 3:47 AM ALARM IN 2H 13M), (3) Jan 11 godot_11_world_snooze_tax (seq 156/157, 'In This World...' 3D Rule-Story with standing Milo rig \u2014 'Every snooze costs 20% of your height', 5 rhythmic shrink pops -> 8:15 AM 4-inch Milo beside giant coffee mug facing towering JOIN CALL NOW laptop -> BOSS JOINED TURN CAMERA ON). All three passed blind Gemini QA (zero visual defects, zero audio defects, all 5 craft checks PASS). Masters 1080x1920 30fps H.264, 9.533 / 10.033 / 12.533s, -14.2 / -14.2 / -14.0 LUFS, true peaks -1.9 / -1.8 / -1.7 dBTP. Procedural synced SFX + room tone, no music. Dec 28 - Jan 8 (seq <= 151) untouched."
     },
     {
       "at": "2026-12-28T20:50+05:30",
-      "text": "Queued Jan 12-14 2027 Godot 4.8 original non-human 3D cast & stealth-motivation batch (seq 158-163, 1 video/day, IG 09:00 IST + YT pinned 20:00 IST). Built 3 reusable character kits in tools/godot_engine/project/kit/ (volt.gd, pip.gd, kip.gd) embedding behavioral-psychology stealth motivation inside deadpan demotivation (zero preaching): (1) Jan 12 godot_12_volt_charger (seq 158/159, Volt battery creature — paradoxical reactance + psychological distance: 'Do not get up. EFFORT IS A TRAP.', lies at 2% 0.6m from sparkling charger, reaches halfway -> 'TOO FAR' -> dies at 0% with silent '0.6 METERS AWAY' bracket), (2) Jan 13 godot_13_pip_garbage_draft (seq 160/161, Pip geometric alien thinker — shame-killing low bar + defensive pessimism: 'Make it perfect OR DON'T START.', inflates crimson over MASTERPIECE_FINAL 0 words -> slaps to UGLY_DRAFT_v0, types 412 words, ships DONE.pdf -> silent 47-days-later split: spider rappels over 0 KB masterpiece while CLIENT 'GENIUS! APPROVED +$2,500' pops onto ugly draft), (3) Jan 14 godot_14_kip_tomorrow_you (seq 162/163, Kip nocturnal ceramic mug spirit — paradoxical intention + future-self empathy: 'Stay up. TOMORROW-YOU CAN HANDLE IT.', split glass room at 1:14 AM Present-Kip taps Next Episode + cheerful 'YOU GOT THIS!' while cracked Tomorrow-Kip bangs glass -> hard cut to 7:00 AM dead-silent stare as ALARM IN 19 MIN silently ticks to 18 MIN with a fresh crack). All three passed blind Gemini QA (gemini-3.5-flash, zero visual defects, zero audio defects, 5/5 craft checks PASS). Masters 1080x1920 30fps H.264, 10.033 / 10.533 / 10.533s, -14.1 / -13.9 / -14.1 LUFS, true peaks -1.9 / -1.9 / -1.8 dBTP. Procedural synced SFX + room tone, no music. Dec 28 - Jan 11 (seq <= 157) untouched."
+      "text": "Queued Jan 12-14 2027 Godot 4.8 original non-human 3D cast & stealth-motivation batch (seq 158-163, 1 video/day, IG 09:00 IST + YT pinned 20:00 IST). Built 3 reusable character kits in tools/godot_engine/project/kit/ (volt.gd, pip.gd, kip.gd) embedding behavioral-psychology stealth motivation inside deadpan demotivation (zero preaching): (1) Jan 12 godot_12_volt_charger (seq 158/159, Volt battery creature \u2014 paradoxical reactance + psychological distance: 'Do not get up. EFFORT IS A TRAP.', lies at 2% 0.6m from sparkling charger, reaches halfway -> 'TOO FAR' -> dies at 0% with silent '0.6 METERS AWAY' bracket), (2) Jan 13 godot_13_pip_garbage_draft (seq 160/161, Pip geometric alien thinker \u2014 shame-killing low bar + defensive pessimism: 'Make it perfect OR DON'T START.', inflates crimson over MASTERPIECE_FINAL 0 words -> slaps to UGLY_DRAFT_v0, types 412 words, ships DONE.pdf -> silent 47-days-later split: spider rappels over 0 KB masterpiece while CLIENT 'GENIUS! APPROVED +$2,500' pops onto ugly draft), (3) Jan 14 godot_14_kip_tomorrow_you (seq 162/163, Kip nocturnal ceramic mug spirit \u2014 paradoxical intention + future-self empathy: 'Stay up. TOMORROW-YOU CAN HANDLE IT.', split glass room at 1:14 AM Present-Kip taps Next Episode + cheerful 'YOU GOT THIS!' while cracked Tomorrow-Kip bangs glass -> hard cut to 7:00 AM dead-silent stare as ALARM IN 19 MIN silently ticks to 18 MIN with a fresh crack). All three passed blind Gemini QA (gemini-3.5-flash, zero visual defects, zero audio defects, 5/5 craft checks PASS). Masters 1080x1920 30fps H.264, 10.033 / 10.533 / 10.533s, -14.1 / -13.9 / -14.1 LUFS, true peaks -1.9 / -1.9 / -1.8 dBTP. Procedural synced SFX + room tone, no music. Dec 28 - Jan 11 (seq <= 157) untouched."
     }
   ],
   "new_format_tests_jan_2027": {
@@ -2713,7 +2973,7 @@
         "slot_ig": "2027-01-12T09:00",
         "slot_yt": "2027-01-12T20:00",
         "id": "godot12",
-        "format": "Godot 4.8 Original Non-Human 3D Cast #1 — Volt (battery creature; stealth motivation via paradoxical reactance + psychological distance)",
+        "format": "Godot 4.8 Original Non-Human 3D Cast #1 \u2014 Volt (battery creature; stealth motivation via paradoxical reactance + psychological distance)",
         "blind_qa": "PASS",
         "score_48h": null
       },
@@ -2723,7 +2983,7 @@
         "slot_ig": "2027-01-13T09:00",
         "slot_yt": "2027-01-13T20:00",
         "id": "godot13",
-        "format": "Godot 4.8 Original Non-Human 3D Cast #2 — Pip (geometric alien thinker; stealth motivation via shame-killing low bar + defensive pessimism)",
+        "format": "Godot 4.8 Original Non-Human 3D Cast #2 \u2014 Pip (geometric alien thinker; stealth motivation via shame-killing low bar + defensive pessimism)",
         "blind_qa": "PASS",
         "score_48h": null
       },
@@ -2733,7 +2993,7 @@
         "slot_ig": "2027-01-14T09:00",
         "slot_yt": "2027-01-14T20:00",
         "id": "godot14",
-        "format": "Godot 4.8 Original Non-Human 3D Cast #3 — Kip (nocturnal mug spirit; stealth motivation via paradoxical intention + future-self empathy)",
+        "format": "Godot 4.8 Original Non-Human 3D Cast #3 \u2014 Kip (nocturnal mug spirit; stealth motivation via paradoxical intention + future-self empathy)",
         "blind_qa": "PASS",
         "score_48h": null
       }
