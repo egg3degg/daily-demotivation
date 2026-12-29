@@ -69,6 +69,14 @@ jobs:
           echo "WGPU_HOME=$PWD/deps/wgpu" >> "$GITHUB_ENV"
           echo "FFDIR=$FF" >> "$GITHUB_ENV"
           echo "LD_LIBRARY_PATH=$FF/lib" >> "$GITHUB_ENV"
+          # Bloodshot needs FFmpeg 8 headers/libs (const write_packet); Ubuntu 24.04 has FFmpeg 6.
+          # /usr/local is searched before /usr by clang and ld, and survives Blood clearing CPATH.
+          sudo cp -a "$FF"/include/. /usr/local/include/
+          sudo cp -a "$FF"/lib/. /usr/local/lib/
+          sudo ldconfig
+          echo | clang -E -Wp,-v -x c - 2>&1 | grep '^ /' || true
+          printf '#include <libavformat/avio.h>\nint (*p)(void*, const uint8_t*, int);\n' > /tmp/ff.c
+          grep -n 'write_packet)(void \*opaque' /usr/local/include/libavformat/avio.h | head -1
           echo "PATH=$FF/bin:$PATH" >> "$GITHUB_ENV"
           git clone -q https://github.com/anomalyco/bloodshot bloodshot
           git -C bloodshot checkout -q "$BLOODSHOT_COMMIT"
