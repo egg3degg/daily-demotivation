@@ -47,6 +47,19 @@ jobs:
             libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libavfilter-dev ffmpeg \
             fonts-noto-core fonts-dejavu-core fonts-liberation vulkan-tools > apt_install.log 2>&1 || { tail -40 apt_install.log; exit 1; }
           echo "apt install done at $(( $(date +%s) - t0 ))s"
+          # Bloodshot needs Clang with C23 #embed (clang >= 19); Ubuntu 24.04 ships clang 18.
+          clang --version | head -1
+          if ! printf '#embed <stddef.h>\n' | clang -std=c23 -fsyntax-only -x c - 2>/dev/null; then
+            echo "default clang lacks #embed; installing clang-19 from apt.llvm.org"
+            curl -fsSL https://apt.llvm.org/llvm.sh -o deps_llvm.sh || { mkdir -p deps; curl -fsSL https://apt.llvm.org/llvm.sh -o deps/llvm.sh; mv deps/llvm.sh deps_llvm.sh; }
+            chmod +x deps_llvm.sh
+            sudo ./deps_llvm.sh 19 > llvm_install.log 2>&1 || { tail -30 llvm_install.log; exit 1; }
+            sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-19 100
+            sudo update-alternatives --set clang /usr/bin/clang-19
+          fi
+          clang --version | head -1
+          printf '#embed <stddef.h>\n' | clang -std=c23 -fsyntax-only -x c - && echo "#embed supported"
+          echo "clang ready at $(( $(date +%s) - t0 ))s"
           mkdir -p deps
           curl -fsSL -o deps/wgpu.zip "https://github.com/gfx-rs/wgpu-native/releases/download/${WGPU_TAG}/wgpu-linux-x86_64-release.zip"
           unzip -q -o deps/wgpu.zip -d deps/wgpu
