@@ -2370,7 +2370,17 @@
       "seconds": 14.2,
       "theme": "work",
       "text": "\u201cOf course! Just make sure everything's covered.\u201d = So, no.",
-      "h24": null,
+      "h24": {
+        "plays": 120,
+        "reach": 102,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.107,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-30T04:20:38+05:30"
+      },
       "h72": null
     },
     {
@@ -2421,7 +2431,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-28T03:04:58+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 147,
+        "reach": 107,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.721,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-30T04:20:39+05:30"
+      }
     },
     {
       "seq": 105,
@@ -2446,7 +2466,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-28T03:04:59+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 11,
+        "reach": 8,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 8.564,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-30T04:20:40+05:30"
+      }
     },
     {
       "seq": 106,
@@ -2485,7 +2515,17 @@
       "seconds": 14.6,
       "theme": "work",
       "text": "Extra Help: We asked for help and got a chatbot",
-      "h24": null,
+      "h24": {
+        "plays": 170,
+        "reach": 117,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 9.455,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-30T04:20:43+05:30"
+      },
       "h72": null
     },
     {
@@ -2493,9 +2533,9 @@
       "qid": "v3-silly07",
       "planned": "2026-12-29T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-29T09:06:12+05:30",
+      "ig_id": "18147663622620160",
       "variant": "pilot-v3_silly_animation-v2",
       "seconds": 12.4,
       "theme": "work",

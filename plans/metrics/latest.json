@@ -1,19 +1,45 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T06:43+05:30",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T04:18+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 102,
-  "posts_fetched": 94,
+  "media_count": 103,
+  "posts_fetched": 95,
   "account_insights": {
    "profile_views": 1,
    "website_clicks": 0,
-   "accounts_engaged": 1,
-   "reach": 260,
-   "total_interactions": 1
+   "accounts_engaged": 0,
+   "reach": 226,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "18147663622620160",
+    "permalink": "https://www.instagram.com/reel/DhhIAkFqENg/",
+    "timestamp": "2026-12-29T03:36:04+0000",
+    "type": "REELS",
+    "line": "Make it pop. But, you know, subtle. Then: love it, now make it exactly like before.",
+    "seq": 128,
+    "qid": "v3-silly07",
+    "format": "v3_silly_animation",
+    "planned": "2026-12-29T09:00",
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 12.4,
+    "theme": "work",
+    "plays": 149,
+    "reach": 112,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 6.9,
+    "error": null,
+    "plays_raw": 149,
+    "plays_max": 149
+   },
    {
     "ig_id": "17899539882653629",
     "permalink": "https://www.instagram.com/reel/DhfuvFxtVM3/",
@@ -2522,15 +2548,28 @@
  },
  "youtube": {
   "subscribers": 3,
-  "channel_views": 6307,
-  "videos": 80,
+  "channel_views": 6374,
+  "videos": 81,
   "shorts": [
+   {
+    "id": "2c1hoG9Y-cM",
+    "url": "https://youtube.com/shorts/2c1hoG9Y-cM",
+    "title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
+    "published": "2026-12-29T14:36:55Z",
+    "views": 201,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-29T20:00",
+    "qid": "v3-silly07yt",
+    "format": "v3_prebuilt"
+   },
    {
     "id": "DJtXl-i33J4",
     "url": "https://youtube.com/shorts/DJtXl-i33J4",
     "title": "Extra Help: We asked for help and got a chatbot #Shorts",
     "published": "2026-12-28T14:36:23Z",
-    "views": 33,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2543,42 +2582,48 @@
     "url": "https://youtube.com/shorts/MjWH5VvEd-E",
     "title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
     "published": "2026-12-28T03:37:36Z",
-    "views": 442,
+    "views": 457,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-28T09:00",
     "qid": "q206",
-    "format": "v3_video_reel"
+    "format": "v3_video_reel",
+    "an_views": 444,
+    "avg_view_s": 9,
+    "avg_view_pct": 91.13
    },
    {
     "id": "DoRfJMY_rRI",
     "url": "https://youtube.com/shorts/DoRfJMY_rRI",
     "title": "One Quick Scroll: Just one quick scroll before bed #Shorts",
     "published": "2026-12-27T14:36:22Z",
-    "views": 987,
+    "views": 1013,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-27T20:00",
     "qid": "v3-silly05",
-    "format": "v3_prebuilt"
+    "format": "v3_prebuilt",
+    "an_views": 990,
+    "avg_view_s": 18,
+    "avg_view_pct": 133.7
    },
    {
     "id": "HGetA3M46iM",
     "url": "https://youtube.com/shorts/HGetA3M46iM",
     "title": "Texts From Future You: Same you. Less sleep. #Shorts",
     "published": "2026-12-27T03:36:43Z",
-    "views": 155,
+    "views": 154,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-27T09:00",
     "qid": "v3-cm08",
     "format": "v3_chat_mockup",
-    "an_views": 137,
+    "an_views": 156,
     "avg_view_s": 9,
-    "avg_view_pct": 107.84
+    "avg_view_pct": 106.1
    },
    {
     "id": "21uGbuxVRg8",
@@ -2592,9 +2637,9 @@
     "slot": "2026-12-26T20:00",
     "qid": "v3-silly04",
     "format": "v3_prebuilt",
-    "an_views": 3,
-    "avg_view_s": 0,
-    "avg_view_pct": 0
+    "an_views": 7,
+    "avg_view_s": 6,
+    "avg_view_pct": 45.36
    },
    {
     "id": "OYnBeuSCiGU",
@@ -2608,9 +2653,9 @@
     "slot": "2026-12-26T09:00",
     "qid": "v3-ct06",
     "format": "v3_corporate_translator",
-    "an_views": 2,
-    "avg_view_s": 11,
-    "avg_view_pct": 92.12
+    "an_views": 7,
+    "avg_view_s": 463,
+    "avg_view_pct": 3567.29
    },
    {
     "id": "tNLHquBOzHQ",
@@ -2720,9 +2765,9 @@
     "slot": "2026-12-23T20:00",
     "qid": "v3-cm03",
     "format": "v3_chat_mockup",
-    "an_views": 167,
+    "an_views": 169,
     "avg_view_s": 9,
-    "avg_view_pct": 101.44
+    "avg_view_pct": 101.29000000000002
    },
    {
     "id": "Bih4cY5XpM0",
@@ -2761,7 +2806,7 @@
     "url": "https://youtube.com/shorts/g6gjHpcEG_g",
     "title": "Planet Office Ep. 1: The 5:58 PM Message #Shorts",
     "published": "2026-12-22T14:36:42Z",
-    "views": 84,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -3787,7 +3832,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 94 items; account media_count is 102 (0 open stories not included in /media)",
+  "Instagram /media returned 95 items; account media_count is 103 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
