@@ -35,14 +35,18 @@ jobs:
         run: |
           set -euo pipefail
           t0=$(date +%s)
-          sudo apt-get update -qq
+          echo "waiting for apt/dpkg locks (unattended-upgrades) if held"
+          sudo timeout 300 bash -c 'while fuser /var/lib/dpkg/lock-frontend /var/lib/apt/lists/lock >/dev/null 2>&1; do sleep 5; done' || true
+          sudo apt-get -o DPkg::Lock::Timeout=300 update -qq
+          echo "apt update done at $(( $(date +%s) - t0 ))s"
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
             libglu1-mesa-dev mesa-vulkan-drivers libvulkan1 clang glslc pkg-config unzip xz-utils \
             libwayland-dev libxkbcommon-dev libxkbcommon-x11-dev \
             libxcb1-dev libxcb-render0-dev libxcb-shm0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-randr0-dev libxcb-keysyms1-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-xkb-dev libxcb-cursor-dev libxcb-util-dev \
             libfontconfig-dev libharfbuzz-dev libfreetype-dev libfribidi-dev libicu-dev libcairo2-dev libpng-dev libexif-dev zlib1g-dev \
             libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libavfilter-dev ffmpeg \
-            fonts-noto-core fonts-dejavu-core fonts-liberation vulkan-tools >/dev/null
+            fonts-noto-core fonts-dejavu-core fonts-liberation vulkan-tools > apt_install.log 2>&1 || { tail -40 apt_install.log; exit 1; }
+          echo "apt install done at $(( $(date +%s) - t0 ))s"
           mkdir -p deps
           curl -fsSL -o deps/wgpu.zip "https://github.com/gfx-rs/wgpu-native/releases/download/${WGPU_TAG}/wgpu-linux-x86_64-release.zip"
           unzip -q -o deps/wgpu.zip -d deps/wgpu
