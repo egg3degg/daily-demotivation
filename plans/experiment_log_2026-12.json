@@ -2406,7 +2406,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-29T06:45:35+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 49,
+        "reach": 40,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 3.333,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-31T04:25:24+05:30"
+      }
     },
     {
       "seq": 104,
@@ -2501,7 +2511,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-29T06:45:36+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 150,
+        "reach": 109,
+        "likes": 3,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 7.238,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-31T04:25:25+05:30"
+      }
     },
     {
       "seq": 107,
@@ -2540,7 +2560,17 @@
       "seconds": 12.4,
       "theme": "work",
       "text": "Make It Pop: Make it pop. But, you know, subtle.",
-      "h24": null,
+      "h24": {
+        "plays": 149,
+        "reach": 112,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.897,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2026-12-31T04:25:25+05:30"
+      },
       "h72": null
     },
     {
@@ -2548,9 +2578,9 @@
       "qid": "v3-silly08",
       "planned": "2026-12-30T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-30T09:06:03+05:30",
+      "ig_id": "17891452653625877",
       "variant": "pilot-v3_silly_animation-v2",
       "seconds": 13.2,
       "theme": "work",

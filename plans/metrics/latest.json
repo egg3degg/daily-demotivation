@@ -1,19 +1,45 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T04:18+05:30",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T04:23+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 103,
-  "posts_fetched": 95,
+  "media_count": 104,
+  "posts_fetched": 96,
   "account_insights": {
-   "profile_views": 1,
+   "profile_views": 0,
    "website_clicks": 0,
-   "accounts_engaged": 0,
-   "reach": 226,
-   "total_interactions": 0
+   "accounts_engaged": 1,
+   "reach": 129,
+   "total_interactions": 1
   },
   "posts": [
+   {
+    "ig_id": "17891452653625877",
+    "permalink": "https://www.instagram.com/reel/DhjszF5icfU/",
+    "timestamp": "2026-12-30T03:35:56+0000",
+    "type": "REELS",
+    "line": "Reply-all and remind everyone not to reply-all. The inbox had other plans.",
+    "seq": 130,
+    "qid": "v3-silly08",
+    "format": "v3_silly_animation",
+    "planned": "2026-12-30T09:00",
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 13.2,
+    "theme": "work",
+    "plays": 199,
+    "reach": 128,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 14.7,
+    "error": null,
+    "plays_raw": 199,
+    "plays_max": 199
+   },
    {
     "ig_id": "18147663622620160",
     "permalink": "https://www.instagram.com/reel/DhhIAkFqENg/",
@@ -2548,15 +2574,28 @@
  },
  "youtube": {
   "subscribers": 3,
-  "channel_views": 6374,
-  "videos": 81,
+  "channel_views": 6604,
+  "videos": 82,
   "shorts": [
+   {
+    "id": "i_08vogkrlY",
+    "url": "https://youtube.com/shorts/i_08vogkrlY",
+    "title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
+    "published": "2026-12-30T14:36:46Z",
+    "views": 64,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-30T20:00",
+    "qid": "v3-silly08yt",
+    "format": "v3_prebuilt"
+   },
    {
     "id": "2c1hoG9Y-cM",
     "url": "https://youtube.com/shorts/2c1hoG9Y-cM",
     "title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
     "published": "2026-12-29T14:36:55Z",
-    "views": 201,
+    "views": 216,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2575,23 +2614,26 @@
     "privacy": "public",
     "slot": "2026-12-28T20:00",
     "qid": "v3-silly06",
-    "format": "v3_prebuilt"
+    "format": "v3_prebuilt",
+    "an_views": 26,
+    "avg_view_s": 9,
+    "avg_view_pct": 60.65999999999999
    },
    {
     "id": "MjWH5VvEd-E",
     "url": "https://youtube.com/shorts/MjWH5VvEd-E",
     "title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
     "published": "2026-12-28T03:37:36Z",
-    "views": 457,
+    "views": 460,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-28T09:00",
     "qid": "q206",
     "format": "v3_video_reel",
-    "an_views": 444,
+    "an_views": 461,
     "avg_view_s": 9,
-    "avg_view_pct": 91.13
+    "avg_view_pct": 91.18
    },
    {
     "id": "DoRfJMY_rRI",
@@ -2605,9 +2647,9 @@
     "slot": "2026-12-27T20:00",
     "qid": "v3-silly05",
     "format": "v3_prebuilt",
-    "an_views": 990,
+    "an_views": 1014,
     "avg_view_s": 18,
-    "avg_view_pct": 133.7
+    "avg_view_pct": 135.45
    },
    {
     "id": "HGetA3M46iM",
@@ -2621,9 +2663,9 @@
     "slot": "2026-12-27T09:00",
     "qid": "v3-cm08",
     "format": "v3_chat_mockup",
-    "an_views": 156,
+    "an_views": 162,
     "avg_view_s": 9,
-    "avg_view_pct": 106.1
+    "avg_view_pct": 105.3
    },
    {
     "id": "21uGbuxVRg8",
@@ -2637,9 +2679,9 @@
     "slot": "2026-12-26T20:00",
     "qid": "v3-silly04",
     "format": "v3_prebuilt",
-    "an_views": 7,
-    "avg_view_s": 6,
-    "avg_view_pct": 45.36
+    "an_views": 8,
+    "avg_view_s": 5,
+    "avg_view_pct": 40.4
    },
    {
     "id": "OYnBeuSCiGU",
@@ -2726,7 +2768,7 @@
     "url": "https://youtube.com/shorts/MYQaCAgbR18",
     "title": "Out of Office: Five days off, zero emails, one tiny urgent call #Shorts",
     "published": "2026-12-24T08:36:24Z",
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2765,7 +2807,7 @@
     "slot": "2026-12-23T20:00",
     "qid": "v3-cm03",
     "format": "v3_chat_mockup",
-    "an_views": 169,
+    "an_views": 170,
     "avg_view_s": 9,
     "avg_view_pct": 101.29000000000002
    },
@@ -2774,7 +2816,7 @@
     "url": "https://youtube.com/shorts/Bih4cY5XpM0",
     "title": "The Quick Sync: 2:00 PM to 5:30 PM to schedule the actual meeting #Shorts",
     "published": "2026-12-23T08:37:15Z",
-    "views": 17,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -3489,7 +3531,7 @@
     "slot": "2026-12-08T14:00",
     "qid": "q132",
     "format": "music_reel",
-    "an_views": 3,
+    "an_views": 4,
     "avg_view_s": 0,
     "avg_view_pct": 0
    },
@@ -3569,7 +3611,7 @@
     "slot": "2026-12-06T20:00",
     "qid": "q177",
     "format": "voice_reel",
-    "an_views": 514,
+    "an_views": 515,
     "avg_view_s": 8,
     "avg_view_pct": 98.89
    },
@@ -3832,7 +3874,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 95 items; account media_count is 103 (0 open stories not included in /media)",
+  "Instagram /media returned 96 items; account media_count is 104 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
