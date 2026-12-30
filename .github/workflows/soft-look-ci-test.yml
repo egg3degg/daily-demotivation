@@ -1,0 +1,71 @@
+name: soft-look-ci-test
+
+# Test only: renders the soft-look godot_09 clip with Forward+ on software Vulkan (llvmpipe).
+# Triggered only by pushes to the soft-look-ci-test branch. No secrets, read-only, uploads an artifact only.
+on:
+  push:
+    branches: [soft-look-ci-test]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: soft-look-ci-test
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Runner specs
+        run: |
+          mkdir -p out
+          { echo "image: $ImageOS $ImageVersion"; nproc; lscpu | grep -E 'Model name|^CPU\(s\)|Thread|Core'; free -m; . /etc/os-release; echo "$PRETTY_NAME"; } | tee out/runner_specs.txt
+
+      - name: Install xvfb, ffmpeg, Mesa (software Vulkan)
+        run: |
+          sudo timeout 300 bash -c 'while fuser /var/lib/dpkg/lock-frontend /var/lib/apt/lists/lock >/dev/null 2>&1; do sleep 5; done' || true
+          sudo apt-get -o DPkg::Lock::Timeout=300 update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb ffmpeg mesa-vulkan-drivers libvulkan1 vulkan-tools libgl1 libegl1 libglu1-mesa libgl1-mesa-dri unzip
+          vulkaninfo --summary 2>&1 | grep -E 'deviceName|driverName|apiVersion' | tee out/vulkan.txt || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+
+      - name: Godot 4.8
+        run: |
+          mkdir -p ~/.cache/godot
+          curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip"
+          unzip -o -q /tmp/godot.zip -d ~/.cache/godot
+          chmod +x ~/.cache/godot/Godot_v4.8-stable_linux.x86_64
+          ~/.cache/godot/Godot_v4.8-stable_linux.x86_64 --version
+
+      - name: Import project (builds class cache)
+        run: |
+          xvfb-run -a ~/.cache/godot/Godot_v4.8-stable_linux.x86_64 --headless --path tools/soft_look_ci/project --import > out/import.log 2>&1 || true
+          tail -5 out/import.log
+
+      - name: Render soft look (Forward+ / llvmpipe)
+        env:
+          GODOT_BIN: /home/runner/.cache/godot/Godot_v4.8-stable_linux.x86_64
+        run: |
+          t0=$(date +%s)
+          bash tools/soft_look_ci/render_soft.sh out/godot_09_soft_look_ci.mp4 forward_plus 2>&1 | tee out/render.log
+          echo "wall_seconds_total=$(( $(date +%s) - t0 ))" | tee -a out/render.log
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/godot_09_soft_look_ci.mp4
+          ffmpeg -hide_banner -nostats -i out/godot_09_soft_look_ci.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | tee out/loudness.txt || true
+          for t in 0.5 2 5 7 8.7; do ffmpeg -v error -y -ss $t -i out/godot_09_soft_look_ci.mp4 -frames:v 1 out/frame_$t.png; done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: soft-look-ci
+          path: out/
+          retention-days: 3
+          if-no-files-found: error
