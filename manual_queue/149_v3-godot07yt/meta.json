@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "I'll Start at 3:00. It Is 3:01.",
+  "text": "Quick Call? 5 Min Max.",
   "files": [
     "reel.mp4"
   ],
@@ -33,11 +33,11 @@
     "format": "v3_silly_animation",
     "caption": "deadpan-no-cta",
     "hook": "mid-pain-frame1",
-    "theme": "life"
+    "theme": "work"
   },
-  "yt_title": "I'll Start at 3:00. It Is 3:01. #Shorts",
+  "yt_title": "Quick Call? 5 Min Max. #Shorts",
   "folder": "149_v3-godot07yt",
-  "caption_chars": 133,
+  "caption_chars": 227,
   "bonus": true,
-  "note": "YouTube copy of upgraded Godot 4.8 story episode 07 (godot_07_top_of_hour), pinned for YT 2027-01-07T20:00 IST (not an IG slot)"
+  "note": "Jan boost 31 Dec 2026: replaced 'I'll Start at 3:00. It Is 3:01.' with Godot 4.8 work story godot_17_quick_call (YouTube copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS."
 }

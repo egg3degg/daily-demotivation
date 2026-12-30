@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "Sunday, 11 PM Me vs. Monday, 8 AM Me.",
+  "text": "47 Minutes Into the 15-Minute Sync",
   "files": [
     "reel.mp4"
   ],
@@ -24,19 +24,19 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 8.63
+    "seconds": 10.033
   },
   "experiment": {
     "variant": "newfmt-jan2027",
-    "seconds": 8.63,
+    "seconds": 10.033,
     "slot": "09:00",
     "format": "v3_silly_animation",
     "caption": "deadpan-no-cta",
     "hook": "mid-pain-frame1",
-    "theme": "life"
+    "theme": "work"
   },
-  "yt_title": "Sunday, 11 PM Me vs. Monday, 8 AM Me. #Shorts",
+  "yt_title": "47 Minutes Into the 15-Minute Sync #Shorts",
   "folder": "142_v3-godot04",
-  "caption_chars": 118,
-  "note": "Upgraded Godot 4.8 test 04 (godot_04_loading_life), IG copy. Procedural SFX + room tone, no music. Blind QA PASS."
+  "caption_chars": 255,
+  "note": "Jan boost 31 Dec 2026: replaced 'Sunday, 11 PM Me vs. Monday, 8 AM Me.' with Godot 4.8 work story godot_16_quick_sync (IG copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS."
 }
