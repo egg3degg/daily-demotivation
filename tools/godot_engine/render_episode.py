@@ -3,6 +3,11 @@
 
   python3 tools/godot_engine/render_episode.py <episode_id> [--out out.mp4] [--godot PATH] [--frames-dir DIR]
 
+Soft look (opt-in): episode ids in SOFT_EPISODES (godot_09_soft, godot_10_soft) render with the
+Forward+ renderer, which needs a Vulkan device (software llvmpipe from mesa-vulkan-drivers is
+fine) and xvfb. They write an event log that the soft foley mixes (audio/soft_mix_*.py) sync to.
+Every other episode keeps the original Compatibility path and procedural audio unchanged.
+
 Steps: xvfb-run + Godot 4.8 (--write-movie PNG frames, Compatibility renderer, fixed 30 fps)
        -> procedural audio (audio/build_audio.py, -14 LUFS, <= -1.4 dBTP)
        -> ffmpeg H.264 + AAC mux.
@@ -23,6 +28,11 @@ sys.path.insert(0, os.path.join(HERE, "audio"))
 import build_audio  # noqa: E402
 
 FPS = 30
+# Opt-in soft-look episodes: Forward+ (PCSS soft shadows) + event-synced soft foley.
+SOFT_EPISODES = {
+    "godot_09_soft": "soft_mix_todo.py",
+    "godot_10_soft": "soft_mix_willpower.py",
+}
 BOX_GODOT = "/workspace/silly_eps/godot_pilot/tools/Godot_v4.8-stable_linux.x86_64"
 
 
@@ -83,9 +93,15 @@ def run_guarded(cmd, timeout_s, watch_dir=None, max_frames=None):
 
 
 def render(episode, out, godot=None, frames_dir=None, keep_frames=False, timeout_s=DEFAULT_TIMEOUT_S):
-    if episode not in build_audio.EPISODES:
-        raise SystemExit(f"unknown episode {episode!r}; known: {', '.join(build_audio.EPISODES)}")
+    soft = episode in SOFT_EPISODES
+    if not soft and episode not in build_audio.EPISODES:
+        known = list(build_audio.EPISODES) + list(SOFT_EPISODES)
+        raise SystemExit(f"unknown episode {episode!r}; known: {', '.join(known)}")
     g = find_godot(godot)
+    if soft:
+        # fresh checkouts have no global class cache; import registers the look/ class_name scripts
+        subprocess.run([g, "--headless", "--path", PROJECT, "--import"], stdout=subprocess.DEVNULL,
+                       stderr=subprocess.DEVNULL, timeout=300)
     want = expected_frames(episode)
     tmp = frames_dir or tempfile.mkdtemp(prefix=f"godot_{episode}_")
     os.makedirs(tmp, exist_ok=True)
@@ -93,8 +109,11 @@ def render(episode, out, godot=None, frames_dir=None, keep_frames=False, timeout
         os.remove(f)
     cmd = ["xvfb-run", "-a", "-s", "-screen 0 1080x1920x24", g, "--path", PROJECT,
            "--write-movie", os.path.join(tmp, "f.png"), "--fixed-fps", str(FPS), "--disable-vsync",
-           "--rendering-method", "gl_compatibility",
+           "--rendering-method", "forward_plus" if soft else "gl_compatibility",
            "--quit-after", str(want + GUARD_MARGIN_FRAMES), "--", f"--episode={episode}"]
+    events = os.path.join(tmp, "events.txt")
+    if soft:
+        cmd += [f"--events={events}"]
     print("+", " ".join(cmd), flush=True)
     rc, so, se, killed = run_guarded(cmd, timeout_s, tmp, want + GUARD_MARGIN_FRAMES)
     log = so + se
@@ -115,15 +134,22 @@ def render(episode, out, godot=None, frames_dir=None, keep_frames=False, timeout
         frames = frames[:want]
     video_seconds = len(frames) / FPS
     wav = os.path.join(tmp, "mix.wav")
-    _, (I, P) = build_audio.build(episode, wav, video_seconds)
+    if soft:
+        if not os.path.exists(events):
+            raise SystemExit(f"soft episode {episode} wrote no event log ({events}); audio cannot be synced")
+        subprocess.run([sys.executable, os.path.join(HERE, "audio", SOFT_EPISODES[episode]), events, wav,
+                        f"{video_seconds:.6f}"], check=True)
+        I, P = build_audio.measure(wav)
+    else:
+        _, (I, P) = build_audio.build(episode, wav, video_seconds)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%08d.png"),
                     "-i", wav, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
-                    "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k",
+                    "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "320k" if soft else "192k",
                     "-ar", "48000", "-movflags", "+faststart", "-shortest", out], check=True)
     # measure the delivered file (AAC can nudge peaks slightly)
     fi, fp = build_audio.measure(out)
-    info = {"episode": episode, "out": os.path.abspath(out), "frames": len(frames), "seconds": round(probe_duration(out), 3),
+    info = {"episode": episode, "renderer": "forward_plus" if soft else "gl_compatibility", "out": os.path.abspath(out), "frames": len(frames), "seconds": round(probe_duration(out), 3),
             "wav_lufs": I, "wav_true_peak_dbtp": P, "mp4_lufs": fi, "mp4_true_peak_dbtp": fp}
     print(json.dumps(info))
     if not keep_frames and not frames_dir:

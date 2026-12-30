@@ -13,6 +13,9 @@ const EPISODES := {
 	"godot_12_volt_charger": "res://episodes/godot_12_volt_charger.gd",
 	"godot_13_pip_garbage_draft": "res://episodes/godot_13_pip_garbage_draft.gd",
 	"godot_14_kip_tomorrow_you": "res://episodes/godot_14_kip_tomorrow_you.gd",
+	# Soft look (opt-in): Forward+ on software Vulkan, see render_episode.py SOFT_EPISODES.
+	"godot_09_soft": "res://episodes/godot_09_soft.gd",
+	"godot_10_soft": "res://episodes/godot_10_soft.gd",
 }
 
 func _ready() -> void:

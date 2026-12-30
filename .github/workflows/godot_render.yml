@@ -16,6 +16,8 @@ on:
         options:
           - godot_04_loading_life
           - godot_05_five_min_snooze
+          - godot_09_soft
+          - godot_10_soft
       run_qa:
         description: "Run blind QA (needs GEMINI_API_KEY secret)"
         required: false
@@ -110,6 +112,11 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ]; then EP="${{ needs.refill-check.outputs.episode }}"; fi
           if [ ! -f "tools/godot_engine/project/episodes/${EP}.gd" ]; then echo "unknown episode: $EP"; exit 1; fi
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
+
+      - name: Install software Vulkan for soft-look episodes (Forward+ / llvmpipe)
+        if: steps.pick.outputs.episode == 'godot_09_soft' || steps.pick.outputs.episode == 'godot_10_soft'
+        run: |
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq mesa-vulkan-drivers libvulkan1
 
       - name: Render (Godot frames + procedural audio + mux)
         env:
