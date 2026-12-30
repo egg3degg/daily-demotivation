@@ -16,6 +16,12 @@ const EPISODES := {
 	# Soft look (opt-in): Forward+ on software Vulkan, see render_episode.py SOFT_EPISODES.
 	"godot_09_soft": "res://episodes/godot_09_soft.gd",
 	"godot_10_soft": "res://episodes/godot_10_soft.gd",
+	# Jan boost candidates (31 Dec 2026)
+	"godot_17_quick_call": "res://episodes/godot_17_quick_call.gd",
+	# Jan boost candidates (31 Dec 2026)
+	"godot_16_quick_sync": "res://episodes/godot_16_quick_sync.gd",
+	# Jan boost candidates (31 Dec 2026)
+	"godot_15_got_a_sec": "res://episodes/godot_15_got_a_sec.gd",
 }
 
 func _ready() -> void:

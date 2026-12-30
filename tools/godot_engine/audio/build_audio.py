@@ -602,6 +602,76 @@ EPISODES = {
     "godot_14_kip_tomorrow_you": (10.5, kip_tomorrow_you),
 }
 
+
+def typing_burst(dur=0.9, rate=11.0):
+    N = int(dur * SR)
+    out = np.zeros(N, np.float32)
+    t = 0.0
+    while t < dur - 0.05:
+        place(out, click(1500 + 400 * _rng.random()), t, 0.5 + 0.3 * _rng.random())
+        t += (1.0 / rate) * (0.7 + 0.6 * _rng.random())
+    return out
+
+
+def got_a_sec(TOTAL):
+    """godot_15_got_a_sec: 0.0s chat ping 'Got a sec?' -> 1.8s laptop opens -> boss typing 3.0-6.6s -> 6.65s ping 'nvm'."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.014, hum=True, seed=151, dark=False)
+    sfx = np.zeros(N, np.float32)
+    place(sfx, notif_ping(), 0.05, 0.85)
+    place(sfx, buzz(0.30), 0.06, 0.55)
+    place(sfx, fabric(0.5), 1.70, 0.45)
+    place(sfx, thud(0.16), 2.35, 0.45)
+    for t0 in (3.0, 4.1, 5.2):
+        place(sfx, typing_burst(0.85), t0, 0.55)
+    for t0 in (3.0, 4.2, 5.4):
+        place(sfx, clock_tick(), t0, 0.6)
+    place(sfx, notif_ping(), 6.65, 0.9)
+    place(sfx, buzz(0.30), 6.66, 0.5)
+    bed = duck_bed(bed, [(0.0, 0.6, 5, 0.08), (6.6, 7.2, 5, 0.08)])
+    t = np.arange(N) / SR
+    return (bed + sfx) * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+
+
+def quick_sync(TOTAL):
+    """godot_16_quick_sync: 0.0s call join chime -> clock ticks as the call drags -> 6.45s notification for the follow-up."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.014, hum=True, seed=161, dark=False)
+    sfx = np.zeros(N, np.float32)
+    place(sfx, notif_ping(), 0.05, 0.8)
+    place(sfx, pop(0.14, 420, 760), 0.25, 0.45)
+    for t0 in (2.2, 3.6, 5.0):
+        place(sfx, clock_tick(), t0, 0.7)
+        place(sfx, pop(0.10, 300, 520), t0 + 0.08, 0.35)
+    place(sfx, notif_ping(), 6.45, 0.9)
+    place(sfx, buzz(0.30), 6.46, 0.45)
+    place(sfx, fabric(0.7), 7.6, 0.4)
+    bed = duck_bed(bed, [(0.0, 0.6, 5, 0.08), (6.4, 7.0, 5, 0.08)])
+    t = np.arange(N) / SR
+    return (bed + sfx) * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+
+def quick_call(TOTAL):
+    """godot_17_quick_call: 0.0s call connected tone -> ticks as the call drags -> 6.65s message ping."""
+    N = int(TOTAL * SR)
+    bed = room_tone(N, level=0.014, hum=True, seed=171, dark=False)
+    sfx = np.zeros(N, np.float32)
+    place(sfx, pop(0.16, 520, 880), 0.04, 0.6)
+    place(sfx, notif_ping(), 0.10, 0.6)
+    for t0 in (1.8, 3.4, 5.0):
+        place(sfx, clock_tick(), t0, 0.7)
+    place(sfx, notif_ping(), 6.65, 0.9)
+    place(sfx, buzz(0.30), 6.66, 0.45)
+    bed = duck_bed(bed, [(0.0, 0.6, 5, 0.08), (6.6, 7.2, 5, 0.08)])
+    t = np.arange(N) / SR
+    return (bed + sfx) * np.minimum(1, t / 0.008) * np.clip((TOTAL - t) / 0.35, 0, 1)
+
+
+EPISODES["godot_15_got_a_sec"] = (10.0, got_a_sec)
+EPISODES["godot_16_quick_sync"] = (10.0, quick_sync)
+EPISODES["godot_17_quick_call"] = (10.0, quick_call)
+
 def build(episode, out, duration=None):
     if episode not in EPISODES:
         raise SystemExit(f"no audio recipe for episode {episode!r}; known: {', '.join(EPISODES)}")
