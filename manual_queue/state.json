@@ -5138,10 +5138,10 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2026-12-30T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhjszF5icfU/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-30T09:06:03+05:30",
       "text": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
       "files": [
         "reel.mp4"
@@ -5172,7 +5172,8 @@
       "yt_title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
       "folder": "130_v3-silly08",
       "caption_chars": 178,
-      "note": "27 Dec 2026: replaced with mid-storm Ep 8 render (opens on climbing reply-all badge, blind QA PASS)"
+      "note": "27 Dec 2026: replaced with mid-storm Ep 8 render (opens on climbing reply-all badge, blind QA PASS)",
+      "ig_id": "17891452653625877"
     },
     {
       "seq": 131,
