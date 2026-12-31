@@ -2381,7 +2381,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-30T04:20:38+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 120,
+        "reach": 102,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.107,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2027-01-01T04:19:12+05:30"
+      }
     },
     {
       "seq": 89,
@@ -2546,7 +2556,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-30T04:20:43+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 170,
+        "reach": 117,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 9.455,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2027-01-01T04:19:13+05:30"
+      }
     },
     {
       "seq": 128,
@@ -2585,7 +2605,17 @@
       "seconds": 13.2,
       "theme": "work",
       "text": "Reply-All Reminder: Reply-all and remind everyone not to reply-all.",
-      "h24": null,
+      "h24": {
+        "plays": 201,
+        "reach": 129,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 14.711,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2027-01-01T04:19:13+05:30"
+      },
       "h72": null
     },
     {
@@ -2593,9 +2623,9 @@
       "qid": "v3-godot01",
       "planned": "2026-12-31T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2026-12-31T09:06:02+05:30",
+      "ig_id": "18665862607039096",
       "variant": "pilot-v3_silly_animation-v2",
       "seconds": 14,
       "theme": "life",

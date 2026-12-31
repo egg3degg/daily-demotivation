@@ -1,19 +1,45 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T04:23+05:30",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T04:17+05:30",
  "instagram": {
   "username": "the.daily.demotivation",
   "followers": 0,
-  "media_count": 104,
-  "posts_fetched": 96,
+  "media_count": 105,
+  "posts_fetched": 97,
   "account_insights": {
    "profile_views": 0,
    "website_clicks": 0,
-   "accounts_engaged": 1,
-   "reach": 129,
-   "total_interactions": 1
+   "accounts_engaged": 0,
+   "reach": 107,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "ig_id": "18665862607039096",
+    "permalink": "https://www.instagram.com/reel/DhmRljHBOsf/",
+    "timestamp": "2026-12-31T03:35:55+0000",
+    "type": "REELS",
+    "line": "Thirty seconds. Super quick. Not even a meeting. Then a 47-slide proposal on why we have too many meetings.",
+    "seq": 134,
+    "qid": "v3-godot01",
+    "format": "v3_silly_animation",
+    "planned": "2026-12-31T09:00",
+    "variant": "pilot-v3_silly_animation-v2",
+    "seconds": 14,
+    "theme": "life",
+    "plays": 130,
+    "reach": 104,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "follows": null,
+    "profile_visits": null,
+    "avg_watch_s": 4.98,
+    "error": null,
+    "plays_raw": 130,
+    "plays_max": 130
+   },
    {
     "ig_id": "17891452653625877",
     "permalink": "https://www.instagram.com/reel/DhjszF5icfU/",
@@ -27,18 +53,18 @@
     "variant": "pilot-v3_silly_animation-v2",
     "seconds": 13.2,
     "theme": "work",
-    "plays": 199,
-    "reach": 128,
+    "plays": 201,
+    "reach": 129,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0,
     "follows": null,
     "profile_visits": null,
-    "avg_watch_s": 14.7,
+    "avg_watch_s": 14.71,
     "error": null,
-    "plays_raw": 199,
-    "plays_max": 199
+    "plays_raw": 201,
+    "plays_max": 201
    },
    {
     "ig_id": "18147663622620160",
@@ -2574,15 +2600,28 @@
  },
  "youtube": {
   "subscribers": 3,
-  "channel_views": 6604,
-  "videos": 82,
+  "channel_views": 6671,
+  "videos": 83,
   "shorts": [
+   {
+    "id": "KgMw88gDEgM",
+    "url": "https://youtube.com/shorts/KgMw88gDEgM",
+    "title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
+    "published": "2026-12-31T14:36:24Z",
+    "views": 190,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "slot": "2026-12-31T20:00",
+    "qid": "v3-godot01yt",
+    "format": "v3_prebuilt"
+   },
    {
     "id": "i_08vogkrlY",
     "url": "https://youtube.com/shorts/i_08vogkrlY",
     "title": "Reply-All Reminder: Reply-all and remind everyone not to reply-all. #Shorts",
     "published": "2026-12-30T14:36:46Z",
-    "views": 64,
+    "views": 63,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2595,13 +2634,16 @@
     "url": "https://youtube.com/shorts/2c1hoG9Y-cM",
     "title": "Make It Pop: Make it pop. But, you know, subtle. #Shorts",
     "published": "2026-12-29T14:36:55Z",
-    "views": 216,
+    "views": 218,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-29T20:00",
     "qid": "v3-silly07yt",
-    "format": "v3_prebuilt"
+    "format": "v3_prebuilt",
+    "an_views": 216,
+    "avg_view_s": 40,
+    "avg_view_pct": 308.3
    },
    {
     "id": "DJtXl-i33J4",
@@ -2615,25 +2657,25 @@
     "slot": "2026-12-28T20:00",
     "qid": "v3-silly06",
     "format": "v3_prebuilt",
-    "an_views": 26,
+    "an_views": 29,
     "avg_view_s": 9,
-    "avg_view_pct": 60.65999999999999
+    "avg_view_pct": 63
    },
    {
     "id": "MjWH5VvEd-E",
     "url": "https://youtube.com/shorts/MjWH5VvEd-E",
     "title": "'We should catch up soon' is how adults say goodbye for a year. #Shorts",
     "published": "2026-12-28T03:37:36Z",
-    "views": 460,
+    "views": 464,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
     "slot": "2026-12-28T09:00",
     "qid": "q206",
     "format": "v3_video_reel",
-    "an_views": 461,
+    "an_views": 472,
     "avg_view_s": 9,
-    "avg_view_pct": 91.18
+    "avg_view_pct": 90.34
    },
    {
     "id": "DoRfJMY_rRI",
@@ -2647,9 +2689,9 @@
     "slot": "2026-12-27T20:00",
     "qid": "v3-silly05",
     "format": "v3_prebuilt",
-    "an_views": 1014,
+    "an_views": 1016,
     "avg_view_s": 18,
-    "avg_view_pct": 135.45
+    "avg_view_pct": 135.41
    },
    {
     "id": "HGetA3M46iM",
@@ -2663,7 +2705,7 @@
     "slot": "2026-12-27T09:00",
     "qid": "v3-cm08",
     "format": "v3_chat_mockup",
-    "an_views": 162,
+    "an_views": 155,
     "avg_view_s": 9,
     "avg_view_pct": 105.3
    },
@@ -2775,7 +2817,7 @@
     "slot": "2026-12-24T14:00",
     "qid": "v3-silly03",
     "format": "v3_prebuilt",
-    "an_views": 24,
+    "an_views": 25,
     "avg_view_s": 13,
     "avg_view_pct": 89.83
    },
@@ -2823,9 +2865,9 @@
     "slot": "2026-12-23T14:00",
     "qid": "v3-silly02",
     "format": "v3_prebuilt",
-    "an_views": 17,
-    "avg_view_s": 6,
-    "avg_view_pct": 42.66
+    "an_views": 24,
+    "avg_view_s": 17,
+    "avg_view_pct": 115.77
    },
    {
     "id": "fL_L2_MTqYI",
@@ -2855,9 +2897,9 @@
     "slot": "2026-12-22T20:00",
     "qid": "v3-po01",
     "format": "v3_prebuilt",
-    "an_views": 84,
+    "an_views": 86,
     "avg_view_s": 10,
-    "avg_view_pct": 79.23
+    "avg_view_pct": 80.53
    },
    {
     "id": "025JO9SZafg",
@@ -3874,7 +3916,7 @@
   ]
  },
  "gaps": [
-  "Instagram /media returned 96 items; account media_count is 104 (0 open stories not included in /media)",
+  "Instagram /media returned 97 items; account media_count is 105 (0 open stories not included in /media)",
   "Instagram account-level insights: denied follower_count; recorded accounts_engaged, profile_views, reach, total_interactions, website_clicks",
   "Instagram media list missed 5 previously seen post(s); totals include their max-seen plays"
  ],
