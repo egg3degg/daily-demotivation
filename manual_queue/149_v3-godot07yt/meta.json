@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "Quick Call? 5 Min Max.",
+  "text": "Quick Call? 5 Min Max | Milo · Ep 13",
   "files": [
     "reel.mp4"
   ],
@@ -24,7 +24,7 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 10.033
+    "seconds": 11.233
   },
   "experiment": {
     "variant": "newfmt-jan2027",
@@ -35,9 +35,14 @@
     "hook": "mid-pain-frame1",
     "theme": "work"
   },
-  "yt_title": "Quick Call? 5 Min Max. #Shorts",
+  "yt_title": "Quick Call? 5 Min Max | Milo · Ep 13 #Shorts",
   "folder": "149_v3-godot07yt",
-  "caption_chars": 227,
+  "caption_chars": 164,
   "bonus": true,
-  "note": "Jan boost 31 Dec 2026: replaced 'I'll Start at 3:00. It Is 3:01.' with Godot 4.8 work story godot_17_quick_call (YouTube copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS."
+  "note": "Jan boost 31 Dec 2026: replaced 'I'll Start at 3:00. It Is 3:01.' with Godot 4.8 work story godot_17_quick_call (YouTube copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS.",
+  "series_identity": {
+    "character": "Milo",
+    "episode": 13,
+    "end_card": "Ep 14 tomorrow"
+  }
 }

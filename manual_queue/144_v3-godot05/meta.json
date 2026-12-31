@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
+  "text": "The 5-Minute Snooze: 6:00 AM. 9:47 AM | Blob · Ep 11",
   "files": [
     "reel.mp4"
   ],
@@ -24,7 +24,7 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 8.63
+    "seconds": 9.833
   },
   "experiment": {
     "variant": "newfmt-jan2027",
@@ -35,8 +35,13 @@
     "hook": "mid-pain-frame1",
     "theme": "life"
   },
-  "yt_title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM. #Shorts",
+  "yt_title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM | Blob · Ep 11 #Shorts",
   "folder": "144_v3-godot05",
-  "caption_chars": 206,
-  "note": "Upgraded Godot 4.8 test 05 (godot_05_five_min_snooze), IG copy. Procedural SFX + room tone, no music. Blind QA PASS."
+  "caption_chars": 162,
+  "note": "Upgraded Godot 4.8 test 05 (godot_05_five_min_snooze), IG copy. Procedural SFX + room tone, no music. Blind QA PASS.",
+  "series_identity": {
+    "character": "Blob",
+    "episode": 11,
+    "end_card": "Ep 12 tomorrow"
+  }
 }

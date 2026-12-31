@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "Monday 8:42 AM vs. Sunday 10:00 PM",
+  "text": "Monday 8:42 AM vs. Sunday 10:00 PM | Milo · Ep 14",
   "files": [
     "reel.mp4"
   ],
@@ -24,7 +24,7 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 9.833
+    "seconds": 11.033
   },
   "experiment": {
     "variant": "newfmt-jan2027",
@@ -35,9 +35,14 @@
     "hook": "mid-pain-frame1",
     "theme": "life"
   },
-  "yt_title": "Monday 8:42 AM vs. Sunday 10:00 PM #Shorts",
+  "yt_title": "Monday 8:42 AM vs. Sunday 10:00 PM | Milo · Ep 14 #Shorts",
   "folder": "151_v3-godot08yt",
-  "caption_chars": 303,
+  "caption_chars": 173,
   "bonus": true,
-  "note": "YouTube copy of upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), pinned for YT 2027-01-08T20:00 IST (not an IG slot)"
+  "note": "YouTube copy of upgraded Godot 4.8 story episode 08 (godot_08_sunday_monday), pinned for YT 2027-01-08T20:00 IST (not an IG slot)",
+  "series_identity": {
+    "character": "Milo",
+    "episode": 14,
+    "end_card": "Ep 15 on Monday"
+  }
 }

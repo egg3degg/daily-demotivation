@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "3 AM Brain Presents: Slide 1 of 47",
+  "text": "3 AM Brain Presents: Slide 1 of 47 | Milo · Ep 12",
   "files": [
     "reel.mp4"
   ],
@@ -24,7 +24,7 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 10.033
+    "seconds": 11.233
   },
   "experiment": {
     "variant": "newfmt-jan2027",
@@ -35,8 +35,13 @@
     "hook": "mid-pain-frame1",
     "theme": "life"
   },
-  "yt_title": "3 AM Brain Presents: Slide 1 of 47 #Shorts",
+  "yt_title": "3 AM Brain Presents: Slide 1 of 47 | Milo · Ep 12 #Shorts",
   "folder": "146_v3-godot06",
-  "caption_chars": 223,
-  "note": "Upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS."
+  "caption_chars": 147,
+  "note": "Upgraded Godot 4.8 story episode 06 (godot_06_3am_brain), IG copy. New Milo 3D character kit. Procedural SFX + room tone, no music. Blind QA PASS.",
+  "series_identity": {
+    "character": "Milo",
+    "episode": 12,
+    "end_card": "Ep 13 tomorrow"
+  }
 }

@@ -8,7 +8,7 @@
   "ig": null,
   "fb": null,
   "posted_at": null,
-  "text": "Got a Sec? The Boss Is Typing.",
+  "text": "Got a Sec? The Boss Is Typing | Milo · Ep 9",
   "files": [
     "reel.mp4"
   ],
@@ -24,7 +24,7 @@
       "custom"
     ],
     "voice": null,
-    "seconds": 10.033
+    "seconds": 11.233
   },
   "experiment": {
     "variant": "newfmt-jan2027",
@@ -35,9 +35,14 @@
     "hook": "mid-pain-frame1",
     "theme": "work"
   },
-  "yt_title": "Got a Sec? The Boss Is Typing. #Shorts",
+  "yt_title": "Got a Sec? The Boss Is Typing | Milo · Ep 9 #Shorts",
   "folder": "139_v3-newfmt02yt",
-  "caption_chars": 250,
+  "caption_chars": 171,
   "bonus": true,
-  "note": "Jan boost 31 Dec 2026: replaced 'Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.' with Godot 4.8 work story godot_15_got_a_sec (YouTube copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS."
+  "note": "Jan boost 31 Dec 2026: replaced 'Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.' with Godot 4.8 work story godot_15_got_a_sec (YouTube copy). Same seq, slot and schedule. Procedural SFX + room tone, no music. Blind QA PASS.",
+  "series_identity": {
+    "character": "Milo",
+    "episode": 9,
+    "end_card": "Ep 10 on Monday"
+  }
 }
