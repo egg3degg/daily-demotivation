@@ -198,7 +198,7 @@
     {
       "id": "newfmt01",
       "title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
-      "caption": "Put the phone down at 2:47 AM. Picked it back up at 2:48 AM. The alarm went off at 6:00. The feed was still going.\n\nOne more video is never one more video.",
+      "caption": "Put the phone down at 2:47 AM. Now I'm dozing through the 9 AM standup.\n\nOne more video is never one more video.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -210,7 +210,7 @@
     {
       "id": "newfmt01yt",
       "title": "One Quick Scroll, Again: 2:47 AM. Screen off. 2:48 AM.",
-      "caption": "Put the phone down at 2:47 AM. Picked it back up at 2:48 AM. The alarm went off at 6:00. The feed was still going.\n\nOne more video is never one more video.",
+      "caption": "Put the phone down at 2:47 AM. Now I'm dozing through the 9 AM standup.\n\nOne more video is never one more video.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -221,32 +221,42 @@
     },
     {
       "id": "newfmt02",
-      "title": "Got a Sec? The Boss Is Typing.",
-      "caption": "4:59 PM. Coat on, bag packed, leaving on time. Boss: \"Got a sec?\" Then the boss types for 2 hours 27 minutes. 7:26 PM: \"nvm, figured it out.\"\n\nThe longest \"got a sec\" always arrives one minute before you leave.",
+      "title": "Got a Sec? The Boss Is Typing | Milo · Ep 9",
+      "caption": "Coat on at 4:59 PM. Boss: \"Got a sec?\" Two hours later: \"nvm.\"\n\nThe longest \"got a sec\" always arrives one minute before you leave.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "02",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "138_v3-newfmt02",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 9,
+        "end_card": "Ep 10 on Monday"
+      }
     },
     {
       "id": "newfmt02yt",
-      "title": "Got a Sec? The Boss Is Typing.",
-      "caption": "4:59 PM. Coat on, bag packed, leaving on time. Boss: \"Got a sec?\" Then the boss types for 2 hours 27 minutes. 7:26 PM: \"nvm, figured it out.\"\n\nThe longest \"got a sec\" always arrives one minute before you leave.",
+      "title": "Got a Sec? The Boss Is Typing | Milo · Ep 9",
+      "caption": "Coat on at 4:59 PM. Boss: \"Got a sec?\" Two hours later: \"nvm.\"\n\nThe longest \"got a sec\" always arrives one minute before you leave.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "02",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "139_v3-newfmt02yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 9,
+        "end_card": "Ep 10 on Monday"
+      }
     },
     {
       "id": "newfmt03",
       "title": "New Year, New Me: Day 1.",
-      "caption": "Day 1. One lift, two inches, set gently back down. The sticky note now says Day 1 (Tomorrow).\n\nThe hardest part of Day 1 is picking the day.",
+      "caption": "Day 1 of the new year. My to-do list already says tomorrow.\n\nThe hardest part of Day 1 is picking the day.",
       "tag": "relatable",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -258,7 +268,7 @@
     {
       "id": "newfmt03yt",
       "title": "New Year, New Me: Day 1.",
-      "caption": "Day 1. One lift, two inches, set gently back down. The sticky note now says Day 1 (Tomorrow).\n\nThe hardest part of Day 1 is picking the day.",
+      "caption": "Day 1 of the new year. My to-do list already says tomorrow.\n\nThe hardest part of Day 1 is picking the day.",
       "tag": "relatable",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -269,128 +279,178 @@
     },
     {
       "id": "godot04",
-      "title": "47 Minutes Into the 15-Minute Sync",
-      "caption": "47 minutes into the quick 15-minute sync. \"Just to build on that...\" Five people become eight. 3:58 PM: \"Great sync! Follow-up tomorrow?\"\n\nEvery meeting that could have been an email ends by booking another meeting.",
+      "title": "47 Minutes Into the 15-Minute Sync | Milo · Ep 10",
+      "caption": "47 minutes into the 15-minute sync. We just booked a follow-up.\n\nEvery meeting that could have been an email ends by booking another meeting.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "04",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "142_v3-godot04",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 10,
+        "end_card": "Ep 11 tomorrow"
+      }
     },
     {
       "id": "godot04yt",
-      "title": "47 Minutes Into the 15-Minute Sync",
-      "caption": "47 minutes into the quick 15-minute sync. \"Just to build on that...\" Five people become eight. 3:58 PM: \"Great sync! Follow-up tomorrow?\"\n\nEvery meeting that could have been an email ends by booking another meeting.",
+      "title": "47 Minutes Into the 15-Minute Sync | Milo · Ep 10",
+      "caption": "47 minutes into the 15-minute sync. We just booked a follow-up.\n\nEvery meeting that could have been an email ends by booking another meeting.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "04",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "143_v3-godot04yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 10,
+        "end_card": "Ep 11 tomorrow"
+      }
     },
     {
       "id": "godot05",
-      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
-      "caption": "The alarm went off at 6:00 AM. It is now 9:47. Boss: 14 missed calls. HR: quick chat? Five more minutes.\n\nFive more minutes is the most flexible unit of time ever invented.",
+      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM | Blob · Ep 11",
+      "caption": "Overslept for work. Boss: 14 missed calls. HR: \"Quick chat?\"\n\nFive more minutes is the most flexible unit of time ever invented.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "05",
-      "seconds": 8.63,
+      "seconds": 9.833,
       "queue_folder": "144_v3-godot05",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Blob",
+        "episode": 11,
+        "end_card": "Ep 12 tomorrow"
+      }
     },
     {
       "id": "godot05yt",
-      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM.",
-      "caption": "The alarm went off at 6:00 AM. It is now 9:47. Boss: 14 missed calls. HR: quick chat? Five more minutes.\n\nFive more minutes is the most flexible unit of time ever invented.",
+      "title": "The 5-Minute Snooze: 6:00 AM. 9:47 AM | Blob · Ep 11",
+      "caption": "Overslept for work. Boss: 14 missed calls. HR: \"Quick chat?\"\n\nFive more minutes is the most flexible unit of time ever invented.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "05",
-      "seconds": 8.63,
+      "seconds": 9.833,
       "queue_folder": "145_v3-godot05yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Blob",
+        "episode": 11,
+        "end_card": "Ep 12 tomorrow"
+      }
     },
     {
       "id": "godot06",
-      "title": "3 AM Brain Presents: Slide 1 of 47",
-      "caption": "2:59 AM: almost asleep. 3:00 AM: the brain opens a 47-slide presentation of every embarrassing thing you have ever done. Autoplay is on.\n\nSlide 1 is always the thing you said to the waiter.",
+      "title": "3 AM Brain Presents: Slide 1 of 47 | Milo · Ep 12",
+      "caption": "3 AM. My brain scheduled a 47-slide meeting I can't decline.\n\nSlide 1 is always the thing you said to the waiter.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "06",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "146_v3-godot06",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 12,
+        "end_card": "Ep 13 tomorrow"
+      }
     },
     {
       "id": "godot06yt",
-      "title": "3 AM Brain Presents: Slide 1 of 47",
-      "caption": "2:59 AM: almost asleep. 3:00 AM: the brain opens a 47-slide presentation of every embarrassing thing you have ever done. Autoplay is on.\n\nSlide 1 is always the thing you said to the waiter.",
+      "title": "3 AM Brain Presents: Slide 1 of 47 | Milo · Ep 12",
+      "caption": "3 AM. My brain scheduled a 47-slide meeting I can't decline.\n\nSlide 1 is always the thing you said to the waiter.",
       "tag": "sleep",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "06",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "147_v3-godot06yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 12,
+        "end_card": "Ep 13 tomorrow"
+      }
     },
     {
       "id": "godot07",
-      "title": "Quick Call? 5 Min Max.",
-      "caption": "\"Quick call? 5 min max.\" 38 minutes in: \"So anyway, long story short...\" 2 hr 7 min in: \"Mind if I just email you instead?\"\n\nThe email would have taken four minutes. Including reading it.",
+      "title": "Quick Call? 5 Min Max | Milo · Ep 13",
+      "caption": "\"Quick call? 5 min max.\" Two hours later, still on the call.\n\nThe email would have taken four minutes. Including reading it.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "07",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "148_v3-godot07",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 13,
+        "end_card": "Ep 14 tomorrow"
+      }
     },
     {
       "id": "godot07yt",
-      "title": "Quick Call? 5 Min Max.",
-      "caption": "\"Quick call? 5 min max.\" 38 minutes in: \"So anyway, long story short...\" 2 hr 7 min in: \"Mind if I just email you instead?\"\n\nThe email would have taken four minutes. Including reading it.",
+      "title": "Quick Call? 5 Min Max | Milo · Ep 13",
+      "caption": "\"Quick call? 5 min max.\" Two hours later, still on the call.\n\nThe email would have taken four minutes. Including reading it.",
       "tag": "officehumor",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "07",
-      "seconds": 10.033,
+      "seconds": 11.233,
       "queue_folder": "149_v3-godot07yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 13,
+        "end_card": "Ep 14 tomorrow"
+      }
     },
     {
       "id": "godot08",
-      "title": "Monday 8:42 AM vs. Sunday 10:00 PM",
-      "caption": "Sunday, 10 PM: gym at 6, salad, water bottle, no excuses. Monday, 8:42 AM: snoozed ten times, meeting started two minutes ago, six donuts delivered to the floor. Running shoes for sale. Never worn.\n\nSunday night makes the plans. Monday morning reads them out in court.",
+      "title": "Monday 8:42 AM vs. Sunday 10:00 PM | Milo · Ep 14",
+      "caption": "Monday, 8:42 AM. Ten snoozes later, the meeting started without me.\n\nSunday night makes the plans. Monday morning reads them out in court.",
       "tag": "monday",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "08",
-      "seconds": 9.833,
+      "seconds": 11.033,
       "queue_folder": "150_v3-godot08",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 14,
+        "end_card": "Ep 15 on Monday"
+      }
     },
     {
       "id": "godot08yt",
-      "title": "Monday 8:42 AM vs. Sunday 10:00 PM",
-      "caption": "Sunday, 10 PM: gym at 6, salad, water bottle, no excuses. Monday, 8:42 AM: snoozed ten times, meeting started two minutes ago, six donuts delivered to the floor. Running shoes for sale. Never worn.\n\nSunday night makes the plans. Monday morning reads them out in court.",
+      "title": "Monday 8:42 AM vs. Sunday 10:00 PM | Milo · Ep 14",
+      "caption": "Monday, 8:42 AM. Ten snoozes later, the meeting started without me.\n\nSunday night makes the plans. Monday morning reads them out in court.",
       "tag": "monday",
       "theme": "life",
       "series": "DDD New-Format Tests",
       "episode": "08",
-      "seconds": 9.833,
+      "seconds": 11.033,
       "queue_folder": "151_v3-godot08yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 14,
+        "end_card": "Ep 15 on Monday"
+      }
     },
     {
       "id": "godot09",
       "title": "Boss at 4:58 PM: Quick 2-Minute Favor",
-      "caption": "4:58 PM: 'quick 2-minute favor.' Five minutes later: forgot password, 2FA sent to an old phone, quick 5-minute sync, 47 unread Slack messages, 999+ open tabs. 5:47 PM: 'also one more quick thing.'",
+      "caption": "One \"quick 2-minute favor\" at 4:58 PM turned into 999 open tasks.",
       "tag": "corporate",
       "theme": "work",
       "series": "DDD New-Format Tests",
@@ -402,7 +462,7 @@
     {
       "id": "godot09yt",
       "title": "Boss at 4:58 PM: Quick 2-Minute Favor",
-      "caption": "4:58 PM: 'quick 2-minute favor.' Five minutes later: forgot password, 2FA sent to an old phone, quick 5-minute sync, 47 unread Slack messages, 999+ open tabs. 5:47 PM: 'also one more quick thing.'",
+      "caption": "One \"quick 2-minute favor\" at 4:58 PM turned into 999 open tasks.",
       "tag": "corporate",
       "theme": "work",
       "series": "DDD New-Format Tests",
@@ -414,7 +474,7 @@
     {
       "id": "godot10",
       "title": "My Motivation Tonight (Physics Simulation)",
-      "caption": "10:00 PM: gym at 6 AM, taxes, sleep by 10. Twelve golden drops of motivation later: zero in gym, zero in taxes, zero in sleep, twelve straight into doomscrolling in bed. It is 3:47 AM. Alarm in 2h 13m.",
+      "caption": "Planned an early night before work. It's 3:47 AM and I'm still scrolling.",
       "tag": "procrastination",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -426,7 +486,7 @@
     {
       "id": "godot10yt",
       "title": "My Motivation Tonight (Physics Simulation)",
-      "caption": "10:00 PM: gym at 6 AM, taxes, sleep by 10. Twelve golden drops of motivation later: zero in gym, zero in taxes, zero in sleep, twelve straight into doomscrolling in bed. It is 3:47 AM. Alarm in 2h 13m.",
+      "caption": "Planned an early night before work. It's 3:47 AM and I'm still scrolling.",
       "tag": "procrastination",
       "theme": "life",
       "series": "DDD New-Format Tests",
@@ -437,27 +497,37 @@
     },
     {
       "id": "godot11",
-      "title": "Every Snooze Costs 20% of Your Height",
-      "caption": "Rule: every snooze costs 20% of your height. Five snoozes later it is 8:15 AM, you are four inches tall next to a giant coffee mug, and your boss just joined the standup asking everyone to turn cameras on.\n\nWorth it, apparently.",
+      "title": "Every Snooze Costs 20% of Your Height | Milo · Ep 15",
+      "caption": "Snoozed until I was four inches tall. Boss still wants cameras on.\n\nWorth it, apparently.",
       "tag": "snooze",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "11",
       "seconds": 12.533,
       "queue_folder": "156_v3-godot11",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 15,
+        "end_card": null
+      }
     },
     {
       "id": "godot11yt",
-      "title": "Every Snooze Costs 20% of Your Height",
-      "caption": "Rule: every snooze costs 20% of your height. Five snoozes later it is 8:15 AM, you are four inches tall next to a giant coffee mug, and your boss just joined the standup asking everyone to turn cameras on.\n\nWorth it, apparently.",
+      "title": "Every Snooze Costs 20% of Your Height | Milo · Ep 15",
+      "caption": "Snoozed until I was four inches tall. Boss still wants cameras on.\n\nWorth it, apparently.",
       "tag": "snooze",
       "theme": "work",
       "series": "DDD New-Format Tests",
       "episode": "11",
       "seconds": 12.533,
       "queue_folder": "157_v3-godot11yt",
-      "manual_only": true
+      "manual_only": true,
+      "series_identity": {
+        "character": "Milo",
+        "episode": 15,
+        "end_card": null
+      }
     },
     {
       "id": "godot12",
