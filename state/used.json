@@ -135,7 +135,8 @@
   "v3-silly07yt",
   "v3-silly08",
   "v3-silly08yt",
-  "v3-godot01"
+  "v3-godot01",
+  "v3-godot01yt"
  ],
  "history": [
   {
@@ -1238,6 +1239,13 @@
    "slot": "manual-ig-fb:2026-12-31T09:00",
    "ig": "https://www.instagram.com/reel/DhmRljHBOsf/",
    "fb": null
+  },
+  {
+   "id": "v3-godot01yt",
+   "kind": "reel",
+   "slot": "2026-12-31T20:00",
+   "format": "v3_prebuilt",
+   "v3_item": "godot01yt"
   }
  ],
  "reel_audio": [
@@ -2291,6 +2299,12 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "2026-12-31T20:00",
+   "mode": "v3",
+   "file": "",
+   "sfx": []
   }
  ]
 }
