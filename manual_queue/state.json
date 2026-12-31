@@ -5310,10 +5310,10 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2026-12-31T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhmRljHBOsf/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2026-12-31T09:06:02+05:30",
       "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
       "files": [
         "reel.mp4"
@@ -5344,7 +5344,8 @@
       "yt_title": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting. #Shorts",
       "folder": "134_v3-godot01",
       "caption_chars": 218,
-      "note": "Polished Godot 4.8 flagship pilot, IG copy. Replaces Silly Ep 9 on 31 Dec 09:00 IST. Audio bed is procedural room tone, no CC BY music."
+      "note": "Polished Godot 4.8 flagship pilot, IG copy. Replaces Silly Ep 9 on 31 Dec 09:00 IST. Audio bed is procedural room tone, no CC BY music.",
+      "ig_id": "18665862607039096"
     },
     {
       "seq": 135,
