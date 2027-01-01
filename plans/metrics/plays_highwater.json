@@ -539,7 +539,7 @@
   "qid": "v3-cm01"
  },
  "18044520623896443": {
-  "plays_max": 20,
+  "plays_max": 25,
   "line": "The email said \u201cnoted, thanks.\u201d It counts.",
   "permalink": "https://www.instagram.com/reel/DhJ828LAANr/",
   "timestamp": "2026-12-20T03:36:03+0000",
@@ -567,7 +567,7 @@
   "qid": "v3-adv21"
  },
  "18664417177057149": {
-  "plays_max": 124,
+  "plays_max": 125,
   "line": "The sandwich was very supportive.",
   "permalink": "https://www.instagram.com/reel/DhPoyB7MlsF/",
   "timestamp": "2026-12-22T08:36:04+0000",
@@ -712,5 +712,12 @@
   "permalink": "https://www.instagram.com/reel/DhmRljHBOsf/",
   "timestamp": "2026-12-31T03:35:55+0000",
   "qid": "v3-godot01"
+ },
+ "18120432311217707": {
+  "plays_max": 315,
+  "line": "Put the phone down at 2:47 AM. Now I'm dozing through the 9 AM standup.",
+  "permalink": "https://www.instagram.com/reel/Dho2Y9zpDRA/",
+  "timestamp": "2027-01-01T03:35:58+0000",
+  "qid": "v3-newfmt01"
  }
 }

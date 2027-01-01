@@ -84,9 +84,9 @@ Kill rule: after ≥6 posts, a variant's median plays are below half the still-r
 | 105 | 2026-12-26T20:00 | v3-ct08 | other-v3_corporate_translator | 13.8 | work | 11 / 8.6s / 0 / — | 11 / 8.6s / 0 / — |
 | 106 | 2026-12-27T09:00 | v3-silly05 | pilot-v3_silly_animation | 13.8 | life | 150 / 7.2s / 0 / — | 150 / 7.2s / 0 / — |
 | 107 | 2026-12-28T09:00 | v3-silly06 | pilot-v3_silly_animation | 14.6 | work | 170 / 9.5s / 0 / — | 170 / 9.5s / 0 / — |
-| 128 | 2026-12-29T09:00 | v3-silly07 | pilot-v3_silly_animation-v2 | 12.4 | work | 149 / 6.9s / 0 / — | — |
+| 128 | 2026-12-29T09:00 | v3-silly07 | pilot-v3_silly_animation-v2 | 12.4 | work | 149 / 6.9s / 0 / — | 149 / 6.9s / 0 / — |
 | 130 | 2026-12-30T09:00 | v3-silly08 | pilot-v3_silly_animation-v2 | 13.2 | work | 201 / 14.7s / 0 / — | — |
-| 134 | 2026-12-31T09:00 | v3-godot01 | pilot-v3_silly_animation-v2 | 14 | life | — | — |
+| 134 | 2026-12-31T09:00 | v3-godot01 | pilot-v3_silly_animation-v2 | 14 | life | 130 / 5.0s / 0 / — | — |
 | 136 | 2027-01-01T09:00 | v3-newfmt01 | newfmt-jan2027 | 7.6 | life | — | — |
 | 138 | 2027-01-02T09:00 | v3-newfmt02 | newfmt-jan2027 | 9.4 | life | — | — |
 | 140 | 2027-01-03T09:00 | v3-newfmt03 | newfmt-jan2027 | 8 | life | — | — |

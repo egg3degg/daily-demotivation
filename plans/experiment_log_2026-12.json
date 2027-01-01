@@ -2591,7 +2591,17 @@
         "profile_visits": null,
         "fetched_at": "2026-12-31T04:25:25+05:30"
       },
-      "h72": null
+      "h72": {
+        "plays": 149,
+        "reach": 112,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 6.897,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2027-01-02T04:23:41+05:30"
+      }
     },
     {
       "seq": 130,
@@ -2630,7 +2640,17 @@
       "seconds": 14,
       "theme": "life",
       "text": "Why We Have Too Many Meetings: Thirty seconds. Super quick. Not even a meeting.",
-      "h24": null,
+      "h24": {
+        "plays": 130,
+        "reach": 104,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 4.977,
+        "follows": null,
+        "profile_visits": null,
+        "fetched_at": "2027-01-02T04:23:42+05:30"
+      },
       "h72": null
     },
     {
@@ -2638,9 +2658,9 @@
       "qid": "v3-newfmt01",
       "planned": "2027-01-01T09:00",
       "format": "v3_silly_animation",
-      "status": "queued",
-      "posted_at": null,
-      "ig_id": null,
+      "status": "posted",
+      "posted_at": "2027-01-01T09:06:05+05:30",
+      "ig_id": "18120432311217707",
       "variant": "newfmt-jan2027",
       "seconds": 7.6,
       "theme": "life",
