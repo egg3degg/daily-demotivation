@@ -139,7 +139,8 @@
   "v3-godot01yt",
   "v3-newfmt01",
   "v3-newfmt01yt",
-  "v3-newfmt02"
+  "v3-newfmt02",
+  "v3-newfmt02yt"
  ],
  "history": [
   {
@@ -1272,6 +1273,13 @@
    "slot": "manual-ig-fb:2027-01-02T09:00",
    "ig": "https://www.instagram.com/reel/DhrbLHAhZil/",
    "fb": null
+  },
+  {
+   "id": "v3-newfmt02yt",
+   "kind": "reel",
+   "slot": "2027-01-02T20:00",
+   "format": "v3_prebuilt",
+   "v3_item": "newfmt02yt"
   }
  ],
  "reel_audio": [
@@ -2355,6 +2363,12 @@
     "custom"
    ],
    "format": "v3_silly_animation"
+  },
+  {
+   "slot": "2027-01-02T20:00",
+   "mode": "v3",
+   "file": "",
+   "sfx": []
   }
  ]
 }
