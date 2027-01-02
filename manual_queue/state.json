@@ -5482,10 +5482,10 @@
       "format": "v3_silly_animation",
       "kind": "reel",
       "planned": "2027-01-02T09:00",
-      "status": "queued",
-      "ig": null,
+      "status": "posted",
+      "ig": "https://www.instagram.com/reel/DhrbLHAhZil/",
       "fb": null,
-      "posted_at": null,
+      "posted_at": "2027-01-02T09:05:58+05:30",
       "text": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m.",
       "files": [
         "reel.mp4"
@@ -5516,7 +5516,8 @@
       "yt_title": "Just 1 Video: Alarm set for 6:00 AM. Sleep: 6h 02m. #Shorts",
       "folder": "138_v3-newfmt02",
       "caption_chars": 157,
-      "note": "Jan 2027 new-format test 02 (newfmt_02_phone_spiral), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS."
+      "note": "Jan 2027 new-format test 02 (newfmt_02_phone_spiral), IG copy. Silent visual gag, procedural SFX + room tone, no music. Blind QA PASS.",
+      "ig_id": "18107519513381703"
     },
     {
       "seq": 139,
